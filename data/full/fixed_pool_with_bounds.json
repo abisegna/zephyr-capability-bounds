@@ -1,0 +1,9 @@
+{
+ "fixed_pool_advisories": 23,
+ "conditional_as_is": 19,
+ "leaves_slot": 7,
+ "conditional_on_length": 10,
+ "unchanged": 2,
+ "already_leaves_bounds": 3,
+ "no_oob_access": 1
+}

@@ -30,6 +30,8 @@ Each row gives a part of the paper, the files that hold its numbers, and the scr
 | Sec. 5.4, Tables 8 and 9 | rules and baseline estimate by attack vector | `full/classification_224_current.csv`, `full/scenarios_summary.json` | `scenarios.py` |
 | Sec. 5.4, Table 10 | inspection of the 65 predicted as stopped | `full/inspection.csv`, `full/inspection_variants.csv`, `full/strict_count.json`, `full/objects_check/` | `build_inspection.py`, `strict_count.py` |
 | Sec. 5.4, Table 11 | rules against source reading, 117 spatial advisories | `full/reconciliation_117.csv`, `full/reconciliation_matrix.csv`, `full/negatives_check/` | `reconcile_117.py` |
+| Sec. 5.4; Online Resource 1, Table S12 | the 23 advisories on fixed pools with per-buffer bounds, derived from the register of the reading by one written rule (no new reading, no execution) | `full/fixed_pool_with_bounds.csv`, `full/fixed_pool_with_bounds.json` | `fixed_pool_bounds.py` |
+| Sec. 4.1 | how the advisories of the corpus were published and credited | `advisories.json`, `full/provenance.json` | `provenance.py` |
 | Sec. 5.4, Table 12 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
 | Sec. 5.4, Table 13; App. B, Table B1 | statements run in two builds, and their links to advisories | `full/tests/test_links.csv`, `full/tests/test_variants.csv`, `full/tests/tests_summary.json`, `full/executions.csv`, `full/tests/expectations_R9.csv`, `run/paired_R9.log`, `run/links_R9.log`, `run/samples/cases_R9/` | `run/paired_R9.sh`, `run/links_R9.sh` (*container*); `tests_register.py` |
 | Sec. 5.5, Tables 14 and 15 | cost of the defences on Cortex-M3 and RISC-V | `overhead/arm_rows.txt`, `overhead/riscv_rows.txt`, `overhead/app/` | `overhead/run_arm.sh`, `overhead/run_riscv.sh` (*container*); `overhead/table.py` |
@@ -102,6 +104,7 @@ Advisory text is data. Some advisories contain imperative sentences; no script e
 | `merge_full.py`, `current_labels.py` | `classification_224.csv`, `classification_224_current.csv` |
 | `excluded_check.py`, `excluded30.py` | corpus filter, common-cause groups, the 30 excluded and the set of 254 |
 | `build_inspection.py`, `strict_count.py`, `coverage.py` | inspection register of the 65, strict count, evidence coverage |
+| `fixed_pool_bounds.py`, `provenance.py` | fixed-pool advisories with per-buffer bounds; publication and credits of the corpus |
 | `reconcile_117.py` | reconciliation of the 117 spatial advisories |
 | `scenarios.py`, `tipping.py`, `subsets.py`, `scenarios_254.py`, `readings_sensitivity.py` | sensitivity tables |
 | `cost_pairs.py` | paired cost of the allocator change, from `cheri/run/netbuf_cost_R7.log` |

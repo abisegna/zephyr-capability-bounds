@@ -1,7 +1,7 @@
 2aa27a2025d727e57ac90c9d01c7d01e054b15e096cf3075b233d16c27d06211        241  .gitignore
 aabb0b614aaab4879a2021b22ab268e8832290479f47d81b59101382753ae70d       1099  LICENSE
 1bb300208376b3ba24134bfb05b548624459ea9d45886af01e3d6fe424b13235        467  LICENSE-DATA.md
-f756d7ab5047edb34829ec6dd24650df4faa1b830486cef74d01be7419aad240      22238  README.md
+681538513ad667419be5b14c2af30569f7970264b4c162fc1b0e582f7a0134f3      22797  README.md
 266280d851572166626e34edbf4126d1d07a81bf509adfbc12083e3fbc442526          4  VERSION.txt
 744007d08cfd888a28d5857f147a10cd2ad649d63cd31216ded00fa18d8290db       3512  audit/COORDINATOR_README.md
 de0cf024b356bcfcab6cc414d4a813d4a9313f594f7c9634fdfcba448ed7cffa       4811  audit/MAPPING.md
@@ -216,6 +216,8 @@ ddf3be16af7f2202499723d5e8a30daeda0fbbd8524a5101c0a345fb4d5cacfc       5404  dat
 82f31652b995f2c96af40a6142f6352b877f8e63a544a66583b5a15e31b2bc53      14656  data/full/excluded_reading.csv
 aaddde60f69c4b0a9792442cb89e2b2aff17d96d5a84e0c8693e813970b7d537      21068  data/full/excluded_screen.csv
 48a58c7a75ae0bf224bbbf2064648e497d43ac6241db0736fffb9eb0bfdf8827       2729  data/full/executions.csv
+6ac4a5900d69db85c0428c565108cb622b6ab34b91de6a6332fb5f40dc4f16ac       3759  data/full/fixed_pool_with_bounds.csv
+dd228f9ea026d49fc9f15e57ae90dd41d4bd2dc66e154d8952069ea325894a1f        174  data/full/fixed_pool_with_bounds.json
 0a80afdabe9ddc238856fb627ca9cdb1b39aa9d4c169dee6a7625f1a9f4ce853      14134  data/full/globals_check_2026-12-27.csv
 6d8380add0b885cd2917edff56b5d2f6c7b35bbad216baf9980cce7607d515aa      87927  data/full/inspection.csv
 6f565e7c33ecdc576dee40315ad97dd11f5379fc9b66171fc30a9e1c96b637f2       2850  data/full/inspection_variants.csv
@@ -251,6 +253,7 @@ b5408213afbe314ef0a762bf2203f13a78a0fb8ae6484fb8bf1ce942f580c9f1       7797  dat
 272ce7d735a48e227b44da94480f7319c0881e9a063f821f1919dcc3c039b901       7698  data/full/out_5.json
 0c3f785e8d489f96e1e4d653840d407cb0b838d229d248a09637bb4c147764ae       7954  data/full/out_6.json
 e9b2d34bf0612b6e7d428ea8a864f3643e57c45dc9bee9babf6160d0f367aa1f       7951  data/full/out_7.json
+dd17789f50a20017d78865bf8610b5ffa48c07071c9e95f402bd102bc8dc8ad1        417  data/full/provenance.json
 a402ac8c0c411cebab59d519dac85c31559ca508732d6219435a321d9960130c        312  data/full/readings_sensitivity.csv
 b263ed46c36c0e27e89c70f6379dd5a3bab03630e5a5beafaa3812c4c73225ac       1552  data/full/readings_sensitivity.json
 89ec11e6a3cf422651ffe40e3d70e1144987994f77564bfb77daec01ad29f361      19364  data/full/reconciliation_117.csv
@@ -373,6 +376,7 @@ dd67c4a470137efa4ee09193e70f45306e27c7958b6c76f14c4e2b794cd333ec       2554  scr
 a3207e7707938eb72b135e1d35893a47c2fd87b934f715e8ff7f5e946cb64341       2511  scripts/current_labels.py
 e2ccd626198985d6dbefdfab283d34d973208e84ebbd22888aa9c8c1ede33871       6325  scripts/excluded30.py
 470a19248bcec3bf96b23b30574633957d029ac847e5cb4bd7f718ad6e22554c       3721  scripts/excluded_check.py
+ac7376ef280164ff84496fd8355a003d8a9c02b75d4360212519aea0418f8517       2692  scripts/fixed_pool_bounds.py
 cc9f44df2f571efecd663a9f122770f8c9351d274a3d08920054e4bcecd3701e       1383  scripts/freeze_ratings.py
 6f6bf8e5af3c1504d8770d23dd7e17e6371c11e1ed5e12e16ba74a80b7864d70       3118  scripts/make_audit_sheets.py
 4eb9c6cb579fc2b08d78735c4a732bc566c5c1ef6b84f51619efadba21a89849       5113  scripts/merge_full.py
@@ -380,6 +384,7 @@ cc9f44df2f571efecd663a9f122770f8c9351d274a3d08920054e4bcecd3701e       1383  scr
 a1686dd4215b00ac2ad665c05472cc04adaaf6fa2ce768c5f108a6673ae4abb4       2639  scripts/parse_cves.py
 9b1bb6a7880890a5c182538cfdd1ea7515b5a5cecf7e82e4c2da33005326ae2d       4921  scripts/pilot_sample.py
 f39b03db51f14c6f8ff0e5fd8d23aa35b830b5b8054dfbda84c00997dc043507       7377  scripts/presence.py
+0696532ea5872faaed114f35af5114321cb4622f1ed156ba676811a32dc54e5f       1854  scripts/provenance.py
 753ed6efd73d687ee4771d83d8e679533821f64af64b1346aac7dc84d9c29fe5       3006  scripts/readings_sensitivity.py
 0065e20c72ed60c3262fbbb7047b8148a04c3545c993ab8dec5e236cb268a776       7385  scripts/reconcile_117.py
 8ca4b4e9988a7c61d39e4c4d577f069c4765b28517eaaaa6031b8dd08ec967c4       5424  scripts/scenarios.py
@@ -393,4 +398,4 @@ b33d663925cd001941505bf111dff32d127e50bc56a6899885b50269378b8ec4      17709  scr
 988e12a0baa8f7cc2d058a4929bb7aa207608b080dac2d4def86b551d3656ffe      25467  scripts/tests_register.py
 0678a0048d4a4ae8162977ce303c3e6986bd97ec78a812394dde863b54ded944       2032  scripts/tipping.py
 6a707ba4c60d44e022fa400e1115815559ffbc39351be6c9ba5eca0cecea810b       7237  scripts/traffic_register.py
-d94a04861f76c6cacda0bf3268b640c39b09905d9ae7870e763800d8a89cb9ea     380528  supplement/online_resource_1.pdf
+975e6482f565b941ae944f6f3e81e1248e9cc2ad51a08eef373e03f4349d214a     382810  supplement/online_resource_1.pdf

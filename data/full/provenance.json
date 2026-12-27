@@ -1,0 +1,14 @@
+{
+ "published_2026": 339,
+ "published_2026_jan_may": 10,
+ "corpus": 224,
+ "corpus_published_by_most_frequent_account": 211,
+ "corpus_publishing_accounts": 2,
+ "corpus_with_credit": 91,
+ "corpus_without_credit": 133,
+ "corpus_credited_to_most_frequent_reporter": 35,
+ "corpus_distinct_credited_accounts": 44,
+ "corpus_text_states_language_model": 5,
+ "corpus_text_states_fuzzing": 7,
+ "corpus_text_states_either": 12
+}
