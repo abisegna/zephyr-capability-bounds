@@ -1,11 +1,5 @@
 # Capability bounds in Zephyr RTOS: research archive
 
-Data, scripts, test programs and logs of the manuscript
-
-> Andrea Bisegna, Tahir Ahmad, Silvio Ranise. *Capability bounds in Zephyr RTOS: a network buffer experiment and an exploratory analysis of security advisories.*
-
-The manuscript is under submission and has no DOI yet. `VERSION.txt` gives the label of this copy.
-
 One command regenerates every table of the paper from the delivered inputs and checks it (section 1):
 
     bash reproduce.sh
@@ -194,10 +188,6 @@ The material for a blind re-rating by two independent raters is delivered for wh
 | Registers, labels, logs and documentation written for this study | Creative Commons Attribution 4.0 International (`LICENSE-DATA.md`) |
 | Manuscript sources in `draft/` | copyright of the authors; no licence is granted before publication |
 
-## 10. What the archive does not establish
+---
 
-The corpus counts are estimates produced by rules and readings, not measurements of effectiveness. The labels and readings are model-assisted and were reviewed by hand by the authors without blinding; no independent rater checked them. The tests were chosen by the authors and are not a sample of the corpus. The 224 advisories are not 224 independent defects: `common_cause_groups.csv` lists those that share a fix.
-
-## 11. How to cite
-
-The manuscript is under submission. This section will give the reference when the article is published.
+Fondazione Bruno Kessler, Center for Cybersecurity
