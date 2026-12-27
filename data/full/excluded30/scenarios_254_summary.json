@@ -1,0 +1,288 @@
+{
+ "n": 254,
+ "denominators": {
+  "link_all": 123,
+  "other_all": 131,
+  "link_spatial": 63,
+  "other_spatial": 65,
+  "link_fixed": 23,
+  "other_fixed": 4
+ },
+ "ranges": {
+  "L": [
+   12,
+   24
+  ],
+  "A": [
+   23,
+   45
+  ],
+  "L_conditional_only": [
+   12,
+   22
+  ],
+  "A_conditional_only": [
+   23,
+   40
+  ],
+  "L_globals_only": [
+   17,
+   24
+  ],
+  "A_globals_only": [
+   37,
+   45
+  ]
+ },
+ "grid_full": {
+  "all_pp": {
+   "min": -1.95,
+   "max": 24.6,
+   "min1": -2.0,
+   "max1": 24.6,
+   "positive": 293,
+   "zero": 0,
+   "negative": 6
+  },
+  "spatial_pp": {
+   "min": -2.71,
+   "max": 50.18,
+   "min1": -2.7,
+   "max1": 50.2,
+   "positive": 296,
+   "zero": 0,
+   "negative": 3
+  },
+  "no_pool_pp": {
+   "min": -22.3,
+   "max": 43.77,
+   "min1": -22.3,
+   "max1": 43.8,
+   "positive": 227,
+   "zero": 0,
+   "negative": 72
+  },
+  "signed_decrease_pp": {
+   "min": 6.41,
+   "max": 19.58,
+   "min1": 6.4,
+   "max1": 19.6,
+   "positive": 299,
+   "zero": 0,
+   "negative": 0
+  },
+  "absolute_decrease_pp": {
+   "min": -19.58,
+   "max": 18.17,
+   "min1": -19.6,
+   "max1": 18.2,
+   "positive": 267,
+   "zero": 0,
+   "negative": 32
+  },
+  "n": 299,
+  "strict_sign_reversals_D_E": 69,
+  "all_direction_reversed_vs_baseline": 6
+ },
+ "grid_conditional_only": {
+  "all_pp": {
+   "min": -0.33,
+   "max": 20.78,
+   "min1": -0.3,
+   "max1": 20.8,
+   "positive": 197,
+   "zero": 0,
+   "negative": 1
+  },
+  "spatial_pp": {
+   "min": 0.46,
+   "max": 42.49,
+   "min1": 0.5,
+   "max1": 42.5,
+   "positive": 198,
+   "zero": 0,
+   "negative": 0
+  },
+  "no_pool_pp": {
+   "min": -17.3,
+   "max": 35.57,
+   "min1": -17.3,
+   "max1": 35.6,
+   "positive": 153,
+   "zero": 0,
+   "negative": 45
+  },
+  "signed_decrease_pp": {
+   "min": 6.92,
+   "max": 17.76,
+   "min1": 6.9,
+   "max1": 17.8,
+   "positive": 198,
+   "zero": 0,
+   "negative": 0
+  },
+  "absolute_decrease_pp": {
+   "min": -16.83,
+   "max": 16.65,
+   "min1": -16.8,
+   "max1": 16.6,
+   "positive": 181,
+   "zero": 0,
+   "negative": 17
+  },
+  "n": 198,
+  "strict_sign_reversals_D_E": 45,
+  "all_direction_reversed_vs_baseline": 1
+ },
+ "grid_globals_only": {
+  "all_pp": {
+   "min": 8.73,
+   "max": 20.53,
+   "min1": 8.7,
+   "max1": 20.5,
+   "positive": 72,
+   "zero": 0,
+   "negative": 0
+  },
+  "spatial_pp": {
+   "min": 18.83,
+   "max": 42.25,
+   "min1": 18.8,
+   "max1": 42.2,
+   "positive": 72,
+   "zero": 0,
+   "negative": 0
+  },
+  "no_pool_pp": {
+   "min": 0.66,
+   "max": 31.27,
+   "min1": 0.7,
+   "max1": 31.3,
+   "positive": 72,
+   "zero": 0,
+   "negative": 0
+  },
+  "signed_decrease_pp": {
+   "min": 10.98,
+   "max": 18.17,
+   "min1": 11.0,
+   "max1": 18.2,
+   "positive": 72,
+   "zero": 0,
+   "negative": 0
+  },
+  "absolute_decrease_pp": {
+   "min": 10.98,
+   "max": 18.17,
+   "min1": 11.0,
+   "max1": 18.2,
+   "positive": 72,
+   "zero": 0,
+   "negative": 0
+  },
+  "n": 72,
+  "strict_sign_reversals_D_E": 0,
+  "all_direction_reversed_vs_baseline": 0
+ },
+ "baseline_rule": [
+  31.14,
+  13.77
+ ],
+ "inspection_supported": [
+  16.34,
+  7.7
+ ],
+ "baseline_all_pp": 14.84,
+ "supported_all_pp": 7.8,
+ "shares": {
+  "link_baseline": [
+   24,
+   63
+  ],
+  "other_baseline": [
+   45,
+   65
+  ],
+  "link_supported": [
+   12,
+   63
+  ],
+  "other_supported": [
+   23,
+   65
+  ],
+  "link_baseline_no_pool": [
+   24,
+   40
+  ],
+  "other_baseline_no_pool": [
+   45,
+   61
+  ]
+ },
+ "check_224_reproduced": true,
+ "tipping": {
+  "all, from restrictive": {
+   "L": 12,
+   "A": 23,
+   "initial_pp": 7.8,
+   "min_changes": 10,
+   "L_new": 22,
+   "A_new": 23,
+   "final_pp": -0.33
+  },
+  "all, from baseline": {
+   "L": 24,
+   "A": 45,
+   "initial_pp": 14.84,
+   "min_changes": 20,
+   "L_new": 24,
+   "A_new": 25,
+   "final_pp": -0.43
+  },
+  "spatial, from restrictive": {
+   "L": 12,
+   "A": 23,
+   "initial_pp": 16.34,
+   "min_changes": 11,
+   "L_new": 23,
+   "A_new": 23,
+   "final_pp": -1.12
+  },
+  "spatial, from baseline": {
+   "L": 24,
+   "A": 45,
+   "initial_pp": 31.14,
+   "min_changes": 21,
+   "L_new": 24,
+   "A_new": 24,
+   "final_pp": -1.17
+  },
+  "spatial without fixed pools, from restrictive": {
+   "L": 12,
+   "A": 23,
+   "initial_pp": 7.7,
+   "min_changes": 4,
+   "L_new": 16,
+   "A_new": 23,
+   "final_pp": -2.3
+  },
+  "spatial without fixed pools, from baseline": {
+   "L": 24,
+   "A": 45,
+   "initial_pp": 13.77,
+   "min_changes": 9,
+   "L_new": 24,
+   "A_new": 36,
+   "final_pp": -0.98
+  }
+ },
+ "tipping_224": {
+  "all, from restrictive": 8,
+  "all, from baseline": 16,
+  "spatial, from restrictive": 11,
+  "spatial, from baseline": 19,
+  "spatial without fixed pools, from restrictive": 4,
+  "spatial without fixed pools, from baseline": 9
+ }
+}

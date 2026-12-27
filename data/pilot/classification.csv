@@ -1,0 +1,31 @@
+cve,cwe,area,classe,contesto_esecuzione,solo_userspace,contenuta_da_userspace,cheri_esito,cheri_motivo,cheri_eseguito
+CVE-2026-10637,416,net/ipv6 MLD,temporale,supervisor (thread rete),no,no,non fermata,use-after-free su slab senza revoca,nessun trap: lettura e scrittura su slot riallocato
+CVE-2026-10639,416,net/icmpv4,temporale,supervisor (thread rete),no,no,non fermata,use-after-free su slab senza revoca,nessun trap: stesso schema di 10637
+CVE-2026-10644,787,driver UART,spaziale,ISR + DMA,no,no,non fermata,la scrittura la fa il DMA e non passa dalle capability,non eseguito
+CVE-2026-10646,416,net/dns getaddrinfo,temporale,supervisor (callback DNS),no,no,non fermata,use-after-return sullo stack,nessun trap: scrittura su frame di stack gia ritornato
+CVE-2026-10657,125,net/dns,spaziale,supervisor,no,no,non fermata,lettura oltre il NUL: fermata solo se la stringa finisce a filo dell'allocazione,"nessun trap: memcmp byte a byte si ferma alla prima differenza, nessun accesso fuori limite"
+CVE-2026-10659,476,driver disco FTL,NULL,supervisor,no,no,trap (esito invariato),NULL senza tag: resta un denial of service,TRAP
+CVE-2026-10680,125,bluetooth L2CAP BR,spaziale,supervisor (thread BT RX),no,no,non fermata al confine,net_buf da pool fisso senza bounds per buffer (verificato in CHERI-Zephyr),nessun trap: vicino letto con net_buf_pull_mem
+CVE-2026-10848,125;787,net/ocpp,spaziale,supervisor (thread OCPP),no,no,fermata,array sullo stack con bounds propri,TRAP
+CVE-2026-11742,416,kernel k_queue,temporale,supervisor,no,no,non fermata,race con free senza revoca,non eseguito
+CVE-2026-11893,415,driver HCI Bouffalo,temporale,supervisor,no,no,non fermata,doppio unref di net_buf,non eseguito
+CVE-2026-12366,416,kernel/userspace oggetti dinamici,temporale,supervisor,si,no,non fermata,use-after-free su heap kernel senza revoca,nessun trap: blocco heap riallocato corrotto
+CVE-2026-13480,125,lorawan FUOTA,spaziale,supervisor,no,no,non fermata,buffer membro di una struct globale (sub-object),nessun trap: letti i campi adiacenti della stessa struct
+CVE-2026-14366,416,driver WiFi SiWx91x,temporale,supervisor,no,no,non fermata,doppio unref di net_pkt,non eseguito
+CVE-2026-16513,787,rtio syscall,puntatore utente,supervisor (verifier),si,no,fermata per costruzione,il kernel userebbe la capability dell'utente (se userspace con capability esiste),non eseguito
+CVE-2026-17052,787,driver tgpio syscall,puntatore utente,supervisor (verifier),si,no,fermata per costruzione,come sopra,non eseguito
+CVE-2026-17054,125,driver WiFi esp_hosted,spaziale,supervisor,no,no,fermata,lettura oltre un oggetto sullo stack da 3188 byte,TRAP
+CVE-2026-18415,787,net/802.15.4,spaziale,supervisor,no,no,non fermata al confine,net_buf da pool fisso senza bounds per buffer,nessun trap: stesso statement net_buf_add_mem
+CVE-2026-18417,843,net/sockets,type confusion,supervisor,no,no,fermata,intero usato come puntatore: capability senza tag,TRAP
+CVE-2026-18418,125,zbus proxy IPC,spaziale,supervisor,no,no,dipende,strlen oltre un campo: dipende dai bounds del buffer che contiene il frame,non eseguito
+CVE-2026-19185,822,driver i3c syscall,puntatore utente,supervisor (verifier),si,no,fermata per costruzione,il kernel userebbe la capability dell'utente,non eseguito
+CVE-2026-19575,843,kernel device_deinit syscall,type confusion,supervisor (verifier),si,no,parziale,puntatore a funzione letto da memoria utente: serve analisi dedicata,non eseguito
+CVE-2026-19576,787,driver touch GT911,spaziale,supervisor (workqueue),no,no,fermata,array sullo stack (se il bus I2C scrive via CPU),TRAP
+CVE-2026-19676,822,driver peci syscall,puntatore utente,supervisor (verifier),si,no,fermata per costruzione,il kernel userebbe la capability dell'utente,non eseguito
+CVE-2026-19737,476,driver I2S ESP32,NULL,supervisor,no,no,trap (esito invariato),NULL senza tag: resta un denial of service,non eseguito
+CVE-2026-19935,416,bluetooth L2CAP CoC,temporale,supervisor (workqueue),no,no,non fermata,use-after-free di oggetto applicativo,non eseguito
+CVE-2026-76788,787,mgmt/osdp,spaziale,supervisor (thread OSDP),no,no,fermata,struct sullo stack: trap dopo 8 byte dentro la union,TRAP con +136 byte; nessun trap con +6 byte (resta dentro la union)
+CVE-2026-79978,787,driver sensore ADXL345,spaziale,supervisor + bus,no,no,dipende,fermata se il bus scrive via CPU e non via DMA,non eseguito
+CVE-2026-79982,787,usb bt_hci,spaziale,supervisor,no,no,non fermata al confine,net_buf da pool fisso senza bounds per buffer,"nessun trap: vicino corrotto, capability 256 byte su slot da 64 (net_buf reale)"
+CVE-2026-82389,476,bluetooth HFP AG,NULL,supervisor,no,no,trap (esito invariato),NULL dopo memset di nodo in lista: resta crash o hang,non eseguito
+CVE-2026-9263,125,bluetooth controller ISOAL,spaziale,supervisor,no,no,non valutabile,pool del controller non portato a CHERI (verificato),"mem.c reale: puntatori salvati in uint32_t, la seconda allocazione non e utilizzabile su RV64 purecap"

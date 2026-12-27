@@ -1,0 +1,82 @@
+{
+ "rows": [
+  {
+   "set": "117 spatial",
+   "n_link": 60,
+   "S_link": 16,
+   "C_link": 34,
+   "n_other": 57,
+   "S_other": 22,
+   "C_other": 28,
+   "gap_S_pp": 11.93,
+   "gap_SC_pp": 4.39,
+   "turn_link_conditional": 8
+  },
+  {
+   "set": "94 without fixed pools",
+   "n_link": 40,
+   "S_link": 14,
+   "C_link": 17,
+   "n_other": 54,
+   "S_other": 21,
+   "C_other": 26,
+   "gap_S_pp": 3.89,
+   "gap_SC_pp": 9.54,
+   "turn_link_conditional": 2
+  },
+  {
+   "set": "128 spatial, extended",
+   "n_link": 63,
+   "S_link": 16,
+   "C_link": 37,
+   "n_other": 65,
+   "S_other": 24,
+   "C_other": 30,
+   "gap_S_pp": 11.53,
+   "gap_SC_pp": -1.05,
+   "turn_link_conditional": 8
+  },
+  {
+   "set": "101 without fixed pools, extended",
+   "n_link": 40,
+   "S_link": 14,
+   "C_link": 17,
+   "n_other": 61,
+   "S_other": 23,
+   "C_other": 28,
+   "gap_S_pp": 2.7,
+   "gap_SC_pp": 6.11,
+   "turn_link_conditional": 2
+  }
+ ],
+ "added_fixed_pools": [
+  {
+   "cve": "CVE-2026-10665",
+   "vector": "rete",
+   "label": "netbuf",
+   "reading_object": "netbuf_fixed",
+   "reading_outcome": "conditional"
+  },
+  {
+   "cve": "CVE-2026-10658",
+   "vector": "periferica",
+   "label": "netbuf",
+   "reading_object": "netbuf_fixed",
+   "reading_outcome": "no_trap"
+  },
+  {
+   "cve": "CVE-2026-78117",
+   "vector": "radio",
+   "label": "netbuf",
+   "reading_object": "netbuf_fixed",
+   "reading_outcome": "conditional"
+  },
+  {
+   "cve": "CVE-2026-10651",
+   "vector": "radio",
+   "label": "netbuf",
+   "reading_object": "netbuf_fixed",
+   "reading_outcome": "conditional"
+  }
+ ]
+}

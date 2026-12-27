@@ -1,0 +1,9 @@
+ROW|base|12596|232|17390|RESULT|compute=4709946|kobj=265187|ping=4115211|hz=25000000|shift=7|same=yes
+ROW|sentinel|12672|232|17470|RESULT|compute=4710415|kobj=265370|ping=4197536|hz=25000000|shift=7|same=yes
+ROW|fortify|12596|232|17390|RESULT|compute=4709946|kobj=265187|ping=4115211|hz=25000000|shift=7|same=yes
+ROW|ubsan_trap|17332|256|17390|RESULT|compute=11726785|kobj=418541|ping=6413849|hz=25000000|shift=7|same=yes
+ROW|mpu_guard|13584|232|17803|RESULT|compute=4711554|kobj=266798|ping=4904038|hz=25000000|shift=7|same=yes
+ROW|userspace|28764|2980|24900|RESULT|compute=4770825|kobj=2786130|ping=7988504|hz=25000000|shift=7|same=yes
+ROW|canary|12780|240|17394|RESULT|compute=4773946|kobj=265187|ping=4115211|hz=25000000|shift=7|same=yes
+ROW|canary_strong|12944|240|17394|RESULT|compute=4773946|kobj=265187|ping=4115211|hz=25000000|shift=7|same=yes
+ROW|canary_all|18680|240|17394|RESULT|compute=4788489|kobj=574260|ping=6788243|hz=25000000|shift=7|same=yes

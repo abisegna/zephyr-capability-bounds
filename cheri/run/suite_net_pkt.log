@@ -1,0 +1,18 @@
+################ tests/net/net_pkt (asis) ################
+BUILD|tests/net/net_pkt|asis|exit=0|0 errors
+RUNEXIT|124|lines=4
+RUN|tests/net/net_pkt|asis|pass=0|fail=0|skip=0|fatal=0|
+--- last lines
+-- west build: running target run
+[0/1] To exit from QEMU enter: 'CTRL+a, x'[QEMU] CPU: riscv64cheri
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1850 (timeout)
+ninja: build stopped: interrupted by user.
+################ tests/net/net_pkt (bounds) ################
+BUILD|tests/net/net_pkt|bounds|exit=0|0 errors
+RUNEXIT|124|lines=4
+RUN|tests/net/net_pkt|bounds|pass=0|fail=0|skip=0|fatal=0|
+--- last lines
+-- west build: running target run
+[0/1] To exit from QEMU enter: 'CTRL+a, x'[QEMU] CPU: riscv64cheri
+qemu-system-riscv64cheri: terminating on signal 15 from pid 2336 (timeout)
+ninja: build stopped: interrupted by user.

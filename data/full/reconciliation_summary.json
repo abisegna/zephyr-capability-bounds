@@ -1,0 +1,94 @@
+{
+ "matrix": {
+  "positive": {
+   "supported": 33,
+   "conditional": 26,
+   "no_trap": 0,
+   "no_oob_access": 0,
+   "unresolved": 6,
+   "disagree": 0
+  },
+  "negative": {
+   "supported": 4,
+   "conditional": 26,
+   "no_trap": 7,
+   "no_oob_access": 1,
+   "unresolved": 2,
+   "disagree": 0
+  },
+  "undetermined": {
+   "supported": 1,
+   "conditional": 10,
+   "no_trap": 0,
+   "no_oob_access": 1,
+   "unresolved": 0,
+   "disagree": 0
+  }
+ },
+ "total": {
+  "supported": 38,
+  "conditional": 62,
+  "no_trap": 7,
+  "no_oob_access": 2,
+  "unresolved": 8,
+  "disagree": 0
+ },
+ "link": {
+  "supported": 16,
+  "conditional": 34,
+  "no_trap": 7,
+  "no_oob_access": 1,
+  "unresolved": 2,
+  "disagree": 0
+ },
+ "other": {
+  "supported": 22,
+  "conditional": 28,
+  "no_trap": 0,
+  "no_oob_access": 1,
+  "unresolved": 6,
+  "disagree": 0
+ },
+ "fixed_pool": {
+  "supported": 3,
+  "conditional": 19,
+  "no_trap": 0,
+  "no_oob_access": 1,
+  "unresolved": 0,
+  "disagree": 0
+ },
+ "non_positive_read_as_supported": [
+  "CVE-2026-114593",
+  "CVE-2026-114587",
+  "CVE-2026-18415",
+  "CVE-2026-107470",
+  "CVE-2026-12633"
+ ],
+ "not_arbitrated": [],
+ "arbitrated": [
+  [
+   "CVE-2026-11743",
+   "first reading unresolved, second reading conditional; arbitrated: unresolved"
+  ],
+  [
+   "CVE-2026-93466",
+   "first reading supported, second reading conditional; arbitrated: unresolved"
+  ]
+ ],
+ "second_readings": {
+  "n": 7,
+  "agree": 5
+ },
+ "evidence": {
+  "source reading, register of the 65": 43,
+  "source reading, one pass": 45,
+  "source reading, register of the 65; cited lines re-read": 22,
+  "two source readings, the second without access to the first": 5,
+  "two source readings and a third reading that applies the written rule": 2
+ },
+ "executed": {
+  "negative": 4,
+  "undetermined": 2,
+  "positive": 7
+ }
+}

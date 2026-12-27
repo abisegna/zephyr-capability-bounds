@@ -1,0 +1,72 @@
+SIZE|64|asis|text=68008|data=35112|bss=10656
+SECT|64|asis|text=21224 rodata=784 __cap_relocs=45360 noinit=8832 
+RUN|asis|SLOT|size=64|i=0|addr_off=0|base_off=0|len=256|exact=0
+RUN|asis|SLOT|size=64|i=1|addr_off=64|base_off=0|len=256|exact=0
+RUN|asis|SLOT|size=64|i=2|addr_off=128|base_off=0|len=256|exact=0
+RUN|asis|SLOT|size=64|i=3|addr_off=192|base_off=0|len=256|exact=0
+RUN|asis|RESULT|size=64|n=2000|alloc=348617|seq=713464|data=73150|sum=814216|hz=10000000|shift=6
+RUN|asis|CHECK|size=64|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=128000,468112,218104|src_mod16=0|dst2_mod16=7|dst3_mod16=0|slot2=199|slot3=192
+SAME|64|asis|yes
+SIZE|64|bounds|text=68012|data=35112|bss=10656
+SECT|64|bounds|text=21228 rodata=784 __cap_relocs=45360 noinit=8832 
+RUN|bounds|SLOT|size=64|i=0|addr_off=0|base_off=0|len=64|exact=1
+RUN|bounds|SLOT|size=64|i=1|addr_off=64|base_off=64|len=64|exact=1
+RUN|bounds|SLOT|size=64|i=2|addr_off=128|base_off=128|len=64|exact=1
+RUN|bounds|SLOT|size=64|i=3|addr_off=192|base_off=192|len=64|exact=1
+RUN|bounds|RESULT|size=64|n=2000|alloc=349897|seq=714744|data=73150|sum=814216|hz=10000000|shift=6
+RUN|bounds|CHECK|size=64|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=128000,468112,218104|src_mod16=0|dst2_mod16=7|dst3_mod16=0|slot2=199|slot3=192
+SAME|64|bounds|yes
+SIZE|100|asis|text=68008|data=35112|bss=10800
+SECT|100|asis|text=21224 rodata=784 __cap_relocs=45360 noinit=8976 
+RUN|asis|SLOT|size=100|i=0|addr_off=0|base_off=0|len=400|exact=0
+RUN|asis|SLOT|size=100|i=1|addr_off=100|base_off=0|len=400|exact=0
+RUN|asis|SLOT|size=100|i=2|addr_off=200|base_off=0|len=400|exact=0
+RUN|asis|SLOT|size=100|i=3|addr_off=300|base_off=0|len=400|exact=0
+RUN|asis|RESULT|size=100|n=2000|alloc=348617|seq=713464|data=332593|sum=886216|hz=10000000|shift=6
+RUN|asis|CHECK|size=100|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=200000,468112,218104|src_mod16=0|dst2_mod16=3|dst3_mod16=12|slot2=307|slot3=300
+SAME|100|asis|yes
+SIZE|100|bounds|text=68012|data=35112|bss=10800
+SECT|100|bounds|text=21228 rodata=784 __cap_relocs=45360 noinit=8976 
+RUN|bounds|SLOT|size=100|i=0|addr_off=0|base_off=0|len=100|exact=1
+RUN|bounds|SLOT|size=100|i=1|addr_off=100|base_off=100|len=100|exact=1
+RUN|bounds|SLOT|size=100|i=2|addr_off=200|base_off=200|len=100|exact=1
+RUN|bounds|SLOT|size=100|i=3|addr_off=300|base_off=300|len=100|exact=1
+RUN|bounds|RESULT|size=100|n=2000|alloc=349896|seq=714744|data=332594|sum=886216|hz=10000000|shift=6
+RUN|bounds|CHECK|size=100|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=200000,468112,218104|src_mod16=0|dst2_mod16=3|dst3_mod16=12|slot2=307|slot3=300
+SAME|100|bounds|yes
+SIZE|1500|asis|text=68008|data=35112|bss=16400
+SECT|1500|asis|text=21224 rodata=784 __cap_relocs=45360 noinit=14576 
+RUN|asis|SLOT|size=1500|i=0|addr_off=0|base_off=0|len=6000|exact=0
+RUN|asis|SLOT|size=1500|i=1|addr_off=1500|base_off=0|len=6000|exact=0
+RUN|asis|SLOT|size=1500|i=2|addr_off=3000|base_off=0|len=6000|exact=0
+RUN|asis|SLOT|size=1500|i=3|addr_off=4500|base_off=0|len=6000|exact=0
+RUN|asis|RESULT|size=1500|n=2000|alloc=348617|seq=713463|data=332594|sum=3686216|hz=10000000|shift=6
+RUN|asis|CHECK|size=1500|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=3000000,468112,218104|src_mod16=0|dst2_mod16=11|dst3_mod16=4|slot2=4507|slot3=4500
+SAME|1500|asis|yes
+SIZE|1500|bounds|text=68012|data=35112|bss=16400
+SECT|1500|bounds|text=21228 rodata=784 __cap_relocs=45360 noinit=14576 
+RUN|bounds|SLOT|size=1500|i=0|addr_off=0|base_off=0|len=1500|exact=1
+RUN|bounds|SLOT|size=1500|i=1|addr_off=1500|base_off=1500|len=1500|exact=1
+RUN|bounds|SLOT|size=1500|i=2|addr_off=3000|base_off=3000|len=1500|exact=1
+RUN|bounds|SLOT|size=1500|i=3|addr_off=4500|base_off=4500|len=1500|exact=1
+RUN|bounds|RESULT|size=1500|n=2000|alloc=349897|seq=714743|data=332594|sum=3686216|hz=10000000|shift=6
+RUN|bounds|CHECK|size=1500|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=3000000,468112,218104|src_mod16=0|dst2_mod16=11|dst3_mod16=4|slot2=4507|slot3=4500
+SAME|1500|bounds|yes
+SIZE|5000|asis|text=68020|data=35112|bss=30400
+SECT|5000|asis|text=21236 rodata=784 __cap_relocs=45360 noinit=28576 
+RUN|asis|SLOT|size=5000|i=0|addr_off=0|base_off=0|len=20000|exact=0
+RUN|asis|SLOT|size=5000|i=1|addr_off=5000|base_off=0|len=20000|exact=0
+RUN|asis|SLOT|size=5000|i=2|addr_off=10000|base_off=0|len=20000|exact=0
+RUN|asis|SLOT|size=5000|i=3|addr_off=15000|base_off=0|len=20000|exact=0
+RUN|asis|RESULT|size=5000|n=2000|alloc=348617|seq=454462|data=332152|sum=10686216|hz=10000000|shift=6
+RUN|asis|CHECK|size=5000|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=10000000,468112,218104|src_mod16=0|dst2_mod16=15|dst3_mod16=8|slot2=15007|slot3=15000
+SAME|5000|asis|yes
+SIZE|5000|bounds|text=68024|data=35112|bss=30400
+SECT|5000|bounds|text=21240 rodata=784 __cap_relocs=45360 noinit=28576 
+RUN|bounds|SLOT|size=5000|i=0|addr_off=0|base_off=0|len=5000|exact=1
+RUN|bounds|SLOT|size=5000|i=1|addr_off=5000|base_off=5000|len=5000|exact=1
+RUN|bounds|SLOT|size=5000|i=2|addr_off=10000|base_off=10000|len=5000|exact=1
+RUN|bounds|SLOT|size=5000|i=3|addr_off=15000|base_off=15000|len=5000|exact=1
+RUN|bounds|RESULT|size=5000|n=2000|alloc=349897|seq=455742|data=332152|sum=10686216|hz=10000000|shift=6
+RUN|bounds|CHECK|size=5000|allocs=2000,2000|iters3=2000|bytes=64000,64000|len=66000,64000|headroom=16000|pulls=2000|sums=10000000,468112,218104|src_mod16=0|dst2_mod16=15|dst3_mod16=8|slot2=15007|slot3=15000
+SAME|5000|bounds|yes

@@ -1,0 +1,329 @@
+\section{Results}\label{sec:results}
+
+\subsection{Network buffer bounds on CHERI-Zephyr (RQ1)}\label{sec:res-pool}
+
+\paragraph{The network buffer pools.} We ran the \code{net\_buf} library on CHERI-Zephyr (Fig.~\ref{fig:netbuf} and Table~\ref{tab:pools}). In a fixed pool of 4 buffers of 64 bytes, the data capability of a buffer has a length of 256 bytes: it spans the data of the whole pool. Appending 70 bytes to the 64-byte buffer with \code{net\_buf\_add\_mem}, the library operation that CVE-2026-79982 and CVE-2026-18415 report, raises no exception and overwrites the data of the next buffer. Pulling past the end of the buffer with \code{net\_buf\_pull\_mem}, as in CVE-2026-10680, raises no exception and returns the content of the next buffer. The same holds for the five overflows we tried, of 1, 6, 16, 32 and 64 bytes. In a variable pool and in a heap pool the data is a heap block, the capability ends at the end of the buffer, and an overflow of 1 byte traps. The heap, the slab and the block allocator of the port contain CHERI-specific code that narrows the bounds of each block; the fixed allocator of \code{net\_buf} contains none. The program uses a pool of its own and not the pools of the advisories, whose number of buffers decides how far an overflow can go before it leaves the pool. We therefore repeated the append on two pools with the shape that the source reading gives for the two advisories. In a pool of 3 buffers of 64 bytes (CVE-2026-79982), an append of 70 bytes raises no exception in the first and in the second buffer, where it overwrites the next buffer, and raises one in the last, where it leaves the pool. In a pool of one buffer of 125 bytes (CVE-2026-18415) the capability is 125 bytes long, and an append of 126 or of 128 bytes raises an exception with the port as it is. With per-buffer bounds all five appends raise an exception and no neighbouring buffer is overwritten; every exception is recorded as a capability bounds violation in the copy. The outcomes match the expectations that we wrote before the run.
+
+\begin{table}[t]
+\caption{Out-of-bounds operations on a 64-byte \code{net\_buf} on CHERI-Zephyr, for the three data allocators of the library. \emph{Length}: length in bytes of the data capability of the buffer. In the two heap-backed pools the capability starts 16 and 32 bytes before the data, where the header of the allocator lies, and ends at the end of the buffer, hence 80 and 96. \emph{Append}: \code{net\_buf\_add\_mem} of 65 to 128 bytes. \emph{Pull}: \code{net\_buf\_pull\_mem} past the end, then a read}\label{tab:pools}
+\begin{tabularx}{\linewidth}{@{}Xrlll@{}}
+\toprule
+Pool & Length & Append & Pull & Legal use \\
+\midrule
+Fixed, port as is & 256 & none & none & passes \\
+Variable (kernel heap) & 80 & exception & exception & passes \\
+Heap (\code{k\_malloc}) & 96 & exception & exception & passes \\
+Fixed, with per-buffer bounds & 64 & exception & exception & passes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Per-buffer bounds.} The function that returns the data pointer of a fixed-pool buffer computes it as an offset into the array of the pool. We added five lines that narrow the returned capability to the size of the buffer. With this change the capability is 64 bytes long, an append of 65 bytes traps, a pull past the end traps at the first read, and the legal sequence of reserve, add, push, pull, clone and release runs as before (last row of Table~\ref{tab:pools}). The \code{net\_buf} test suite of Zephyr passes 17 of 17 tests on the port with and without the change. These results concern the library: its operations, its test suite, four slot sizes and two builds.
+
+\begin{table}[t]
+\caption{Packet test suite of the network stack (\code{tests/net/net\_pkt}, 16 tests) on the emulated board: tests passed. \emph{As is} and \emph{Bounds}: the pure-capability build with the fixed-pool allocator of the port and with per-buffer bounds. The two adaptations change the configuration of the suite and the pool of one test, not the allocator. The adapted suite ran twice in each build}\label{tab:netsuite}
+\begin{tabularx}{\linewidth}{@{}Xlll@{}}
+\toprule
+Suite & As is & Bounds & Integer pointers \\
+\midrule
+As distributed & no result & no result & 16 of 16 \\
+Larger thread stacks & 9, halts in the tenth & 9, halts in the tenth & not run \\
+Larger stacks, one pool at 256 bytes & 16 of 16 & 16 of 16 & 16 of 16 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Packet tests of the network stack.} The packets of the network stack take their data from fixed pools, and Table~\ref{tab:netsuite} gives the outcome of their test suite (\code{tests/net/net\_pkt}, 16 tests). As distributed, the suite prints no result in either pure-capability build: the stack of the network management thread, 768 bytes by default, overflows during start-up. With larger thread stacks both builds pass 9 tests and halt in the tenth. That test takes two buffers from a variable-size pool of 128 bytes; with 16-byte capabilities the heap behind the pool cannot hold both, the second allocation fails, and the test uses the null result without a check. A pool of 136 bytes is the smallest we tried that holds both, and the artifact has the probe program and the sizes it measured. With that pool set to 256 bytes in a copy of the test, all 16 tests pass in both pure-capability builds and with integer pointers, twice each. Neither adaptation touches the fixed-pool allocator, and the two failures are the same with and without the change. The 16 of 16 is therefore the result of an adapted suite and not of the suite as distributed, and it concerns the packet layer.
+
+\begin{table}[t]
+\caption{Protocol test suites of Zephyr on the emulated board: tests passed, with the tests skipped in brackets. The two runs of each build agree, and the log of the emulator has no capability exception. \emph{As is} and \emph{Bounds} as in Table~\ref{tab:netsuite}. \emph{Traced blocks}: translation blocks that the execution trace of the emulator attributes to the modified function, in one more run of the build with per-buffer bounds; they show that the function runs in the suite and are not an exact count of calls. All the suites use larger thread stacks; $a$: built with the minimal C library; $b$: larger stack for the TCP work queue thread; $c$: larger stack for the socket service thread; $d$: floating-point unit enabled, and the stack of the server thread of the test enlarged in a copy of its source}\label{tab:traffic}
+\begin{tabularx}{\linewidth}{@{}Xrlllr@{}}
+\toprule
+Suite & Tests & As is & Bounds & Integer pointers & Traced blocks \\
+\midrule
+UDP (\code{tests/net/udp}) & 1 & 1 & 1 & 1 & 68 \\
+UDP sockets (\code{tests/net/socket/udp})$^{a}$ & 40 & 32 (8) & 32 (8) & 33 (7) & 164 \\
+TCP (\code{tests/net/tcp})$^{b}$ & 19 & 19 & 19 & 19 & 233 \\
+IPv6 (\code{tests/net/ipv6})$^{c}$ & 46 & 46 & 46 & 46 & 468 \\
+TCP sockets (\code{tests/net/socket/tcp})$^{a,b,d}$ & 45 & 44 (1) & 44 (1) & 45 & 15,431 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Protocol suites.} Table~\ref{tab:traffic} gives the outcome of five protocol test suites of Zephyr on the port. Their tests exchange UDP datagrams, TCP segments and IPv6 packets through the stack on a loopback or test interface of the emulated board, and the packets take their data from the fixed pools. We ran them with the larger thread stacks of the packet suite and not as distributed. Four need further adaptations, which we found from the build error or from the first exception of a failed start: the minimal C library for the two socket suites, because the toolchain image has no full one; a larger stack for the TCP work queue thread, 1024 bytes by default; and a larger stack for the socket service thread, 1200 bytes by default, in the IPv6 suite. The TCP socket suite also needs the floating-point unit, which its simulated packet loss uses, and a larger stack for the server thread of the test, 2048 bytes in its source, which we changed in a copy. With these adaptations the five suites complete in both pure-capability builds, twice each, with no failed test; the two builds pass the same tests by name and skip the same ones. The UDP socket suite skips 8 of its 40 tests there and 7 with integer pointers, and the TCP socket suite skips 1 of its 45 there and none with integer pointers: the additional test of each needs user mode, which is enabled in the integer-pointer build and not in the pure-capability builds. In the build with the change, an execution trace of the emulator attributes to the function that returns the data pointer between 68 and 15,431 translation blocks in the five suites (Table~\ref{tab:traffic}) and 98 in the adapted packet suite. The function has no branch instruction, so a block that starts at its entry runs through the instruction that sets the bounds; we kept the counter and not the trace, and did not check that one block corresponds to one call. The figures show that the modified function runs in every suite. They are not an exact count of calls, and we did not measure which callers, buffer sizes or paths of the stack are covered. The suites are functional checks: the tests generate well-formed traffic inside one image, with no peer, no malformed input and no hardware interface. They show that these exchanges complete with per-buffer bounds; they do not show what the bounds stop in the stack, which the operations of Table~\ref{tab:pools} show for the library.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\footnotesize, x=1mm, y=1mm]
+\foreach \i/\l in {0/buffer 0,1/buffer 1,2/buffer 2,3/buffer 3} {
+  \draw (\i*26,0) rectangle (\i*26+26,9);
+  \node at (\i*26+13,4.5) {\l};
+}
+\fill[pattern=north east lines, pattern color=black!55] (26,0) rectangle (28.4,9);
+\draw[decorate, decoration={brace, amplitude=3pt}] (0,11) -- node[above=3pt]{port as is: the data capability of buffer 0 spans 256 bytes} (104,11);
+\draw[decorate, decoration={brace, amplitude=3pt, mirror}] (0,-2) -- node[below=3pt]{with per-buffer bounds: 64 bytes} (26,-2);
+\draw[-{Stealth[length=2mm]}, semithick] (0,-13) -- node[below, align=center]{append of 70 bytes: 6 bytes land in buffer 1;\\no exception as is, exception with per-buffer bounds} (28.4,-13);
+\end{tikzpicture}
+\caption{The data areas of a fixed \code{net\_buf} pool are one array. On CHERI-Zephyr each buffer receives a capability over the whole array, so an overflow into the next buffer stays inside the bounds. With per-buffer bounds the same overflow raises an exception}\label{fig:netbuf}
+\end{figure}
+
+\paragraph{Cost of the change.} Table~\ref{tab:boundscost} compares the two builds of the fourth program. The comparison is paired: same source, board, ABI, options and compiler, with and without the change. Statically, the change adds 4 bytes to the code section and no static data: the initialised and the zero-initialised sections keep their size. One function differs between the two images, the one that returns the data pointer, which has 28 instructions instead of 27; the added instruction sets the bounds of a capability. Dynamically, the allocation phase takes 1,280 more cycles over 2,000 allocations (1,279 with 100-byte buffers). Under QEMU \code{icount}, at 64~ns of virtual time per instruction and 100~ns per cycle, this is an estimate of 0.9992 to 1.0000 additional instructions per allocation, 0.37\% of the phase. The sequence phase grows by the same 1,280 cycles, and the phase that works on one buffer without allocating is unchanged within one cycle (the artifact lists the 12 paired comparisons). These are counts of emulated instructions; they are not latencies on hardware and say nothing about time or energy. The estimate is that of the allocation phase of this benchmark: we did not measure the cost of the change in the test suites of the stack or in an application image. The two builds return the same checksum, complete the same operations in the untimed replay (2,000 allocations in each of the two phases that allocate, and 64,000 bytes appended), and give identical counts in the three runs of each build. With the change, the capability of every buffer starts at the address of its slot and has the length of the slot: the bounds are exact for the four tested slot sizes of 64, 100, 1500 and 5000 bytes. We did not test other sizes, for which the compression of capabilities can round the bounds. Two rows of the table differ from the others in both builds: the one-buffer phase of the 64-byte slots and the sequence phase of the 5000-byte slots. The operations completed and the checksum of the data are the same for the four sizes. We observed that the offset of the buffer address modulo 16 changes with the slot size; we did not trace the instructions of the copy and do not attribute the two rows to it. The paired difference does not depend on them. The measure concerns the library alone, in emulation, on one pool of 4 buffers.
+
+\begin{table}[t]
+\caption{Cost of per-buffer bounds in the fixed allocator of \code{net\_buf} on CHERI-Zephyr (64-bit pure-capability build, pool of 4 buffers). \emph{Code}: bytes added to the text section. The three phases are cycle counts under QEMU \code{icount} for 2000 iterations, port as is / with the change; the differences between rows are present in both builds. \emph{Bounds}: base and length of the capability of each buffer with the change, compared with its slot, for the four sizes tested}\label{tab:boundscost}
+\begin{tabularx}{\linewidth}{@{}rrXXXl@{}}
+\toprule
+Buffer & Code & Allocation & Sequence & One buffer & Bounds \\
+\midrule
+64 B & +4 & 348,617 / 349,897 & 713,464 / 714,744 & 73,150 / 73,150 & exact \\
+100 B & +4 & 348,617 / 349,896 & 713,464 / 714,744 & 332,593 / 332,594 & exact \\
+1500 B & +4 & 348,617 / 349,897 & 713,463 / 714,743 & 332,594 / 332,594 & exact \\
+5000 B & +4 & 348,617 / 349,897 & 454,462 / 455,742 & 332,152 / 332,152 & exact \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{The 2026 corpus (RQ2)}\label{sec:res-corpus}
+
+\paragraph{Classes.} Spatial errors are 117 of the 224 advisories (52\%) and temporal errors 52 (23\%). Null dereferences are 27 (12\%), unvalidated user pointers 15 (7\%), type confusions 8 (4\%) and uses of uninitialised memory 5 (2\%). The class follows the manifestation that the text describes and not the identifier: of the 29 advisories with CWE-476, 27 are labelled null dereference, 1 spatial error and 1 user pointer.
+
+\paragraph{Attack vector and context.} The input that triggers the defect comes from a user-mode thread in 58 advisories, from an IP network in 56, from a radio or bus link in 53, from a peripheral in 46, and from local code or configuration in 11. A communication link, IP, radio or bus, therefore carries the input of 109 of the 224 (49\%). The faulting access executes in supervisor mode in 193 advisories, in an interrupt handler or a peripheral in 25, and in library code in 6.
+
+\paragraph{Memory objects.} The 117 spatial errors hit a global object in 30 cases, a \code{net\_buf} in 24 (23 from a fixed pool and 1 from a heap-backed pool), the stack in 23, a member of a structure in 13, the heap in 8, a slab in 3, another pool in 3, and memory written by hardware in 4; the object is undetermined in 9. Among the 60 spatial errors reachable over a communication link, the \code{net\_buf} of a fixed pool is the most frequent object with 20 cases, followed by global objects with 14, structure members with 9 and the stack with 8.
+
+\paragraph{Age.} Figure~\ref{fig:age} shows the age of the defects. The median time between the release of the first affected version and the advisory is 2.8 years, the third quartile 5.8 years and the maximum 9.9 years; in 47 of the 201 advisories with this datum (23\%) the interval exceeds six years, and in 37 (18\%) it is below one year. In the pilot sample, the fix adds or changes a test in 5 of 30 cases.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_age}
+\caption{Age of the defects: years between the release of the first affected version and the publication of the advisory, for the 201 advisories whose first affected release matches a tagged version}\label{fig:age}
+\end{figure}
+
+\subsection{User-mode isolation (RQ3)}\label{sec:res-user}
+
+User-mode isolation is a secondary result of the corpus analysis. Under our context labels, 6 of the 224 advisories (3\%) are candidates for containment by user-mode isolation, subject to the privileges of the thread and to the permissions of its memory domain. They are candidates and not observations: the six whose faulting access executes in library code. Four are network clients (TFTP, HTTP, WebSocket and DNS), whose execution context is that of the thread that calls them; the other two are an address parser and the POSIX directory interface. We did not run them in an unprivileged thread; the figure is a bound within this model, reached only if the application runs that code in a user-mode thread whose memory domain excludes what the overflow would damage. In the other 218 (97\%) the access executes in supervisor mode, in an interrupt handler or in a peripheral. The source is consistent with the labels, without proving the context of every execution: in release 4.4.0 no file of the network, Bluetooth, USB, LoRaWAN, device-management and driver trees creates a thread with \code{K\_USER}. The search is a partial check: it covers these trees and not the threads that an application creates. In these trees, as release 4.4.0 configures them, the code that parses packets and frames runs privileged whether or not the application enables user mode; the search alone does not establish the execution context of each advisory.
+
+A further 37 advisories (17\%) are defects of the isolation boundary itself: they exist only in builds with user mode, and in 36 of them the attacker is a user-mode thread. Of the 37, 15 are unvalidated user pointers, 8 temporal errors, 6 spatial errors, 4 uses of uninitialised memory, 2 null dereferences and 2 type confusions. They give the attacker nothing that a build without user mode would not already give, since there every thread is privileged; what they show is where the boundary fails. High or critical ratings occur in 26 of the 37 and in 15 of the 22 other advisories reached from a user-mode thread, against 45 of the remaining 165 (Table~\ref{tab:boundary}); the groups are defined by the labels, and the figures describe the ratings of the advisories and not the risk of a device. The verification layer in which most of them sit has 533 functions in 116 files in release 4.4.0.
+
+Another 22 advisories have a user-mode thread as the attacker and a defect that is compiled also without user mode, typically a driver that trusts a length or an index passed through a system call. With the 37, the boundary between user threads and kernel is the subject of 59 advisories (26\%). Table~\ref{tab:boundary} crosses the three groups with the vector and the severity.
+
+\begin{table}[t]
+\caption{Advisories by relation to the boundary between user threads and kernel}\label{tab:boundary}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+Group & $n$ & User-thread vector & Other vector & High or critical \\
+\midrule
+Specific to user mode & 37 & 36 & 1 & 26 \\
+Other defects reached from a user thread & 22 & 22 & 0 & 15 \\
+Rest of the corpus & 165 & 0 & 165 & 45 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+User mode protects the kernel from defects in application code, which the advisories of an operating system do not count. For the corpus, we identified six candidates for user-mode containment, including four network clients whose execution context depends on the caller. The inspected stack configurations use privileged threads. We did not measure a change in device exposure.
+
+\subsection{Capability bounds on the corpus (RQ4)}\label{sec:res-cheri}
+
+\paragraph{Baseline estimate.} Table~\ref{tab:rules} applies the rules of Section~\ref{sec:rules} to the corpus. The rules classify 65 of the 224 advisories as stopped (29\%), all spatial errors, and 97 (43\%) as not stopped. The 27 null dereferences (12\%) are reported separately, with no incremental credit (Section~\ref{sec:rules}), and 20 (9\%) are undetermined. For 15 advisories involving user pointers (7\%), the outcome depends on the authority passed across a system-call interface that the tested port does not implement. These counts are the baseline estimate of the rules, an estimate and not a measured effectiveness; the source readings reported below revisit the 117 spatial advisories.
+
+\begin{table}[t]
+\caption{Rules for the outcome of a pure-capability build with the allocators of CHERI-Zephyr. $n$: advisories to which the rule applies; \emph{link}: those that arrive over an IP, radio or bus link; \emph{run on the port}: advisories linked to an executed statement or library operation (Table~\ref{tab:cases} and the pool programs); the register of the links states how closely each test follows its advisory. Totals: stopped 65, scenario 15, not stopped 97, null dereference 27, undetermined 20}\label{tab:rules}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}llrrlX@{}}
+\toprule
+Class & Object & $n$ & Link & Outcome & Run on the port \\
+\midrule
+Spatial & Stack & 23 & 8 & stopped & 4 advisories \\
+ & Global & 30 & 14 & stopped & 3 advisories \\
+ & Heap & 8 & 2 & stopped & control case \\
+ & Slab & 3 & 0 & stopped & bounds only \\
+ & \code{net\_buf}, heap-backed pool & 1 & 0 & stopped & library only \\
+ & \code{net\_buf}, fixed pool & 23 & 20 & not stopped & library, 3 advisories \\
+ & Sub-object & 13 & 9 & not stopped & 1, stand-in object \\
+ & Peripheral access & 4 & 2 & not stopped & not possible \\
+ & Other pool & 3 & 2 & undetermined & 1, not evaluable \\
+ & Undetermined & 9 & 3 & undetermined & 1, no faulty access \\
+Temporal & & 52 & 27 & not stopped & 4 advisories \\
+Uninitialised & & 5 & 1 & not stopped & not run \\
+Null dereference & & 27 & 16 & reported separately & 1 advisory, traps in both builds \\
+User pointer & & 15 & 0 & scenario & not possible \\
+Type confusion & & 8 & 5 & undetermined & 1 advisory, traps \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Under the baseline rules the share classified as stopped is lower on communication links than elsewhere (Table~\ref{tab:vector}): 24 of the 109 advisories that arrive over an IP, radio or bus link (22\%) against 41 of the other 115 (36\%), a difference of 13.6 percentage points. The direction is a result of the baseline rules and depends on the predictions that the inspection leaves uncertain (see the sensitivity analysis below). On communication links the rules do not stop 59 advisories (54\%); 16 are null dereferences and 10 undetermined. The rules stop 14 of the 58 triggered by a user-mode thread, where the 15 of the scenario also fall, and 24 of the 46 triggered by a peripheral. Among the 86 advisories of high or critical severity the rules stop 25 and do not stop 37; 12 belong to the scenario.
+
+\begin{table}[t]
+\caption{Baseline estimate of the rules: predicted outcome of a pure-capability build by attack vector. Table~\ref{tab:strict} revisits the column \emph{Stopped}}\label{tab:vector}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}
+\toprule
+Vector & $n$ & Stopped & Scenario & Not stopped & Null deref. & Undetermined \\
+\midrule
+IP network & 56 & 14 & 0 & 28 & 8 & 6 \\
+Radio or bus link & 53 & 10 & 0 & 31 & 8 & 4 \\
+User-mode thread & 58 & 14 & 15 & 18 & 4 & 7 \\
+Peripheral & 46 & 24 & 0 & 14 & 7 & 1 \\
+Local & 11 & 3 & 0 & 6 & 0 & 2 \\
+\midrule
+All & 224 & 65 & 15 & 97 & 27 & 20 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Inspection of the positive predictions.} Table~\ref{tab:strict} gives the result of the source inspection (Section~\ref{sec:rules}) of the 65 advisories that the baseline rules classify as stopped. The inspection supports the prediction, under the object-bound assumptions stated below, in 33 cases; it classifies 26 as conditional and leaves 6 unresolved. We count the last two groups neither as stopped nor as not stopped. The evidence beyond the first reading is thin, and its four groups are disjoint: 21 of the 65 have only a second assisted reading of the cited lines, 6 only an executed statement, 1 both, and 37 neither. Of the 33 supported, 19 have neither. The declaration that the inspection read is unchanged in the port for 27 of the 33; for 4 the file is absent from the port, for 1 the declaration is absent and for 1 it differs.
+
+Of the 30 advisories on global objects, in 16 the buffer is the whole variable, or the access indexes past its end. In 10 the buffer is a member of a larger static structure or an element of a static array: the access leaves the variable only beyond a size that depends on the layout, and a smaller overflow reaches the neighbouring members or the padding. In 1, CVE-2026-104377, a string is read past an array that is the last member of a structure; on the port a structure with the same members has 12 bytes of tail padding, which a pointer to the array can reach, so the read can end there without an exception. We record it as conditional on the layout. For 3 the buffer is declared outside the tree, or its bounds depend on the linker.
+
+Of the 23 advisories on the stack, 13 are supported: the buffer is a whole local variable, and for 1 of them release 4.4.0 already contains the fix and we read the declaration in the source of the port. Eight are conditional. In 4 the buffer is a member of a local structure or union, or part of a larger local buffer, and between 1 and about 3,160 bytes separate its end from the end of the variable; CVE-2026-76788 and CVE-2026-17054 of Table~\ref{tab:cases} are among them. In the other 4 the two variants of the advisory differ. In 2 a second site concerns a member of a static structure: the reading finds no overflow there for one advisory and an overflow that stays inside the variable for the other. In 2 the buffer comes from callers that pass objects of different sizes. Two are unresolved: in 1 a variable-length array exhausts the stack while the copy stays inside the array, so that an exception would depend on the bounds of the stack capability, which we did not inspect, and in 1 a second variant receives the frame in shared memory, whose bounds on the port we did not read.
+
+That a variable has the bounds of its declaration is an assumption on the compiler, and we checked it on the port for arrays: local and static arrays of 20 sizes between 1 and 5000 bytes receive a capability of exactly their size. We did not build the affected subsystems, so for the object of each advisory it remains an assumption. For dynamic allocations the bounds are those that the allocator sets. For 24 request sizes between 1 and 1100 bytes, the capability of a block of the kernel heap has a length rounded up to a multiple of 16 bytes, so that 0 to 15 bytes past the requested size stay within the bounds, and with \code{k\_malloc} it starts 16 bytes before the block. A write one byte past a block of 1100 bytes, which has 4 bytes of rounding, completes; a read one byte past a block of 1056 bytes, which has none, raises an exception. A block of a memory slab has its own capability: 48 bytes for a block of 40, and exactly 1024, 2048 and 4096 bytes for slabs initialised at run time with those block sizes, where a read one byte past a block of 1024 raises an exception.
+
+Of the 8 advisories on the heap, 2 are supported: in one the block is 1056 bytes, the size that we ran, and in the other the access indexes past the last entry of an array that ends the block, and one entry holds two pointers, which is more than the rounding. In 5 the outcome depends on a size that the caller or the peer chooses: in 4 an overflow shorter than the rounding stays within the bounds, where it reaches bytes of the same block and no other object, and in 1 a short backward write reaches the 16 bytes before the block. One is unresolved, because the allocating library is not in the tree. Of the 3 advisories on slabs, 2 are supported: the block is a file-system block of 1024 to 4096 bytes, the sizes for which we measured the bounds, without running the file-system code. In the third the buffer is a member of the structure stored in the block. The buffer of the heap-backed pool is allocated with a rounded capacity.
+
+\begin{table}[t]
+\caption{Inspection of the 65 advisories that the baseline rules classify as stopped, by object and by attack vector. \emph{Supported}: the access leaves the bounds under the stated assumptions, for every variant in scope. \emph{Conditional}: it leaves them only beyond a length that depends on the layout or on the rounding of the allocator, or only for some variants. \emph{Re-read}: cited source lines read again in a second pass of the assisted session. \emph{Executed}: a statement of the advisory was run on the port (Table~\ref{tab:cases}). Generated from the inspection register}\label{tab:strict}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}
+\toprule
+ & $n$ & Supported & Conditional & Unresolved & Re-read & Executed \\
+\midrule
+Global & 30 & 16 & 11 & 3 & 5 & 3 \\
+Stack & 23 & 13 & 8 & 2 & 7 & 4 \\
+Heap & 8 & 2 & 5 & 1 & 6 & 0 \\
+Slab & 3 & 2 & 1 & 0 & 3 & 0 \\
+\code{net\_buf}, heap-backed pool & 1 & 0 & 1 & 0 & 1 & 0 \\
+\midrule
+IP network & 14 & 10 & 4 & 0 & 4 & 3 \\
+Radio or bus link & 10 & 2 & 6 & 2 & 2 & 2 \\
+User-mode thread & 14 & 3 & 9 & 2 & 3 & 0 \\
+Peripheral & 24 & 15 & 7 & 2 & 11 & 2 \\
+Local & 3 & 3 & 0 & 0 & 2 & 0 \\
+\midrule
+All & 65 & 33 & 26 & 6 & 22 & 7 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+On communication links, the rules classify as stopped 24 of the 109 advisories (22\%) and the inspection supports 12 (11\%); over the corpus the two figures are 65 (29\%) and 33 (15\%). The 33 are a prediction supported by a source reading under stated assumptions. They are not a lower bound of what capabilities stop and not an independent validation.
+
+\paragraph{Reading of the other spatial advisories.} Table~\ref{tab:reconcile} joins, by advisory, the outcome of the baseline rules with the source reading of all the 117 spatial advisories (Section~\ref{sec:rules}). Of the 52 that the rules do not classify as stopped, the reading finds 36 conditional, 7 without a trap, 2 without an out-of-bounds access on the described path, 5 in which the access leaves the bounds, and 2 unresolved. The 23 advisories on fixed pools illustrate why the category of the object is too coarse. In 19 the access is conditional: it stays inside the capability of the pool for the documented lengths unless the buffer is the last of the pool or the overflow is long enough to leave it. In 3 the reading finds an access that leaves the bounds with the port as it is. In CVE-2026-18415 the pool has one buffer of 125 bytes, so the bounds of the pool are those of the buffer; the first library run used a pool of four buffers and does not represent this advisory, and a later run on a pool of one 125-byte buffer raises an exception with the port as it is (Section~\ref{sec:res-pool}). In CVE-2026-114593 and CVE-2026-114587 the copy first reads past a CAN frame that the driver keeps on its stack. In CVE-2026-5589 both readings find no access outside the buffer on the path that the advisory describes. The two other advisories read as supported are an index past a two-entry static array that copies a whole element (CVE-2026-107470, labelled sub-object) and a \code{memset} of nearly the whole address space (CVE-2026-12633, undetermined by rule). On the 2 unresolved, CVE-2026-93466 and CVE-2026-11743, the two readings differed. Both find the same facts: the driver reaches a memory-mapped window through an integer address, and no capability exists for that window in the port. The first advisory names six drivers; on the emulated one the access starts below a static array and leaves its bounds, and the five hardware drivers are in scope by the rule on variants, so the advisory is unresolved. In the second the driver is absent from the port and the only bounds are those that a port would have to create.
+
+\begin{table}[t]
+\caption{Outcome of the baseline rules against the source reading, for the 117 spatial advisories. \emph{Leaves}: the reading finds an access that leaves the bounds for every variant in scope; this is \emph{supported} in Table~\ref{tab:strict}, and for a row that the rules do not classify as stopped it contradicts or decides the rule and confirms nothing. \emph{Cond.}, \emph{Unres.}: conditional and unresolved. \emph{No trap}: the access stays within the bounds for every documented length. \emph{No access}: no out-of-bounds access found on the path that the advisory describes. Generated from the reconciliation register; the readings are model-assisted and the table is not a measure of accuracy}\label{tab:reconcile}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}
+\toprule
+Baseline rule, object & $n$ & Leaves & Cond. & No trap & No access & Unres. \\
+\midrule
+Stopped (Table~\ref{tab:strict}) & 65 & 33 & 26 & 0 & 0 & 6 \\
+\midrule
+Not stopped, fixed pool & 23 & 3 & 19 & 0 & 1 & 0 \\
+Not stopped, sub-object & 13 & 1 & 7 & 5 & 0 & 0 \\
+Not stopped, peripheral access & 4 & 0 & 0 & 2 & 0 & 2 \\
+\midrule
+Undetermined, other pool & 3 & 0 & 3 & 0 & 0 & 0 \\
+Undetermined, object & 9 & 1 & 7 & 0 & 1 & 0 \\
+\midrule
+All spatial & 117 & 38 & 62 & 7 & 2 & 8 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Over the 117, the reading therefore finds an access that leaves the bounds in 38 advisories, a conditional outcome in 62, and no trap or no faulty access in 9; 8 are unresolved. On communication links the figures are 16, 34, 8 and 2 of 60, and on the other vectors 22, 28, 1 and 6 of 57. We do not replace the baseline counts with these. The 52 were read once, by a model, without execution; 7 of them have a second reading, which agrees with the first for 5; for the other 2 a third reading, also model-assisted, applied the written rule. The number of advisories on which rule and reading differ is a count of disagreements, and neither side is a reference.
+
+\paragraph{Sensitivity of the positive predictions.} Among the 117 spatial advisories, the baseline rules classify as stopped 24 of the 60 on communication links (40\%) and 41 of the 57 on the other vectors (72\%). We define the signed difference as the share for the other vectors minus the share for communication links: 31.9 percentage points. Fixed pools are 20 and 3 of these advisories; the rule already classifies them as not stopped, so excluding them changes the denominators and not the numerators, and the difference becomes 15.9 points (24 of 40 against 41 of 54). With the 33 advisories that the inspection supports, the differences are 16.8 points (12 of 60 against 21 of 57) and 8.9 points (12 of 40 against 21 of 54). Whether the direction survives depends on the 32 predictions that the inspection does not support. Appendix~\ref{app:supp} enumerates the count combinations. If all 32 vary there are 273, and the difference is negative in 3 of them over the 117 and in 58 without the fixed pools; if only the 26 conditional vary there are 187, with none negative over the 117 and 35 without the fixed pools. Starting from the supported counts, the order of the two groups reverses when 11 uncertain link predictions are counted as stopped over the 117, 4 without the fixed pools and 8 over the whole corpus; starting from the baseline rules, when 19, 9 and 16 predictions on the other vectors are removed. The combinations carry no probability weights. They test how robust the order is under the rule for the positive predictions; they are not an effect of per-buffer bounds.
+
+\paragraph{Sensitivity to all the readings.} The grids vary the positive predictions only, and only there does the exclusion of the fixed pools leave the numerators unchanged. Table~\ref{tab:readsens} uses instead the reading of every spatial advisory. $S$ counts the advisories in which the reading finds an access that leaves the bounds and $C$ those read as conditional; the other three outcomes stay in the denominators. Across the 117, excluding the fixed pools reduces the signed difference from 11.9 to 3.9 points when only $S$ counts, and raises it from 4.4 to 9.5 points when every $C$ also counts: the exclusion removes 17 conditional readings on links and 2 elsewhere. On the extended set, with $S$ and $C$ the difference over the 128 spatial advisories is $-1.1$ points. Starting from $S$ and leaving the rest unchanged, 8 conditional link readings reverse the order over the 117 and 2 over the 94; the thresholds of 11 and 4 above answer the other question, on the positive predictions. The two scenarios are ways of counting and describe the composition of the readings: the conditions of the conditional readings need not hold together, and neither scenario measures an effect of per-buffer bounds. The order of the two groups of vectors is therefore not a stable result of this study.
+
+\begin{table}[t]
+\caption{Signed difference between the share on the other vectors and on communication links, computed on the source reading of all the spatial advisories. Cells are $(S+C)/n$. $S$: the reading finds an access that leaves the bounds; $C$: conditional. \emph{Turn}: conditional link readings that, added to $S$ with the rest unchanged, make the difference negative. Generated from the reconciliation register and from the readings of the excluded candidates}\label{tab:readsens}
+\begin{tabularx}{\linewidth}{@{}Xllrrr@{}}
+\toprule
+Spatial advisories & Links & Other vectors & $S$ only & $S$ and $C$ & Turn \\
+\midrule
+117 of the corpus & (16+34)/60 & (22+28)/57 & 11.9 & 4.4 & 8 \\
+94 without fixed pools & (14+17)/40 & (21+26)/54 & 3.9 & 9.5 & 2 \\
+128 of the extended set & (16+37)/63 & (24+30)/65 & 11.5 & $-1.1$ & 8 \\
+101 without fixed pools & (14+17)/40 & (23+28)/61 & 2.7 & 6.1 & 2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The shares also vary across subsets of the corpus, which overlap. Over six restrictions (advisories with and without a credited reporter, with a cited proof of concept, of high or critical severity, with high-confidence labels, and one advisory per shared fix) the baseline share ranges from 24.1\% to 35.9\% and the supported share from 11.6\% to 18.8\%. For the shared fixes the representative is the first identifier in alphabetical order; over every choice of representative the 197 advisories give 55 to 62 stopped by the rules and 27 to 32 supported. A shared fix does not prove a shared cause. The 30 excluded advisories that an assisted reading marks as memory-safety candidates (Section~\ref{sec:dataset}) extend the corpus to 254. The codebook labels 11 of them as spatial, 5 as null dereferences, 4 as user pointers, 4 as uses of uninitialised memory, 3 as temporal and 3 with another primary effect; 14 are on communication links and none runs in library code. The baseline rules classify 4 as stopped (2 on global objects, 1 on the heap, 1 on the stack), none of them on a communication link. The source reading supports 2 (CVE-2026-12234 and CVE-2026-107923), finds 1 conditional, because the buffer is a member of a static structure, and leaves 1 unresolved, because the module that allocates the source buffer is not in the tree. Of the other 7 spatial ones, 4 are conditional and 3 stay within the bounds. Over the 254 the rules therefore classify as stopped 69 advisories (27.2\%) and the reading supports 35 (13.8\%), against 29.0\% and 14.7\% over the 224; on communication links the figures are 24 and 12 of 123 (19.5\% and 9.8\%). The extension lowers both shares by less than two points and does not change the order of the two groups of vectors. We repeated the sensitivity analysis of the positive predictions on the extended set, where the spatial advisories are 63 on communication links and 65 on the other vectors, 23 and 4 of them on fixed pools (Appendix~\ref{app:supp}). The baseline difference is 31.1 points over the spatial advisories and 13.8 points without the fixed pools; with the supported counts the differences are 16.3 and 7.7 points. Starting from the supported counts, the order reverses when 11 link predictions are counted as stopped over the spatial advisories, 4 without the fixed pools and 10 over the whole set; starting from the baseline rules, when 21, 9 and 20 predictions on the other vectors are removed.
+
+\paragraph{Why the others pass.} Under the baseline rules, the 97 advisories that are not stopped fall in five groups. Temporal errors are 52: the port has no revocation, and a capability to a freed block or to a returned stack frame remains valid. Spatial errors on a \code{net\_buf} of a fixed pool are 23. Overflows that stay inside one structure are 13. Uses of uninitialised memory are 5, and accesses performed by a peripheral 4. Temporal errors and overflows inside a structure are known limits of the architecture as the port configures it. The fixed pools are specific to the RTOS. Among the 59 advisories on communication links that are not stopped, 27 are temporal errors and 20 involve fixed-pool buffers.
+
+Per-buffer bounds stop an access that leaves the buffer. We did not classify the 23 advisories on fixed pools under the modified allocator, and for at least 2 of them the change does not alter the outcome: in CVE-2026-16512 the read stays inside the buffer, past the received data, and in CVE-2026-5068 the write goes to the user data of the buffer header and not to its data area. We therefore give no count of advisories that the change would move to stopped.
+
+\paragraph{Test cases.} The tests are of two kinds, and we count them in three units that we keep apart: tests, links between a test and an advisory, and advisories. The third program runs 25 statements, each in the pure-capability build and in the build with integer pointers. The pool programs run library operations on fixed pools, with the port as it is and with per-buffer bounds. The register of the tests has 34 rows, 25 statements and 9 rows of library operations, and a row is not an execution: each statement ran 4 times, 2 library rows come from the first run and each stands for the operations of several lengths, and 2 of the 7 later library rows are legal fills used as controls, without a link. The register of the links has 35 rows for 19 advisories, since a test can be linked to two advisories and an advisory to several tests.
+
+A link states how closely the test follows the advisory, in four groups. In 17 links the object and the access follow the inspection register. In 3 the pool has the shape that the reading estimates and that we did not measure (CVE-2026-79982). Six are patterns in which no object bound is involved: 4 temporal errors, the null store and the integer used as a pointer. Nine support no comparison with the advisory. By the best link of each advisory, the 19 are 8, 1, 6 and 4. The 8 are 7 of the 65 that the rules predict as stopped, 4 on the stack and 3 on global objects, and CVE-2026-18415 on a fixed pool. The 4 without a usable link are CVE-2026-13480, where the enclosing structure is a stand-in because the library is not in the tree; CVE-2026-10657, where the comparison stops at the first differing byte, inside the buffer, so the path ends before the faulty access (AddressSanitizer reports this statement because it checks the whole range passed to \code{memcmp}); CVE-2026-10680, whose pool the reading did not size; and CVE-2026-9263, which is not evaluable. Five advisories have links in two groups, because we kept the earlier links next to the tests that replaced them. For CVE-2026-12630 the earlier index was outside the documented range; for CVE-2026-10773 and CVE-2026-95826 the earlier object had another type or size; for CVE-2026-18415 and CVE-2026-79982 the first library run used a pool of another shape. The correspondence is a judgement of the authors, recorded with its reason. The authors checked by hand the 20 links of the first two groups against the advisory and the source and confirm them; independent raters have not checked them. A result of a program does not by itself show that the defect was exercised.
+
+Table~\ref{tab:pairs} gives the outcome of the statement pairs, and Appendix~\ref{app:cases} lists the 25 statements. Each build ran twice with identical results, and the 15 statements of the earlier run give the same outcomes as in that run. One pair is not evaluable. The memory pool of the Bluetooth controller stores pointers in 32-bit integers, and in the pure-capability build it returns a pointer without a valid capability: the recorded exception is a tag violation in the \code{memset} that precedes the tested read. The raw outcome of the pair, an exception with capabilities and none with integer pointers, stays in the register. Of the 24 evaluable pairs, 11 raise an exception only in the pure-capability build, 5 in both builds, 7 in neither and 1 only in the build with integer pointers; among the 14 evaluable pairs of the earlier run the counts were 4, 4, 6 and 0. Fifteen of the 24 are statements whose object and access follow the inspection register: 9 raise an exception only in the pure-capability build, 3 in both builds, 2 in neither and 1 only with integer pointers. The 9 are linked to 6 advisories. The 2 differential pairs outside the 15 are the two earlier cases excluded above; they remain observations of the program and are not results for their advisories. We selected the statements, so 9 of 15 is a count over chosen cases and not an estimate of a rate of prevention.
+
+\begin{table}[t]
+\caption{Outcome of the evaluable statement pairs, pure-capability build against the build with integer pointers. \emph{As register}: pairs whose object and access follow the inspection register, by the judgement of the authors. Generated from the logs of the run and from the register of the links}\label{tab:pairs}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Exception raised & All evaluable pairs & As register \\
+\midrule
+Only in the pure-capability build & 11 & 9 \\
+In both builds & 5 & 3 \\
+In neither build & 7 & 2 \\
+Only with integer pointers & 1 & 1 \\
+\midrule
+Total & 24 & 15 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The handler records the cause, the reported address and the program counter of the first exception of a case. In the pure-capability build, 14 of the 16 exceptions of the evaluable pairs are capability bounds violations on a load or a store, at an address outside the object: the first byte past its end in 11 and the indexed address in 3. This holds for each of the 11 differential pairs and so for the 9 that follow the register. The other 2, the null store and the integer used as a pointer, are tag violations. In the build with integer pointers, 4 of the 6 exceptions are instruction faults at a program counter made of the copied bytes: the overflow completed, overwrote a return address, and the exception followed it. They belong to the stack overflows of CVE-2026-76788 and CVE-2026-19576. The other 2 are store faults at address zero and at the integer used as a pointer. The pair with an exception only with integer pointers is a copy of 84 bytes for CVE-2026-76788: the structure has 112 bytes in the pure-capability build and 96 with integer pointers, so the same copy ends at the end of the variable in one build and 8 bytes past it in the other. The first exception of a case and its program counter do not always identify the statement that first corrupts memory, as the four instruction faults show. The records come from one emulated board and from statements that we wrote; they do not show what the subsystems do, which we did not build. The null store is one observation on a board where no memory is mapped at address zero; it does not extend to the 27 advisories or to other platforms.
+
+For the 7 advisories among the 65, the tests whose object and access follow the register agree with the source reading. The 5 read as supported raise an exception in every variant we ran. The 2 read as conditional have mixed outcomes. For CVE-2026-76788, copies that exceed the member by 6 and by 20 bytes complete, and a copy that exceeds it by 21 bytes traps at the first byte past the variable. For CVE-2026-17054, a read of 2000 bytes stays inside the object and a read one byte past it traps. A prediction made for the object therefore depends on the access. The other 58 have no execution of their own: the heap rule rests on a control case and on two accesses past a block, the rule for the heap-backed pool on the library runs, and the slab rule on the bounds of the blocks and on one read past a block, none of which is the code of an advisory.
+
+The expectations are a quantity of their own. We wrote the expected outcome in the pure-capability build before the run for 12 of the first 15 statements and for the 10 added ones; 21 could be evaluated and all 21 match. Sixteen expect an exception and 5 expect none: a read inside the object, the copy that ends at the end of the variable, and the three temporal cases, since the stale pointer to a freed slab block reads and writes the block after its reallocation, the same happens on the heap, and a write through a pointer to a returned stack frame completes. We wrote the expectations from the source and chose the cases, so neither they nor the comparisons above estimate the accuracy of the rules. CVE-2026-18417 is undetermined by rule, as every type confusion, and traps in both builds. The read of a sibling member in the stand-in of CVE-2026-13480 raises no exception.
+
+One observation limits the heap rule. The capability returned by \code{k\_malloc(64)} is 80 bytes long and starts 16 bytes before the block, so it includes the header of the allocator, and the capabilities of heap-backed \code{net\_buf} data start 16 and 32 bytes before the data (Table~\ref{tab:pools}). An underflow of that size would stay in bounds. We did not test it.
+
+
+\subsection{Cost of the defenses (RQ5)}\label{sec:res-cost}
+
+\paragraph{Software defenses on Cortex-M3.} Table~\ref{tab:arm} gives the cost relative to a baseline image of 13,168 bytes of flash and 17,622 bytes of RAM. The instruction figures are ratios for whole phases, which include the creation and the join of the threads. The sentinel, the canary and the strong canary add between 0.6\% and 3.2\% of flash and at most 2\% of instructions. The canary on every function adds 47.5\% of flash and multiplies the instructions of the kernel paths by 1.65 to 2.17. The MPU stack guard adds 7.5\% of flash and 19\% of instructions to the thread-exchange phase, a figure that does not isolate the cost of a single context switch. The sanitizer in trap mode adds 37.5\% of flash and multiplies the instructions of computation by 2.49 to 2.79. The run-time checks of the C library produce an identical image here, because every size in the workload is known at compile time and no check is emitted; the workload does not measure their cost.
+
+User mode is the most expensive software defense: 143.6\% more flash (from 13,168 to 32,080 bytes), 58.2\% more RAM (from 17,622 to 27,880 bytes), and 10.51 times the instructions in the semaphore phase, where each operation becomes a system call with its verification. The build enables user mode and runs the workers unprivileged, so the figure does not separate the fixed cost of the configuration from the cost of crossing the boundary. The computation phases change by 1.01 times. These figures agree with those that \citet{cecchinato2026} measured on the latency benchmark of Zephyr: there a semaphore operation takes 20 instructions from a supervisor thread and 215 from a user thread.
+
+\begin{table}[t]
+\caption{Cost of the defenses of Zephyr 4.4.0 on Cortex-M3 (\code{mps2/an385}), relative to a baseline without defenses. The five columns on the right are ratios of cycle counts under QEMU \code{icount} for the phases of the workload, used as estimates of ratios of instruction counts}\label{tab:arm}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrrr@{}}
+\toprule
+Defense & Flash & RAM & C library & Loops & List & Kernel obj. & Switches \\
+\midrule
+Stack sentinel & +0.6\% & +0.5\% & 1.00\x & 1.00\x & 1.00\x & 1.00\x & 1.02\x \\
+Canary & +1.7\% & +0.1\% & 1.01\x & 1.01\x & 1.00\x & 1.00\x & 1.00\x \\
+Canary, strong & +3.2\% & +0.1\% & 1.01\x & 1.01\x & 1.01\x & 1.00\x & 1.00\x \\
+Canary, all & +47.5\% & +0.1\% & 1.02\x & 1.01\x & 1.01\x & 2.17\x & 1.65\x \\
+Fortify, run time & 0.0\% & 0.0\% & 1.00\x & 1.00\x & 1.00\x & 1.00\x & 1.00\x \\
+MPU stack guard & +7.5\% & +2.3\% & 1.00\x & 1.00\x & 1.00\x & 1.01\x & 1.19\x \\
+UBSan, trap & +37.5\% & +0.1\% & 2.49\x & 2.79\x & 2.60\x & 1.58\x & 1.56\x \\
+User mode & +143.6\% & +58.2\% & 1.01\x & 1.01\x & 1.01\x & 10.51\x & 1.94\x \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{CHERI on RISC-V.} Table~\ref{tab:riscv} compares the pure-capability build with the standard build of the same source. The image, the sum of the text and data sections loaded in RAM on these targets, grows by 241\% on the 64-bit target, from 28,900 to 98,612 bytes, and by 179\% on the 32-bit target, from 21,392 to 59,764 bytes. On the 64-bit target the code grows from 10,262 to 16,032 bytes and the interrupt table doubles from 16,576 to 33,152 bytes, but the largest part of the growth, 45,520 bytes, is the table of capability relocations that the startup code uses to initialise global pointers. These three items account for 67,866 of the 69,712 added bytes; the other 1,846 bytes are in sections that we did not attribute. RAM, the sum of the data and zero-initialised sections, grows by 57\% on the 64-bit target, from 34,624 to 54,360 bytes, and by 39\% on the 32-bit target.
+
+The instruction cost depends on how much the code uses pointers. The loop phase executes 1\% more instructions, kernel-object operations 1\%, the thread-exchange phase 18\% (64-bit) and 17\% (32-bit), and the linked list 38\% and 20\%. The C-library phase executes fewer estimated instructions, 0.68\x{} and 0.71\x, because the two builds link different implementations of \code{memcpy}, a word copy against a byte copy. This is an effect of the build and not of capabilities, and we do not use that column.
+
+\begin{table}[t]
+\caption{Cost of the pure-capability build of CHERI-Zephyr relative to the standard build on the same RISC-V target. Columns as in Table~\ref{tab:arm}}\label{tab:riscv}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrrr@{}}
+\toprule
+Target & Image & RAM & C library & Loops & List & Kernel obj. & Switches \\
+\midrule
+RV64, pure-capability & +241\% & +57\% & 0.68\x & 1.01\x & 1.38\x & 1.01\x & 1.18\x \\
+RV32, pure-capability & +179\% & +39\% & 0.71\x & 1.01\x & 1.20\x & 1.01\x & 1.17\x \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We assessed the effect on the corpus only for user mode and for CHERI. For the stack canaries an upper bound is 18, the spatial errors on the stack that involve a write (the other 5 of the 23 are reads), since a canary detects only a write that crosses it, and only when the function returns.

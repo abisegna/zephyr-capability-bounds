@@ -1,0 +1,30 @@
+################ tests/net/net_pkt (asis) ################
+BUILD|tests/net/net_pkt|asis|exit=0|0 errors
+RUNEXIT|124|lines=90
+RUN|tests/net/net_pkt|asis|pass=33|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+Running TESTSUITE net_pkt_test_suite
+TESTSUITE net_pkt_test_suite succeeded
+------ TESTSUITE SUMMARY START ------
+SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.020 seconds
+------ TESTSUITE SUMMARY END ------
+PROJECT EXECUTION SUCCESSFUL
+--- last lines
+===================================================================
+PROJECT EXECUTION SUCCESSFUL
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1773 (timeout)
+ninja: build stopped: interrupted by user.
+################ tests/net/utils (asis) ################
+BUILD|tests/net/utils|asis|exit=0|0 errors
+RUNEXIT|124|lines=67
+RUN|tests/net/utils|asis|pass=11|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+Running TESTSUITE test_utils_fn
+TESTSUITE test_utils_fn succeeded
+------ TESTSUITE SUMMARY START ------
+SUITE PASS - 100.00% [test_utils_fn]: pass = 5, fail = 0, skip = 0, total = 5 duration = 0.017 seconds
+------ TESTSUITE SUMMARY END ------
+PROJECT EXECUTION SUCCESSFUL
+--- last lines
+===================================================================
+PROJECT EXECUTION SUCCESSFUL
+qemu-system-riscv64cheri: terminating on signal 15 from pid 2376 (timeout)
+ninja: build stopped: interrupted by user.

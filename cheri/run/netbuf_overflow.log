@@ -1,0 +1,22 @@
+################ /run_cheri/samples/netbuf_overflow (qemu_riscv64cheri_zcheripurecap) ################
+             RAM:      119024 B       256 MB      0.04%
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+--- run QEMU (timeout 20s) ---
+-- west build: running target run
+*** Booting Zephyr OS build 3910bda93c42 ***
+== netbuf_overflow on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+b0->data: addr=0x80019d50 cap_base=0x80019d50 cap_len=256
+b1->data: addr=0x80019d90 cap_base=0x80019d50 cap_len=256
+slot size=64, b1 - b0 = 64
+[A] net_buf_add_mem(b0, evt, 70) into a 64-byte slot (CVE-2026-79982/18415)
+[A] no trap. b1 first bytes now: ee ee ee ee ee ee (was 'SECRET')
+[A] RESULT: NEIGHBOUR CORRUPTED, NOT STOPPED
+[B] net_buf_pull_mem() past the buffer (CVE-2026-10680)
+[B] no trap. read through b0: SECRET
+[B] RESULT: NEIGHBOUR LEAKED, NOT STOPPED
+[C] control: same 70-byte copy into k_malloc(64)
+heap buf: addr=0x8001bea0 cap_base=0x8001be90 cap_len=80
+>>> fatal: reason=0 -> CHERI TRAP
+DONE
+[rc 124]

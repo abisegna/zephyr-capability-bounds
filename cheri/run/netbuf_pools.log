@@ -1,0 +1,90 @@
+################ /run_cheri/samples/netbuf_pools (qemu_riscv64cheri_zcheripurecap) ################
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _k_heap_list_start
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x420)
+
+ld.lld: warning: could not determine size of cap reloc against object _sched_spinlock
+>>> defined in sched.c:31 (/home/user/zephyrproject/zephyr/kernel/sched.c:31) (sched.c.obj:(.bss._sched_spinlock+0xA50) in archive zephyr/kernel/libkernel.a)
+>>> referenced by <internal>:(.captable+0x440)
+Memory region         Used Size  Region Size  %age Used
+             RAM:      145968 B       256 MB      0.05%
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+--- run QEMU (timeout 20s) ---
+*** Booting Zephyr OS build 3910bda93c42 ***
+
+== netbuf_pools on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64, port as is ==
+CASE|fixed|legal|n=0|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=1|no trap
+CASE|fixed|add_mem|n=65|cap_len=256|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|no trap
+CASE|fixed|add_mem|n=70|cap_len=256|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|no trap
+CASE|fixed|add_mem|n=80|cap_len=256|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|no trap
+CASE|fixed|add_mem|n=96|cap_len=256|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|no trap
+CASE|fixed|add_mem|n=128|cap_len=256|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|no trap
+CASE|fixed|pull_mem+read|n=64|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=83|legal_ok=0|no trap
+CASE|fixed|pull_mem+read|n=128|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=0|legal_ok=0|no trap
+CASE|variable|legal|n=0|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=1|no trap
+CASE|variable|add_mem|n=65|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=70|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=80|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=96|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=128|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|pull_mem+read|n=64|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|variable|pull_mem+read|n=128|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|heap|legal|n=0|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=1|no trap
+CASE|heap|add_mem|n=65|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=70|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=80|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=96|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=128|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|pull_mem+read|n=64|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|heap|pull_mem+read|n=128|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+DONE
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1772 (timeout)
+ninja: build stopped: interrupted by user.
+[rc 124]
+################ /run_cheri/samples/netbuf_pools (qemu_riscv64cheri_zcheripurecap) ################
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _k_heap_list_end
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x4B0)
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _k_heap_list_start
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x4C0)
+Memory region         Used Size  Region Size  %age Used
+             RAM:      146000 B       256 MB      0.05%
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+--- run QEMU (timeout 20s) ---
+*** Booting Zephyr OS build 3910bda93c42 ***
+
+== netbuf_pools on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64, fixed allocator WITH per-buffer bounds ==
+CASE|fixed|legal|n=0|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=1|no trap
+CASE|fixed|add_mem|n=65|cap_len=64|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|fixed|add_mem|n=70|cap_len=64|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|fixed|add_mem|n=80|cap_len=64|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|fixed|add_mem|n=96|cap_len=64|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|fixed|add_mem|n=128|cap_len=64|data_off_in_cap=0|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|fixed|pull_mem+read|n=64|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|fixed|pull_mem+read|n=128|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|variable|legal|n=0|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=1|no trap
+CASE|variable|add_mem|n=65|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=70|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=80|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=96|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|add_mem|n=128|cap_len=80|data_off_in_cap=16|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|variable|pull_mem+read|n=64|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|variable|pull_mem+read|n=128|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|heap|legal|n=0|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=1|no trap
+CASE|heap|add_mem|n=65|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=70|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=80|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=96|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|add_mem|n=128|cap_len=96|data_off_in_cap=32|tailroom=64|leak=-1|legal_ok=0|TRAP
+CASE|heap|pull_mem+read|n=64|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+CASE|heap|pull_mem+read|n=128|cap_len=-1|data_off_in_cap=-1|tailroom=-1|leak=-1|legal_ok=0|TRAP
+DONE
+ninja: build stopped: interrupted by user.
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1772 (timeout)
+[rc 124]

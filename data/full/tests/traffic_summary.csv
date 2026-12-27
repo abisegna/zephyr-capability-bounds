@@ -1,0 +1,24 @@
+suite,suite_configuration,build,allocator,runs,outcome,passed,skipped,started,capability_exceptions,same_tests_as_other_allocator,traced_blocks_of_routine,first_exception_or_fatal
+tests/net/socket/udp,thread stacks enlarged; minimal C library,purecap,asis,2,pass,32,8,40,0,yes,,
+tests/net/socket/udp,thread stacks enlarged; minimal C library,purecap,bounds,2,pass,32,8,40,0,yes,164,
+tests/net/socket/udp,thread stacks enlarged; minimal C library,integer,asis,2,pass,33,7,40,0,,,
+tests/net/udp,thread stacks enlarged,purecap,asis,2,pass,1,0,1,0,yes,,
+tests/net/udp,thread stacks enlarged,purecap,bounds,2,pass,1,0,1,0,yes,68,
+tests/net/udp,thread stacks enlarged,integer,asis,2,pass,1,0,1,0,,,
+tests/net/net_pkt,thread stacks enlarged; pool of one test at 256 bytes,purecap,bounds,1,pass,16,0,16,0,,98,
+tests/net/tcp,thread stacks enlarged (TCP work queue stack at its default); socket suite with the minimal C library,purecap,asis,1,no pass,0,0,1,726235,,,"epc=0x80028850 in sys_clock_tick_get+0x8 | tval=0x800670d0 | object below: rx_stack (0x800650e0, 8192 bytes) | next object: work_q_stack (0x800670e0, 1024 bytes), 16 bytes above the address"
+tests/net/tcp,thread stacks enlarged (TCP work queue stack at its default); socket suite with the minimal C library,integer,asis,1,pass,19,0,19,0,,,
+tests/net/socket/tcp,thread stacks enlarged (TCP work queue stack at its default); socket suite with the minimal C library,purecap,asis,1,no pass,0,0,0,0,,,mepc=0x80031f10 in loopback_send+0x20
+tests/net/socket/tcp,thread stacks enlarged (TCP work queue stack at its default); socket suite with the minimal C library,integer,asis,1,pass,45,0,45,0,,,
+tests/net/ipv6,thread stacks enlarged (socket service stack at its default); variant net.ipv6,purecap,asis,1,no pass,0,0,0,726236,,,"epc=0x8002ffd4 in register_events+0x10 | tval=0x8006a3f0 | object below: z_main_stack (0x80066400, 16384 bytes) | next object: init_socket_service.service_thread_stack (0x8006a400, 1200 bytes), 16 bytes above the address"
+tests/net/ipv6,thread stacks enlarged (socket service stack at its default); variant net.ipv6,integer,asis,1,pass,46,0,46,0,,,
+tests/net/tcp,"thread stacks enlarged, TCP work queue stack included",purecap,asis,2,pass,19,0,19,0,yes,233,
+tests/net/tcp,"thread stacks enlarged, TCP work queue stack included",purecap,bounds,2,pass,19,0,19,0,yes,233,
+tests/net/tcp,"thread stacks enlarged, TCP work queue stack included",integer,asis,2,pass,19,0,19,0,,233,
+tests/net/socket/tcp,"thread stacks enlarged, TCP work queue stack included; minimal C library; floating-point unit enabled",purecap,asis,1,no pass,25,1,27,726104,,,"epc=0x8003358c in sys_clock_elapsed+0x4 | tval=0x80072b30 | object below: z_main_stack (0x8006eb40, 16384 bytes) | next object: tcp_server_stack_area (0x80072b40, 2048 bytes), 16 bytes above the address"
+tests/net/ipv6,"thread stacks enlarged, socket service stack included; variant net.ipv6",purecap,asis,2,pass,46,0,46,0,yes,468,
+tests/net/ipv6,"thread stacks enlarged, socket service stack included; variant net.ipv6",purecap,bounds,2,pass,46,0,46,0,yes,468,
+tests/net/ipv6,"thread stacks enlarged, socket service stack included; variant net.ipv6",integer,asis,2,pass,46,0,46,0,,468,
+tests/net/socket/tcp,"thread stacks enlarged, TCP work queue stack included; minimal C library; floating-point unit enabled; server thread stack of the test at 8192 bytes",purecap,asis,2,pass,44,1,45,0,yes,,
+tests/net/socket/tcp,"thread stacks enlarged, TCP work queue stack included; minimal C library; floating-point unit enabled; server thread stack of the test at 8192 bytes",purecap,bounds,2,pass,44,1,45,0,yes,15431,
+tests/net/socket/tcp,"thread stacks enlarged, TCP work queue stack included; minimal C library; floating-point unit enabled; server thread stack of the test at 8192 bytes",integer,asis,2,pass,45,0,45,0,,,

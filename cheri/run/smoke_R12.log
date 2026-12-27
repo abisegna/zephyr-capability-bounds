@@ -1,0 +1,14 @@
+################ samples/hello_world (qemu_riscv64cheri_zcheripurecap) ################
+>>> defined in sched.c:31 (/home/user/zephyrproject/zephyr/kernel/sched.c:31) (sched.c.obj:(.bss._sched_spinlock+0x700) in archive zephyr/kernel/libkernel.a)
+>>> referenced by <internal>:(.captable+0x270)
+Memory region         Used Size  Region Size  %age Used
+             RAM:      104360 B       256 MB      0.04%
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+--- run QEMU (timeout 20s) ---
+-- west build: running target run
+*** Booting Zephyr OS build 3910bda93c42 ***
+Hello World! qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1764 (timeout)
+ninja: build stopped: interrupted by user.
+[rc 124]

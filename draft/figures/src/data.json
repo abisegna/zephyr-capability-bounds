@@ -1,0 +1,840 @@
+{
+ "years": {
+  "2021": {
+   "all": 29,
+   "mem": 17
+  },
+  "2022": {
+   "all": 9,
+   "mem": 6
+  },
+  "2023": {
+   "all": 24,
+   "mem": 15
+  },
+  "2024": {
+   "all": 20,
+   "mem": 14
+  },
+  "2025": {
+   "all": 14,
+   "mem": 9
+  },
+  "2026": {
+   "all": 339,
+   "mem": 224
+  }
+ },
+ "months_2026": {
+  "12": 56,
+  "11": 72,
+  "10": 57,
+  "09": 27,
+  "08": 58,
+  "07": 29,
+  "06": 30,
+  "05": 4,
+  "04": 1,
+  "03": 4,
+  "01": 1
+ },
+ "months_2026_mem": {
+  "12": 36,
+  "11": 47,
+  "10": 38,
+  "09": 19,
+  "08": 39,
+  "07": 18,
+  "06": 21,
+  "05": 1,
+  "04": 1,
+  "03": 3,
+  "01": 1
+ },
+ "sev_mem": {
+  "low": 24,
+  "medium": 114,
+  "high": 81,
+  "critical": 5
+ },
+ "cwe_top": [
+  [
+   787,
+   78
+  ],
+  [
+   125,
+   47
+  ],
+  [
+   416,
+   40
+  ],
+  [
+   476,
+   29
+  ],
+  [
+   822,
+   10
+  ],
+  [
+   843,
+   9
+  ],
+  [
+   415,
+   7
+  ],
+  [
+   191,
+   5
+  ]
+ ],
+ "ages": [
+  0.175,
+  0.208,
+  0.211,
+  0.233,
+  0.246,
+  0.309,
+  0.329,
+  0.329,
+  0.329,
+  0.331,
+  0.411,
+  0.496,
+  0.496,
+  0.537,
+  0.537,
+  0.556,
+  0.561,
+  0.572,
+  0.624,
+  0.624,
+  0.63,
+  0.63,
+  0.632,
+  0.687,
+  0.69,
+  0.72,
+  0.734,
+  0.78,
+  0.783,
+  0.876,
+  0.912,
+  0.92,
+  0.939,
+  0.939,
+  0.945,
+  0.953,
+  0.966,
+  1.029,
+  1.032,
+  1.103,
+  1.106,
+  1.161,
+  1.18,
+  1.229,
+  1.24,
+  1.314,
+  1.333,
+  1.352,
+  1.352,
+  1.358,
+  1.421,
+  1.421,
+  1.429,
+  1.484,
+  1.52,
+  1.541,
+  1.643,
+  1.667,
+  1.695,
+  1.714,
+  1.73,
+  1.73,
+  1.736,
+  1.752,
+  1.829,
+  1.867,
+  1.903,
+  1.936,
+  1.944,
+  1.944,
+  1.952,
+  1.988,
+  1.99,
+  2.062,
+  2.073,
+  2.078,
+  2.084,
+  2.086,
+  2.105,
+  2.105,
+  2.196,
+  2.215,
+  2.237,
+  2.319,
+  2.341,
+  2.355,
+  2.355,
+  2.379,
+  2.404,
+  2.404,
+  2.426,
+  2.5,
+  2.626,
+  2.658,
+  2.708,
+  2.749,
+  2.806,
+  2.806,
+  2.817,
+  2.847,
+  2.847,
+  2.921,
+  2.921,
+  2.971,
+  3.064,
+  3.094,
+  3.11,
+  3.129,
+  3.154,
+  3.162,
+  3.162,
+  3.17,
+  3.285,
+  3.31,
+  3.321,
+  3.324,
+  3.343,
+  3.362,
+  3.381,
+  3.384,
+  3.42,
+  3.439,
+  3.455,
+  3.474,
+  3.518,
+  3.661,
+  3.677,
+  3.685,
+  3.71,
+  3.778,
+  3.803,
+  3.918,
+  3.995,
+  4.014,
+  4.019,
+  4.203,
+  4.225,
+  4.282,
+  4.435,
+  4.706,
+  4.726,
+  4.726,
+  4.742,
+  5.04,
+  5.15,
+  5.202,
+  5.202,
+  5.624,
+  5.782,
+  5.832,
+  5.843,
+  5.851,
+  5.892,
+  5.895,
+  6.056,
+  6.234,
+  6.352,
+  6.376,
+  6.453,
+  6.543,
+  6.631,
+  6.669,
+  6.782,
+  6.782,
+  6.782,
+  6.935,
+  6.946,
+  6.951,
+  6.954,
+  7.097,
+  7.198,
+  7.231,
+  7.236,
+  7.239,
+  7.272,
+  7.291,
+  7.291,
+  7.548,
+  7.598,
+  7.633,
+  7.934,
+  8.014,
+  8.022,
+  8.022,
+  8.156,
+  8.175,
+  8.257,
+  8.342,
+  8.457,
+  8.487,
+  8.556,
+  8.58,
+  8.6,
+  9.177,
+  9.287,
+  9.322,
+  9.331,
+  9.391,
+  9.667,
+  9.771,
+  9.922
+ ],
+ "age_stats": {
+  "n": 201,
+  "median": 2.85,
+  "q1": 1.42,
+  "q3": 5.84,
+  "max": 9.92,
+  "over6": 47,
+  "under1": 37
+ },
+ "cheri_by_vector": {
+  "rete": {
+   "depends": 6,
+   "not stopped": 28,
+   "stopped": 14,
+   "null trap": 8
+  },
+  "radio": {
+   "null trap": 8,
+   "stopped": 10,
+   "not stopped": 31,
+   "depends": 4
+  },
+  "thread_utente": {
+   "not stopped": 18,
+   "stopped": 29,
+   "null trap": 4,
+   "depends": 7
+  },
+  "periferica": {
+   "null trap": 7,
+   "stopped": 24,
+   "not stopped": 14,
+   "depends": 1
+  },
+  "locale": {
+   "depends": 2,
+   "not stopped": 6,
+   "stopped": 3
+  }
+ },
+ "cheri5_by_vector": {
+  "rete": {
+   "depends": 6,
+   "not stopped": 28,
+   "stopped": 14,
+   "null trap": 8
+  },
+  "radio": {
+   "null trap": 8,
+   "stopped": 10,
+   "not stopped": 31,
+   "depends": 4
+  },
+  "thread_utente": {
+   "not stopped": 18,
+   "stopped": 14,
+   "scenario": 15,
+   "null trap": 4,
+   "depends": 7
+  },
+  "periferica": {
+   "null trap": 7,
+   "stopped": 24,
+   "not stopped": 14,
+   "depends": 1
+  },
+  "locale": {
+   "depends": 2,
+   "not stopped": 6,
+   "stopped": 3
+  }
+ },
+ "cheri5_all": {
+  "null trap": 27,
+  "not stopped": 97,
+  "stopped": 65,
+  "depends": 20,
+  "scenario": 15
+ },
+ "cheri5_high": {
+  "not stopped": 37,
+  "stopped": 25,
+  "scenario": 12,
+  "null trap": 5,
+  "depends": 7
+ },
+ "cheri5_high_conf": {
+  "null trap": 25,
+  "not stopped": 65,
+  "stopped": 34,
+  "scenario": 14,
+  "depends": 3
+ },
+ "cheri5_not_usermode_only": {
+  "null trap": 25,
+  "depends": 18,
+  "stopped": 60,
+  "not stopped": 84
+ },
+ "cheri5_usermode_only": {
+  "not stopped": 13,
+  "stopped": 5,
+  "scenario": 15,
+  "null trap": 2,
+  "depends": 2
+ },
+ "stack_write": 18,
+ "stack_n": 23,
+ "cwe476_by_class": {
+  "null": 27,
+  "spaziale": 1,
+  "puntatore_utente": 1
+ },
+ "boundary_by_vector": {
+  "only_usermode": {
+   "thread_utente": 36,
+   "locale": 1
+  },
+  "other_boundary": {
+   "thread_utente": 22
+  },
+  "rest": {
+   "radio": 53,
+   "periferica": 46,
+   "locale": 10,
+   "rete": 56
+  }
+ },
+ "boundary_sev": {
+  "only_usermode": {
+   "high": 26,
+   "medium": 8,
+   "low": 3
+  },
+  "other_boundary": {
+   "high": 15,
+   "medium": 6,
+   "low": 1
+  },
+  "rest": {
+   "medium": 100,
+   "low": 20,
+   "high": 40,
+   "critical": 5
+  }
+ },
+ "excluded_2026": 115,
+ "globals_check": {
+  "checked": 31,
+  "n": 30,
+  "reclassified": [
+   "CVE-2026-12633"
+  ],
+  "verdicts": {
+   "BOTH": 10,
+   "LEAVES_GLOBAL": 15,
+   "STAYS_INSIDE": 1,
+   "UNCLEAR": 3,
+   "POOL": 1
+  },
+  "holds": 16,
+  "not_holds": 14,
+  "not_holds_link": 7
+ },
+ "spatial_link_gap": {
+  "link": {
+   "n": 60,
+   "stopped": 24,
+   "fixed_pool": 20,
+   "stopped_excl_fixed": 24,
+   "n_excl_fixed": 40
+  },
+  "other": {
+   "n": 57,
+   "stopped": 41,
+   "fixed_pool": 3,
+   "stopped_excl_fixed": 41,
+   "n_excl_fixed": 54
+  }
+ },
+ "stopped_classes": {
+  "spaziale": 65
+ },
+ "cheri5_not_high_conf": {
+  "depends": 17,
+  "stopped": 31,
+  "not stopped": 32,
+  "null trap": 2,
+  "scenario": 1
+ },
+ "cheri5_link": {
+  "null trap": 16,
+  "stopped": 24,
+  "not stopped": 59,
+  "depends": 10
+ },
+ "cheri5_high_conf_link": {
+  "null trap": 15,
+  "not stopped": 39,
+  "stopped": 15,
+  "depends": 1
+ },
+ "objects": {
+  "globale": 30,
+  "pool_altro": 3,
+  "stack": 23,
+  "slab": 3,
+  "subobject": 13,
+  "netbuf_fisso": 23,
+  "heap": 8,
+  "indefinito": 9,
+  "hardware": 4,
+  "netbuf_heap": 1
+ },
+ "objects_link": {
+  "globale": 14,
+  "subobject": 9,
+  "netbuf_fisso": 20,
+  "heap": 2,
+  "pool_altro": 2,
+  "stack": 8,
+  "hardware": 2,
+  "indefinito": 3
+ },
+ "conf_by_class": {
+  "high": {
+   "null": 25,
+   "non_inizializzata": 5,
+   "spaziale": 57,
+   "puntatore_utente": 14,
+   "temporale": 37,
+   "type_confusion": 3
+  },
+  "other": {
+   "spaziale": 60,
+   "temporale": 15,
+   "type_confusion": 5,
+   "null": 2,
+   "puntatore_utente": 1
+  }
+ },
+ "cheri_all": {
+  "null trap": 27,
+  "not stopped": 97,
+  "stopped": 80,
+  "depends": 20
+ },
+ "cheri_detail": {
+  "trap, esito invariato": 27,
+  "non fermata": 74,
+  "fermata": 65,
+  "dipende": 20,
+  "fermata per costruzione": 15,
+  "non fermata (pool)": 23
+ },
+ "classe": {
+  "null": 27,
+  "non_inizializzata": 5,
+  "spaziale": 117,
+  "puntatore_utente": 15,
+  "temporale": 52,
+  "type_confusion": 8
+ },
+ "vettore": {
+  "radio": 53,
+  "thread_utente": 58,
+  "periferica": 46,
+  "locale": 11,
+  "rete": 56
+ },
+ "contesto": {
+  "supervisor": 193,
+  "isr_dma": 25,
+  "libreria": 6
+ },
+ "oggetto_spaziale": {
+  "globale": 30,
+  "pool_altro": 3,
+  "stack": 23,
+  "slab": 3,
+  "subobject": 13,
+  "netbuf_fisso": 23,
+  "heap": 8,
+  "indefinito": 9,
+  "hardware": 4,
+  "netbuf_heap": 1
+ },
+ "userspace_only": {
+  "n": 37,
+  "sev": {
+   "high": 26,
+   "medium": 8,
+   "low": 3
+  },
+  "classe": {
+   "non_inizializzata": 4,
+   "spaziale": 6,
+   "puntatore_utente": 15,
+   "null": 2,
+   "type_confusion": 2,
+   "temporale": 8
+  }
+ },
+ "sev_all_rows": {
+  "medium": 114,
+  "high": 81,
+  "low": 24,
+  "critical": 5
+ },
+ "cheri_high": {
+  "n": 86,
+  "not stopped": 37,
+  "stopped": 37,
+  "null trap": 5,
+  "depends": 7
+ },
+ "cheri_remote": {
+  "n": 109,
+  "null trap": 16,
+  "stopped": 24,
+  "not stopped": 59,
+  "depends": 10
+ },
+ "remote_spatial_obj": {
+  "globale": 14,
+  "subobject": 9,
+  "netbuf_fisso": 20,
+  "heap": 2,
+  "pool_altro": 2,
+  "stack": 8,
+  "hardware": 2,
+  "indefinito": 3
+ },
+ "class_by_cheri": {
+  "null": {
+   "null trap": 27
+  },
+  "non_inizializzata": {
+   "not stopped": 5
+  },
+  "spaziale": {
+   "stopped": 65,
+   "depends": 12,
+   "not stopped": 40
+  },
+  "puntatore_utente": {
+   "stopped": 15
+  },
+  "temporale": {
+   "not stopped": 52
+  },
+  "type_confusion": {
+   "depends": 8
+  }
+ },
+ "conf": {
+  "alta": 141,
+  "media": 78,
+  "bassa": 5
+ },
+ "not_stopped_cause": {
+  "uninit": 5,
+  "temporal": 52,
+  "subobject": 13,
+  "netbuf_fixed": 23,
+  "hardware": 4
+ },
+ "not_stopped_cause_remote": {
+  "temporal": 27,
+  "subobject": 9,
+  "netbuf_fixed": 20,
+  "hardware": 2,
+  "uninit": 1
+ },
+ "stopped_by": {
+  "fermata": 65,
+  "fermata per costruzione": 15
+ },
+ "cheri_without_usermode_only": {
+  "n": 187,
+  "null trap": 25,
+  "depends": 18,
+  "stopped": 60,
+  "not stopped": 84
+ },
+ "cheri_high_conf": {
+  "n": 141,
+  "null trap": 25,
+  "not stopped": 65,
+  "stopped": 48,
+  "depends": 3
+ },
+ "cheri_high_conf_remote": {
+  "n": 70,
+  "null trap": 15,
+  "not stopped": 39,
+  "stopped": 15,
+  "depends": 1
+ },
+ "rule_rows": {
+  "non_inizializzata": {
+   "n": 5,
+   "remote": 1,
+   "outcome": {
+    "not stopped": 5
+   }
+  },
+  "null": {
+   "n": 27,
+   "remote": 16,
+   "outcome": {
+    "null trap": 27
+   }
+  },
+  "puntatore_utente": {
+   "n": 15,
+   "remote": 0,
+   "outcome": {
+    "stopped": 15
+   }
+  },
+  "spaziale/globale": {
+   "n": 30,
+   "remote": 14,
+   "outcome": {
+    "stopped": 30
+   }
+  },
+  "spaziale/hardware": {
+   "n": 4,
+   "remote": 2,
+   "outcome": {
+    "not stopped": 4
+   }
+  },
+  "spaziale/heap": {
+   "n": 8,
+   "remote": 2,
+   "outcome": {
+    "stopped": 8
+   }
+  },
+  "spaziale/indefinito": {
+   "n": 9,
+   "remote": 3,
+   "outcome": {
+    "depends": 9
+   }
+  },
+  "spaziale/netbuf_fisso": {
+   "n": 23,
+   "remote": 20,
+   "outcome": {
+    "not stopped": 23
+   }
+  },
+  "spaziale/netbuf_heap": {
+   "n": 1,
+   "remote": 0,
+   "outcome": {
+    "stopped": 1
+   }
+  },
+  "spaziale/pool_altro": {
+   "n": 3,
+   "remote": 2,
+   "outcome": {
+    "depends": 3
+   }
+  },
+  "spaziale/slab": {
+   "n": 3,
+   "remote": 0,
+   "outcome": {
+    "stopped": 3
+   }
+  },
+  "spaziale/stack": {
+   "n": 23,
+   "remote": 8,
+   "outcome": {
+    "stopped": 23
+   }
+  },
+  "spaziale/subobject": {
+   "n": 13,
+   "remote": 9,
+   "outcome": {
+    "not stopped": 13
+   }
+  },
+  "temporale": {
+   "n": 52,
+   "remote": 27,
+   "outcome": {
+    "not stopped": 52
+   }
+  },
+  "type_confusion": {
+   "n": 8,
+   "remote": 5,
+   "outcome": {
+    "depends": 8
+   }
+  }
+ },
+ "usermode_only_by_vector": {
+  "thread_utente": 36,
+  "locale": 1
+ },
+ "context_by_vector": {
+  "supervisor": {
+   "radio": 49,
+   "thread_utente": 53,
+   "periferica": 32,
+   "locale": 8,
+   "rete": 51
+  },
+  "isr_dma": {
+   "locale": 2,
+   "periferica": 13,
+   "radio": 4,
+   "rete": 1,
+   "thread_utente": 5
+  },
+  "libreria": {
+   "rete": 4,
+   "locale": 1,
+   "periferica": 1
+  }
+ },
+ "usermode_only_cheri": {
+  "not stopped": 13,
+  "stopped": 20,
+  "null trap": 2,
+  "depends": 2
+ },
+ "sev_not_usermode": {
+  "medium": 106,
+  "low": 21,
+  "high": 55,
+  "critical": 5
+ }
+}

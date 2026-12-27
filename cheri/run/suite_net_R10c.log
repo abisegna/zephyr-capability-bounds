@@ -1,0 +1,403 @@
+PROBE_BUILD|qemu_riscv64cheri_zcheripurecap|exit=0
+PROBE_CFG|qemu_riscv64cheri_zcheripurecap|CONFIG_SYS_HEAP_ALLOC_LOOPS=3
+PROBE_CFG|qemu_riscv64cheri_zcheripurecap|# CONFIG_SYS_HEAP_RUNTIME_STATS is not set
+PROBE|qemu_riscv64cheri_zcheripurecap|S|sizeof_ptr=16|chunk_unit=8
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=128|init_bytes=128|req1=18|off1=48|len1=32|req2=20|second=NULL|off2=-1|len2=0
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=136|init_bytes=136|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=144|init_bytes=144|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=152|init_bytes=152|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=160|init_bytes=160|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=168|init_bytes=168|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=176|init_bytes=176|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=192|init_bytes=192|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|H|heap=256|init_bytes=256|req1=18|off1=48|len1=32|req2=20|second=ok|off2=96|len2=32
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=128|first=ok|size1=2|second=NULL|size2=-1
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=136|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=144|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=152|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=160|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=168|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=176|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=192|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|P|pool=256|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri_zcheripurecap|E|done
+PROBE_BUILD|qemu_riscv64cheri|exit=0
+PROBE_CFG|qemu_riscv64cheri|CONFIG_SYS_HEAP_ALLOC_LOOPS=3
+PROBE_CFG|qemu_riscv64cheri|# CONFIG_SYS_HEAP_RUNTIME_STATS is not set
+PROBE|qemu_riscv64cheri|S|sizeof_ptr=8|chunk_unit=8
+PROBE|qemu_riscv64cheri|H|heap=128|init_bytes=128|req1=10|off1=40|len1=0|req2=12|second=ok|off2=64|len2=0
+PROBE|qemu_riscv64cheri|H|heap=136|init_bytes=136|req1=10|off1=40|len1=0|req2=12|second=ok|off2=64|len2=0
+PROBE|qemu_riscv64cheri|H|heap=144|init_bytes=144|req1=10|off1=48|len1=0|req2=12|second=ok|off2=72|len2=0
+PROBE|qemu_riscv64cheri|H|heap=152|init_bytes=152|req1=10|off1=48|len1=0|req2=12|second=ok|off2=72|len2=0
+PROBE|qemu_riscv64cheri|H|heap=160|init_bytes=160|req1=10|off1=48|len1=0|req2=12|second=ok|off2=72|len2=0
+PROBE|qemu_riscv64cheri|H|heap=168|init_bytes=168|req1=10|off1=48|len1=0|req2=12|second=ok|off2=72|len2=0
+PROBE|qemu_riscv64cheri|H|heap=176|init_bytes=176|req1=10|off1=48|len1=0|req2=12|second=ok|off2=72|len2=0
+PROBE|qemu_riscv64cheri|H|heap=192|init_bytes=192|req1=10|off1=48|len1=0|req2=12|second=ok|off2=72|len2=0
+PROBE|qemu_riscv64cheri|H|heap=256|init_bytes=256|req1=10|off1=48|len1=0|req2=12|second=ok|off2=72|len2=0
+PROBE|qemu_riscv64cheri|P|pool=128|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=136|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=144|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=152|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=160|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=168|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=176|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=192|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|P|pool=256|first=ok|size1=2|second=ok|size2=4
+PROBE|qemu_riscv64cheri|E|done
+PATCH|diff -r zephyr/tests/net/net_pkt/src/main.c /tmp/net_pkt_p/src/main.c
+PATCH|977c977
+PATCH|< NET_BUF_POOL_VAR_DEFINE(test_net_pkt_headroom_copy_pool, 2, 128, 4, NULL);
+PATCH|---
+PATCH|> NET_BUF_POOL_VAR_DEFINE(test_net_pkt_headroom_copy_pool, 2, 256, 4, NULL);
+BUILD|qemu_riscv64cheri_zcheripurecap|asis|exit=0|errors=0|flag=0
+CFG|qemu_riscv64cheri_zcheripurecap|asis|CONFIG_SYS_HEAP_ALLOC_LOOPS=3
+CFG|qemu_riscv64cheri_zcheripurecap|asis|# CONFIG_SYS_HEAP_RUNTIME_STATS is not set
+RUN|qemu_riscv64cheri_zcheripurecap|asis|1|lines=87|pass=33|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|*** Booting Zephyr OS build 3910bda93c42 ***
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|Running TESTSUITE net_pkt_test_suite
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_advanced_basics
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_advanced_basics in 0.007 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_allocate_with_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_allocate_with_buffer in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_allocate_wo_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_allocate_wo_buffer in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_basics_of_rw
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_basics_of_rw in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_clone
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_clone in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_copy
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_copy in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_easier_rw_usage
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_easier_rw_usage in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_get_contiguous_len
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_get_contiguous_len in 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_headroom
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_headroom in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_headroom_copy
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_headroom_copy in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_pull
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_pull in 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_remove_tail
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_remove_tail in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_shallow_clone_append_buf_0
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_shallow_clone_append_buf_0 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_shallow_clone_append_buf_1
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_shallow_clone_append_buf_1 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_shallow_clone_append_buf_2
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_shallow_clone_append_buf_2 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|START - test_net_pkt_shallow_clone_noleak_buf
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| PASS - test_net_pkt_shallow_clone_noleak_buf in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|TESTSUITE net_pkt_test_suite succeeded
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|------ TESTSUITE SUMMARY START ------
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.038 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_advanced_basics] duration = 0.007 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_with_buffer] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_wo_buffer] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_basics_of_rw] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_clone] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_easier_rw_usage] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_get_contiguous_len] duration = 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_headroom] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_headroom_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_pull] duration = 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_remove_tail] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_0] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_1] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_2] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_noleak_buf] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|------ TESTSUITE SUMMARY END ------
+OUT|qemu_riscv64cheri_zcheripurecap|asis|1|PROJECT EXECUTION SUCCESSFUL
+QLOG|qemu_riscv64cheri_zcheripurecap|asis|1|cheri_faults=0
+RUN|qemu_riscv64cheri_zcheripurecap|asis|2|lines=87|pass=33|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|*** Booting Zephyr OS build 3910bda93c42 ***
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|Running TESTSUITE net_pkt_test_suite
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_advanced_basics
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_advanced_basics in 0.007 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_allocate_with_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_allocate_with_buffer in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_allocate_wo_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_allocate_wo_buffer in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_basics_of_rw
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_basics_of_rw in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_clone
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_clone in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_copy
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_copy in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_easier_rw_usage
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_easier_rw_usage in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_get_contiguous_len
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_get_contiguous_len in 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_headroom
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_headroom in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_headroom_copy
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_headroom_copy in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_pull
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_pull in 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_remove_tail
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_remove_tail in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_shallow_clone_append_buf_0
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_shallow_clone_append_buf_0 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_shallow_clone_append_buf_1
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_shallow_clone_append_buf_1 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_shallow_clone_append_buf_2
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_shallow_clone_append_buf_2 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|START - test_net_pkt_shallow_clone_noleak_buf
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| PASS - test_net_pkt_shallow_clone_noleak_buf in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|TESTSUITE net_pkt_test_suite succeeded
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|------ TESTSUITE SUMMARY START ------
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.038 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_advanced_basics] duration = 0.007 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_with_buffer] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_wo_buffer] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_basics_of_rw] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_clone] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_easier_rw_usage] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_get_contiguous_len] duration = 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_headroom] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_headroom_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_pull] duration = 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_remove_tail] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_0] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_1] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_2] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_noleak_buf] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|------ TESTSUITE SUMMARY END ------
+OUT|qemu_riscv64cheri_zcheripurecap|asis|2|PROJECT EXECUTION SUCCESSFUL
+QLOG|qemu_riscv64cheri_zcheripurecap|asis|2|cheri_faults=0
+BUILD|qemu_riscv64cheri_zcheripurecap|bounds|exit=0|errors=0|flag=129
+CFG|qemu_riscv64cheri_zcheripurecap|bounds|CONFIG_SYS_HEAP_ALLOC_LOOPS=3
+CFG|qemu_riscv64cheri_zcheripurecap|bounds|# CONFIG_SYS_HEAP_RUNTIME_STATS is not set
+RUN|qemu_riscv64cheri_zcheripurecap|bounds|1|lines=87|pass=33|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|*** Booting Zephyr OS build 3910bda93c42 ***
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|Running TESTSUITE net_pkt_test_suite
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_advanced_basics
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_advanced_basics in 0.007 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_allocate_with_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_allocate_with_buffer in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_allocate_wo_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_allocate_wo_buffer in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_basics_of_rw
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_basics_of_rw in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_clone
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_clone in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_copy
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_copy in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_easier_rw_usage
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_easier_rw_usage in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_get_contiguous_len
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_get_contiguous_len in 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_headroom
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_headroom in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_headroom_copy
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_headroom_copy in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_pull
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_pull in 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_remove_tail
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_remove_tail in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_shallow_clone_append_buf_0
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_shallow_clone_append_buf_0 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_shallow_clone_append_buf_1
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_shallow_clone_append_buf_1 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_shallow_clone_append_buf_2
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_shallow_clone_append_buf_2 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|START - test_net_pkt_shallow_clone_noleak_buf
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| PASS - test_net_pkt_shallow_clone_noleak_buf in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|TESTSUITE net_pkt_test_suite succeeded
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|------ TESTSUITE SUMMARY START ------
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.038 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_advanced_basics] duration = 0.007 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_with_buffer] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_wo_buffer] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_basics_of_rw] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_clone] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_easier_rw_usage] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_get_contiguous_len] duration = 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_headroom] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_headroom_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_pull] duration = 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_remove_tail] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_0] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_1] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_2] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_noleak_buf] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|------ TESTSUITE SUMMARY END ------
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|1|PROJECT EXECUTION SUCCESSFUL
+QLOG|qemu_riscv64cheri_zcheripurecap|bounds|1|cheri_faults=0
+RUN|qemu_riscv64cheri_zcheripurecap|bounds|2|lines=87|pass=33|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|*** Booting Zephyr OS build 3910bda93c42 ***
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|Running TESTSUITE net_pkt_test_suite
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_advanced_basics
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_advanced_basics in 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_allocate_with_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_allocate_with_buffer in 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_allocate_wo_buffer
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_allocate_wo_buffer in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_basics_of_rw
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_basics_of_rw in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_clone
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_clone in 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_copy
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_copy in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_easier_rw_usage
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_easier_rw_usage in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_get_contiguous_len
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_get_contiguous_len in 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_headroom
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_headroom in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_headroom_copy
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_headroom_copy in 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_pull
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_pull in 0.009 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_remove_tail
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_remove_tail in 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_shallow_clone_append_buf_0
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_shallow_clone_append_buf_0 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_shallow_clone_append_buf_1
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_shallow_clone_append_buf_1 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_shallow_clone_append_buf_2
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_shallow_clone_append_buf_2 in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|START - test_net_pkt_shallow_clone_noleak_buf
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| PASS - test_net_pkt_shallow_clone_noleak_buf in 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|TESTSUITE net_pkt_test_suite succeeded
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|------ TESTSUITE SUMMARY START ------
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.043 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_advanced_basics] duration = 0.008 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_with_buffer] duration = 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_wo_buffer] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_basics_of_rw] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_clone] duration = 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_easier_rw_usage] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_get_contiguous_len] duration = 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_headroom] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_headroom_copy] duration = 0.003 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_pull] duration = 0.009 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_remove_tail] duration = 0.002 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_0] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_1] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_2] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_noleak_buf] duration = 0.001 seconds
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|------ TESTSUITE SUMMARY END ------
+OUT|qemu_riscv64cheri_zcheripurecap|bounds|2|PROJECT EXECUTION SUCCESSFUL
+QLOG|qemu_riscv64cheri_zcheripurecap|bounds|2|cheri_faults=0
+BUILD|qemu_riscv64cheri|asis|exit=0|errors=0|flag=0
+CFG|qemu_riscv64cheri|asis|CONFIG_SYS_HEAP_ALLOC_LOOPS=3
+CFG|qemu_riscv64cheri|asis|# CONFIG_SYS_HEAP_RUNTIME_STATS is not set
+RUN|qemu_riscv64cheri|asis|1|lines=87|pass=33|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+OUT|qemu_riscv64cheri|asis|1|*** Booting Zephyr OS build 3910bda93c42 ***
+OUT|qemu_riscv64cheri|asis|1|Running TESTSUITE net_pkt_test_suite
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_advanced_basics
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_advanced_basics in 0.005 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_allocate_with_buffer
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_allocate_with_buffer in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_allocate_wo_buffer
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_allocate_wo_buffer in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_basics_of_rw
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_basics_of_rw in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_clone
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_clone in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_copy
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_copy in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_easier_rw_usage
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_easier_rw_usage in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_get_contiguous_len
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_get_contiguous_len in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_headroom
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_headroom in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_headroom_copy
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_headroom_copy in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_pull
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_pull in 0.004 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_remove_tail
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_remove_tail in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_shallow_clone_append_buf_0
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_shallow_clone_append_buf_0 in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_shallow_clone_append_buf_1
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_shallow_clone_append_buf_1 in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_shallow_clone_append_buf_2
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_shallow_clone_append_buf_2 in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|START - test_net_pkt_shallow_clone_noleak_buf
+OUT|qemu_riscv64cheri|asis|1| PASS - test_net_pkt_shallow_clone_noleak_buf in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|TESTSUITE net_pkt_test_suite succeeded
+OUT|qemu_riscv64cheri|asis|1|------ TESTSUITE SUMMARY START ------
+OUT|qemu_riscv64cheri|asis|1|SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.028 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_advanced_basics] duration = 0.005 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_with_buffer] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_wo_buffer] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_basics_of_rw] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_clone] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_copy] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_easier_rw_usage] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_get_contiguous_len] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_headroom] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_headroom_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_pull] duration = 0.004 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_remove_tail] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_0] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_1] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_2] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_noleak_buf] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|1|------ TESTSUITE SUMMARY END ------
+OUT|qemu_riscv64cheri|asis|1|PROJECT EXECUTION SUCCESSFUL
+QLOG|qemu_riscv64cheri|asis|1|cheri_faults=0
+RUN|qemu_riscv64cheri|asis|2|lines=87|pass=33|fail=0|skip=0|fatal=0|PROJECT EXECUTION SUCCESSFUL
+OUT|qemu_riscv64cheri|asis|2|*** Booting Zephyr OS build 3910bda93c42 ***
+OUT|qemu_riscv64cheri|asis|2|Running TESTSUITE net_pkt_test_suite
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_advanced_basics
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_advanced_basics in 0.005 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_allocate_with_buffer
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_allocate_with_buffer in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_allocate_wo_buffer
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_allocate_wo_buffer in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_basics_of_rw
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_basics_of_rw in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_clone
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_clone in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_copy
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_copy in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_easier_rw_usage
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_easier_rw_usage in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_get_contiguous_len
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_get_contiguous_len in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_headroom
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_headroom in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_headroom_copy
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_headroom_copy in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_pull
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_pull in 0.004 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_remove_tail
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_remove_tail in 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_shallow_clone_append_buf_0
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_shallow_clone_append_buf_0 in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_shallow_clone_append_buf_1
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_shallow_clone_append_buf_1 in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_shallow_clone_append_buf_2
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_shallow_clone_append_buf_2 in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|START - test_net_pkt_shallow_clone_noleak_buf
+OUT|qemu_riscv64cheri|asis|2| PASS - test_net_pkt_shallow_clone_noleak_buf in 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|TESTSUITE net_pkt_test_suite succeeded
+OUT|qemu_riscv64cheri|asis|2|------ TESTSUITE SUMMARY START ------
+OUT|qemu_riscv64cheri|asis|2|SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.029 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_advanced_basics] duration = 0.005 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_with_buffer] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_allocate_wo_buffer] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_basics_of_rw] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_clone] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_copy] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_easier_rw_usage] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_get_contiguous_len] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_headroom] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_headroom_copy] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_pull] duration = 0.004 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_remove_tail] duration = 0.002 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_0] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_1] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_append_buf_2] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2| - PASS - [net_pkt_test_suite.test_net_pkt_shallow_clone_noleak_buf] duration = 0.001 seconds
+OUT|qemu_riscv64cheri|asis|2|------ TESTSUITE SUMMARY END ------
+OUT|qemu_riscv64cheri|asis|2|PROJECT EXECUTION SUCCESSFUL
+QLOG|qemu_riscv64cheri|asis|2|cheri_faults=0
+DONE

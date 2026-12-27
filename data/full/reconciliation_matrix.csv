@@ -1,0 +1,15 @@
+baseline_outcome,baseline_object,n,supported,conditional,no_trap,no_oob_access,unresolved,disagree
+positive,global,30,16,11,0,0,3,0
+positive,heap,8,2,5,0,0,1,0
+positive,net_buf heap-backed pool,1,0,1,0,0,0,0
+positive,slab,3,2,1,0,0,0,0
+positive,stack,23,13,8,0,0,2,0
+positive,all,65,33,26,0,0,6,0
+negative,net_buf fixed pool,23,3,19,0,1,0,0
+negative,peripheral access,4,0,0,2,0,2,0
+negative,sub-object,13,1,7,5,0,0,0
+negative,all,40,4,26,7,1,2,0
+undetermined,other pool,3,0,3,0,0,0,0
+undetermined,undetermined,9,1,7,0,1,0,0
+undetermined,all,12,1,10,0,1,0,0
+all,all,117,38,62,7,2,8,0

@@ -1,0 +1,73 @@
+################ /run_cheri/samples/heap_slack (qemu_riscv64cheri_zcheripurecap) ################
+ld.lld: warning: could not determine size of cap reloc against local object plic_data_0
+>>> defined in intc_plic.c (intc_plic.c.obj:(.bss.plic_data_0+0x700) in archive zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a)
+>>> referenced by object __device_dts_ord_22
+>>> defined in intc_plic.c:1079 (/home/user/zephyrproject/zephyr/drivers/interrupt_controller/intc_plic.c:1079) (intc_plic.c.obj:(__device_dts_ord_22) in archive zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a)
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _device_list_start
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x120)
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _device_list_end
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x130)
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _k_heap_list_end
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x160)
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _k_mem_slab_list_end
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x200)
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _k_mem_slab_list_start
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x210)
+
+ld.lld: warning: could not determine size of cap reloc against object _sched_spinlock
+>>> defined in sched.c:31 (/home/user/zephyrproject/zephyr/kernel/sched.c:31) (sched.c.obj:(.bss._sched_spinlock+0x700) in archive zephyr/kernel/libkernel.a)
+>>> referenced by <internal>:(.captable+0x220)
+
+ld.lld: warning: could not determine size of cap reloc against <unknown kind> _k_heap_list_start
+>>> defined in <internal>
+>>> referenced by <internal>:(.captable+0x380)
+
+ld.lld: warning: could not determine size of cap reloc against function z_riscv_thread_start
+>>> defined in isr.S:306 (/home/user/zephyrproject/zephyr/arch/riscv/core/isr.S:306) (isr.S.obj:(.exception.entry._isr_wrapper+0x1A0) in archive zephyr/arch/arch/riscv/core/libarch__riscv__core.a)
+>>> referenced by <internal>:(.captable+0x3A0)
+Memory region         Used Size  Region Size  %age Used
+             RAM:      137696 B       256 MB      0.05%
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+--- run QEMU (timeout 20s) ---
+HEAP|n=17|k_malloc head=16 tail=15 len=48|k_heap head=0 tail=15 len=32
+HEAP|n=24|k_malloc head=16 tail=8 len=48|k_heap head=0 tail=8 len=32
+HEAP|n=31|k_malloc head=16 tail=1 len=48|k_heap head=0 tail=1 len=32
+HEAP|n=32|k_malloc head=16 tail=0 len=48|k_heap head=0 tail=0 len=32
+HEAP|n=33|k_malloc head=16 tail=15 len=64|k_heap head=0 tail=15 len=48
+HEAP|n=40|k_malloc head=16 tail=8 len=64|k_heap head=0 tail=8 len=48
+HEAP|n=48|k_malloc head=16 tail=0 len=64|k_heap head=0 tail=0 len=48
+HEAP|n=50|k_malloc head=16 tail=14 len=80|k_heap head=0 tail=14 len=64
+HEAP|n=63|k_malloc head=16 tail=1 len=80|k_heap head=0 tail=1 len=64
+HEAP|n=64|k_malloc head=16 tail=0 len=80|k_heap head=0 tail=0 len=64
+HEAP|n=65|k_malloc head=16 tail=15 len=96|k_heap head=0 tail=15 len=80
+HEAP|n=69|k_malloc head=16 tail=11 len=96|k_heap head=0 tail=11 len=80
+HEAP|n=74|k_malloc head=16 tail=6 len=96|k_heap head=0 tail=6 len=80
+HEAP|n=100|k_malloc head=16 tail=12 len=128|k_heap head=0 tail=12 len=112
+HEAP|n=128|k_malloc head=16 tail=0 len=144|k_heap head=0 tail=0 len=128
+HEAP|n=255|k_malloc head=16 tail=1 len=272|k_heap head=0 tail=1 len=256
+HEAP|n=1056|k_malloc head=16 tail=0 len=1072|k_heap head=0 tail=0 len=1056
+HEAP|n=1100|k_malloc head=16 tail=4 len=1120|k_heap head=0 tail=4 len=1104
+SLAB|block=40|head=0|len=48
+SLAB|block=32|head=0|len=32
+RESULT|max_tail_k_malloc=15|max_tail_k_heap=15
+SLAB2|block=40|addr_delta=48|base_delta=48|len=48
+ALIGNED|n=200|head=16|tail=8
+CALLOC|n=1100|head=16|tail=4
+ACCESS|write 1 byte past k_calloc(1100)|completed
+ACCESS|write 4th byte past k_calloc(1100)|completed
+ACCESS|read 1 byte past k_malloc(1056)|start
+ACCESS|exception, reason=0
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1764 (timeout)
+ninja: build stopped: interrupted by user.
+[rc 124]

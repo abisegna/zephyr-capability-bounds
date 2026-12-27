@@ -1,0 +1,58 @@
+NSYM|asis|296
+NSYM|bounds|296
+SYMDIFF|fixed_data_alloc|asis=0x000000000000006c|bounds=0x0000000000000070
+DIS|fixed_data_alloc|asis|lbu	a2, 34(ca0)
+DIS|fixed_data_alloc|asis|auipc	ca3, 11
+DIS|fixed_data_alloc|asis|lc	ca3, 1072(ca3)
+DIS|fixed_data_alloc|asis|slli	a2, a2, 7
+DIS|fixed_data_alloc|asis|addi	a2, a2, 96
+DIS|fixed_data_alloc|asis|cadd	ca2, ca3, a2
+DIS|fixed_data_alloc|asis|lc	ca2, 0(ca2)
+DIS|fixed_data_alloc|asis|ld	a4, 32(ca2)
+DIS|fixed_data_alloc|asis|lc	ca2, 16(ca2)
+DIS|fixed_data_alloc|asis|sd	a4, 0(ca1)
+DIS|fixed_data_alloc|asis|lbu	a1, 34(ca0)
+DIS|fixed_data_alloc|asis|slli	a1, a1, 7
+DIS|fixed_data_alloc|asis|addi	a5, a1, 68
+DIS|fixed_data_alloc|asis|cadd	ca5, ca3, a5
+DIS|fixed_data_alloc|asis|lbu	a5, 0(ca5)
+DIS|fixed_data_alloc|asis|addi	a1, a1, 112
+DIS|fixed_data_alloc|asis|cadd	ca1, ca3, a1
+DIS|fixed_data_alloc|asis|lc	ca1, 0(ca1)
+DIS|fixed_data_alloc|asis|lc	ca2, 0(ca2)
+DIS|fixed_data_alloc|asis|addi	a3, a5, 111
+DIS|fixed_data_alloc|asis|andi	a3, a3, 496
+DIS|fixed_data_alloc|asis|sub	a0, a0, a1
+DIS|fixed_data_alloc|asis|divu	a0, a0, a3
+DIS|fixed_data_alloc|asis|sext.w	a0, a0
+DIS|fixed_data_alloc|asis|mul	a0, a0, a4
+DIS|fixed_data_alloc|asis|cadd	ca0, ca2, a0
+DIS|fixed_data_alloc|asis|ret
+DIS|fixed_data_alloc|bounds|lbu	a2, 34(ca0)
+DIS|fixed_data_alloc|bounds|auipc	ca3, 11
+DIS|fixed_data_alloc|bounds|lc	ca3, 928(ca3)
+DIS|fixed_data_alloc|bounds|slli	a2, a2, 7
+DIS|fixed_data_alloc|bounds|addi	a2, a2, 96
+DIS|fixed_data_alloc|bounds|cadd	ca2, ca3, a2
+DIS|fixed_data_alloc|bounds|lc	ca2, 0(ca2)
+DIS|fixed_data_alloc|bounds|ld	a4, 32(ca2)
+DIS|fixed_data_alloc|bounds|lc	ca2, 16(ca2)
+DIS|fixed_data_alloc|bounds|sd	a4, 0(ca1)
+DIS|fixed_data_alloc|bounds|lbu	a1, 34(ca0)
+DIS|fixed_data_alloc|bounds|slli	a1, a1, 7
+DIS|fixed_data_alloc|bounds|addi	a5, a1, 68
+DIS|fixed_data_alloc|bounds|cadd	ca5, ca3, a5
+DIS|fixed_data_alloc|bounds|lbu	a5, 0(ca5)
+DIS|fixed_data_alloc|bounds|addi	a1, a1, 112
+DIS|fixed_data_alloc|bounds|cadd	ca1, ca3, a1
+DIS|fixed_data_alloc|bounds|lc	ca1, 0(ca1)
+DIS|fixed_data_alloc|bounds|lc	ca2, 0(ca2)
+DIS|fixed_data_alloc|bounds|addi	a3, a5, 111
+DIS|fixed_data_alloc|bounds|andi	a3, a3, 496
+DIS|fixed_data_alloc|bounds|sub	a0, a0, a1
+DIS|fixed_data_alloc|bounds|divu	a0, a0, a3
+DIS|fixed_data_alloc|bounds|sext.w	a0, a0
+DIS|fixed_data_alloc|bounds|mul	a0, a0, a4
+DIS|fixed_data_alloc|bounds|cadd	ca0, ca2, a0
+DIS|fixed_data_alloc|bounds|scbndsr	ca0, ca0, a4
+DIS|fixed_data_alloc|bounds|ret

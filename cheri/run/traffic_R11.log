@@ -1,0 +1,423 @@
+PART|1|UDP through BSD sockets on the loopback interface (tests/net/socket/udp), minimal C library, three builds, two runs, routine count
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+BUILD|tests/net/socket/udp|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/socket/udp|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=36 CONFIG_NET_BUF_TX_COUNT=36 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/udp|purecap|asis|1|secs=2|passed=32|failed=0|skipped=8|started=40|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/udp|purecap|asis|1|Running TESTSUITE net_socket_udp
+SUITE|tests/net/socket/udp|purecap|asis|1|TESTSUITE net_socket_udp succeeded
+SUITE|tests/net/socket/udp|purecap|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/udp|purecap|asis|1|SUITE PASS - 100.00% [net_socket_udp]: pass = 32, fail = 0, skip = 8, total = 40 duration = 1.412 seconds
+SUITE|tests/net/socket/udp|purecap|asis|1|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_26_recvmsg_invalid in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_26_recvmsg_invalid] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|1| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+NAMES|tests/net/socket/udp|purecap|asis|1|test_01_send_recv_2_sock test_02_v4_sendto_recvfrom test_03_v6_sendto_recvfrom test_04_v4_bind_sendto test_05_v6_bind_sendto test_06_so_type test_06_v6_sendmsg_recvfrom_connected test_07_so_priority test_08_so_txtime test_09_so_rcvtimeo test_10_so_sndtimeo test_11_so_protocol test_12_v4_sendmsg_recvfrom test_13_v4_sendmsg_recvfrom_no_aux_data test_14_v6_sendmsg_recvfrom test_15_v4_sendmsg_recvfrom_connected test_17_setup_eth_for_ipv6 test_18_v6_sendmsg_with_txtime test_19_v4_msg_trunc test_20_v6_msg_trunc test_21_v4_dgram_overflow test_22_v6_dgram_fragmented_or_overflow test_23_v6_dgram_overflow test_24_v4_dgram_connected test_25_v6_dgram_connected test_27_recvmsg_user test_30_setup_eth_for_ipv4 test_35_recvmsg_msg_controllen_update test_36_v6_address_removal test_37_ipv6_src_addr_select test_38_ipv6_multicast_ifindex test_39_ipv4_multicast_ifindex 
+
+RUN|tests/net/socket/udp|purecap|asis|2|secs=2|passed=32|failed=0|skipped=8|started=40|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/udp|purecap|asis|2|Running TESTSUITE net_socket_udp
+SUITE|tests/net/socket/udp|purecap|asis|2|TESTSUITE net_socket_udp succeeded
+SUITE|tests/net/socket/udp|purecap|asis|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/udp|purecap|asis|2|SUITE PASS - 100.00% [net_socket_udp]: pass = 32, fail = 0, skip = 8, total = 40 duration = 1.411 seconds
+SUITE|tests/net/socket/udp|purecap|asis|2|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_26_recvmsg_invalid in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_26_recvmsg_invalid] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|asis|2| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+NAMES|tests/net/socket/udp|purecap|asis|2|test_01_send_recv_2_sock test_02_v4_sendto_recvfrom test_03_v6_sendto_recvfrom test_04_v4_bind_sendto test_05_v6_bind_sendto test_06_so_type test_06_v6_sendmsg_recvfrom_connected test_07_so_priority test_08_so_txtime test_09_so_rcvtimeo test_10_so_sndtimeo test_11_so_protocol test_12_v4_sendmsg_recvfrom test_13_v4_sendmsg_recvfrom_no_aux_data test_14_v6_sendmsg_recvfrom test_15_v4_sendmsg_recvfrom_connected test_17_setup_eth_for_ipv6 test_18_v6_sendmsg_with_txtime test_19_v4_msg_trunc test_20_v6_msg_trunc test_21_v4_dgram_overflow test_22_v6_dgram_fragmented_or_overflow test_23_v6_dgram_overflow test_24_v4_dgram_connected test_25_v6_dgram_connected test_27_recvmsg_user test_30_setup_eth_for_ipv4 test_35_recvmsg_msg_controllen_update test_36_v6_address_removal test_37_ipv6_src_addr_select test_38_ipv6_multicast_ifindex test_39_ipv4_multicast_ifindex 
+
+COVER|tests/net/socket/udp|purecap|asis|fixed_data_alloc=0x000000008000fbc8|entries=0|passed=32|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/socket/udp|purecap|bounds|exit=0|errors=0|flag=137
+CFG|tests/net/socket/udp|purecap|bounds|CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=36 CONFIG_NET_BUF_TX_COUNT=36 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/udp|purecap|bounds|1|secs=2|passed=32|failed=0|skipped=8|started=40|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/udp|purecap|bounds|1|Running TESTSUITE net_socket_udp
+SUITE|tests/net/socket/udp|purecap|bounds|1|TESTSUITE net_socket_udp succeeded
+SUITE|tests/net/socket/udp|purecap|bounds|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/udp|purecap|bounds|1|SUITE PASS - 100.00% [net_socket_udp]: pass = 32, fail = 0, skip = 8, total = 40 duration = 1.414 seconds
+SUITE|tests/net/socket/udp|purecap|bounds|1|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_26_recvmsg_invalid in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_26_recvmsg_invalid] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|1| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+NAMES|tests/net/socket/udp|purecap|bounds|1|test_01_send_recv_2_sock test_02_v4_sendto_recvfrom test_03_v6_sendto_recvfrom test_04_v4_bind_sendto test_05_v6_bind_sendto test_06_so_type test_06_v6_sendmsg_recvfrom_connected test_07_so_priority test_08_so_txtime test_09_so_rcvtimeo test_10_so_sndtimeo test_11_so_protocol test_12_v4_sendmsg_recvfrom test_13_v4_sendmsg_recvfrom_no_aux_data test_14_v6_sendmsg_recvfrom test_15_v4_sendmsg_recvfrom_connected test_17_setup_eth_for_ipv6 test_18_v6_sendmsg_with_txtime test_19_v4_msg_trunc test_20_v6_msg_trunc test_21_v4_dgram_overflow test_22_v6_dgram_fragmented_or_overflow test_23_v6_dgram_overflow test_24_v4_dgram_connected test_25_v6_dgram_connected test_27_recvmsg_user test_30_setup_eth_for_ipv4 test_35_recvmsg_msg_controllen_update test_36_v6_address_removal test_37_ipv6_src_addr_select test_38_ipv6_multicast_ifindex test_39_ipv4_multicast_ifindex 
+
+RUN|tests/net/socket/udp|purecap|bounds|2|secs=2|passed=32|failed=0|skipped=8|started=40|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/udp|purecap|bounds|2|Running TESTSUITE net_socket_udp
+SUITE|tests/net/socket/udp|purecap|bounds|2|TESTSUITE net_socket_udp succeeded
+SUITE|tests/net/socket/udp|purecap|bounds|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/udp|purecap|bounds|2|SUITE PASS - 100.00% [net_socket_udp]: pass = 32, fail = 0, skip = 8, total = 40 duration = 1.418 seconds
+SUITE|tests/net/socket/udp|purecap|bounds|2|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_26_recvmsg_invalid in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_26_recvmsg_invalid] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|bounds|2| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+NAMES|tests/net/socket/udp|purecap|bounds|2|test_01_send_recv_2_sock test_02_v4_sendto_recvfrom test_03_v6_sendto_recvfrom test_04_v4_bind_sendto test_05_v6_bind_sendto test_06_so_type test_06_v6_sendmsg_recvfrom_connected test_07_so_priority test_08_so_txtime test_09_so_rcvtimeo test_10_so_sndtimeo test_11_so_protocol test_12_v4_sendmsg_recvfrom test_13_v4_sendmsg_recvfrom_no_aux_data test_14_v6_sendmsg_recvfrom test_15_v4_sendmsg_recvfrom_connected test_17_setup_eth_for_ipv6 test_18_v6_sendmsg_with_txtime test_19_v4_msg_trunc test_20_v6_msg_trunc test_21_v4_dgram_overflow test_22_v6_dgram_fragmented_or_overflow test_23_v6_dgram_overflow test_24_v4_dgram_connected test_25_v6_dgram_connected test_27_recvmsg_user test_30_setup_eth_for_ipv4 test_35_recvmsg_msg_controllen_update test_36_v6_address_removal test_37_ipv6_src_addr_select test_38_ipv6_multicast_ifindex test_39_ipv4_multicast_ifindex 
+
+COVER|tests/net/socket/udp|purecap|bounds|fixed_data_alloc=0x000000008000fbc8|entries=0|passed=32|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/socket/udp|integer|asis|exit=0|errors=0|flag=0
+CFG|tests/net/socket/udp|integer|asis|CONFIG_USERSPACE=y CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=36 CONFIG_NET_BUF_TX_COUNT=36 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/udp|integer|asis|1|secs=2|passed=33|failed=0|skipped=7|started=40|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/udp|integer|asis|1|Running TESTSUITE net_socket_udp
+SUITE|tests/net/socket/udp|integer|asis|1|TESTSUITE net_socket_udp succeeded
+SUITE|tests/net/socket/udp|integer|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/udp|integer|asis|1|SUITE PASS - 100.00% [net_socket_udp]: pass = 33, fail = 0, skip = 7, total = 40 duration = 1.434 seconds
+SUITE|tests/net/socket/udp|integer|asis|1|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/udp|integer|asis|1| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|1| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+NAMES|tests/net/socket/udp|integer|asis|1|test_01_send_recv_2_sock test_02_v4_sendto_recvfrom test_03_v6_sendto_recvfrom test_04_v4_bind_sendto test_05_v6_bind_sendto test_06_so_type test_06_v6_sendmsg_recvfrom_connected test_07_so_priority test_08_so_txtime test_09_so_rcvtimeo test_10_so_sndtimeo test_11_so_protocol test_12_v4_sendmsg_recvfrom test_13_v4_sendmsg_recvfrom_no_aux_data test_14_v6_sendmsg_recvfrom test_15_v4_sendmsg_recvfrom_connected test_17_setup_eth_for_ipv6 test_18_v6_sendmsg_with_txtime test_19_v4_msg_trunc test_20_v6_msg_trunc test_21_v4_dgram_overflow test_22_v6_dgram_fragmented_or_overflow test_23_v6_dgram_overflow test_24_v4_dgram_connected test_25_v6_dgram_connected test_26_recvmsg_invalid test_27_recvmsg_user test_30_setup_eth_for_ipv4 test_35_recvmsg_msg_controllen_update test_36_v6_address_removal test_37_ipv6_src_addr_select test_38_ipv6_multicast_ifindex test_39_ipv4_multicast_ifindex 
+
+RUN|tests/net/socket/udp|integer|asis|2|secs=2|passed=33|failed=0|skipped=7|started=40|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/udp|integer|asis|2|Running TESTSUITE net_socket_udp
+SUITE|tests/net/socket/udp|integer|asis|2|TESTSUITE net_socket_udp succeeded
+SUITE|tests/net/socket/udp|integer|asis|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/udp|integer|asis|2|SUITE PASS - 100.00% [net_socket_udp]: pass = 33, fail = 0, skip = 7, total = 40 duration = 1.437 seconds
+SUITE|tests/net/socket/udp|integer|asis|2|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/udp|integer|asis|2| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|asis|2| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+NAMES|tests/net/socket/udp|integer|asis|2|test_01_send_recv_2_sock test_02_v4_sendto_recvfrom test_03_v6_sendto_recvfrom test_04_v4_bind_sendto test_05_v6_bind_sendto test_06_so_type test_06_v6_sendmsg_recvfrom_connected test_07_so_priority test_08_so_txtime test_09_so_rcvtimeo test_10_so_sndtimeo test_11_so_protocol test_12_v4_sendmsg_recvfrom test_13_v4_sendmsg_recvfrom_no_aux_data test_14_v6_sendmsg_recvfrom test_15_v4_sendmsg_recvfrom_connected test_17_setup_eth_for_ipv6 test_18_v6_sendmsg_with_txtime test_19_v4_msg_trunc test_20_v6_msg_trunc test_21_v4_dgram_overflow test_22_v6_dgram_fragmented_or_overflow test_23_v6_dgram_overflow test_24_v4_dgram_connected test_25_v6_dgram_connected test_26_recvmsg_invalid test_27_recvmsg_user test_30_setup_eth_for_ipv4 test_35_recvmsg_msg_controllen_update test_36_v6_address_removal test_37_ipv6_src_addr_select test_38_ipv6_multicast_ifindex test_39_ipv4_multicast_ifindex 
+
+COVER|tests/net/socket/udp|integer|asis|fixed_data_alloc=0x000000008000dbce|entries=0|passed=33|PROJECT EXECUTION SUCCESSFUL
+DONE
+PART|2|UDP through the stack on a test interface (tests/net/udp), three builds, two runs, routine count
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+BUILD|tests/net/udp|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/udp|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=0 CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=15 CONFIG_NET_BUF_TX_COUNT=15 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/udp|purecap|asis|1|secs=3|passed=1|failed=0|skipped=0|started=1|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/udp|purecap|asis|1|Running TESTSUITE udp_fn_tests
+SUITE|tests/net/udp|purecap|asis|1|TESTSUITE udp_fn_tests succeeded
+SUITE|tests/net/udp|purecap|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/udp|purecap|asis|1|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.569 seconds
+SUITE|tests/net/udp|purecap|asis|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/udp|purecap|asis|1|test_udp 
+
+RUN|tests/net/udp|purecap|asis|2|secs=3|passed=1|failed=0|skipped=0|started=1|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/udp|purecap|asis|2|Running TESTSUITE udp_fn_tests
+SUITE|tests/net/udp|purecap|asis|2|TESTSUITE udp_fn_tests succeeded
+SUITE|tests/net/udp|purecap|asis|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/udp|purecap|asis|2|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.580 seconds
+SUITE|tests/net/udp|purecap|asis|2|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/udp|purecap|asis|2|test_udp 
+
+COVER|tests/net/udp|purecap|asis|fixed_data_alloc=0x000000008000528c|entries=0|passed=1|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/udp|purecap|bounds|exit=0|errors=0|flag=129
+CFG|tests/net/udp|purecap|bounds|CONFIG_HEAP_MEM_POOL_SIZE=0 CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=15 CONFIG_NET_BUF_TX_COUNT=15 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/udp|purecap|bounds|1|secs=3|passed=1|failed=0|skipped=0|started=1|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/udp|purecap|bounds|1|Running TESTSUITE udp_fn_tests
+SUITE|tests/net/udp|purecap|bounds|1|TESTSUITE udp_fn_tests succeeded
+SUITE|tests/net/udp|purecap|bounds|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/udp|purecap|bounds|1|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.578 seconds
+SUITE|tests/net/udp|purecap|bounds|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/udp|purecap|bounds|1|test_udp 
+
+RUN|tests/net/udp|purecap|bounds|2|secs=3|passed=1|failed=0|skipped=0|started=1|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/udp|purecap|bounds|2|Running TESTSUITE udp_fn_tests
+SUITE|tests/net/udp|purecap|bounds|2|TESTSUITE udp_fn_tests succeeded
+SUITE|tests/net/udp|purecap|bounds|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/udp|purecap|bounds|2|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.577 seconds
+SUITE|tests/net/udp|purecap|bounds|2|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/udp|purecap|bounds|2|test_udp 
+
+COVER|tests/net/udp|purecap|bounds|fixed_data_alloc=0x000000008000528c|entries=0|passed=1|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/udp|integer|asis|exit=0|errors=0|flag=0
+CFG|tests/net/udp|integer|asis|CONFIG_HEAP_MEM_POOL_SIZE=0 CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=15 CONFIG_NET_BUF_TX_COUNT=15 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/udp|integer|asis|1|secs=3|passed=1|failed=0|skipped=0|started=1|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/udp|integer|asis|1|Running TESTSUITE udp_fn_tests
+SUITE|tests/net/udp|integer|asis|1|TESTSUITE udp_fn_tests succeeded
+SUITE|tests/net/udp|integer|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/udp|integer|asis|1|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.577 seconds
+SUITE|tests/net/udp|integer|asis|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/udp|integer|asis|1|test_udp 
+
+RUN|tests/net/udp|integer|asis|2|secs=3|passed=1|failed=0|skipped=0|started=1|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/udp|integer|asis|2|Running TESTSUITE udp_fn_tests
+SUITE|tests/net/udp|integer|asis|2|TESTSUITE udp_fn_tests succeeded
+SUITE|tests/net/udp|integer|asis|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/udp|integer|asis|2|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.577 seconds
+SUITE|tests/net/udp|integer|asis|2|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/udp|integer|asis|2|test_udp 
+
+COVER|tests/net/udp|integer|asis|fixed_data_alloc=0x0000000080003f08|entries=0|passed=1|PROJECT EXECUTION SUCCESSFUL
+DONE
+PART|3|adapted packet suite of R10 (tests/net/net_pkt, pool of one test at 256 bytes): routine count in the build with per-buffer bounds
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+PATCH|tests/net/net_pkt|diff -r zephyr/tests/net/net_pkt/src/main.c /tmp/net_pkt_p/src/main.c
+PATCH|tests/net/net_pkt|977c977
+PATCH|tests/net/net_pkt|< NET_BUF_POOL_VAR_DEFINE(test_net_pkt_headroom_copy_pool, 2, 128, 4, NULL);
+PATCH|tests/net/net_pkt|---
+PATCH|tests/net/net_pkt|> NET_BUF_POOL_VAR_DEFINE(test_net_pkt_headroom_copy_pool, 2, 256, 4, NULL);
+BUILD|tests/net/net_pkt|purecap|bounds|exit=0|errors=0|flag=129
+CFG|tests/net/net_pkt|purecap|bounds|CONFIG_HEAP_MEM_POOL_SIZE=0 CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=36 CONFIG_NET_BUF_TX_COUNT=36 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/net_pkt|purecap|bounds|1|secs=1|passed=16|failed=0|skipped=0|started=16|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/net_pkt|purecap|bounds|1|Running TESTSUITE net_pkt_test_suite
+SUITE|tests/net/net_pkt|purecap|bounds|1|TESTSUITE net_pkt_test_suite succeeded
+SUITE|tests/net/net_pkt|purecap|bounds|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/net_pkt|purecap|bounds|1|SUITE PASS - 100.00% [net_pkt_test_suite]: pass = 16, fail = 0, skip = 0, total = 16 duration = 0.087 seconds
+SUITE|tests/net/net_pkt|purecap|bounds|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/net_pkt|purecap|bounds|1|test_net_pkt_advanced_basics test_net_pkt_allocate_with_buffer test_net_pkt_allocate_wo_buffer test_net_pkt_basics_of_rw test_net_pkt_clone test_net_pkt_copy test_net_pkt_easier_rw_usage test_net_pkt_get_contiguous_len test_net_pkt_headroom test_net_pkt_headroom_copy test_net_pkt_pull test_net_pkt_remove_tail test_net_pkt_shallow_clone_append_buf_0 test_net_pkt_shallow_clone_append_buf_1 test_net_pkt_shallow_clone_append_buf_2 test_net_pkt_shallow_clone_noleak_buf 
+
+COVER|tests/net/net_pkt|purecap|bounds|fixed_data_alloc=0x000000008000689c|entries=0|passed=16|PROJECT EXECUTION SUCCESSFUL
+DONE
+PART|4|TCP suites: first exception in the pure-capability build as is, and the integer-pointer control
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+BUILD|tests/net/tcp|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/tcp|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=8192 CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=30 CONFIG_NET_BUF_TX_COUNT=30 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/tcp|purecap|asis|1|secs=150|passed=0|failed=0|skipped=0|started=1|fatal=0|cheri_faults=726235|
+SUITE|tests/net/tcp|purecap|asis|1|Running TESTSUITE net_tcp
+
+FIRSTEXC|tests/net/tcp|purecap|asis|1|epc=0x80028850 in sys_clock_tick_get+0x8 | tval=0x800670d0 | object below: rx_stack (0x800650e0, 8192 bytes) | next object: work_q_stack (0x800670e0, 1024 bytes), 16 bytes above the address
+TAIL|tests/net/tcp|purecap|asis|1|*** Booting Zephyr OS build 3910bda93c42 ***
+TAIL|tests/net/tcp|purecap|asis|1|Running TESTSUITE net_tcp
+TAIL|tests/net/tcp|purecap|asis|1|===================================================================
+TAIL|tests/net/tcp|purecap|asis|1|START - test_client_closing_failure_ipv6
+TAIL|tests/net/tcp|purecap|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 1898 (bash)
+BUILD|tests/net/tcp|integer|asis|exit=0|errors=0|flag=0
+CFG|tests/net/tcp|integer|asis|CONFIG_HEAP_MEM_POOL_SIZE=8192 CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=30 CONFIG_NET_BUF_TX_COUNT=30 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/tcp|integer|asis|1|secs=7|passed=19|failed=0|skipped=0|started=19|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/tcp|integer|asis|1|Running TESTSUITE net_tcp
+SUITE|tests/net/tcp|integer|asis|1|TESTSUITE net_tcp succeeded
+SUITE|tests/net/tcp|integer|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/tcp|integer|asis|1|SUITE PASS - 100.00% [net_tcp]: pass = 19, fail = 0, skip = 0, total = 19 duration = 6.867 seconds
+SUITE|tests/net/tcp|integer|asis|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/tcp|integer|asis|1|test_client_closing_failure_ipv6 test_client_closing_ipv6 test_client_data_during_fin_1_ipv4 test_client_fin_ack_with_data test_client_fin_wait_1_retransmit_ipv4 test_client_fin_wait_2_ipv4 test_client_fin_wait_2_ipv4_failure test_client_invalid_rst test_client_ipv4 test_client_ipv6 test_client_rst_on_unexpected_ack_on_syn test_client_syn_resend test_client_syn_rst_ack test_server_ipv4 test_server_ipv6 test_server_out_of_order_data test_server_rst_on_closed_port test_server_rst_on_listening_port_no_active_connection test_server_with_options_ipv4 
+
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_closing_failure_ipv6] duration = 0.427 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_closing_ipv6] duration = 0.132 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_data_during_fin_1_ipv4] duration = 0.122 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_fin_ack_with_data] duration = 0.258 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_fin_wait_1_retransmit_ipv4] duration = 0.120 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_fin_wait_2_ipv4] duration = 0.119 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_fin_wait_2_ipv4_failure] duration = 0.366 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_invalid_rst] duration = 0.367 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_ipv4] duration = 0.112 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_ipv6] duration = 0.111 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_rst_on_unexpected_ack_on_syn] duration = 0.110 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_syn_resend] duration = 0.324 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_client_syn_rst_ack] duration = 0.004 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_server_ipv4] duration = 0.071 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_server_ipv6] duration = 0.069 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_server_out_of_order_data] duration = 4.085 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_server_rst_on_closed_port] duration = 0.002 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_server_rst_on_listening_port_no_active_connection] duration = 0.002 seconds
+TAIL|tests/net/tcp|integer|asis|1| - PASS - [net_tcp.test_server_with_options_ipv4] duration = 0.066 seconds
+TAIL|tests/net/tcp|integer|asis|1|
+TAIL|tests/net/tcp|integer|asis|1|------ TESTSUITE SUMMARY END ------
+TAIL|tests/net/tcp|integer|asis|1|
+TAIL|tests/net/tcp|integer|asis|1|===================================================================
+TAIL|tests/net/tcp|integer|asis|1|PROJECT EXECUTION SUCCESSFUL
+TAIL|tests/net/tcp|integer|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 2762 (bash)
+DONE
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+BUILD|tests/net/socket/tcp|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/socket/tcp|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=64 CONFIG_NET_BUF_TX_COUNT=64 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/tcp|purecap|asis|1|secs=1|passed=0|failed=0|skipped=0|started=0|fatal=1|cheri_faults=0|
+FATAL|tests/net/socket/tcp|purecap|asis|1|E:  mcause: 2, Illegal instruction
+FATAL|tests/net/socket/tcp|purecap|asis|1|E:  mtval2type: 0, CHERI instruction fetch fault
+FATAL|tests/net/socket/tcp|purecap|asis|1|E:  mtval2cause: 0, CHERI tag violation
+FATAL|tests/net/socket/tcp|purecap|asis|1|E:    mepcc: 0000000080031f10
+FATAL|tests/net/socket/tcp|purecap|asis|1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+FATAL|tests/net/socket/tcp|purecap|asis|1|E: Current thread: 0x80068680 (main)
+FATALPC|tests/net/socket/tcp|purecap|asis|1|mepc=0x80031f10 in loopback_send+0x20
+
+TAIL|tests/net/socket/tcp|purecap|asis|1|E: 
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:  mcause: 2, Illegal instruction
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:  mtval2type: 0, CHERI instruction fetch fault
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:  mtval2cause: 0, CHERI tag violation
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca0: 0000000080065118    ct0: 0000000000000000
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca1: 00000000800735c0    ct1: 00000000800167b8
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca2: 0000000080065110    ct2: 0000000000000000
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca3: 0000000080073650    ct3: 000000000000008f
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca4: 0000000080088380    ct4: 0000000001000000
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca5: 0000000080073650    ct5: 0000000000000000
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca6: 0000000000000000    ct6: 0000000000000000
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      ca7: 000000000000000c
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      csp: 0000000080071cf0
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:      cra: 00000000800155d0
+TAIL|tests/net/socket/tcp|purecap|asis|1|E:    mepcc: 0000000080031f10
+TAIL|tests/net/socket/tcp|purecap|asis|1|E: mstatus: 0000000a00001880
+TAIL|tests/net/socket/tcp|purecap|asis|1|E: 
+TAIL|tests/net/socket/tcp|purecap|asis|1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+TAIL|tests/net/socket/tcp|purecap|asis|1|E: Current thread: 0x80068680 (main)
+TAIL|tests/net/socket/tcp|purecap|asis|1|E: Halting system
+TAIL|tests/net/socket/tcp|purecap|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 1932 (bash)
+BUILD|tests/net/socket/tcp|integer|asis|exit=0|errors=0|flag=0
+CFG|tests/net/socket/tcp|integer|asis|CONFIG_USERSPACE=y CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=64 CONFIG_NET_BUF_TX_COUNT=64 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/tcp|integer|asis|1|secs=130|passed=45|failed=0|skipped=0|started=45|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/tcp|integer|asis|1|Running TESTSUITE net_socket_tcp
+SUITE|tests/net/socket/tcp|integer|asis|1|TESTSUITE net_socket_tcp succeeded
+SUITE|tests/net/socket/tcp|integer|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/tcp|integer|asis|1|SUITE PASS - 100.00% [net_socket_tcp]: pass = 45, fail = 0, skip = 0, total = 45 duration = 130.452 seconds
+SUITE|tests/net/socket/tcp|integer|asis|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/socket/tcp|integer|asis|1|test_async_connect test_async_connect_timeout test_close_while_accept test_close_while_recv test_connect_and_wait_for_v4_poll test_connect_and_wait_for_v4_select test_connect_timeout test_ioctl_fionread_v4 test_ioctl_fionread_v6 test_keepalive_timeout test_open_close_immediately test_shutdown_rd_synchronous test_shutdown_rd_while_recv test_so_keepalive test_so_protocol test_so_rcvbuf test_so_rcvbuf_win_size test_so_sndbuf test_so_sndbuf_win_size test_so_type test_socket_permission test_v4_accept_timeout test_v4_broken_link test_v4_msg_waitall test_v4_recv_enotconn test_v4_send_recv test_v4_send_recv_large_no_delay test_v4_send_recv_large_normal test_v4_send_recv_large_packet_loss test_v4_sendto_recvfrom test_v4_sendto_recvfrom_null_dest test_v4_sendto_recvmsg test_v4_so_rcvtimeo test_v4_so_sndtimeo test_v6_msg_waitall test_v6_recv_enotconn test_v6_send_recv test_v6_send_recv_large_no_delay test_v6_send_recv_large_normal test_v6_send_recv_large_packet_loss test_v6_sendto_recvfrom test_v6_sendto_recvfrom_null_dest test_v6_so_rcvtimeo test_v6_so_sndtimeo test_z_close_obstructed 
+
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_send_recv_large_no_delay] duration = 8.695 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_send_recv_large_normal] duration = 3.474 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_send_recv_large_packet_loss] duration = 7.174 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_sendto_recvfrom] duration = 3.029 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_sendto_recvfrom_null_dest] duration = 3.029 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_sendto_recvmsg] duration = 3.027 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_so_rcvtimeo] duration = 7.667 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v4_so_sndtimeo] duration = 2.001 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_msg_waitall] duration = 1.766 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_recv_enotconn] duration = 3.018 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_send_recv] duration = 6.041 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_send_recv_large_no_delay] duration = 8.056 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_send_recv_large_normal] duration = 3.488 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_send_recv_large_packet_loss] duration = 7.220 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_sendto_recvfrom] duration = 3.027 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_sendto_recvfrom_null_dest] duration = 3.021 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_so_rcvtimeo] duration = 7.694 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_v6_so_sndtimeo] duration = 2.289 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1| - PASS - [net_socket_tcp.test_z_close_obstructed] duration = 3.285 seconds
+TAIL|tests/net/socket/tcp|integer|asis|1|
+TAIL|tests/net/socket/tcp|integer|asis|1|------ TESTSUITE SUMMARY END ------
+TAIL|tests/net/socket/tcp|integer|asis|1|
+TAIL|tests/net/socket/tcp|integer|asis|1|===================================================================
+TAIL|tests/net/socket/tcp|integer|asis|1|PROJECT EXECUTION SUCCESSFUL
+TAIL|tests/net/socket/tcp|integer|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 2620 (bash)
+DONE
+PART|5|IPv6 suite, variant net.ipv6 of its testcase.yaml (fixed-size buffers), pure-capability as is and integer-pointer control
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+BUILD|tests/net/ipv6|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/ipv6|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=0 CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=20 CONFIG_NET_BUF_TX_COUNT=20 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/ipv6|purecap|asis|1|secs=200|passed=0|failed=0|skipped=0|started=0|fatal=0|cheri_faults=726236|
+SUITE|tests/net/ipv6|purecap|asis|1|Running TESTSUITE net_ipv6
+
+FIRSTEXC|tests/net/ipv6|purecap|asis|1|epc=0x8002ffd4 in register_events+0x10 | tval=0x8006a3f0 | object below: z_main_stack (0x80066400, 16384 bytes) | next object: init_socket_service.service_thread_stack (0x8006a400, 1200 bytes), 16 bytes above the address
+TAIL|tests/net/ipv6|purecap|asis|1|*** Booting Zephyr OS build 3910bda93c42 ***
+TAIL|tests/net/ipv6|purecap|asis|1|Running TESTSUITE net_ipv6
+TAIL|tests/net/ipv6|purecap|asis|1|===================================================================
+TAIL|tests/net/ipv6|purecap|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 1961 (bash)
+BUILD|tests/net/ipv6|integer|asis|exit=0|errors=0|flag=0
+CFG|tests/net/ipv6|integer|asis|CONFIG_HEAP_MEM_POOL_SIZE=0 CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=20 CONFIG_NET_BUF_TX_COUNT=20 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/ipv6|integer|asis|1|secs=4|passed=46|failed=0|skipped=0|started=46|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/ipv6|integer|asis|1|Running TESTSUITE net_ipv6
+SUITE|tests/net/ipv6|integer|asis|1|TESTSUITE net_ipv6 succeeded
+SUITE|tests/net/ipv6|integer|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/ipv6|integer|asis|1|SUITE PASS - 100.00% [net_ipv6]: pass = 46, fail = 0, skip = 0, total = 46 duration = 3.203 seconds
+SUITE|tests/net/ipv6|integer|asis|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/ipv6|integer|asis|1|test_address_lifetime test_change_ll_addr test_cmp_prefix test_dad_conflict test_dad_on_ll_addr_after_carrier_toggle test_dad_on_ll_addr_after_iface_up test_dad_on_ll_addr_after_iface_up_carrier_delayed test_dad_on_static_addr_after_carrier_toggle test_dad_on_static_addr_after_iface_up test_dad_on_static_addr_after_iface_up_carrier_delayed test_dad_timeout test_dst_iface_scope_mcast_recv test_dst_iface_scope_mcast_send test_dst_is_other_iface_mcast_recv test_dst_localaddr_recv test_dst_org_scope_mcast_recv test_dst_site_scope_mcast_recv_drop test_dst_site_scope_mcast_recv_ok test_dst_unknown_group_mcast_recv test_dst_zero_scope_mcast_recv test_hbho_message test_hbho_message_1 test_hbho_message_2 test_hbho_message_3 test_iface_mcast_recv_after_carrier_toggle test_iface_mcast_recv_after_iface_up test_iface_mcast_recv_after_iface_up_carrier_delayed test_iface_mcast_send_after_carrier_toggle test_iface_mcast_send_after_iface_up test_iface_mcast_send_after_iface_up_carrier_delayed test_nd_reachability_hint test_no_nd_flag test_prefix_timeout test_prefix_timeout_long test_rs_after_carrier_toggle test_rs_after_iface_up test_rs_after_iface_up_carrier_delayed test_rs_ra_message test_send_neighbor_discovery test_send_ns_extra_options test_send_ns_no_options test_src_localaddr_recv test_y_dst_unjoined_group_mcast_recv test_z_privacy_extension_01 test_z_privacy_extension_02_filters test_z_privacy_extension_03_get_addr 
+
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_iface_mcast_send_after_carrier_toggle] duration = 0.017 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_iface_mcast_send_after_iface_up] duration = 0.018 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_iface_mcast_send_after_iface_up_carrier_delayed] duration = 0.047 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_nd_reachability_hint] duration = 0.001 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_no_nd_flag] duration = 0.024 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_prefix_timeout] duration = 2.009 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_prefix_timeout_long] duration = 0.002 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_rs_after_carrier_toggle] duration = 0.037 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_rs_after_iface_up] duration = 0.039 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_rs_after_iface_up_carrier_delayed] duration = 0.058 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_rs_ra_message] duration = 0.020 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_send_neighbor_discovery] duration = 0.039 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_send_ns_extra_options] duration = 0.001 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_send_ns_no_options] duration = 0.001 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_src_localaddr_recv] duration = 0.001 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_y_dst_unjoined_group_mcast_recv] duration = 0.002 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_z_privacy_extension_01] duration = 0.001 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_z_privacy_extension_02_filters] duration = 0.001 seconds
+TAIL|tests/net/ipv6|integer|asis|1| - PASS - [net_ipv6.test_z_privacy_extension_03_get_addr] duration = 0.001 seconds
+TAIL|tests/net/ipv6|integer|asis|1|
+TAIL|tests/net/ipv6|integer|asis|1|------ TESTSUITE SUMMARY END ------
+TAIL|tests/net/ipv6|integer|asis|1|
+TAIL|tests/net/ipv6|integer|asis|1|===================================================================
+TAIL|tests/net/ipv6|integer|asis|1|PROJECT EXECUTION SUCCESSFUL
+TAIL|tests/net/ipv6|integer|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 2989 (bash)
+DONE
+ALLDONE

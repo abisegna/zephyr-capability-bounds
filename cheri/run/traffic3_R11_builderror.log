@@ -1,0 +1,87 @@
+PART|10|TCP through BSD sockets on the loopback interface (tests/net/socket/tcp): work queue stack at 4096 bytes, minimal C library, floating-point unit, server thread stack of the test from 2048 to 8192 bytes in a copy
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/test_p/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|asis|exit=1|errors=1|flag=0
+KCONFIG|tests/net/socket/tcp|purecap|asis|warning: PRIVILEGED_STACK_SIZE (defined at soc/cdns/sample_controller32/Kconfig.defconfig:8,
+KCONFIG|tests/net/socket/tcp|purecap|asis|soc/andestech/ae350/Kconfig.defconfig.ae350:15, arch/x86/Kconfig:484, arch/xtensa/Kconfig:225,
+KCONFIG|tests/net/socket/tcp|purecap|asis|arch/arm64/core/Kconfig:125, arch/Kconfig:317) was assigned the value '2048' but got the value ''.
+KCONFIG|tests/net/socket/tcp|purecap|asis|Check these unsatisfied dependencies: (SOC_XTENSA_SAMPLE_CONTROLLER32 || (SOC_ANDES_AE350 &&
+KCONFIG|tests/net/socket/tcp|purecap|asis|--
+KCONFIG|tests/net/socket/tcp|purecap|asis|warning: NET_MGMT_EVENT_STACK_SIZE (defined at drivers/wifi/esp32/Kconfig.esp32:46,
+KCONFIG|tests/net/socket/tcp|purecap|asis|drivers/wifi/nrf_wifi/Kconfig.nrfwifi:174, drivers/wifi/siwx91x/Kconfig.siwx91x:42,
+KCONFIG|tests/net/socket/tcp|purecap|asis|subsys/net/ip/Kconfig.mgmt:58) was assigned the value '4096' but got the value ''. Check these
+KCONFIG|tests/net/socket/tcp|purecap|asis|unsatisfied dependencies: ((WIFI_ESP32 && WIFI) || (WIFI_NRF70 && WIFI) || (WIFI_SILABS_SIWX91X &&
+BUILDERR|tests/net/socket/tcp|purecap|asis|FAILED: CMakeFiles/app.dir/src/main.c.obj 
+BUILDERR|tests/net/socket/tcp|purecap|asis|/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=4096 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I
+BUILDERR|tests/net/socket/tcp|purecap|asis|/tmp/test_p/src/main.c:16:10: fatal error: '../../socket_helpers.h' file not found
+BUILDERR|tests/net/socket/tcp|purecap|asis|1 error generated.
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/test_p/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|bounds|exit=1|errors=1|flag=138
+KCONFIG|tests/net/socket/tcp|purecap|bounds|warning: PRIVILEGED_STACK_SIZE (defined at soc/cdns/sample_controller32/Kconfig.defconfig:8,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|soc/andestech/ae350/Kconfig.defconfig.ae350:15, arch/x86/Kconfig:484, arch/xtensa/Kconfig:225,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|arch/arm64/core/Kconfig:125, arch/Kconfig:317) was assigned the value '2048' but got the value ''.
+KCONFIG|tests/net/socket/tcp|purecap|bounds|Check these unsatisfied dependencies: (SOC_XTENSA_SAMPLE_CONTROLLER32 || (SOC_ANDES_AE350 &&
+KCONFIG|tests/net/socket/tcp|purecap|bounds|--
+KCONFIG|tests/net/socket/tcp|purecap|bounds|warning: NET_MGMT_EVENT_STACK_SIZE (defined at drivers/wifi/esp32/Kconfig.esp32:46,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|drivers/wifi/nrf_wifi/Kconfig.nrfwifi:174, drivers/wifi/siwx91x/Kconfig.siwx91x:42,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|subsys/net/ip/Kconfig.mgmt:58) was assigned the value '4096' but got the value ''. Check these
+KCONFIG|tests/net/socket/tcp|purecap|bounds|unsatisfied dependencies: ((WIFI_ESP32 && WIFI) || (WIFI_NRF70 && WIFI) || (WIFI_SILABS_SIWX91X &&
+BUILDERR|tests/net/socket/tcp|purecap|bounds|FAILED: CMakeFiles/app.dir/src/main.c.obj 
+BUILDERR|tests/net/socket/tcp|purecap|bounds|/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=4096 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I
+BUILDERR|tests/net/socket/tcp|purecap|bounds|/tmp/test_p/src/main.c:16:10: fatal error: '../../socket_helpers.h' file not found
+BUILDERR|tests/net/socket/tcp|purecap|bounds|1 error generated.
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/test_p/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|integer|asis|exit=1|errors=1|flag=0
+KCONFIG|tests/net/socket/tcp|integer|asis|warning: NET_MGMT_EVENT_STACK_SIZE (defined at drivers/wifi/esp32/Kconfig.esp32:46,
+KCONFIG|tests/net/socket/tcp|integer|asis|drivers/wifi/nrf_wifi/Kconfig.nrfwifi:174, drivers/wifi/siwx91x/Kconfig.siwx91x:42,
+KCONFIG|tests/net/socket/tcp|integer|asis|subsys/net/ip/Kconfig.mgmt:58) was assigned the value '4096' but got the value ''. Check these
+KCONFIG|tests/net/socket/tcp|integer|asis|unsatisfied dependencies: ((WIFI_ESP32 && WIFI) || (WIFI_NRF70 && WIFI) || (WIFI_SILABS_SIWX91X &&
+KCONFIG|tests/net/socket/tcp|integer|asis|--
+KCONFIG|tests/net/socket/tcp|integer|asis|warning: STACK_SENTINEL (defined at subsys/debug/Kconfig:118) was assigned the value 'y' but got the
+KCONFIG|tests/net/socket/tcp|integer|asis|value 'n'. Check these unsatisfied dependencies: (!USERSPACE) (=n). See
+KCONFIG|tests/net/socket/tcp|integer|asis|http://docs.zephyrproject.org/latest/kconfig.html#CONFIG_STACK_SENTINEL and/or look up
+KCONFIG|tests/net/socket/tcp|integer|asis|STACK_SENTINEL in the menuconfig/guiconfig interface. The Application Development Primer, Setting
+BUILDERR|tests/net/socket/tcp|integer|asis|FAILED: CMakeFiles/app.dir/src/main.c.obj 
+BUILDERR|tests/net/socket/tcp|integer|asis|/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=4096 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I
+BUILDERR|tests/net/socket/tcp|integer|asis|/tmp/test_p/src/main.c:16:10: fatal error: '../../socket_helpers.h' file not found
+BUILDERR|tests/net/socket/tcp|integer|asis|1 error generated.
+DONE
+PART|11|the same, routine count in the build with per-buffer bounds
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/test_p/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|bounds|exit=1|errors=1|flag=138
+KCONFIG|tests/net/socket/tcp|purecap|bounds|warning: PRIVILEGED_STACK_SIZE (defined at soc/cdns/sample_controller32/Kconfig.defconfig:8,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|soc/andestech/ae350/Kconfig.defconfig.ae350:15, arch/x86/Kconfig:484, arch/xtensa/Kconfig:225,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|arch/arm64/core/Kconfig:125, arch/Kconfig:317) was assigned the value '2048' but got the value ''.
+KCONFIG|tests/net/socket/tcp|purecap|bounds|Check these unsatisfied dependencies: (SOC_XTENSA_SAMPLE_CONTROLLER32 || (SOC_ANDES_AE350 &&
+KCONFIG|tests/net/socket/tcp|purecap|bounds|--
+KCONFIG|tests/net/socket/tcp|purecap|bounds|warning: NET_MGMT_EVENT_STACK_SIZE (defined at drivers/wifi/esp32/Kconfig.esp32:46,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|drivers/wifi/nrf_wifi/Kconfig.nrfwifi:174, drivers/wifi/siwx91x/Kconfig.siwx91x:42,
+KCONFIG|tests/net/socket/tcp|purecap|bounds|subsys/net/ip/Kconfig.mgmt:58) was assigned the value '4096' but got the value ''. Check these
+KCONFIG|tests/net/socket/tcp|purecap|bounds|unsatisfied dependencies: ((WIFI_ESP32 && WIFI) || (WIFI_NRF70 && WIFI) || (WIFI_SILABS_SIWX91X &&
+BUILDERR|tests/net/socket/tcp|purecap|bounds|FAILED: CMakeFiles/app.dir/src/main.c.obj 
+BUILDERR|tests/net/socket/tcp|purecap|bounds|/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=4096 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I
+BUILDERR|tests/net/socket/tcp|purecap|bounds|/tmp/test_p/src/main.c:16:10: fatal error: '../../socket_helpers.h' file not found
+BUILDERR|tests/net/socket/tcp|purecap|bounds|1 error generated.
+DONE
+ALLDONE

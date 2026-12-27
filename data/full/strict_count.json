@@ -1,0 +1,92 @@
+{
+ "by_object": {
+  "globale": {
+   "n": 30,
+   "holds": 16,
+   "depends": 11,
+   "unresolved": 3,
+   "n_link": 14,
+   "holds_link": 7
+  },
+  "stack": {
+   "n": 23,
+   "holds": 13,
+   "depends": 8,
+   "unresolved": 2,
+   "n_link": 8,
+   "holds_link": 4
+  },
+  "slab": {
+   "n": 3,
+   "holds": 2,
+   "depends": 1,
+   "unresolved": 0,
+   "n_link": 0,
+   "holds_link": 0
+  },
+  "heap": {
+   "n": 8,
+   "holds": 2,
+   "depends": 5,
+   "unresolved": 1,
+   "n_link": 2,
+   "holds_link": 1
+  },
+  "netbuf_heap": {
+   "n": 1,
+   "holds": 0,
+   "depends": 1,
+   "unresolved": 0,
+   "n_link": 0,
+   "holds_link": 0
+  }
+ },
+ "holds": 33,
+ "holds_link": 12,
+ "depends": 26,
+ "unresolved": 6,
+ "share_all": 14.7,
+ "share_link": 11.0,
+ "holds_by_vector": {
+  "periferica": 15,
+  "rete": 10,
+  "thread_utente": 3,
+  "locale": 3,
+  "radio": 2
+ },
+ "spatial": {
+  "link_n": 60,
+  "other_n": 57,
+  "link_fixed": 20,
+  "other_fixed": 3,
+  "link_stopped": 24,
+  "other_stopped": 41,
+  "link_holds": 12,
+  "other_holds": 21,
+  "gap_rule": [
+   31.929824561403507,
+   15.925925925925933
+  ],
+  "gap_strict": [
+   16.84210526315789,
+   8.888888888888891
+  ]
+ },
+ "scenarios": {
+  "n": 273,
+  "link_lower_in_all": false,
+  "gap": [
+   -3.1578947368421098,
+   51.929824561403514
+  ],
+  "gap_excl_fixed": [
+   -21.111111111111107,
+   45.92592592592593
+  ],
+  "narrowing": [
+   6.003898635477583,
+   17.953216374268997
+  ],
+  "sign_excl": 59
+ }
+}

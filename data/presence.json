@@ -1,0 +1,595 @@
+[
+ {
+  "cve": "2026-17050",
+  "pr": 113838,
+  "fixed": "4.5",
+  "first": "Double free of the USB host configuration descriptor when device enumeration fails",
+  "files": [
+   "subsys/usb/host/usbh_device.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-104930",
+  "pr": 120512,
+  "fixed": "4.6",
+  "first": "STM32 Ethernet driver (HAL API v2) RX path stalls permanently after a dropped frame",
+  "files": [
+   "drivers/ethernet/eth_stm32_hal_v2.c"
+  ],
+  "res": {
+   "cheri41": "file-missing",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-19809",
+  "pr": 116280,
+  "fixed": "4.6",
+  "first": "Kernel stack information disclosure in the charger_get_prop() system call handler",
+  "files": [
+   "drivers/charger/charger_handlers.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.5 rem 1.0)",
+   "v4.4.0": "unclear(add 0.5 rem 1.0)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-104379",
+  "pr": 119690,
+  "fixed": "4.6",
+  "first": "Use-after-free of transmitted IPv6 packet in Zephyr net_if_try_send_data",
+  "files": [
+   "subsys/net/ip/net_if.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.2 rem 0.3)",
+   "v4.4.0": "unclear(add 0.6 rem 1.0)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-95825",
+  "pr": 119502,
+  "fixed": "4.6",
+  "first": "Reference-count underflow in Zephyr network interface address removal releases an IP addre",
+  "files": [
+   "subsys/net/ip/ipv6_pe.c",
+   "subsys/net/ip/net_if.c",
+   "subsys/net/ip/net_private.h"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.4 rem 0.8)",
+   "v4.4.0": "unclear(add 0.4 rem 0.8)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-18414",
+  "pr": 114530,
+  "fixed": "4.5",
+  "first": "Out-of-bounds write in the ADI MAX32 ADC driver due to incorrect adc_sequence buffer size ",
+  "files": [
+   "drivers/adc/adc_common.c",
+   "drivers/adc/adc_common.h",
+   "drivers/adc/adc_max32.c",
+   "drivers/adc/adc_mcux_lpadc.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-112932",
+  "pr": 121697,
+  "fixed": "4.6",
+  "first": "Integer wraparound in LED write_channels syscall enables out-of-bounds kernel write from u",
+  "files": [
+   "drivers/led/led_handlers.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-19569",
+  "pr": 115015,
+  "fixed": "4.5",
+  "first": "Integer overflow in dynamic kernel object allocation allows user-mode threads to corrupt t",
+  "files": [
+   "kernel/userspace/userspace.c"
+  ],
+  "res": {
+   "cheri41": "file-missing",
+   "v4.4.0": "file-missing",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-104378",
+  "pr": 117177,
+  "fixed": "4.6",
+  "first": "Out-of-bounds write in DesignWare I3C driver direct CCC handling via unbounded target coun",
+  "files": [
+   "drivers/i3c/i3c_dw.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-75084",
+  "pr": 115135,
+  "fixed": "4.5",
+  "first": "Out-of-bounds write in the TI CC1200 IEEE 802.15.4 driver from an unvalidated radio-suppli",
+  "files": [
+   "drivers/ieee802154/ieee802154_cc1200.c",
+   "drivers/ieee802154/ieee802154_cc13xx_cc26xx.c",
+   "drivers/ieee802154/ieee802154_cc13xx_cc26xx_subg.c",
+   "drivers/ieee802154/ieee802154_esp32.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-10669",
+  "pr": 109000,
+  "fixed": "4.5",
+  "first": "Xtensa MPU ``arch_buffer_validate()`` integer-overflow lets a user thread bypass syscall p",
+  "files": [
+   "arch/xtensa/core/mpu.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "file-missing"
+  }
+ },
+ {
+  "cve": "2026-10668",
+  "pr": 107010,
+  "fixed": "4.5",
+  "first": "Host-triggerable control-endpoint wedge (DoS) in Nuvoton NuMaker HSUSBD UDC driver",
+  "files": [
+   "drivers/usb/udc/udc_numaker.c",
+   "drivers/usb/udc/udc_numaker.h"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.2 rem 0.3)",
+   "v4.4.0": "unclear(add 0.5 rem 1.0)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-102953",
+  "pr": 119688,
+  "fixed": "4.6",
+  "first": "Use-after-free of control transfer buffer on timeout in USB host usbh_req_setup",
+  "files": [
+   "subsys/usb/host/usbh_ch9.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-19570",
+  "pr": 113205,
+  "fixed": "4.5",
+  "first": "Out-of-bounds write in LE Audio Broadcast Sink when copying BASE subgroup metadata into th",
+  "files": [
+   "include/zephyr/bluetooth/audio/bap.h",
+   "subsys/bluetooth/audio/bap_broadcast_sink.c",
+   "subsys/bluetooth/audio/bap_scan_delegator.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.3 rem 0.9)",
+   "v4.4.0": "unclear(add 0.3 rem 0.9)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-18416",
+  "pr": 114583,
+  "fixed": "4.5",
+  "first": "Out-of-bounds read in CoAP well-known-core Uri-Query href matching (match_path_uri)",
+  "files": [
+   "subsys/net/lib/coap/coap_link_format.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-79982",
+  "pr": 116173,
+  "fixed": "4.5",
+  "first": "Out-of-bounds write in the USB Bluetooth HCI transport class when a controller-to-host HCI",
+  "files": [
+   "subsys/usb/device_next/class/bt_hci.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.5 rem 1.0)",
+   "v4.4.0": "unclear(add 0.5 rem 1.0)",
+   "v4.5.0": "unclear(add 0.5 rem 0.0)"
+  }
+ },
+ {
+  "cve": "2026-78118",
+  "pr": 116114,
+  "fixed": "4.5",
+  "first": "Race condition on kernel wait queues: unlocked z_waitq_head() read in the timer expiration",
+  "files": [
+   "kernel/deadline.c",
+   "kernel/events.c",
+   "kernel/include/ksched.h",
+   "kernel/include/kspinlock.h"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.0 rem 0.3)",
+   "v4.4.0": "unclear(add 0.0 rem 0.4)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-102950",
+  "pr": 119635,
+  "fixed": "4.6",
+  "first": "ZMS mount recovery treats stored value data as allocation table entries, allowing forged e",
+  "files": [
+   "subsys/kvss/zms/zms.c"
+  ],
+  "res": {
+   "cheri41": "file-missing",
+   "v4.4.0": "fixed",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-107469",
+  "pr": 121129,
+  "fixed": "4.6",
+  "first": "LwM2M client write handlers skip access checks for payload-supplied paths, allowing server",
+  "files": [
+   "subsys/net/lib/lwm2m/lwm2m_message_handling.c",
+   "subsys/net/lib/lwm2m/lwm2m_message_handling.h",
+   "subsys/net/lib/lwm2m/lwm2m_rw_json.c",
+   "subsys/net/lib/lwm2m/lwm2m_rw_senml_cbor.c"
+  ],
+  "res": {
+   "cheri41": "fixed",
+   "v4.4.0": "fixed",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-10641",
+  "pr": 107331,
+  "fixed": "4.5",
+  "first": "Out-of-bounds write in Bluetooth HFP Hands-Free CIND indicator parsing (cind_handle_values",
+  "files": [
+   "subsys/bluetooth/host/classic/hfp_hf.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "unclear(add 0.5 rem -)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-16515",
+  "pr": 109758,
+  "fixed": "4.5",
+  "first": "ICMPv6 error messages sent for multicast-destined packets and non-unique source addresses ",
+  "files": [
+   "subsys/net/ip/icmpv6.c",
+   "subsys/net/ip/icmpv6.h"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-12363",
+  "pr": 111287,
+  "fixed": "4.5",
+  "first": "Out-of-bounds write in LoRaWAN fragmented transport from a fragment index of 0",
+  "files": [
+   "subsys/lorawan/services/frag_transport.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-10655",
+  "pr": 108180,
+  "fixed": "4.5",
+  "first": "Use-after-free race in SNTP async client when closing the socket while the socket service ",
+  "files": [
+   "include/zephyr/net/socket_service.h",
+   "subsys/net/lib/sntp/sntp.c",
+   "subsys/net/lib/sockets/sockets_service.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-10640",
+  "pr": 107100,
+  "fixed": "4.5",
+  "first": "Use-after-free reading ``net_pkt`` ``iface`` after send in IPv6 Neighbor Discovery (``ipv6",
+  "files": [
+   "subsys/net/ip/icmpv4.c",
+   "subsys/net/ip/icmpv6.c",
+   "subsys/net/ip/igmp.c",
+   "subsys/net/ip/ipv6_mld.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-19676",
+  "pr": 116145,
+  "fixed": "4.5",
+  "first": "PECI transfer syscall verifier does not validate embedded user buffer pointers, allowing a",
+  "files": [
+   "drivers/peci/peci_handlers.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-102955",
+  "pr": 119293,
+  "fixed": "4.6",
+  "first": "OpenThread RCP transmits MAC-secured 802.15.4 frames without applying the MAC key when usi",
+  "files": [
+   "modules/openthread/platform/crypto_psa.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.5 rem 1.0)",
+   "v4.4.0": "unclear(add 0.5 rem 1.0)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-87043",
+  "pr": 118027,
+  "fixed": "4.6",
+  "first": "sys_rand_get() silently returns an unwritten buffer when the entropy device is not ready",
+  "files": [
+   "drivers/crypto/crypto_mbedtls_shim.c",
+   "subsys/random/random_entropy_device.c",
+   "subsys/random/random_xoshiro128.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-81038",
+  "pr": 116997,
+  "fixed": "4.5",
+  "first": "Bluetooth OTS server discloses uninitialized stack memory in failed Calculate Checksum res",
+  "files": [
+   "subsys/bluetooth/services/ots/ots_oacp.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.3 rem 1.0)",
+   "v4.4.0": "unclear(add 0.3 rem 1.0)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-5590",
+  "pr": 102110,
+  "fixed": "4.4",
+  "first": "net: ip/tcp: Null pointer dereference can be triggered by a race condition",
+  "files": [
+   "subsys/net/ip/tcp.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.0 rem 0.0)",
+   "v4.4.0": "fixed",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-76787",
+  "pr": 115133,
+  "fixed": "4.5",
+  "first": "NULL pointer dereference in the UpdateHub FOTA client when probe metadata omits sha256sum",
+  "files": [
+   "subsys/mgmt/updatehub/updatehub.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.3 rem -)",
+   "v4.4.0": "unclear(add 0.3 rem -)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-14368",
+  "pr": 112021,
+  "fixed": "4.5",
+  "first": "Off-by-one out-of-bounds NUL write in Zephyr LwM2M JSON string parser",
+  "files": [
+   "subsys/net/lib/lwm2m/lwm2m_rw_json.c",
+   "subsys/net/lib/lwm2m/lwm2m_rw_oma_tlv.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-110173",
+  "pr": 121460,
+  "fixed": "4.6",
+  "first": "EC host command request length truncation allows out-of-bounds read via USB backend",
+  "files": [
+   "subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_espi.c",
+   "subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_usb.c",
+   "subsys/mgmt/ec_host_cmd/ec_host_cmd_handler.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.4 rem 1.0)",
+   "v4.4.0": "unclear(add 0.4 rem 1.0)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-82961",
+  "pr": 116980,
+  "fixed": "4.6",
+  "first": "Unvalidated pin index in GPIO syscall handlers allows out-of-bounds kernel writes from use",
+  "files": [
+   "drivers/gpio/gpio_emul.c",
+   "drivers/gpio/gpio_handlers.c",
+   "include/zephyr/drivers/gpio.h"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-93668",
+  "pr": 118858,
+  "fixed": "4.6",
+  "first": "Bluetooth BR/EDR SDP server blocks the Bluetooth workqueue indefinitely when the SDP buffe",
+  "files": [
+   "subsys/bluetooth/host/classic/sdp.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-104931",
+  "pr": 110983,
+  "fixed": "4.6",
+  "first": "NULL pointer dereference in USB device_next class handlers on zero-length control OUT requ",
+  "files": [
+   "subsys/usb/device_next/class/bt_hci.c",
+   "subsys/usb/device_next/class/loopback.c",
+   "subsys/usb/device_next/class/usbd_hid.c",
+   "subsys/usb/device_next/class/usbd_uvc.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.2 rem 0.0)",
+   "v4.4.0": "unclear(add 0.4 rem 0.2)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-82391",
+  "pr": 117267,
+  "fixed": "4.6",
+  "first": "Out-of-bounds write in Zephyr HTTP/2 server static-filesystem handler via corrupted receiv",
+  "files": [
+   "subsys/net/lib/http/http_server_http2.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-10659",
+  "pr": 108594,
+  "fixed": "4.5",
+  "first": "NULL pointer dereference in Zephyr Dhara FTL disk driver on flash read error during journa",
+  "files": [
+   "drivers/disk/ftl_dhara.c"
+  ],
+  "res": {
+   "cheri41": "file-missing",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-79976",
+  "pr": 116105,
+  "fixed": "4.5",
+  "first": "NULL pointer dereference in the MCTP I2C+GPIO target binding triggerable by a peer I2C con",
+  "files": [
+   "subsys/pmci/mctp/mctp_i2c_gpio_target.c"
+  ],
+  "res": {
+   "cheri41": "file-missing",
+   "v4.4.0": "unclear(add 0.5 rem 1.0)",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-1681",
+  "pr": 102268,
+  "fixed": "4.4",
+  "first": "net: Stack Overflow with Ping (to own IP Address) via Shell",
+  "files": [
+   "subsys/net/ip/net_core.c"
+  ],
+  "res": {
+   "cheri41": "unclear(add 0.0 rem 0.0)",
+   "v4.4.0": "fixed",
+   "v4.5.0": "fixed"
+  }
+ },
+ {
+  "cve": "2026-19669",
+  "pr": 115762,
+  "fixed": "4.5",
+  "first": "Unbounded variable-length array in fuel gauge syscall verifiers allows kernel stack overfl",
+  "files": [
+   "drivers/fuel_gauge/fuel_gauge_syscall_handlers.c"
+  ],
+  "res": {
+   "cheri41": "vulnerable",
+   "v4.4.0": "vulnerable",
+   "v4.5.0": "fixed"
+  }
+ }
+]

@@ -1,0 +1,25 @@
+BUILD|exit=0
+QLOG|bytes=614400000|console_lines=1
+FIRST|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x00000000800130a0, tval:0x0000000080048840, desc=cheri_fault
+BLOCKS_BEFORE_FIRST_EXCEPTION|0
+EPC|0x800130a0|sys_clock_elapsed+0xc
+SYM |0x800455a0|size=448|b|_net_buf_test_net_pkt_headroom_pool
+SYM |0x80045760|size=224|b|_net_buf_test_net_pkt_headroom_copy_pool
+SYM |0x80045840|size=8|b|net_buf_data_test_net_pkt_headroom_pool
+SYM*|0x80045850|size=12288|B|ztest_thread_stack
+SYM |0x80048850|size=768|B|mgmt_stack
+SYM |0x80048b50|size=2464|B|_k_mem_slab_buf_rx_pkts
+SYM |0x800494f0|size=2464|B|_k_mem_slab_buf_tx_pkts
+TVAL|0x80048840|offset in the symbol marked *: 12272
+FUNCTION_CHANGES|0
+LAST|
+TOP_LAST_5000|
+FIRST_FUNCTIONS|
+STACK|0x800415a0|size=16384|z_main_stack
+STACK|0x80045850|size=12288|ztest_thread_stack
+STACK|0x80048850|size=768|mgmt_stack
+STACK|0x8004e210|size=8192|rx_stack
+STACK|0x80050210|size=8192|z_interrupt_stacks
+STACK|0x80052210|size=4096|z_idle_stacks
+STACK|0x80053210|size=8192|sys_work_q_stack
+DONE

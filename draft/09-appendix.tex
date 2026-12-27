@@ -1,0 +1,68 @@
+\begin{appendices}
+\renewcommand{\theHtable}{app.\thesection.\arabic{table}}% unique link targets for Tables A1 and B1
+\section{Sensitivity grids}\label{app:supp}
+
+Table~\ref{tab:grids} summarises the three grids of count combinations of Section~\ref{sec:res-cheri}, for the corpus and for the extended set that adds the 30 excluded candidates. $L$ and $A$ are the numbers of advisories counted as stopped on communication links and on the other vectors. The difference is $100\,(A/n_A - L/n_L)$ in percentage points, with $n_L$ and $n_A$ equal to 109 and 115 for the corpus, 60 and 57 for its spatial advisories, and 40 and 54 without the fixed pools; for the extended set they are 123 and 131, 63 and 65, and 40 and 61. Signs are evaluated on exact fractions. In the third grid only the global objects that the inspection does not support vary, and every other positive prediction is counted: 14 in the corpus, 7 in each group, and 15 in the extended set, 7 on links and 8 elsewhere.
+
+\begin{table}[!ht]
+\caption{Signed difference between the share stopped on the other vectors and on communication links, over three grids of count combinations, for the corpus and for the extended set. $L$, $A$: ranges of the counts; $n$: number of combinations. Each cell gives the range in percentage points and, in parentheses, the number of combinations with a negative difference. Generated from the inspection register and from the readings of the 30 excluded candidates}\label{tab:grids}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xllrrrr@{}}
+\toprule
+Predictions that vary & $L$ & $A$ & $n$ & All & Spatial & No fixed pools \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Corpus: 224 advisories, 117 spatial, 94 without fixed pools}} \\
+Conditional and unresolved & 12--24 & 21--41 & 273 & $-3.8$ to 24.6 (15) & $-3.2$ to 51.9 (3) & $-21.1$ to 45.9 (58) \\
+Conditional only & 12--22 & 21--37 & 187 & $-1.9$ to 21.2 (6) & 0.2 to 44.9 (0) & $-16.1$ to 38.5 (35) \\
+Uncertain global objects & 17--24 & 34--41 & 64 & 7.5 to 20.1 (0) & 19.6 to 43.6 (0) & 3.0 to 33.4 (0) \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Extended set: 254 advisories, 128 spatial, 101 without fixed pools}} \\
+Conditional and unresolved & 12--24 & 23--45 & 299 & $-2.0$ to 24.6 (6) & $-2.7$ to 50.2 (3) & $-22.3$ to 43.8 (72) \\
+Conditional only & 12--22 & 23--40 & 198 & $-0.3$ to 20.8 (1) & 0.5 to 42.5 (0) & $-17.3$ to 35.6 (45) \\
+Uncertain global objects & 17--24 & 37--45 & 72 & 8.7 to 20.5 (0) & 18.8 to 42.2 (0) & 0.7 to 31.3 (0) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Statements run in the two builds}\label{app:cases}
+\setcounter{table}{0}
+
+Table~\ref{tab:cases} lists the 25 statements of Section~\ref{sec:res-cheri} with the outcome in each build. Table~\ref{tab:pairs} counts the pairs. The pairs marked $a$, $b$, $c$ and $d$ are outside the 15 whose object and access follow the inspection register, together with the five pattern statements: the integer used as a pointer, the null store and the three temporal statements, one of which is linked to two advisories.
+
+\begin{table}[!ht]
+\caption{Statements run on the emulated board of CHERI-Zephyr, in two builds. \emph{Rule}: outcome that the rules of Section~\ref{sec:rules} assign to the advisory; \emph{Expected}: outcome in the pure-capability build written from the source before the run, a dash where none was stated; \emph{Capability}: pure-capability build (\code{qemu\_riscv64cheri\_zcheripurecap}); \emph{Integer}: same program and board with integer pointers (\code{qemu\_riscv64cheri}). exc.: an exception occurs during the case. $a$: case of the earlier run whose index or object does not follow the inspection register; $b$: stand-in structure; $c$: the path stops before the faulty access; $d$: not evaluable, the exception precedes the tested read. Generated from the logs of the run}\label{tab:cases}
+\setlength{\tabcolsep}{3pt}
+\begin{tabularx}{\linewidth}{@{}lXllll@{}}
+\toprule
+Advisory & Statement & Rule & Expected & Capability & Integer \\
+\midrule
+CVE-2026-76788 & copy 6 bytes past a member of a stack structure & stopped & -- & none & none \\
+CVE-2026-76788 & same copy, 20 bytes past the member & stopped & none & none & exc. \\
+CVE-2026-76788 & same copy, 21 bytes past the member & stopped & exc. & exc. & exc. \\
+CVE-2026-76788 & same copy, 136 bytes past the member & stopped & exc. & exc. & exc. \\
+CVE-2026-10848 & string search past a 128-byte stack array & stopped & exc. & exc. & none \\
+CVE-2026-17054 & read of 2000 bytes inside a 3188-byte stack object & stopped & none & none & none \\
+CVE-2026-17054 & read 1 byte past the same object & stopped & exc. & exc. & none \\
+CVE-2026-17054 & read of 65535 bytes from the same object & stopped & exc. & exc. & none \\
+CVE-2026-19576 & 2 points into a one-point stack array & stopped & exc. & exc. & none \\
+CVE-2026-19576 & 10 points into the same array & stopped & exc. & exc. & exc. \\
+CVE-2026-12630 & index 13 of a 13-entry static table & stopped & exc. & exc. & none \\
+CVE-2026-12630 & index 15 of the same table & stopped & exc. & exc. & none \\
+CVE-2026-12630, 10773$^{a}$ & index 40 of the same table & stopped & exc. & exc. & none \\
+CVE-2026-10773 & entry 8 of a static table of 8 pointers & stopped & exc. & exc. & none \\
+CVE-2026-10773 & entry 31 of the same table & stopped & exc. & exc. & none \\
+CVE-2026-95826 & copy of 1515 bytes into a 1514-byte static buffer & stopped & exc. & exc. & none \\
+CVE-2026-95826$^{a}$ & copy of 100 bytes into a 64-byte static buffer & stopped & exc. & exc. & none \\
+CVE-2026-18417 & integer used as a pointer & undetermined & exc. & exc. & exc. \\
+CVE-2026-10659 & null store & separate & exc. & exc. & exc. \\
+CVE-2026-10637, 10639 & use after free, slab & not stopped & none & none & none \\
+CVE-2026-12366 & use after free, heap & not stopped & none & none & none \\
+CVE-2026-10646 & use of a returned stack frame & not stopped & none & none & none \\
+CVE-2026-13480$^{b}$ & read of a sibling structure member & not stopped & -- & none & none \\
+CVE-2026-10657$^{c}$ & comparison past a buffer & undetermined & -- & none & none \\
+CVE-2026-9263$^{d}$ & Bluetooth controller pool & undetermined & none & exc. & none \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\clearpage
+\end{appendices}

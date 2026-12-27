@@ -1,0 +1,6 @@
+cve,oggetto,cheri,motivo
+CVE-2026-12052,netbuf_heap,fermata,"udc_ep_pool is a variable-size pool (UDC_BUF_POOL_VAR_DEFINE, data from k_heap_aligned_alloc); on CHERI-Zephyr the heap narrows the bounds of each block; run netbuf_pools: overflow by 1 byte traps"
+CVE-2026-79978,pool_altro,dipende,"RTIO block pool (sys_mem_blocks) narrows bounds in the port, but the write is done by the I2C/SPI backend, by DMA on many SoCs; outcome depends on who performs the copy"
+CVE-2026-115860,pool_altro,dipende,Bluetooth controller pool (mem.c) is not ported: it stores pointers in 32-bit integers; outcome depends on how it would be ported
+CVE-2026-9263,pool_altro,dipende,Bluetooth controller pool (mem.c) is not ported: it stores pointers in 32-bit integers; outcome depends on how it would be ported
+CVE-2026-12633,indefinito,dipende,"Source inspection of 2026-12-26 (globals check): the object is not a global; context points into the data of the received packet (net_buf) or into the on-stack copy of NET_PKT_DATA_ACCESS_DEFINE (subsys/net/ip/ipv6_nbr.c:2460-2487); the outcome depends on which one, so the object and the outcome are undetermined"

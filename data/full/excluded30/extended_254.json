@@ -1,0 +1,170 @@
+{
+ "n": 30,
+ "agreement_of_two_passes": {
+  "classe": 30,
+  "solo_userspace": 30,
+  "contesto": 30,
+  "oggetto": 29,
+  "vettore": 29
+ },
+ "classe": {
+  "temporale": 3,
+  "spaziale": 11,
+  "null": 5,
+  "altro": 3,
+  "puntatore_utente": 4,
+  "non_inizializzata": 4
+ },
+ "vettore": {
+  "rete": 7,
+  "periferica": 5,
+  "locale": 4,
+  "thread_utente": 7,
+  "radio": 7
+ },
+ "contesto": {
+  "supervisor": 27,
+  "isr_dma": 3
+ },
+ "solo_userspace": {
+  "no": 25,
+  "si": 5
+ },
+ "severity": {
+  "medium": 19,
+  "low": 5,
+  "high": 6
+ },
+ "class_changed_from_screening": [
+  [
+   "CVE-2026-14367",
+   "temporal",
+   "spaziale"
+  ],
+  [
+   "CVE-2026-107468",
+   "uninitialised",
+   "altro"
+  ],
+  [
+   "CVE-2026-90589",
+   "null",
+   "altro"
+  ],
+  [
+   "CVE-2026-19739",
+   "null",
+   "altro"
+  ]
+ ],
+ "spatial": {
+  "n": 11,
+  "oggetto": {
+   "globale": 2,
+   "indefinito": 2,
+   "heap": 1,
+   "stack": 1,
+   "subobject": 1,
+   "netbuf": 4
+  },
+  "rule": {
+   "fermata": 4,
+   "dipende": 2,
+   "non fermata": 1,
+   "non fermata (pool)": 4
+  },
+  "reading": {
+   "conditional": 5,
+   "no_trap": 3,
+   "supported": 2,
+   "unresolved": 1
+  },
+  "rule_by_reading": {
+   "dipende": {
+    "no_trap": 1,
+    "conditional": 1
+   },
+   "fermata": {
+    "conditional": 1,
+    "supported": 2,
+    "unresolved": 1
+   },
+   "non fermata": {
+    "no_trap": 1
+   },
+   "non fermata (pool)": {
+    "conditional": 3,
+    "no_trap": 1
+   }
+  }
+ },
+ "rule_all": {
+  "non fermata": 8,
+  "fermata": 4,
+  "dipende": 2,
+  "trap, esito invariato": 5,
+  "n.a.": 3,
+  "fermata per costruzione": 4,
+  "non fermata (pool)": 4
+ },
+ "stopped": {
+  "n": 4,
+  "link": 0,
+  "supported": 2,
+  "supported_link": 0,
+  "ids": [
+   [
+    "CVE-2026-19571",
+    "globale",
+    "periferica",
+    "conditional"
+   ],
+   [
+    "CVE-2026-12234",
+    "heap",
+    "thread_utente",
+    "supported"
+   ],
+   [
+    "CVE-2026-10664",
+    "stack",
+    "periferica",
+    "unresolved"
+   ],
+   [
+    "CVE-2026-107923",
+    "globale",
+    "periferica",
+    "supported"
+   ]
+  ]
+ },
+ "link_n": 14,
+ "candidates_user_mode": [],
+ "extended_254": {
+  "n": 254,
+  "stopped": 69,
+  "supported": 35,
+  "link_n": 123,
+  "link_stopped": 24,
+  "link_supported": 12,
+  "stopped_pct": 27.2,
+  "supported_pct": 13.8,
+  "link_stopped_pct": 19.5,
+  "link_supported_pct": 9.8,
+  "other_n": 131,
+  "other_stopped": 45,
+  "other_supported": 23
+ },
+ "corpus_224": {
+  "n": 224,
+  "stopped": 65,
+  "supported": 33,
+  "link_n": 109,
+  "link_stopped": 24,
+  "link_supported": 12,
+  "null": 27,
+  "stopped_pct": 29.0,
+  "supported_pct": 14.7
+ }
+}

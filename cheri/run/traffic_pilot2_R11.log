@@ -1,0 +1,46 @@
+BUILD|tests/net/tcp|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/tcp|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=8192 CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=30 CONFIG_NET_BUF_TX_COUNT=30 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/tcp|purecap|asis|1|secs=|passed=0|failed=0|skipped=0|started=1|fatal=0|cheri_faults=726235|
+SUITE|tests/net/tcp|purecap|asis|1|Running TESTSUITE net_tcp
+
+TAIL|tests/net/tcp|purecap|asis|1|*** Booting Zephyr OS build 3910bda93c42 ***
+TAIL|tests/net/tcp|purecap|asis|1|Running TESTSUITE net_tcp
+TAIL|tests/net/tcp|purecap|asis|1|===================================================================
+TAIL|tests/net/tcp|purecap|asis|1|START - test_client_closing_failure_ipv6
+TAIL|tests/net/tcp|purecap|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 1858 (bash)
+BUILD|tests/net/udp|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/udp|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=0 CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=15 CONFIG_NET_BUF_TX_COUNT=15 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/udp|purecap|asis|1|secs=|passed=2|failed=0|skipped=0|started=1|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/udp|purecap|asis|1|Running TESTSUITE udp_fn_tests
+SUITE|tests/net/udp|purecap|asis|1|TESTSUITE udp_fn_tests succeeded
+SUITE|tests/net/udp|purecap|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/udp|purecap|asis|1|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.570 seconds
+SUITE|tests/net/udp|purecap|asis|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/udp|purecap|asis|1|- test_udp 
+
+TAIL|tests/net/udp|purecap|asis|1|*** Booting Zephyr OS build 3910bda93c42 ***
+TAIL|tests/net/udp|purecap|asis|1|Running TESTSUITE udp_fn_tests
+TAIL|tests/net/udp|purecap|asis|1|===================================================================
+TAIL|tests/net/udp|purecap|asis|1|START - test_udp
+TAIL|tests/net/udp|purecap|asis|1|E: Address families different
+TAIL|tests/net/udp|purecap|asis|1| PASS - test_udp in 2.570 seconds
+TAIL|tests/net/udp|purecap|asis|1|===================================================================
+TAIL|tests/net/udp|purecap|asis|1|TESTSUITE udp_fn_tests succeeded
+TAIL|tests/net/udp|purecap|asis|1|
+TAIL|tests/net/udp|purecap|asis|1|------ TESTSUITE SUMMARY START ------
+TAIL|tests/net/udp|purecap|asis|1|
+TAIL|tests/net/udp|purecap|asis|1|SUITE PASS - 100.00% [udp_fn_tests]: pass = 1, fail = 0, skip = 0, total = 1 duration = 2.570 seconds
+TAIL|tests/net/udp|purecap|asis|1| - PASS - [udp_fn_tests.test_udp] duration = 2.570 seconds
+TAIL|tests/net/udp|purecap|asis|1|
+TAIL|tests/net/udp|purecap|asis|1|------ TESTSUITE SUMMARY END ------
+TAIL|tests/net/udp|purecap|asis|1|
+TAIL|tests/net/udp|purecap|asis|1|===================================================================
+TAIL|tests/net/udp|purecap|asis|1|PROJECT EXECUTION SUCCESSFUL
+TAIL|tests/net/udp|purecap|asis|1|qemu-system-riscv64cheri: terminating on signal 15 from pid 2707 (bash)
+BUILD|tests/net/ipv6|purecap|asis|exit=1|errors=1|flag=
+BUILDERR|tests/net/ipv6|purecap|asis|error: Aborting due to Kconfig warnings
+BUILDERR|tests/net/ipv6|purecap|asis|CMake Error at /home/user/zephyrproject/zephyr/cmake/modules/kconfig.cmake:373 (message):
+BUILDERR|tests/net/ipv6|purecap|asis|-- Configuring incomplete, errors occurred!
+DONE

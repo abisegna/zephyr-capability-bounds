@@ -1,0 +1,5 @@
+set,n_link,S_link,C_link,n_other,S_other,C_other,gap_S_pp,gap_SC_pp,turn_link_conditional
+117 spatial,60,16,34,57,22,28,11.93,4.39,8
+94 without fixed pools,40,14,17,54,21,26,3.89,9.54,2
+"128 spatial, extended",63,16,37,65,24,30,11.53,-1.05,8
+"101 without fixed pools, extended",40,14,17,61,23,28,2.7,6.11,2

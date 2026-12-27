@@ -1,0 +1,100 @@
+PART|10|TCP through BSD sockets on the loopback interface (tests/net/socket/tcp): work queue stack at 4096 bytes, minimal C library, floating-point unit, server thread stack of the test from 2048 to 8192 bytes in a copy
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/root_p/tcp/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|asis|exit=0|errors=0|flag=0
+CFG|tests/net/socket/tcp|purecap|asis|CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=64 CONFIG_NET_BUF_TX_COUNT=64 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/tcp|purecap|asis|1|secs=124|passed=44|failed=0|skipped=1|started=45|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/tcp|purecap|asis|1|Running TESTSUITE net_socket_tcp
+SUITE|tests/net/socket/tcp|purecap|asis|1|TESTSUITE net_socket_tcp succeeded
+SUITE|tests/net/socket/tcp|purecap|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/tcp|purecap|asis|1|SUITE PASS - 100.00% [net_socket_tcp]: pass = 44, fail = 0, skip = 1, total = 45 duration = 125.147 seconds
+SUITE|tests/net/socket/tcp|purecap|asis|1|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/tcp|purecap|asis|1| SKIP - test_socket_permission in 0.001 seconds
+NOTPASS|tests/net/socket/tcp|purecap|asis|1| - SKIP - [net_socket_tcp.test_socket_permission] duration = 0.001 seconds
+NAMES|tests/net/socket/tcp|purecap|asis|1|test_async_connect test_async_connect_timeout test_close_while_accept test_close_while_recv test_connect_and_wait_for_v4_poll test_connect_and_wait_for_v4_select test_connect_timeout test_ioctl_fionread_v4 test_ioctl_fionread_v6 test_keepalive_timeout test_open_close_immediately test_shutdown_rd_synchronous test_shutdown_rd_while_recv test_so_keepalive test_so_protocol test_so_rcvbuf test_so_rcvbuf_win_size test_so_sndbuf test_so_sndbuf_win_size test_so_type test_v4_accept_timeout test_v4_broken_link test_v4_msg_waitall test_v4_recv_enotconn test_v4_send_recv test_v4_send_recv_large_no_delay test_v4_send_recv_large_normal test_v4_send_recv_large_packet_loss test_v4_sendto_recvfrom test_v4_sendto_recvfrom_null_dest test_v4_sendto_recvmsg test_v4_so_rcvtimeo test_v4_so_sndtimeo test_v6_msg_waitall test_v6_recv_enotconn test_v6_send_recv test_v6_send_recv_large_no_delay test_v6_send_recv_large_normal test_v6_send_recv_large_packet_loss test_v6_sendto_recvfrom test_v6_sendto_recvfrom_null_dest test_v6_so_rcvtimeo test_v6_so_sndtimeo test_z_close_obstructed 
+
+RUN|tests/net/socket/tcp|purecap|asis|2|secs=120|passed=44|failed=0|skipped=1|started=45|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/tcp|purecap|asis|2|Running TESTSUITE net_socket_tcp
+SUITE|tests/net/socket/tcp|purecap|asis|2|TESTSUITE net_socket_tcp succeeded
+SUITE|tests/net/socket/tcp|purecap|asis|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/tcp|purecap|asis|2|SUITE PASS - 100.00% [net_socket_tcp]: pass = 44, fail = 0, skip = 1, total = 45 duration = 120.276 seconds
+SUITE|tests/net/socket/tcp|purecap|asis|2|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/tcp|purecap|asis|2| SKIP - test_socket_permission in 0.001 seconds
+NOTPASS|tests/net/socket/tcp|purecap|asis|2| - SKIP - [net_socket_tcp.test_socket_permission] duration = 0.001 seconds
+NAMES|tests/net/socket/tcp|purecap|asis|2|test_async_connect test_async_connect_timeout test_close_while_accept test_close_while_recv test_connect_and_wait_for_v4_poll test_connect_and_wait_for_v4_select test_connect_timeout test_ioctl_fionread_v4 test_ioctl_fionread_v6 test_keepalive_timeout test_open_close_immediately test_shutdown_rd_synchronous test_shutdown_rd_while_recv test_so_keepalive test_so_protocol test_so_rcvbuf test_so_rcvbuf_win_size test_so_sndbuf test_so_sndbuf_win_size test_so_type test_v4_accept_timeout test_v4_broken_link test_v4_msg_waitall test_v4_recv_enotconn test_v4_send_recv test_v4_send_recv_large_no_delay test_v4_send_recv_large_normal test_v4_send_recv_large_packet_loss test_v4_sendto_recvfrom test_v4_sendto_recvfrom_null_dest test_v4_sendto_recvmsg test_v4_so_rcvtimeo test_v4_so_sndtimeo test_v6_msg_waitall test_v6_recv_enotconn test_v6_send_recv test_v6_send_recv_large_no_delay test_v6_send_recv_large_normal test_v6_send_recv_large_packet_loss test_v6_sendto_recvfrom test_v6_sendto_recvfrom_null_dest test_v6_so_rcvtimeo test_v6_so_sndtimeo test_z_close_obstructed 
+
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/root_p/tcp/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|bounds|exit=0|errors=0|flag=138
+CFG|tests/net/socket/tcp|purecap|bounds|CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=64 CONFIG_NET_BUF_TX_COUNT=64 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/tcp|purecap|bounds|1|secs=124|passed=44|failed=0|skipped=1|started=45|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/tcp|purecap|bounds|1|Running TESTSUITE net_socket_tcp
+SUITE|tests/net/socket/tcp|purecap|bounds|1|TESTSUITE net_socket_tcp succeeded
+SUITE|tests/net/socket/tcp|purecap|bounds|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/tcp|purecap|bounds|1|SUITE PASS - 100.00% [net_socket_tcp]: pass = 44, fail = 0, skip = 1, total = 45 duration = 124.603 seconds
+SUITE|tests/net/socket/tcp|purecap|bounds|1|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/tcp|purecap|bounds|1| SKIP - test_socket_permission in 0.001 seconds
+NOTPASS|tests/net/socket/tcp|purecap|bounds|1| - SKIP - [net_socket_tcp.test_socket_permission] duration = 0.001 seconds
+NAMES|tests/net/socket/tcp|purecap|bounds|1|test_async_connect test_async_connect_timeout test_close_while_accept test_close_while_recv test_connect_and_wait_for_v4_poll test_connect_and_wait_for_v4_select test_connect_timeout test_ioctl_fionread_v4 test_ioctl_fionread_v6 test_keepalive_timeout test_open_close_immediately test_shutdown_rd_synchronous test_shutdown_rd_while_recv test_so_keepalive test_so_protocol test_so_rcvbuf test_so_rcvbuf_win_size test_so_sndbuf test_so_sndbuf_win_size test_so_type test_v4_accept_timeout test_v4_broken_link test_v4_msg_waitall test_v4_recv_enotconn test_v4_send_recv test_v4_send_recv_large_no_delay test_v4_send_recv_large_normal test_v4_send_recv_large_packet_loss test_v4_sendto_recvfrom test_v4_sendto_recvfrom_null_dest test_v4_sendto_recvmsg test_v4_so_rcvtimeo test_v4_so_sndtimeo test_v6_msg_waitall test_v6_recv_enotconn test_v6_send_recv test_v6_send_recv_large_no_delay test_v6_send_recv_large_normal test_v6_send_recv_large_packet_loss test_v6_sendto_recvfrom test_v6_sendto_recvfrom_null_dest test_v6_so_rcvtimeo test_v6_so_sndtimeo test_z_close_obstructed 
+
+RUN|tests/net/socket/tcp|purecap|bounds|2|secs=121|passed=44|failed=0|skipped=1|started=45|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/tcp|purecap|bounds|2|Running TESTSUITE net_socket_tcp
+SUITE|tests/net/socket/tcp|purecap|bounds|2|TESTSUITE net_socket_tcp succeeded
+SUITE|tests/net/socket/tcp|purecap|bounds|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/tcp|purecap|bounds|2|SUITE PASS - 100.00% [net_socket_tcp]: pass = 44, fail = 0, skip = 1, total = 45 duration = 121.307 seconds
+SUITE|tests/net/socket/tcp|purecap|bounds|2|------ TESTSUITE SUMMARY END ------
+NOTPASS|tests/net/socket/tcp|purecap|bounds|2| SKIP - test_socket_permission in 0.001 seconds
+NOTPASS|tests/net/socket/tcp|purecap|bounds|2| - SKIP - [net_socket_tcp.test_socket_permission] duration = 0.001 seconds
+NAMES|tests/net/socket/tcp|purecap|bounds|2|test_async_connect test_async_connect_timeout test_close_while_accept test_close_while_recv test_connect_and_wait_for_v4_poll test_connect_and_wait_for_v4_select test_connect_timeout test_ioctl_fionread_v4 test_ioctl_fionread_v6 test_keepalive_timeout test_open_close_immediately test_shutdown_rd_synchronous test_shutdown_rd_while_recv test_so_keepalive test_so_protocol test_so_rcvbuf test_so_rcvbuf_win_size test_so_sndbuf test_so_sndbuf_win_size test_so_type test_v4_accept_timeout test_v4_broken_link test_v4_msg_waitall test_v4_recv_enotconn test_v4_send_recv test_v4_send_recv_large_no_delay test_v4_send_recv_large_normal test_v4_send_recv_large_packet_loss test_v4_sendto_recvfrom test_v4_sendto_recvfrom_null_dest test_v4_sendto_recvmsg test_v4_so_rcvtimeo test_v4_so_sndtimeo test_v6_msg_waitall test_v6_recv_enotconn test_v6_send_recv test_v6_send_recv_large_no_delay test_v6_send_recv_large_normal test_v6_send_recv_large_packet_loss test_v6_sendto_recvfrom test_v6_sendto_recvfrom_null_dest test_v6_so_rcvtimeo test_v6_so_sndtimeo test_z_close_obstructed 
+
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/root_p/tcp/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|integer|asis|exit=0|errors=0|flag=0
+CFG|tests/net/socket/tcp|integer|asis|CONFIG_USERSPACE=y CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=64 CONFIG_NET_BUF_TX_COUNT=64 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+RUN|tests/net/socket/tcp|integer|asis|1|secs=125|passed=45|failed=0|skipped=0|started=45|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/tcp|integer|asis|1|Running TESTSUITE net_socket_tcp
+SUITE|tests/net/socket/tcp|integer|asis|1|TESTSUITE net_socket_tcp succeeded
+SUITE|tests/net/socket/tcp|integer|asis|1|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/tcp|integer|asis|1|SUITE PASS - 100.00% [net_socket_tcp]: pass = 45, fail = 0, skip = 0, total = 45 duration = 125.986 seconds
+SUITE|tests/net/socket/tcp|integer|asis|1|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/socket/tcp|integer|asis|1|test_async_connect test_async_connect_timeout test_close_while_accept test_close_while_recv test_connect_and_wait_for_v4_poll test_connect_and_wait_for_v4_select test_connect_timeout test_ioctl_fionread_v4 test_ioctl_fionread_v6 test_keepalive_timeout test_open_close_immediately test_shutdown_rd_synchronous test_shutdown_rd_while_recv test_so_keepalive test_so_protocol test_so_rcvbuf test_so_rcvbuf_win_size test_so_sndbuf test_so_sndbuf_win_size test_so_type test_socket_permission test_v4_accept_timeout test_v4_broken_link test_v4_msg_waitall test_v4_recv_enotconn test_v4_send_recv test_v4_send_recv_large_no_delay test_v4_send_recv_large_normal test_v4_send_recv_large_packet_loss test_v4_sendto_recvfrom test_v4_sendto_recvfrom_null_dest test_v4_sendto_recvmsg test_v4_so_rcvtimeo test_v4_so_sndtimeo test_v6_msg_waitall test_v6_recv_enotconn test_v6_send_recv test_v6_send_recv_large_no_delay test_v6_send_recv_large_normal test_v6_send_recv_large_packet_loss test_v6_sendto_recvfrom test_v6_sendto_recvfrom_null_dest test_v6_so_rcvtimeo test_v6_so_sndtimeo test_z_close_obstructed 
+
+RUN|tests/net/socket/tcp|integer|asis|2|secs=126|passed=45|failed=0|skipped=0|started=45|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+SUITE|tests/net/socket/tcp|integer|asis|2|Running TESTSUITE net_socket_tcp
+SUITE|tests/net/socket/tcp|integer|asis|2|TESTSUITE net_socket_tcp succeeded
+SUITE|tests/net/socket/tcp|integer|asis|2|------ TESTSUITE SUMMARY START ------
+SUITE|tests/net/socket/tcp|integer|asis|2|SUITE PASS - 100.00% [net_socket_tcp]: pass = 45, fail = 0, skip = 0, total = 45 duration = 126.599 seconds
+SUITE|tests/net/socket/tcp|integer|asis|2|------ TESTSUITE SUMMARY END ------
+NAMES|tests/net/socket/tcp|integer|asis|2|test_async_connect test_async_connect_timeout test_close_while_accept test_close_while_recv test_connect_and_wait_for_v4_poll test_connect_and_wait_for_v4_select test_connect_timeout test_ioctl_fionread_v4 test_ioctl_fionread_v6 test_keepalive_timeout test_open_close_immediately test_shutdown_rd_synchronous test_shutdown_rd_while_recv test_so_keepalive test_so_protocol test_so_rcvbuf test_so_rcvbuf_win_size test_so_sndbuf test_so_sndbuf_win_size test_so_type test_socket_permission test_v4_accept_timeout test_v4_broken_link test_v4_msg_waitall test_v4_recv_enotconn test_v4_send_recv test_v4_send_recv_large_no_delay test_v4_send_recv_large_normal test_v4_send_recv_large_packet_loss test_v4_sendto_recvfrom test_v4_sendto_recvfrom_null_dest test_v4_sendto_recvmsg test_v4_so_rcvtimeo test_v4_so_sndtimeo test_v6_msg_waitall test_v6_recv_enotconn test_v6_send_recv test_v6_send_recv_large_no_delay test_v6_send_recv_large_normal test_v6_send_recv_large_packet_loss test_v6_sendto_recvfrom test_v6_sendto_recvfrom_null_dest test_v6_so_rcvtimeo test_v6_so_sndtimeo test_z_close_obstructed 
+
+DONE
+PART|11|the same, routine count in the build with per-buffer bounds
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|zephyr|3910bda93c4215e2fea9a5941585b12f2e7fdb60  M lib/net_buf/buf.c 
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/root_p/tcp/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|bounds|exit=0|errors=0|flag=138
+CFG|tests/net/socket/tcp|purecap|bounds|CONFIG_HEAP_MEM_POOL_SIZE=4096 CONFIG_NET_LOOPBACK=y CONFIG_NET_TCP=y CONFIG_NET_UDP=y CONFIG_NET_BUF_RX_COUNT=64 CONFIG_NET_BUF_TX_COUNT=64 CONFIG_NET_BUF_FIXED_DATA_SIZE=y CONFIG_NET_BUF_DATA_SIZE=128 
+
+COVER|tests/net/socket/tcp|purecap|bounds|fixed_data_alloc=0x000000008000f5c0|blocks_executed_in_function=15431|branches_in_function=0|instructions=29|passed=44|PROJECT EXECUTION SUCCESSFUL
+DONE
+ALLDONE

@@ -1,0 +1,2 @@
+ROW|qemu_riscv64cheri|12140|16760|17864|RESULT|compute=1605172|kobj=63811|ping=1167561|loop=1503698|list=1088279|hz=10000000|shift=6|same=yes
+ROW|qemu_riscv64cheri_zcheripurecap|63452|35160|19200|RESULT|compute=1092971|kobj=64311|ping=1379592|loop=1513645|list=1505966|hz=10000000|shift=6|same=yes

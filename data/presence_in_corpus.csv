@@ -1,0 +1,30 @@
+cve,pull_request,port,zephyr_4.4.0,zephyr_4.5.0,also_in_pilot
+CVE-2026-102953,119688,vulnerable,vulnerable,fixed,0
+CVE-2026-104378,117177,vulnerable,vulnerable,fixed,0
+CVE-2026-104379,119690,unclear(add 0.2 rem 0.3),unclear(add 0.6 rem 1.0),fixed,0
+CVE-2026-104931,110983,unclear(add 0.2 rem 0.0),unclear(add 0.4 rem 0.2),fixed,0
+CVE-2026-10640,107100,vulnerable,vulnerable,fixed,0
+CVE-2026-10641,107331,vulnerable,unclear(add 0.5 rem -),fixed,0
+CVE-2026-10655,108180,vulnerable,vulnerable,fixed,0
+CVE-2026-10659,108594,file-missing,vulnerable,fixed,1
+CVE-2026-10669,109000,vulnerable,vulnerable,file-missing,0
+CVE-2026-110173,121460,unclear(add 0.4 rem 1.0),unclear(add 0.4 rem 1.0),fixed,0
+CVE-2026-112932,121697,vulnerable,vulnerable,fixed,0
+CVE-2026-12363,111287,vulnerable,vulnerable,fixed,0
+CVE-2026-14368,112021,vulnerable,vulnerable,fixed,0
+CVE-2026-17050,113838,vulnerable,vulnerable,fixed,0
+CVE-2026-18414,114530,vulnerable,vulnerable,fixed,0
+CVE-2026-18416,114583,vulnerable,vulnerable,fixed,0
+CVE-2026-19569,115015,file-missing,file-missing,fixed,0
+CVE-2026-19570,113205,unclear(add 0.3 rem 0.9),unclear(add 0.3 rem 0.9),fixed,0
+CVE-2026-19669,115762,vulnerable,vulnerable,fixed,0
+CVE-2026-19676,116145,vulnerable,vulnerable,fixed,1
+CVE-2026-19809,116280,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),fixed,0
+CVE-2026-5590,102110,unclear(add 0.0 rem 0.0),fixed,fixed,0
+CVE-2026-75084,115135,vulnerable,vulnerable,fixed,0
+CVE-2026-76787,115133,unclear(add 0.3 rem -),unclear(add 0.3 rem -),fixed,0
+CVE-2026-79976,116105,file-missing,unclear(add 0.5 rem 1.0),fixed,0
+CVE-2026-79982,116173,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 0.0),1
+CVE-2026-81038,116997,unclear(add 0.3 rem 1.0),unclear(add 0.3 rem 1.0),fixed,0
+CVE-2026-82391,117267,vulnerable,vulnerable,fixed,0
+CVE-2026-82961,116980,vulnerable,vulnerable,fixed,0

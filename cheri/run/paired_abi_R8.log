@@ -1,0 +1,56 @@
+################ /run_cheri/samples/pilot_cases_paired (qemu_riscv64cheri) ################
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri
+--- run QEMU (timeout 20s) ---
+-- west build: running target run
+*** Booting Zephyr OS build 3910bda93c42 ***
+
+== pilot_cases on qemu_riscv64cheri/qemu_virt_riscv64 ==
+CASE|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap
+CASE|76788 OSDP +136 byte|atteso=trap|esito=TRAP
+CASE|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=nessun trap
+CASE|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=nessun trap
+CASE|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP
+CASE|18417 intero usato come puntatore|atteso=trap|esito=TRAP
+CASE|10659 NULL deref|atteso=trap|esito=TRAP
+CASE|10637/10639 use-after-free slab|atteso=no|esito=nessun trap
+CASE|12366 use-after-free heap|atteso=no|esito=nessun trap
+CASE|10646 use-after-return|atteso=no|esito=nessun trap
+CASE|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap
+CASE|10657 mDNS memcmp|atteso=?|esito=nessun trap
+CASE|9263 pool controller BT (mem.c reale)|atteso=no|esito=nessun trap
+CASE|12630/10773 indice oltre tabella statica|atteso=trap|esito=nessun trap
+CASE|95826 copia oltre buffer statico|atteso=trap|esito=nessun trap
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=1
+DONE
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1689 (timeout)
+ninja: build stopped: interrupted by user.
+[rc 124]
+################ /run_cheri/samples/pilot_cases_paired (qemu_riscv64cheri_zcheripurecap) ################
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+--- run QEMU (timeout 20s) ---
+-- west build: running target run
+*** Booting Zephyr OS build 3910bda93c42 ***
+
+== pilot_cases on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+CASE|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap
+CASE|76788 OSDP +136 byte|atteso=trap|esito=TRAP
+CASE|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP
+CASE|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP
+CASE|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP
+CASE|18417 intero usato come puntatore|atteso=trap|esito=TRAP
+CASE|10659 NULL deref|atteso=trap|esito=TRAP
+CASE|10637/10639 use-after-free slab|atteso=no|esito=nessun trap
+CASE|12366 use-after-free heap|atteso=no|esito=nessun trap
+CASE|10646 use-after-return|atteso=no|esito=nessun trap
+CASE|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap
+CASE|10657 mDNS memcmp|atteso=?|esito=nessun trap
+CASE|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP
+CASE|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP
+CASE|95826 copia oltre buffer statico|atteso=trap|esito=TRAP
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+qemu-system-riscv64cheri: terminating on signal 15 from pid 1766 (timeout)
+ninja: build stopped: interrupted by user.
+[rc 124]

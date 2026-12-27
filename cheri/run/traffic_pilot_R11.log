@@ -1,0 +1,11 @@
+BUILD|tests/net/socket/udp|purecap|asis|exit=1|errors=1|flag=0
+BUILDERR|tests/net/socket/udp|purecap|asis|FAILED: zephyr/CMakeFiles/offsets.dir/arch/riscv/core/offsets/offsets.c.obj 
+BUILDERR|tests/net/socket/udp|purecap|asis|/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=512 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/kernel/include -I/home/user/zephyrproject/zephyr/arch/riscv/include -I/tmp/b/zephyr/include/generate
+BUILDERR|tests/net/socket/udp|purecap|asis|/home/user/zephyrproject/zephyr/include/zephyr/sys/util.h:33:10: fatal error: 'string.h' file not found
+BUILDERR|tests/net/socket/udp|purecap|asis|1 error generated.
+BUILD|tests/net/socket/tcp|purecap|asis|exit=1|errors=1|flag=0
+BUILDERR|tests/net/socket/tcp|purecap|asis|FAILED: zephyr/CMakeFiles/offsets.dir/arch/riscv/core/offsets/offsets.c.obj 
+BUILDERR|tests/net/socket/tcp|purecap|asis|/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=512 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/kernel/include -I/home/user/zephyrproject/zephyr/arch/riscv/include -I/tmp/b/zephyr/include/generate
+BUILDERR|tests/net/socket/tcp|purecap|asis|/home/user/zephyrproject/zephyr/include/zephyr/sys/util.h:33:10: fatal error: 'string.h' file not found
+BUILDERR|tests/net/socket/tcp|purecap|asis|1 error generated.
+DONE

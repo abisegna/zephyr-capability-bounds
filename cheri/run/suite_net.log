@@ -1,0 +1,5 @@
+################ tests/net/net_pkt (asis) ################
+BUILD|tests/net/net_pkt|asis|exit=0|0 errors
+RUN|tests/net/net_pkt|asis|pass=0|fail=0|skip=0|fatal=0|
+################ tests/net/net_pkt (bounds) ################
+BUILD|tests/net/net_pkt|bounds|exit=0|0 errors

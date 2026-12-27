@@ -1,0 +1,21 @@
+ghsa,cve,test_id,variant,object_first_label,rule_first_run,object_current,rule_current,expectation_before_run,observed,evaluable
+GHSA-fgg7-h8p9-9q3w,CVE-2026-76788,cases-01,"copy into a stack buffer, 136 bytes past the end",stack,stopped,stack,stopped,exception,exception,yes
+GHSA-fgg7-h8p9-9q3w,CVE-2026-76788,cases-02,"same copy, 6 bytes past the end, inside a union",stack,stopped,stack,stopped,,none,yes
+GHSA-jgqq-7mjj-w642,CVE-2026-10848,cases-03,string search past a 128-byte array,stack,stopped,stack,stopped,exception,exception,yes
+GHSA-mq9g-c5j9-79v5,CVE-2026-17054,cases-04,read past a stack object,stack,stopped,stack,stopped,exception,exception,yes
+GHSA-p7qh-fvwx-f7vr,CVE-2026-19576,cases-05,index past a stack array,stack,stopped,stack,stopped,exception,exception,yes
+GHSA-45c8-pmgj-6jrc,CVE-2026-12630,cases-06,index past a static table,globale,stopped,globale,stopped,exception,exception,yes
+GHSA-r5hq-xq42-wcfq,CVE-2026-10773,cases-06,index past a static table,globale,stopped,globale,stopped,exception,exception,yes
+GHSA-r2gv-c3q9-4fmj,CVE-2026-95826,cases-07,copy past a static buffer,globale,stopped,globale,stopped,exception,exception,yes
+GHSA-p8r8-8mw8-3wf9,CVE-2026-18417,cases-08,integer used as a pointer,na,undetermined,na,undetermined,exception,exception,yes
+GHSA-q28v-3729-f82g,CVE-2026-10659,cases-09,null dereference,na,null trap,na,null trap,exception,exception,yes
+GHSA-m23w-34pp-4h92,CVE-2026-10637,cases-10,"use after free, slab",na,not stopped,na,not stopped,none,none,yes
+GHSA-qhrf-w466-qmpw,CVE-2026-10639,cases-10,"use after free, slab",na,not stopped,na,not stopped,none,none,yes
+GHSA-x96g-542c-gccq,CVE-2026-12366,cases-11,"use after free, heap",na,not stopped,na,not stopped,none,none,yes
+GHSA-h752-vhmf-29w6,CVE-2026-10646,cases-12,use of a returned stack frame,na,not stopped,na,not stopped,none,none,yes
+GHSA-845m-2m84-g5h2,CVE-2026-13480,cases-13,read of a sibling structure member,subobject,not stopped,subobject,not stopped,,none,yes
+GHSA-76jh-3j5f-9vq4,CVE-2026-10657,cases-14,comparison past a buffer,indefinito,undetermined,indefinito,undetermined,,none,yes
+GHSA-6gvp-pmh8-fjh2,CVE-2026-9263,cases-15,Bluetooth controller pool,pool_altro,not stopped,pool_altro,undetermined,none,not evaluable,no
+GHSA-w5px-w97v-c3hj,CVE-2026-79982,pool-append,net_buf_add_mem past a 64-byte buffer of a fixed pool,netbuf,not stopped,netbuf_fisso,not stopped,,none,yes
+GHSA-j76j-jrjc-xgvp,CVE-2026-18415,pool-append,net_buf_add_mem past a 64-byte buffer of a fixed pool,netbuf,not stopped,netbuf_fisso,not stopped,,none,yes
+GHSA-vrwx-p97q-8854,CVE-2026-10680,pool-pull,net_buf_pull_mem past the end of a fixed-pool buffer,netbuf,not stopped,netbuf_fisso,not stopped,,none,yes

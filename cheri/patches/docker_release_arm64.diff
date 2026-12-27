@@ -1,0 +1,53 @@
+diff --git a/cheri-zephyr-llvm.Dockerfile b/cheri-zephyr-llvm.Dockerfile
+index efc4e2b..f80b0d9 100644
+--- a/cheri-zephyr-llvm.Dockerfile
++++ b/cheri-zephyr-llvm.Dockerfile
+@@ -26,7 +26,7 @@ RUN apt update && \
+     apt upgrade -y && \
+     apt install -y \
+     # Build tools
+-    build-essential make gcc g++ gcc-multilib g++-multilib clang \
++    build-essential make gcc g++ clang \
+     autoconf automake libtool pkg-config ninja-build bison flex \
+     cmake \
+     # Python
+@@ -148,7 +148,7 @@ RUN if [ "${FEATURE_CODASIP}" = "true" ]; then \
+     --disable-libnfs --disable-rbd --disable-sdl --disable-snappy \
+     --disable-vnc --disable-vnc-jpeg --disable-vnc-sasl --disable-l2tpv3 \
+     --disable-oss --disable-alsa --disable-tpm --disable-werror --meson=git && \
+-    ninja -j$(nproc); \
++    ninja -j4; \
+     fi
+ 
+ # Install FEATURE_CODASIP (only if enabled)
+@@ -175,7 +175,7 @@ RUN if [ "${FEATURE_CODASIP}" = "true" ]; then \
+     -DLLVM_USE_SPLIT_DWARF=ON \
+     -DBUILD_SHARED_LIBS=ON \
+     -Wno-dev && \
+-    ninja -j$(nproc); \
++    ninja -j4; \
+     fi
+ 
+ # Generate codasip libclang_rt files for various mabi / march combos (defined in script)
+@@ -219,7 +219,7 @@ RUN if [ "${FEATURE_CODASIP}" = "true" ]; then \
+     --disable-libnfs --disable-rbd --disable-sdl --disable-snappy \
+     --disable-vnc --disable-vnc-jpeg --disable-vnc-sasl --disable-l2tpv3 \
+     --disable-oss --disable-alsa --disable-tpm --disable-werror --meson=git && \
+-    ninja -j$(nproc); \
++    ninja -j4; \
+     fi
+ 
+ # Force-create empty build directories 
+diff --git a/cheri-zephyr-west.Dockerfile b/cheri-zephyr-west.Dockerfile
+index 5eb6245..537fbe3 100644
+--- a/cheri-zephyr-west.Dockerfile
++++ b/cheri-zephyr-west.Dockerfile
+@@ -23,7 +23,7 @@ ENV DEBIAN_FRONTEND=noninteractive
+ RUN apt update && apt upgrade -y && \
+     apt install -y \
+     # Build tools
+-    autoconf automake bison build-essential cmake flex gcc g++ gcc-multilib g++-multilib \
++    autoconf automake bison build-essential cmake flex gcc g++ \
+     clang libtool ninja-build gperf pkg-config \
+     # Python
+     python3-dev python3-pip python3-setuptools python3-tk python3-wheel python3-venv \

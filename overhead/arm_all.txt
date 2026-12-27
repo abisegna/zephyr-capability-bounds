@@ -1,0 +1,9 @@
+ROW|base|12936|232|17390|RESULT|compute=4709948|kobj=265189|ping=4115217|loop=6707432|list=6681832|hz=25000000|shift=7|same=yes
+ROW|canary|13152|240|17394|RESULT|compute=4773948|kobj=265189|ping=4115217|loop=6771434|list=6681833|hz=25000000|shift=7|same=yes
+ROW|canary_strong|13352|240|17394|RESULT|compute=4773948|kobj=265189|ping=4115217|loop=6771434|list=6752233|hz=25000000|shift=7|same=yes
+ROW|canary_all|19188|240|17394|RESULT|compute=4788535|kobj=574304|ping=6788334|loop=6790050|list=6770848|hz=25000000|shift=7|same=yes
+ROW|sentinel|13012|232|17470|RESULT|compute=4710419|kobj=265374|ping=4197543|loop=6708032|list=6682432|hz=25000000|shift=7|same=yes
+ROW|fortify|12936|232|17390|RESULT|compute=4709948|kobj=265189|ping=4115217|loop=6707432|list=6681832|hz=25000000|shift=7|same=yes
+ROW|ubsan_trap|17856|256|17390|RESULT|compute=11726789|kobj=418545|ping=6413854|loop=18683809|list=17371303|hz=25000000|shift=7|same=yes
+ROW|mpu_guard|13924|232|17803|RESULT|compute=4711558|kobj=266802|ping=4904045|loop=6709042|list=6683443|hz=25000000|shift=7|same=yes
+ROW|userspace|29100|2980|24900|RESULT|compute=4770825|kobj=2786130|ping=7988504|loop=6768311|list=6742710|hz=25000000|shift=7|same=yes

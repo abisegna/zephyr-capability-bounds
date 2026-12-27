@@ -1,0 +1,56 @@
+\documentclass[pdflatex,sn-basic]{sn-jnl}
+
+\usepackage{xcolor}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathreplacing,patterns}
+\usepackage{lineno}
+\usepackage{url}
+
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\x}{$\times$}
+\setlength{\emergencystretch}{3em}
+\hypersetup{pdftitle={Capability bounds in Zephyr RTOS: a network buffer experiment and an exploratory analysis of security advisories},pdfauthor={Andrea Bisegna, Tahir Ahmad, Silvio Ranise},pdfkeywords={Memory safety, Internet of Things, Real-time operating systems, Zephyr, CHERI, Vulnerability analysis}}
+
+\begin{document}
+
+\title[Capability bounds in Zephyr RTOS]{Capability bounds in Zephyr RTOS: a network buffer experiment and an exploratory analysis of security advisories}
+
+\author[1]{\fnm{Andrea} \sur{Bisegna}}
+\author*[2]{\fnm{Tahir} \sur{Ahmad}}\email{Tahir.Ahmad@mtu.ie}
+\author[1,3]{\fnm{Silvio} \sur{Ranise}}
+
+\affil[1]{\orgdiv{Center for Cybersecurity}, \orgname{Fondazione Bruno Kessler}, \orgaddress{\street{Via Sommarive 18}, \city{Trento}, \postcode{38123}, \country{Italy}}}
+\affil*[2]{\orgname{Munster Technological University}, \orgaddress{\street{Rossa Avenue, Bishopstown}, \city{Cork}, \postcode{T12 P928}, \country{Ireland}}}
+\affil[3]{\orgdiv{Department of Mathematics}, \orgname{University of Trento}, \orgaddress{\street{Via Sommarive 14}, \city{Trento}, \postcode{38123}, \country{Italy}}}
+
+\abstract{On CHERI-Zephyr, a port of the Zephyr real-time operating system to capability hardware, every buffer of a fixed network buffer pool holds a data capability that spans the whole pool. We evaluate per-buffer bounds on an emulated 64-bit pure-capability build. The tested out-of-buffer accesses raise exceptions, and all 17 buffer-library tests pass with both allocators. The packet-layer, UDP, TCP and IPv6 test suites, with adapted configurations and two changed test parameters, pass and skip the same tests with either allocator; they check functional compatibility, not hostile traffic. In emulation, the change adds four bytes of code and an estimated one instruction per allocation in a library benchmark. We also report an exploratory, model-assisted analysis of the 224 security advisories with a memory-safety weakness identifier that Zephyr published in 2026, up to 26 December; the authors reviewed the labels without blinding. Under baseline rules, capability bounds are predicted to stop the reported access in 65 advisories. Source inspection supports 33 of these predictions under stated assumptions, classifies 26 as conditional, and leaves 6 unresolved; over all 117 spatial advisories, 62 readings are conditional. Of 15 author-selected evaluable statement pairs whose object and access follow the inspection register, 9 raise an exception only in the pure-capability build, each recorded as a bounds violation. The corpus counts are estimates of rules and readings, not measurements of effectiveness. The experiment establishes the effect of per-buffer bounds for the tested library operations; the corpus analysis shows how assumptions about object boundaries shape a coverage estimate.}
+
+\keywords{Memory safety, Internet of Things, Real-time operating systems, Zephyr, CHERI, Vulnerability analysis}
+
+\maketitle
+\linenumbers
+
+\input{01-introduction}
+\input{02-background}
+\input{03-related}
+\input{04-methodology}
+\input{05-results}
+\input{06-discussion}
+\input{07-conclusion}
+
+\backmatter
+
+\input{08-declarations}
+
+\input{09-appendix}
+
+\bibliography{refs}
+
+\end{document}

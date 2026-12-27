@@ -1,0 +1,4 @@
+ROW|base_rng|12596|232|17390|RESULT|compute=4709946|kobj=265187|ping=4115211|hz=25000000|shift=7|same=yes
+ROW|canary|12780|240|17394|RESULT|compute=4773946|kobj=265187|ping=4115211|hz=25000000|shift=7|same=yes
+ROW|canary_strong|12944|240|17394|RESULT|compute=4773946|kobj=265187|ping=4115211|hz=25000000|shift=7|same=yes
+ROW|canary_all|18680|240|17394|RESULT|compute=4788489|kobj=574260|ping=6788243|hz=25000000|shift=7|same=yes

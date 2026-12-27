@@ -1,0 +1,133 @@
+ghsa,cve,in_sheet1,in_sheet2,random_sheet1,p_sheet1,random_sheet2,p_sheet2,targeted,targeted_reasons,in_sheet3,sheet3_group
+GHSA-26q8-xjq3-f5p6,CVE-2026-10663,0,0,0,,0,,0,,1,control
+GHSA-2pgq-2x5p-5vhr,CVE-2026-102958,0,0,0,,0,,0,,1,labelled_yes
+GHSA-2q4q-gv2c-997j,CVE-2026-90832,1,0,1,50/224,0,,0,,0,
+GHSA-334c-qm73-x5mv,CVE-2026-90586,0,0,0,,0,,0,,1,labelled_yes
+GHSA-39h3-7phx-pwhv,CVE-2026-10849,1,0,1,50/224,0,,0,,0,
+GHSA-39v7-cx8j-gq82,CVE-2026-10635,0,0,0,,0,,0,,1,labelled_yes
+GHSA-3f6q-3949-rqph,CVE-2026-19736,1,1,0,,0,,1,recoded by the rule on variants,0,
+GHSA-3hxv-w767-m933,CVE-2026-104931,0,0,0,,0,,0,,1,control
+GHSA-3jxq-xx8g-q8j2,CVE-2026-10652,1,0,1,50/224,0,,0,,1,control
+GHSA-3rh4-hpgj-jrww,CVE-2026-16511,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-47vq-phhp-rhxq,CVE-2026-85034,1,0,1,50/224,0,,0,,0,
+GHSA-48w8-fjhj-r9w8,CVE-2026-18418,1,1,0,,0,,1,recoded by the rule on variants,0,
+GHSA-4f2x-8qw8-jjgf,CVE-2026-82961,0,0,0,,0,,0,,1,labelled_yes
+GHSA-4g7f-2gp9-3mrg,CVE-2026-107467,0,1,0,,1,30/117,0,,0,
+GHSA-4pm9-4v7f-x6gr,CVE-2026-5589,1,1,0,,1,30/117,1,second reading; no faulty access,1,control
+GHSA-4qwc-2qfq-w2fj,CVE-2026-19570,0,1,0,,1,30/117,0,,0,
+GHSA-4r4p-gh69-v6w4,CVE-2026-10669,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-532c-7g7f-jhmh,CVE-2026-10666,1,1,0,,1,30/117,1,user-mode candidate,1,control
+GHSA-536f-h63g-hj42,CVE-2026-1678,0,1,0,,1,30/117,0,,0,
+GHSA-5696-fvxx-35h6,CVE-2026-111177,0,0,0,,0,,0,,1,control
+GHSA-5q52-q965-fwp8,CVE-2026-93667,1,0,1,50/224,0,,0,,1,control
+GHSA-624h-x2xx-2h3w,CVE-2026-130477,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-686p-f363-q695,CVE-2026-93671,1,1,1,50/224,0,,1,user-mode candidate,0,
+GHSA-68cj-3hg4-5vpm,CVE-2026-9771,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-6ghg-cmrw-8gw5,CVE-2026-19669,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-6gvp-pmh8-fjh2,CVE-2026-9263,0,0,0,,0,,0,,1,control
+GHSA-6pqm-hfxf-48qv,CVE-2026-79979,0,0,0,,0,,0,,1,labelled_yes
+GHSA-6pxv-r7ww-3g2q,CVE-2026-85035,0,0,0,,0,,0,,1,labelled_yes
+GHSA-6r86-hvv2-h6g4,CVE-2026-11809,1,0,1,50/224,0,,0,,0,
+GHSA-6vqh-mg7h-58qh,CVE-2026-10682,0,1,0,,1,30/117,0,,1,labelled_yes
+GHSA-727q-63v2-99pw,CVE-2026-93466,1,1,0,,0,,1,second reading,1,labelled_yes
+GHSA-7337-mc44-5wjm,CVE-2026-19595,0,0,0,,0,,0,,1,labelled_yes
+GHSA-76jh-3j5f-9vq4,CVE-2026-10657,1,1,0,,0,,1,no faulty access,1,control
+GHSA-7884-373w-qqhx,CVE-2026-13212,0,1,0,,1,30/117,0,,1,control
+GHSA-78p3-4gv3-qjh9,CVE-2026-17051,0,1,0,,1,30/117,0,,0,
+GHSA-7jqq-2g5q-hcrp,CVE-2026-18413,0,1,0,,1,30/117,0,,0,
+GHSA-82h2-v4vm-q2g9,CVE-2026-10670,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-82mw-wc2v-g455,CVE-2026-114587,1,1,0,,0,,1,second reading; leaves the bounds outside the positive predictions,0,
+GHSA-845m-2m84-g5h2,CVE-2026-13480,0,0,0,,0,,0,,1,control
+GHSA-89r6-q468-45xq,CVE-2026-16512,0,1,0,,1,30/117,0,,0,
+GHSA-8jrg-wx88-g75j,CVE-2026-82391,0,0,0,,0,,0,,1,control
+GHSA-8qw6-x76h-8mpc,CVE-2026-17052,0,0,0,,0,,0,,1,labelled_yes
+GHSA-94rq-v8rv-24w6,CVE-2026-115858,0,0,0,,0,,0,,1,control
+GHSA-9fw2-4429-49q8,CVE-2026-10684,0,1,0,,1,30/117,0,,0,
+GHSA-9g2j-5v76-m6f3,CVE-2026-110174,0,0,0,,0,,0,,1,labelled_yes
+GHSA-9pxv-6992-2g24,CVE-2026-90587,1,0,1,50/224,0,,0,,0,
+GHSA-9rj8-3fvm-cc9f,CVE-2026-13213,1,0,1,50/224,0,,0,,0,
+GHSA-9x5j-h3rh-x579,CVE-2026-10667,0,0,0,,0,,0,,1,labelled_yes
+GHSA-9xc4-j5x8-v6jx,CVE-2026-12520,1,1,1,50/224,0,,1,recoded by the rule on variants,0,
+GHSA-c2vg-hj83-c2vg,CVE-2025-12899,1,0,1,50/224,0,,0,,1,control
+GHSA-c6wh-gwg4-fj5j,CVE-2026-11743,1,1,0,,1,30/117,1,second reading,0,
+GHSA-cq29-vfwj-ph7w,CVE-2026-102949,1,0,1,50/224,0,,0,,1,control
+GHSA-ff4p-3ggg-prp6,CVE-2026-0849,0,1,0,,1,30/117,0,,0,
+GHSA-fg8c-9fhq-q7hv,CVE-2026-19569,0,0,0,,0,,0,,1,labelled_yes
+GHSA-fj6q-975v-65c9,CVE-2026-10636,1,0,1,50/224,0,,0,,0,
+GHSA-fqhf-6v24-4px2,CVE-2026-13214,0,0,0,,0,,0,,1,control
+GHSA-fwmc-q8qg-jcxq,CVE-2026-16513,0,0,0,,0,,0,,1,labelled_yes
+GHSA-g2h6-wxf8-crvg,CVE-2026-104377,1,1,1,50/224,0,,1,user-mode candidate,0,
+GHSA-g43m-x6vj-5cg2,CVE-2026-87039,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-g5v9-xmfp-7gxm,CVE-2026-12521,1,0,1,50/224,0,,0,,0,
+GHSA-g66q-frxm-3hfg,CVE-2026-19676,0,0,0,,0,,0,,1,labelled_yes
+GHSA-gfvp-74wv-q953,CVE-2026-104378,1,0,1,50/224,0,,0,,0,
+GHSA-gj29-7f7m-4c29,CVE-2026-13478,0,0,0,,0,,0,,1,control
+GHSA-gjc6-wvg4-99j7,CVE-2026-115860,1,0,1,50/224,0,,0,,0,
+GHSA-grqr-q9fh-8ff2,CVE-2026-87040,0,1,0,,1,30/117,0,,0,
+GHSA-h5m5-hm6j-cgpf,CVE-2026-12633,1,1,1,50/224,0,,1,second reading; leaves the bounds outside the positive predictions,0,
+GHSA-h7rf-g9mg-g23f,CVE-2026-12364,0,0,0,,0,,0,,1,labelled_yes
+GHSA-hchc-6489-w66v,CVE-2026-12522,1,1,0,,0,,1,recoded by the rule on variants,0,
+GHSA-j52j-gfj9-rwjm,CVE-2026-13215,1,1,1,50/224,1,30/117,0,,0,
+GHSA-j577-282h-9jjr,CVE-2026-102963,1,0,1,50/224,0,,0,,0,
+GHSA-j5mh-r5p5-qp8h,CVE-2026-112932,0,0,0,,0,,0,,1,labelled_yes
+GHSA-j76j-jrjc-xgvp,CVE-2026-18415,1,1,1,50/224,1,30/117,1,leaves the bounds outside the positive predictions,0,
+GHSA-j9m4-fr5f-49wm,CVE-2026-19575,0,0,0,,0,,0,,1,labelled_yes
+GHSA-jc9q-r4vv-8jjx,CVE-2026-95821,0,0,0,,0,,0,,1,control
+GHSA-jfpc-324j-84ww,CVE-2026-11810,0,0,0,,0,,0,,1,control
+GHSA-jgqq-7mjj-w642,CVE-2026-10848,1,0,1,50/224,0,,0,,0,
+GHSA-jm6g-v88h-f7c6,CVE-2026-100374,0,0,0,,0,,0,,1,labelled_yes
+GHSA-jmjj-w736-fw2j,CVE-2026-14986,1,0,1,50/224,0,,0,,1,control
+GHSA-jr35-f52j-fm88,CVE-2026-91007,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-m23w-34pp-4h92,CVE-2026-10637,1,0,1,50/224,0,,0,,0,
+GHSA-m3mv-vvm4-h58g,CVE-2026-18416,0,1,0,,1,30/117,0,,0,
+GHSA-m3ww-cpm9-p2xg,CVE-2026-107470,1,1,0,,1,30/117,1,second reading; leaves the bounds outside the positive predictions,0,
+GHSA-m92g-94xv-wvw2,CVE-2026-10638,0,0,0,,0,,0,,1,control
+GHSA-mgxg-89rr-6855,CVE-2026-16514,0,1,0,,1,30/117,0,,0,
+GHSA-mh59-wmcw-fpxj,CVE-2026-86086,0,0,0,,0,,0,,1,labelled_yes
+GHSA-mh5r-jxh8-hxwx,CVE-2026-13481,0,0,0,,0,,0,,1,control
+GHSA-mhhp-8w67-cggv,CVE-2026-77685,1,0,1,50/224,0,,0,,1,control
+GHSA-mjmx-w5m5-rj3q,CVE-2026-114592,0,0,0,,0,,0,,1,control
+GHSA-mmjc-j7rq-8cx3,CVE-2026-115853,1,0,1,50/224,0,,0,,0,
+GHSA-mq9g-c5j9-79v5,CVE-2026-17054,1,0,1,50/224,0,,0,,1,control
+GHSA-mvxr-jx9h-jxh4,CVE-2026-87041,0,0,0,,0,,0,,1,labelled_yes
+GHSA-p63c-3j6m-9fvh,CVE-2026-114593,1,1,0,,1,30/117,1,second reading; leaves the bounds outside the positive predictions,0,
+GHSA-p7qh-fvwx-f7vr,CVE-2026-19576,0,1,0,,1,30/117,0,,0,
+GHSA-p7qh-x393-88mm,CVE-2026-115861,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-p882-92qp-g6jr,CVE-2026-78119,0,1,0,,1,30/117,0,,0,
+GHSA-p8r8-8mw8-3wf9,CVE-2026-18417,1,0,1,50/224,0,,0,,0,
+GHSA-p8w8-3x99-mg8f,CVE-2026-10671,0,0,0,,0,,0,,1,labelled_yes
+GHSA-pcrr-29j7-8w57,CVE-2026-19185,0,0,0,,0,,0,,1,labelled_yes
+GHSA-pgg5-wwxw-vmj8,CVE-2026-75084,0,1,0,,1,30/117,0,,0,
+GHSA-ph42-6rqx-728c,CVE-2026-11893,0,0,0,,0,,0,,1,control
+GHSA-pm7x-98w8-92pm,CVE-2026-90591,1,0,1,50/224,0,,0,,1,control
+GHSA-pmg7-7q9m-mx35,CVE-2026-90588,1,1,0,,1,30/117,1,user-mode candidate,0,
+GHSA-pp5m-jr2h-qp3f,CVE-2026-85032,1,0,1,50/224,0,,0,,1,control
+GHSA-pr2x-4r37-9x35,CVE-2026-6688,1,1,0,,0,,1,user-mode candidate,0,
+GHSA-pvf7-7mrp-35w7,CVE-2026-10643,1,0,1,50/224,0,,0,,0,
+GHSA-qr8w-2jr5-q974,CVE-2026-86092,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-qrcq-hxwj-mqxm,CVE-2026-5068,1,0,1,50/224,0,,0,,0,
+GHSA-qx3g-5g22-fq5w,CVE-2026-1679,0,1,0,,1,30/117,0,,0,
+GHSA-qxmq-65hh-cwch,CVE-2026-110173,0,0,0,,0,,0,,1,control
+GHSA-r2gv-c3q9-4fmj,CVE-2026-95826,0,0,0,,0,,0,,1,control
+GHSA-r5hq-xq42-wcfq,CVE-2026-10773,1,0,1,50/224,0,,0,,0,
+GHSA-r5vr-3m56-grq2,CVE-2026-105418,1,0,1,50/224,0,,0,,0,
+GHSA-rf6j-4mpp-j9mf,CVE-2026-10672,0,0,0,,0,,0,,1,control
+GHSA-rghm-r3c9-92qc,CVE-2026-19809,0,0,0,,0,,0,,1,labelled_yes
+GHSA-v86r-5vw6-jvrg,CVE-2026-111176,1,0,1,50/224,0,,0,,0,
+GHSA-vf6j-hcx8-44vh,CVE-2026-90833,0,1,0,,1,30/117,0,,0,
+GHSA-vg53-h6qq-xx7h,CVE-2026-14368,0,1,0,,1,30/117,0,,0,
+GHSA-vhvq-q6rw-jvm4,CVE-2026-12051,0,0,0,,0,,0,,1,control
+GHSA-vj3w-596q-44m9,CVE-2026-110731,1,0,1,50/224,0,,0,,1,labelled_yes
+GHSA-vr4p-6rg5-qgpx,CVE-2026-12052,1,0,1,50/224,0,,0,,0,
+GHSA-vrwx-p97q-8854,CVE-2026-10680,1,0,1,50/224,0,,0,,0,
+GHSA-vvjg-6rg4-7235,CVE-2026-15461,0,0,0,,0,,0,,1,control
+GHSA-w5px-w97v-c3hj,CVE-2026-79982,0,1,0,,1,30/117,0,,0,
+GHSA-wjc6-4j74-9wrh,CVE-2026-105415,0,1,0,,1,30/117,0,,0,
+GHSA-wx5j-q6f2-59p3,CVE-2026-10641,0,0,0,,0,,0,,1,control
+GHSA-x23p-78r5-396m,CVE-2026-114484,0,0,0,,0,,0,,1,control
+GHSA-x6j2-6gf6-64j8,CVE-2026-105419,1,1,0,,0,,1,user-mode candidate,0,
+GHSA-x96g-542c-gccq,CVE-2026-12366,0,0,0,,0,,0,,1,labelled_yes
+GHSA-xqxg-8rx7-42hq,CVE-2026-93669,0,0,0,,0,,0,,1,control
+GHSA-xv2x-56j7-6wc3,CVE-2026-10644,0,0,0,,0,,0,,1,control
+GHSA-xvvw-v57r-7rwm,CVE-2026-95822,1,1,1,50/224,1,30/117,1,recoded by the rule on variants,0,
+GHSA-xvwx-ww79-r346,CVE-2026-90834,1,0,1,50/224,0,,0,,1,labelled_yes

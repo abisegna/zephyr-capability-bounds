@@ -1,0 +1,15 @@
+# build products and scratch files of reproduce.sh
+.last_output.txt
+.latex_output.txt
+__pycache__/
+*.pyc
+.DS_Store
+draft/*.aux
+draft/*.bbl
+draft/*.blg
+draft/*.fdb_latexmk
+draft/*.fls
+draft/*.log
+draft/*.out
+draft/*.synctex.gz
+draft/main.pdf

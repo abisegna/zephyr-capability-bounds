@@ -1,0 +1,6332 @@
+[
+ {
+  "cve": "2017-14199",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Buffer overflow in :code:`getaddrinfo()`.",
+  "embargo": false
+ },
+ {
+  "cve": "2017-14201",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "shell",
+   "can"
+  ],
+  "fixed": [],
+  "first": "The shell DNS command can cause unpredictable results due to misuse of stack variables.",
+  "embargo": false
+ },
+ {
+  "cve": "2017-14202",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "shell"
+  ],
+  "fixed": [],
+  "first": "The shell implementation does not protect against buffer overruns resulting in unpredictable behavior.",
+  "embargo": false
+ },
+ {
+  "cve": "2019-9506",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [],
+  "first": "The Bluetooth BR/EDR specification up to and including version 5.1 permits sufficiently low encryption key length and does not prevent an attacker fro",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10019",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "usb"
+  ],
+  "fixed": [],
+  "first": "Buffer Overflow vulnerability in USB DFU of zephyr allows a USB connected host to cause possible remote code execution.",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10021",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "usb"
+  ],
+  "fixed": [],
+  "first": "Out-of-bounds write in USB Mass Storage with unaligned sizes",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10022",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "mgmt"
+  ],
+  "fixed": [],
+  "first": "UpdateHub Module Copies a Variable-Size Hash String Into a Fixed-Size Array",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10023",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "shell",
+   "kernel/syscall"
+  ],
+  "fixed": [],
+  "first": "Shell Subsystem Contains a Buffer Overflow Vulnerability In shell_spaces_trim",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10024",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [],
+  "first": "ARM Platform Uses Signed Integer Comparison When Validating Syscall Numbers",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10027",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [],
+  "first": "ARC Platform Uses Signed Integer Comparison When Validating Syscall Numbers",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10028",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [],
+  "first": "Multiple Syscalls In GPIO Subsystem Performs No Argument Validation",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10058",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [],
+  "first": "Multiple Syscalls In kscan Subsystem Performs No Argument Validation",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10059",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "mgmt"
+  ],
+  "fixed": [],
+  "first": "UpdateHub Module Explicitly Disables TLS Verification",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10060",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can",
+   "mgmt"
+  ],
+  "fixed": [],
+  "first": "UpdateHub Might Dereference An Uninitialized Pointer",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10061",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "net-app",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [],
+  "first": "Error handling invalid packet sequence",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10062",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can",
+   "mgmt"
+  ],
+  "fixed": [
+   "2.3"
+  ],
+  "first": "Packet length decoding error in MQTT",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10063",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "2.3"
+  ],
+  "first": "Remote Denial of Service in CoAP Option Parsing Due To Integer Overflow",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10064",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Improper Input Frame Validation in ieee802154 Processing",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10065",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [],
+  "first": "OOB Write after not validating user-supplied length (<= 0xffff) and copying to fixed-size buffer (default: 77 bytes) for HCI_ACL packets in bluetooth ",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10066",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Incorrect Error Handling in Bluetooth HCI core",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10067",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [],
+  "first": "Integer Overflow In is_in_region Allows User Thread To Access Kernel Memory",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10068",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "net-app",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [],
+  "first": "Zephyr Bluetooth DLE duplicate requests vulnerability",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10069",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "net-app",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [],
+  "first": "Zephyr Bluetooth unchecked packet data results in denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10070",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "2.3"
+  ],
+  "first": "MQTT buffer overflow on receive buffer",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10071",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "2.3"
+  ],
+  "first": "Insufficient publish message length validation in MQTT",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10072",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [],
+  "first": "All threads can access all socket file descriptors",
+  "embargo": false
+ },
+ {
+  "cve": "2020-10136",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "IP-in-IP protocol routes arbitrary traffic by default zephyrproject",
+  "embargo": false
+ },
+ {
+  "cve": "2020-13598",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "fs"
+  ],
+  "fixed": [],
+  "first": "FS: Buffer Overflow when enabling Long File Names in FAT_FS and calling fs_stat",
+  "embargo": false
+ },
+ {
+  "cve": "2020-13599",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "net-app",
+   "fs",
+   "can",
+   "mgmt"
+  ],
+  "fixed": [],
+  "first": "Security problem with settings and littlefs",
+  "embargo": false
+ },
+ {
+  "cve": "2020-13600",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [],
+  "first": "Malformed SPI in response for eswifi can corrupt kernel memory",
+  "embargo": false
+ },
+ {
+  "cve": "2020-13601",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Possible read out of bounds in dns read",
+  "embargo": false
+ },
+ {
+  "cve": "2020-13602",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [],
+  "first": "Remote Denial of Service in LwM2M do_write_op_tlv",
+  "embargo": false
+ },
+ {
+  "cve": "2020-13603",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Possible overflow in mempool",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3319",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "2.5.0"
+  ],
+  "first": "DOS: Incorrect 802154 Frame Validation for Omitted Source / Dest Addresses",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3320",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Mismatch between validation and handling of 802154 ACK frames, where ACK frames are considered during validation, but not during actual processing, le",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3321",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Incomplete check of minimum IEEE 802154 fragment size leading to an integer underflow.",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3323",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "2.5.0"
+  ],
+  "first": "Integer Underflow in 6LoWPAN IPHC Header Uncompression",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3430",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "Assertion reachable with repeated LL_CONNECTION_PARAM_REQ.",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3431",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "BT: Assertion failure on repeated LL_FEATURE_REQ",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3432",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "Invalid interval in CONNECT_IND leads to Division by Zero",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3433",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "BT: Invalid channel map in CONNECT_IND results to Deadlock",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3434",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "L2CAP: Stack based buffer overflow in le_ecred_conn_req()",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3435",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "L2CAP: Information leakage in le_ecred_conn_req()",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3436",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "Bluetooth: Possible to overwrite an existing bond during keys distribution phase when the identity address of the bond is known",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3454",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "Truncated L2CAP K-frame causes assertion failure",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3455",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "Disconnecting L2CAP channel right after invalid ATT request leads freeze",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3510",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "2.7.0"
+  ],
+  "first": "Zephyr JSON decoder incorrectly decodes array of array",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3581",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "HCI data not properly checked leads to memory overflow in the Bluetooth stack",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3625",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "usb"
+  ],
+  "fixed": [
+   "2.6.0"
+  ],
+  "first": "Buffer overflow in Zephyr USB DFU DNLOAD",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3835",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "usb"
+  ],
+  "fixed": [
+   "3.0.0"
+  ],
+  "first": "Buffer overflow in Zephyr USB device class",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3861",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "usb"
+  ],
+  "fixed": [
+   "3.0.0"
+  ],
+  "first": "Buffer overflow in the RNDIS USB device class",
+  "embargo": false
+ },
+ {
+  "cve": "2021-3966",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "usb"
+  ],
+  "fixed": [
+   "3.0.0"
+  ],
+  "first": "Usb bluetooth device ACL read cb buffer overflow",
+  "embargo": false
+ },
+ {
+  "cve": "2022-0553",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "3.0.0"
+  ],
+  "first": "Possible to retrieve unencrypted firmware image",
+  "embargo": false
+ },
+ {
+  "cve": "2022-1041",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "3.1.0"
+  ],
+  "first": "Out-of-bound write vulnerability in the Bluetooth Mesh core stack can be triggered during provisioning",
+  "embargo": false
+ },
+ {
+  "cve": "2022-1042",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "3.1.0"
+  ],
+  "first": "Out-of-bound write vulnerability in the Bluetooth Mesh core stack can be triggered during provisioning",
+  "embargo": false
+ },
+ {
+  "cve": "2022-1841",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "3.1.0"
+  ],
+  "first": "Out-of-Bound Write in tcp_flags",
+  "embargo": false
+ },
+ {
+  "cve": "2022-2741",
+  "mem": false,
+  "subs": [
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "3.2.0"
+  ],
+  "first": "can: denial-of-service can be triggered by a crafted CAN frame",
+  "embargo": false
+ },
+ {
+  "cve": "2022-2993",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.2.0"
+  ],
+  "first": "bt: host: Wrong key validation check",
+  "embargo": false
+ },
+ {
+  "cve": "2022-3806",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "DoS: Invalid Initialization in le_read_buffer_size_complete()",
+  "embargo": false
+ },
+ {
+  "cve": "2023-0396",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [],
+  "first": "Buffer Overreads in Bluetooth HCI",
+  "embargo": false
+ },
+ {
+  "cve": "2023-0397",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "3.3.0"
+  ],
+  "first": "DoS: Invalid Initialization in le_read_buffer_size_complete()",
+  "embargo": false
+ },
+ {
+  "cve": "2023-0779",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "shell"
+  ],
+  "fixed": [
+   "3.3.0"
+  ],
+  "first": "net: shell: Improper input validation",
+  "embargo": false
+ },
+ {
+  "cve": "2023-1901",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.4.0"
+  ],
+  "first": "HCI send_sync Dangling Semaphore Reference Re-use",
+  "embargo": false
+ },
+ {
+  "cve": "2023-1902",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.4.0"
+  ],
+  "first": "HCI Connection Creation Dangling State Reference Re-use",
+  "embargo": false
+ },
+ {
+  "cve": "2023-3725",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Potential buffer overflow vulnerability in the Zephyr CANbus subsystem.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4257",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "shell",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Unchecked user input length in the Zephyr WiFi shell module can cause buffer overflows.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4258",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "bt: mesh: vulnerability in provisioning protocol implementation on provisionee side",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4259",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Buffer overflow vulnerabilities in the Zephyr eS-WiFi driver",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4260",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "fs"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Off-by-one buffer overflow vulnerability in the Zephyr FS subsystem",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4262",
+  "mem": false,
+  "subs": [],
+  "fixed": [],
+  "first": "- This issue has been determined to be a false positive after further analysis.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4263",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Potential buffer overflow vulnerability in the Zephyr IEEE 802.15.4 nRF 15.4 driver.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4264",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Potential buffer overflow vulnerabilities in the Zephyr Bluetooth subsystem",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4265",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "usb"
+  ],
+  "fixed": [
+   "3.4.0"
+  ],
+  "first": "Two potential buffer overflow vulnerabilities in Zephyr USB code",
+  "embargo": false
+ },
+ {
+  "cve": "2023-4424",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "bt: hci: DoS and possible RCE",
+  "embargo": false
+ },
+ {
+  "cve": "2023-5055",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "L2CAP: Possible Stack based buffer overflow in le_ecred_reconf_req()",
+  "embargo": false
+ },
+ {
+  "cve": "2023-5139",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Potential buffer overflow vulnerability in the Zephyr STM32 Crypto driver.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-5184",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Potential signed to unsigned conversion errors and buffer overflow vulnerabilities in the Zephyr IPM driver",
+  "embargo": false
+ },
+ {
+  "cve": "2023-5563",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "The SJA1000 CAN controller driver backend automatically attempts to recover from a bus-off event when built with CONFIG_CAN_AUTO_BUS_OFF_RECOVERY=y. T",
+  "embargo": false
+ },
+ {
+  "cve": "2023-5753",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.5.0"
+  ],
+  "first": "Potential buffer overflow vulnerabilities in the Zephyr Bluetooth subsystem source code when asserts are disabled.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-5779",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.6.0"
+  ],
+  "first": "Out of bounds issue in remove_rx_filter in multiple can drivers.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-6249",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "3.6.0"
+  ],
+  "first": "Signed to unsigned conversion problem in esp32_ipm_send may lead to buffer overflow",
+  "embargo": false
+ },
+ {
+  "cve": "2023-6749",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "shell",
+   "fs"
+  ],
+  "fixed": [
+   "3.6.0"
+  ],
+  "first": "Potential buffer overflow due unchecked data coming from user input in settings shell.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-6881",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "fs"
+  ],
+  "fixed": [
+   "3.6.0"
+  ],
+  "first": "Potential buffer overflow vulnerability in Zephyr fuse file system.",
+  "embargo": false
+ },
+ {
+  "cve": "2023-7060",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "3.6.0"
+  ],
+  "first": "Missing Security Control in Zephyr OS IP Packet Handling",
+  "embargo": false
+ },
+ {
+  "cve": "2024-1638",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.6.0"
+  ],
+  "first": "Bluetooth characteristic LESC security requirement not enforced without additional flags",
+  "embargo": false
+ },
+ {
+  "cve": "2024-3077",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "Bluetooth: Integer underflow in gatt_find_info_rsp. A malicious Bluetooth LE device can crash Bluetooth LE victim device by sending malformed gatt pac",
+  "embargo": false
+ },
+ {
+  "cve": "2024-3332",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "Bluetooth: DoS caused by null pointer dereference.",
+  "embargo": false
+ },
+ {
+  "cve": "2024-4785",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "Bluetooth: Missing Check in LL_CONNECTION_UPDATE_IND Packet Leads to Division by Zero",
+  "embargo": false
+ },
+ {
+  "cve": "2024-5754",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "BT: Encryption procedure host vulnerability",
+  "embargo": false
+ },
+ {
+  "cve": "2024-5931",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "BT: Unchecked user input in bap_broadcast_assistant",
+  "embargo": false
+ },
+ {
+  "cve": "2024-6135",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "BT:Classic: Multiple missing buf length checks",
+  "embargo": false
+ },
+ {
+  "cve": "2024-6137",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "BT: Classic: SDP OOB access in get_att_search_list",
+  "embargo": false
+ },
+ {
+  "cve": "2024-6258",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "BT: Missing length checks of net_buf in rfcomm_handle_data",
+  "embargo": false
+ },
+ {
+  "cve": "2024-6259",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "BT: HCI: adv_ext_report Improper discarding in adv_ext_report",
+  "embargo": false
+ },
+ {
+  "cve": "2024-6442",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "Bluetooth: ASCS Unchecked tailroom of the response buffer",
+  "embargo": false
+ },
+ {
+  "cve": "2024-6443",
+  "mem": false,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "zephyr: out-of-bound read in utf8_trunc",
+  "embargo": false
+ },
+ {
+  "cve": "2024-6444",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "3.7.0"
+  ],
+  "first": "Bluetooth: ots: missing buffer length check",
+  "embargo": false
+ },
+ {
+  "cve": "2024-8798",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.0.0"
+  ],
+  "first": "Bluetooth: classic: avdtp: missing buffer length check",
+  "embargo": false
+ },
+ {
+  "cve": "2024-10395",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.0.0"
+  ],
+  "first": "net: lib: http_server: Buffer Under-read",
+  "embargo": false
+ },
+ {
+  "cve": "2024-11263",
+  "mem": false,
+  "subs": [
+   "net-app",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.0.0"
+  ],
+  "first": "arch: riscv: userspace: potential security risk when CONFIG_RISCV_GP=y",
+  "embargo": false
+ },
+ {
+  "cve": "2025-1673",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.1.0"
+  ],
+  "first": "Out of bounds read when calling crc16_ansi and strlen in dns_validate_msg",
+  "embargo": false
+ },
+ {
+  "cve": "2025-1674",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.1.0"
+  ],
+  "first": "Out of bounds read when unpacking DNS answers",
+  "embargo": false
+ },
+ {
+  "cve": "2025-1675",
+  "mem": true,
+  "subs": [
+   "net-app"
+  ],
+  "fixed": [
+   "4.1.0"
+  ],
+  "first": "Out of bounds read in dns_copy_qname",
+  "embargo": false
+ },
+ {
+  "cve": "2025-2962",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.2.0"
+  ],
+  "first": "Infinite loop in dns_copy_qname",
+  "embargo": false
+ },
+ {
+  "cve": "2025-7403",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.2.0"
+  ],
+  "first": "Bluetooth: bt_conn_tx_processor unsafe handling",
+  "embargo": false
+ },
+ {
+  "cve": "2025-10456",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.2.0"
+  ],
+  "first": "Bluetooth: Semi-Arbitrary ability to make the BLE Target send disconnection requests",
+  "embargo": false
+ },
+ {
+  "cve": "2025-10457",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.2.0"
+  ],
+  "first": "Bluetooth: Out-Of-Context le_conn_rsp handling",
+  "embargo": false
+ },
+ {
+  "cve": "2025-10458",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.2.0"
+  ],
+  "first": "Bluetooth: le_conn_rsp does not sanitize CID, MTU, MPS values",
+  "embargo": false
+ },
+ {
+  "cve": "2025-9408",
+  "mem": false,
+  "subs": [
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.3.0"
+  ],
+  "first": "Userspace privilege escalation vulnerability on Cortex M",
+  "embargo": false
+ },
+ {
+  "cve": "2025-9557",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.3.0"
+  ],
+  "first": "Bluetooth: Mesh: Out-of-Bound Write in gen_prov_cont",
+  "embargo": false
+ },
+ {
+  "cve": "2025-9558",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.3.0"
+  ],
+  "first": "Bluetooth: Mesh: Out-of-Bound Write in gen_prov_start",
+  "embargo": false
+ },
+ {
+  "cve": "2025-12035",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.3.0"
+  ],
+  "first": "Bluetooth: Integer Overflow in Bluetooth Classic (BR/EDR) L2CAP",
+  "embargo": false
+ },
+ {
+  "cve": "2025-12890",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "net-app"
+  ],
+  "fixed": [
+   "4.2.0"
+  ],
+  "first": "Bluetooth: peripheral: Invalid handling of malformed connection request",
+  "embargo": false
+ },
+ {
+  "cve": "2025-12899",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.3.0"
+  ],
+  "first": "net: icmp: Out of bound memory read",
+  "embargo": false
+ },
+ {
+  "cve": "2026-0849",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "crypto: ATAES132A response length allows stack buffer overflow",
+  "embargo": false
+ },
+ {
+  "cve": "2026-1677",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "net: TLS 1.2 connections allowed on TLS 1.3 sockets",
+  "embargo": false
+ },
+ {
+  "cve": "2026-1678",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "dns: memory\u2011safety issue in the DNS name parser",
+  "embargo": false
+ },
+ {
+  "cve": "2026-1679",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "The eswifi socket offload driver copies user-provided payloads into a fixed buffer without checking available space; oversized sends overflow eswifi->",
+  "embargo": false
+ },
+ {
+  "cve": "2026-1681",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "shell"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "net: Stack Overflow with Ping (to own IP Address) via Shell",
+  "embargo": false
+ },
+ {
+  "cve": "2026-2411",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth GATT notify/indicate enforces the wrong attribute's permissions, bypassing encryption/authentication requirements on characteristic values",
+  "embargo": false
+ },
+ {
+  "cve": "2026-4179",
+  "mem": false,
+  "subs": [
+   "net-app",
+   "usb",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "stm32: usb: Infinite while loop in Interrupt Handler",
+  "embargo": false
+ },
+ {
+  "cve": "2026-5066",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "net: sockets: tls: Potential out-of-bounds write/read in socket_op_vtable::connect function",
+  "embargo": false
+ },
+ {
+  "cve": "2026-5067",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "Out-of-bounds read/write in HTTP WebSocket upgrade via non-null-terminated Sec-WebSocket-Key",
+  "embargo": false
+ },
+ {
+  "cve": "2026-5068",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "Bluetooth: L2CAP LE CoC: remote out-of-bounds write via segmentation counter stored in net_buf user_data",
+  "embargo": false
+ },
+ {
+  "cve": "2026-5071",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "can: Local Denial of Service via SocketCAN Send",
+  "embargo": false
+ },
+ {
+  "cve": "2026-5072",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "net: ptp: Potential Denial of Service via PTP Interval Shift",
+  "embargo": false
+ },
+ {
+  "cve": "2026-5589",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "Bluetooth: Mesh: Out-of-bounds write caused by an integer underflow",
+  "embargo": false
+ },
+ {
+  "cve": "2026-5590",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "net: ip/tcp: Null pointer dereference can be triggered by a race condition",
+  "embargo": false
+ },
+ {
+  "cve": "2026-6682",
+  "mem": true,
+  "subs": [
+   "usb",
+   "fs",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Integer overflow in FatFs FAT32 volume mount (mount_volume) yields an attacker-controlled file size and out-of-bounds access in Zephyr",
+  "embargo": false
+ },
+ {
+  "cve": "2026-6683",
+  "mem": false,
+  "subs": [
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Divide-by-zero in FatFs exFAT sync (sync_fs) crashes Zephyr on a crafted exFAT volume",
+  "embargo": false
+ },
+ {
+  "cve": "2026-6685",
+  "mem": true,
+  "subs": [
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Integer underflow in FatFs dirty-sector cache (f_read/f_write) causes wrong-sector I/O on crafted fragmented media in Zephyr",
+  "embargo": false
+ },
+ {
+  "cve": "2026-6686",
+  "mem": true,
+  "subs": [
+   "fs",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "FatFs f_lseek past end-of-file exposes uninitialized/stale cluster contents (deleted file data) in Zephyr",
+  "embargo": false
+ },
+ {
+  "cve": "2026-6687",
+  "mem": true,
+  "subs": [
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stack buffer overflow in FatFs exFAT volume-label read (f_getlabel) via an unvalidated on-disk length in Zephyr",
+  "embargo": false
+ },
+ {
+  "cve": "2026-6688",
+  "mem": true,
+  "subs": [
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in POSIX readdir() when a directory entry name exceeds NAME_MAX",
+  "embargo": false
+ },
+ {
+  "cve": "2026-7007",
+  "mem": false,
+  "subs": [
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Division by zero in Zephyr ext2 superblock parsing allows DoS via crafted filesystem image",
+  "embargo": false
+ },
+ {
+  "cve": "2026-7656",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Broken IPv6 Neighbor Discovery input validation allows spoofed RA/NS/NA acceptance in Zephyr net stack",
+  "embargo": false
+ },
+ {
+  "cve": "2026-8023",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Path traversal in Zephyr HTTP server static-filesystem resource handler allows unauthenticated remote arbitrary file read",
+  "embargo": false
+ },
+ {
+  "cve": "2026-8718",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in DTLS peer Connection ID getsockopt (``TLS_DTLS_PEER_CID_VALUE``) in Zephyr net sockets/TLS",
+  "embargo": false
+ },
+ {
+  "cve": "2026-9263",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Bluetooth Controller ISOAL framed RX reassembly leaks adjacent memory into host HCI ISO packets",
+  "embargo": false
+ },
+ {
+  "cve": "2026-9728",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "TOCTOU race in mbox_send syscall verifier allows userspace to leak kernel memory",
+  "embargo": false
+ },
+ {
+  "cve": "2026-9771",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing device-pointer validation in flash_copy() syscall allows userspace privilege escalation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10593",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Remotely triggerable NULL-pointer dereference in Bluetooth LE Audio BAP unicast client QoS-state handling",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10634",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free in Zephyr native TCP ``net_tcp_foreach()`` due to dropping ``tcp_lock`` during the callback",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10635",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Dangling memory-domain pointer (use-after-free) in Xtensa MMU page-table code on memory-domain de-init",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10636",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free in Zephyr IPv4 IGMP send path (``igmp_send``)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10637",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free of ``net_pkt`` in IPv6 MLD send path triggerable by a link-local MLD Query",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10638",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free in Zephyr ICMPv6 RX path when updating statistics after sending an echo reply or error",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10639",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free reading ``net_pkt_iface()`` of a sent ICMPv4 echo-reply packet in ``icmpv4_handle_echo_request()``",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10640",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free reading ``net_pkt`` ``iface`` after send in IPv6 Neighbor Discovery (``ipv6_nbr.c``)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10641",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in Bluetooth HFP Hands-Free CIND indicator parsing (cind_handle_values)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10642",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "shell",
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Unbounded TX busy-loop DoS in Zephyr PL011 UART driver under CTS hardware flow control",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10643",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds heap write in Zephyr ``recvmsg()`` ancillary-data path (``insert_pktinfo`` undersizes the control-buffer capacity check)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10644",
+  "mem": true,
+  "subs": [
+   "shell",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in Microchip SERCOM-G1 (PIC32CM-JH) async UART RX with 1-byte buffer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10645",
+  "mem": true,
+  "subs": [
+   "fs",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Zephyr ext2 directory entry traversal from a crafted filesystem image",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10646",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-return in ``zsock_getaddrinfo()`` when a timed-out DNS query is retried without cancellation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10647",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "usb",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Deadlock denial of service in USB CDC-NCM device class on TX enqueue failure",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10648",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "shell",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL-pointer dereference in MCUmgr serial/console SMP transport on buffer-pool exhaustion",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10651",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Bluetooth Classic SDP attribute parsing (``bt_sdp_parse_attribute``)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10652",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Zephyr DNS resolver TXT/SRV record parsing (unvalidated ``rdlength``)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10653",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Non-atomic ``net_buf`` reference counts cause double-free / free-list corruption under concurrent unref",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10654",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "RFCOMM session-disconnect race leaks session/L2CAP and denies further RFCOMM service in Zephyr Bluetooth Classic",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10655",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free race in SNTP async client when closing the socket while the socket service is still polling it",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10656",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL-pointer dereference DoS in MAX32 USB device controller transfer-completion handlers",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10657",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Zephyr DNS resolver mDNS suffix check (memcmp past string NUL)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10658",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds access in Bluetooth ISO receive (``bt_iso_recv``) due to missing SDU-header length validation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10659",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL pointer dereference in Zephyr Dhara FTL disk driver on flash read error during journal resume",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10660",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Shared reassembly buffer in Bluetooth BAP Broadcast Assistant enables cross-connection memory corruption",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10663",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free / double-free of the root USB device in the experimental USB host stack",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10664",
+  "mem": true,
+  "subs": [
+   "shell",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in nRF70 Wi-Fi driver power-save event handler (unbounded TWT flow count)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10665",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Heap buffer overflow on WireGuard receive path via unbounded incoming packet length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10666",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stack buffer overflow in ``net_ipaddr_parse()`` IPv4 address-with-port parsing in ``subsys/net/ip/utils.c``",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10667",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "SMP use-after-free in Zephyr ``CONFIG_USERSPACE`` dynamic kernel-object tracking, reachable from unprivileged user threads",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10668",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Host-triggerable control-endpoint wedge (DoS) in Nuvoton NuMaker HSUSBD UDC driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10669",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Xtensa MPU ``arch_buffer_validate()`` integer-overflow lets a user thread bypass syscall pointer validation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10670",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "User-triggerable kernel NULL-pointer dereference (DoS) in ``k_thread_name_copy()`` syscall verifier",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10671",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "User thread can re-initialize an in-use ``k_pipe``, corrupting kernel wait queues (``CONFIG_USERSPACE``)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10672",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Unterminated URI buffer causes out-of-bounds read in LwM2M firmware pull (Package URI)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10673",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in ADIN2111/ADIN1110 OA SPI Ethernet RX frame reassembly",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10674",
+  "mem": false,
+  "subs": [
+   "shell",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "DoS (hard fault) in NXP LPUART driver: unsupported runtime UART config leaves clocks disabled",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10675",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Mesh PB-ADV: invalidated provisioning link kept alive indefinitely, blocking (re)provisioning (DoS)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10677",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Kernel heap memory leak in ``z_vrfy_k_poll()`` lets an unprivileged user thread exhaust the kernel resource pool",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10678",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL-pointer / out-of-bounds write in Zephyr MCTP I2C+GPIO target binding driven by an unauthenticated I2C controller",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10679",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Divide-by-zero in DesignWare SPI driver reachable from spi_transceive syscall (local DoS)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10680",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds access in Zephyr BR/EDR L2CAP configuration request handling via ``uint16_t`` length underflow",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10681",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "SMP race in ``thread_idx_alloc()`` lets concurrent ``k_object_alloc(K_OBJ_THREAD)`` callers share a kernel-object permission slot",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10682",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in Zephyr ``log_filter_set`` syscall verifier reachable from userspace",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10683",
+  "mem": true,
+  "subs": [
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "DesignWare I2C target driver can be wedged into a permanent stuck state by an on-bus master (DoS)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10684",
+  "mem": true,
+  "subs": [
+   "shell"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in coredump shell when printing stored-dump target code",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10685",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free of GATT subscribe params in Bluetooth host CCC-write response handler",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10686",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing hop-limit decrement on IPv6 forwarding path allows unbounded packet looping (DoS) in Zephyr routers",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10687",
+  "embargo": true
+ },
+ {
+  "cve": "2026-10772",
+  "embargo": true
+ },
+ {
+  "cve": "2026-10773",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in DHCPv4 client message-type name lookup (net_dhcpv4_msg_type_name)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10774",
+  "mem": false,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "PSA key-slot leak in Bluetooth Mesh subnet deletion leading to resource-exhaustion DoS",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10848",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Zephyr OCPP 1.6 RPC message parser (parse_rpc_msg)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-10849",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Heap out-of-bounds write in Zephyr hawkBit OTA client when terminating server response body",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11368",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free in Bluetooth host ATT TX completion on disconnect mid-transfer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11742",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free race in kernel ``k_queue_peek_head/tail`` due to missing spinlock",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11743",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing negative-offset/overflow check in SF32LB MPI QSPI NOR flash driver allows out-of-bounds read and write",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11809",
+  "mem": true,
+  "subs": [
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "UpdateHub probe: uninitialized-heap out-of-bounds read of network-supplied metadata",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11810",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "can",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL-pointer dereference in UpdateHub OTA agent on empty inner metadata array (remote DoS)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11811",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Socket file-descriptor leak in UpdateHub OTA client start_coap_client() leading to resource-exhaustion DoS",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11812",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "shell",
+   "kernel/syscall",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "UpdateHub: race condition on shared context causes out-of-bounds write and DoS",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11893",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Double free / use-after-free in Bouffalo Lab HCI driver send() error paths (hci_bflb)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11894",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Double-free / use-after-free in Realtek BEE Bluetooth HCI driver ``send()`` error paths",
+  "embargo": false
+ },
+ {
+  "cve": "2026-11985",
+  "mem": false,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Cross-thread FPU register leak on ARM when FPU enabled without register sharing",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12051",
+  "mem": true,
+  "subs": [
+   "usb"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL pointer dereference in USB DFU device_next download handler (handle_download)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12052",
+  "mem": true,
+  "subs": [
+   "usb"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in USB CDC NCM control handler when host wLength is smaller than the response",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12232",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read via unvalidated stream_id in Intel ALH DAI get_properties",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12233",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Uninitialized mutex in TLS trusted-credential backend causes kernel NULL-deref DoS under contention",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12234",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "TOCTOU double-fetch in ``zsock_sendmsg``/``recvmsg`` userspace verifiers allows kernel-heap out-of-bounds write",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12235",
+  "mem": true,
+  "subs": [],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in Xtensa llext PLT relocation from malformed ELF (CWE-787)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12236",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Infinite loop (DoS) in Bluetooth GATT client parsing of Read-By-Type responses with zero data length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12363",
+  "mem": true,
+  "subs": [],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in LoRaWAN fragmented transport from a fragment index of 0",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12364",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing user-space pointer validation in logging syscall z_log_msg_static_create allows kernel memory disclosure and denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12365",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free in Zephyr delayable work-queue cancellation under SMP timing race",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12366",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free freeing an armed dynamically-allocated k_timer in Zephyr userspace object disposal",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12519",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds stack read and write in Zephyr WNC-M14A2A modem socket-notify parsing",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12520",
+  "mem": true,
+  "subs": [
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stack buffer overflow and off-by-one writes in Zephyr HL7800 modem AT response handlers",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12521",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Zephyr HTTP server kernel timeout-list corruption on spurious zsock_poll() return",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12522",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stack buffer overflow in Zephyr hl7800 modem driver parsing network-supplied +CGCONTRDP address fields",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12629",
+  "mem": false,
+  "subs": [
+   "shell",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "PL011 UART error interrupts never cleared, enabling an external-peer interrupt-storm denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12630",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "6LoWPAN IPHC uncompression out-of-bounds read on reserved destination addressing mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12631",
+  "mem": false,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Broken access-control denial in k_thread_join/k_thread_abort syscall validation in Zephyr kernel",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12632",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Zephyr PTP message parsing from unvalidated message type",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12633",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in IPv6 6LoWPAN Context Option handling via unauthenticated Router Advertisement",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12634",
+  "mem": true,
+  "subs": [
+   "fs",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds stack write in the settings NVS backend from over-reported nvs_read length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-12999",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Infineon Airoc Wi-Fi driver leaks TX buffers on send failure, leading to permanent pool exhaustion",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13212",
+  "mem": true,
+  "subs": [
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Zephyr virtio driver calls an arbitrary function pointer from an out-of-range used-ring descriptor id",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13213",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth HAS: NULL-pointer dereference DoS when a bonded peer reconnects before bt_has_register",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13214",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stack buffer overflow in OCPP GetConfiguration key parsing",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13215",
+  "mem": true,
+  "subs": [
+   "fs",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Zephyr ext2 mount: unvalidated superblock block size causes out-of-bounds write from a crafted filesystem image",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13216",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds stack write in Zephyr virtio PCI driver from unvalidated device-supplied capability length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13217",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL-pointer dereference in Zephyr OCPP CALLRESULT parsing via unchecked strtok_r/atoi",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13343",
+  "mem": true,
+  "subs": [],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Uninitialised stack memory disclosure in the MIDI 2.0 UMP Stream responder",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13351",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.4.0"
+  ],
+  "first": "net: Maliciously fragmented IPv6 packets can prevent receiving/processing future incoming packets",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13478",
+  "mem": true,
+  "subs": [
+   "fs",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Zephyr ext2 block-bitmap validation from a crafted s_blocks_count",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13479",
+  "mem": true,
+  "subs": [],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in LoRaWAN clock-sync AppTimeAns downlink handler",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13480",
+  "mem": true,
+  "subs": [],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in LoRaWAN fragmented data block transport (FUOTA) downlink handler",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13481",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in PTP management TLV TIME parsing in Zephyr net PTP",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13734",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Zephyr WireGuard mutates peer state before anti-replay check, enabling capture-replay endpoint hijack",
+  "embargo": false
+ },
+ {
+  "cve": "2026-13735",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "WireGuard keepalive transport-data messages accepted without Poly1305 authentication",
+  "embargo": false
+ },
+ {
+  "cve": "2026-14366",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "SiWx91x WiFi driver double-unref / use-after-free of caller-owned TX net_pkt",
+  "embargo": false
+ },
+ {
+  "cve": "2026-14367",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "I3C IBI work-node free-list data race between ISR and workqueue thread",
+  "embargo": false
+ },
+ {
+  "cve": "2026-14368",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Off-by-one out-of-bounds NUL write in Zephyr LwM2M JSON string parser",
+  "embargo": false
+ },
+ {
+  "cve": "2026-14696",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Ethernet bridge RX packet leak enables denial of service via RX buffer-pool exhaustion",
+  "embargo": false
+ },
+ {
+  "cve": "2026-14697",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "IPv6 Neighbor Solicitation packet leak causes TX pool exhaustion denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2026-14986",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in it51xxx I2C target FIFO ISR on oversized write transaction",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15460",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing channel-state validation in Zephyr Bluetooth Classic L2CAP receive path",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15461",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Type confusion in Zephyr HL78xx GNSS NMEA driver causes wild-pointer write from GNSS input",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15890",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "AEAD nonce reuse in Zephyr secure_storage ITS default nonce provider due to missing thread synchronization",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15891",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL pointer dereference in Zephyr MQTT-SN client when removing a non-responsive gateway",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15892",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "shell",
+   "fs",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Heap memory leak in mcumgr settings-management handlers on access-hook rejection leads to denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15893",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Zephyr IPv6 Neighbor Discovery zero reachable time from crafted Router Advertisement causes assertion/DoS",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15894",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Mesh solicitation PDU stack buffer overflow via oversized advertisement",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15923",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Infinite loop denial of service in Zephyr SDIO byte-I/O from a card-supplied zero max_blk_size",
+  "embargo": false
+ },
+ {
+  "cve": "2026-15924",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "fs"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free / double-free from unsynchronized concurrent access to the TLS client session cache in Zephyr sockets",
+  "embargo": false
+ },
+ {
+  "cve": "2026-16147",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "it82xx2 USB device controller submits incomplete OUT transfer buffers, causing use-after-free and event-list corruption",
+  "embargo": false
+ },
+ {
+  "cve": "2026-16148",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Kernel panic in the it82xx2 USB device controller driver via re-initialization of a busy delayable work item",
+  "embargo": false
+ },
+ {
+  "cve": "2026-16511",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Unvalidated user pointers in RTIO syscall verifiers allow a user-mode thread to write kernel memory",
+  "embargo": false
+ },
+ {
+  "cve": "2026-16512",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in the Zephyr gPTP receive path when handling short Ethernet frames",
+  "embargo": false
+ },
+ {
+  "cve": "2026-16513",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing write validation of user-supplied handle pointer in the RTIO syscall verifier allows arbitrary kernel write",
+  "embargo": false
+ },
+ {
+  "cve": "2026-16514",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in gPTP Announce path-trace validation via unvalidated stepsRemoved",
+  "embargo": false
+ },
+ {
+  "cve": "2026-16515",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "ICMPv6 error messages sent for multicast-destined packets and non-unique source addresses enable network amplification in Zephyr's IPv6 stack",
+  "embargo": false
+ },
+ {
+  "cve": "2026-17050",
+  "mem": true,
+  "subs": [
+   "usb"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Double free of the USB host configuration descriptor when device enumeration fails",
+  "embargo": false
+ },
+ {
+  "cve": "2026-17051",
+  "mem": true,
+  "subs": [
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the Intel SEDI IPM driver from an unvalidated inbound doorbell length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-17052",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing user-pointer validation in tgpio_pin_read_ts_ec syscall handler allows arbitrary supervisor-memory write from userspace",
+  "embargo": false
+ },
+ {
+  "cve": "2026-17053",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "SMBus callback-removal syscalls accept an unvalidated user pointer, letting user threads manipulate kernel callback state",
+  "embargo": false
+ },
+ {
+  "cve": "2026-17054",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read and permanent loss of Wi-Fi reception in the ESP-hosted SPI driver's frame reassembly",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18413",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the NXP MCUX LPADC ADC driver due to missing adc_sequence buffer size validation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18414",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the ADI MAX32 ADC driver due to incorrect adc_sequence buffer size validation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18415",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the IEEE 802.15.4 L2 transmit path for oversized non-6LoWPAN frames",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18416",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in CoAP well-known-core Uri-Query href matching (match_path_uri)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18417",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Wild pointer dereference in Zephyr BSD sockets when a TCP listening socket reports an asynchronous error",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18418",
+  "mem": true,
+  "subs": [],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read when the zbus proxy agent IPC backend logs a rejected peer frame's channel name",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18746",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL pointer dereference in Zephyr LwM2M client when the CoAP Block1 context pool is exhausted",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18747",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "shell",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Integer underflow of net_buf length in the MCUmgr serial (SMP over console) transport leads to out-of-bounds read",
+  "embargo": false
+ },
+ {
+  "cve": "2026-18748",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in Bluetooth Classic A2DP codec information element handling",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19184",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the NXP GAU ADC driver due to byte-versus-sample buffer size validation mismatch",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19185",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Unvalidated user-supplied buffer pointers in the I3C do_ccc system call handler allow kernel memory read/write from user mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19186",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Integer underflow in IEEE 802.15.4 frame decryption leads to out-of-bounds read and write",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19569",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Integer overflow in dynamic kernel object allocation allows user-mode threads to corrupt the kernel heap",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19570",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in LE Audio Broadcast Sink when copying BASE subgroup metadata into the BASS receive state",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19571",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Race condition in ITE IT8xxx2 SHI host-command backend lets a second SPI request write an unvalidated length into the in-flight request buffer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19574",
+  "mem": false,
+  "subs": [
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "ARM64 MMU can assign an in-use ASID to a new memory domain, breaking user-mode memory isolation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19575",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Type confusion in the device_deinit system call allows user-mode threads to execute arbitrary kernel code",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19576",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stack out-of-bounds write in the Goodix GT911 touch controller driver from an unvalidated device-reported touch point count",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19577",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read in IPv6 route forwarding when the nexthop neighbor has no link-layer address",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19595",
+  "mem": false,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Zephyr RTIO syscall verifier validates output parameters for read instead of write access",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19669",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Unbounded variable-length array in fuel gauge syscall verifiers allows kernel stack overflow from user mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19673",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read and net_buf length underflow in Zephyr Ethernet L2 when parsing a truncated VLAN header",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19676",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "PECI transfer syscall verifier does not validate embedded user buffer pointers, allowing arbitrary kernel memory read/write from user mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19735",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Predictable TCP initial sequence numbers when the RFC 6528 secret key generation fails silently in the Zephyr TCP stack",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19736",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the NXP MCUX TRNG entropy driver for non-word-multiple request lengths",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19737",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL pointer dereference in the ESP32 I2S driver when triggering an unsupported direction",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19738",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Retained RX node leak and reachable assertion in Bluetooth Controller CIS Create procedures",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19739",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth LE controller leaks a retained RX node when an unexpected LL Control PDU arrives during a Connection Update",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19740",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth LE Controller: retained RX node leak and reachable assertion in the PHY Update procedure",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19741",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "OpenThread joiner autostart uses a publicly documented default Joining Device Credential (PSKd)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19742",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "IPv6 stable and temporary interface identifiers derived from a non-cryptographic PRNG secret key",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19809",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Kernel stack information disclosure in the charger_get_prop() system call handler",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19935",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free of an L2CAP CoC channel object in the Zephyr Bluetooth host: RX work item is not cancelled on channel teardown",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19936",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Mesh delayable message queue: unsynchronized list access leads to NULL pointer dereference",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19937",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Mesh Access layer permanently leaks delayable-message contexts, disabling all model responses",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19938",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use-after-free of an ATT PDU buffer when signing an outgoing Bluetooth ATT Signed Write Command fails",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19939",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Classic AVDTP: stale timeout work on signalling-channel disconnect leads to kernel timeout-list corruption",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19940",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth HFP AG reuses a connection slot while a delayable work item is still armed, corrupting kernel timeout bookkeeping",
+  "embargo": false
+ },
+ {
+  "cve": "2026-19947",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Missing kernel object permission check in devmux syscalls allows unprivileged user threads to retarget a device multiplexer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-75083",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Integer underflow of the radio-reported frame length causes an out-of-bounds write in the NXP KW41Z IEEE 802.15.4 driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-75084",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the TI CC1200 IEEE 802.15.4 driver from an unvalidated radio-supplied packet length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-75085",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds read from received-frame length underflow in the STM32WBA IEEE 802.15.4 driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-76787",
+  "mem": true,
+  "subs": [
+   "net-app",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL pointer dereference in the UpdateHub FOTA client when probe metadata omits sha256sum",
+  "embargo": false
+ },
+ {
+  "cve": "2026-76788",
+  "mem": true,
+  "subs": [],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stack out-of-bounds write in the OSDP Control Panel reply parser",
+  "embargo": false
+ },
+ {
+  "cve": "2026-77684",
+  "mem": false,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Classic HFP Hands-Free: TX buffer leak on RFCOMM disconnect leads to permanent Bluetooth denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2026-77685",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth Classic RFCOMM: integer underflow in the MCC TEST command handler leads to out-of-bounds read disclosed to the peer and out-of-bounds write",
+  "embargo": false
+ },
+ {
+  "cve": "2026-78116",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Double free of an RTIO submission in the Broadcom AFBR-S50 sensor driver data-evaluation error path",
+  "embargo": false
+ },
+ {
+  "cve": "2026-78117",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Race condition on shared HCI TX descriptor in the Infineon PSOC 6 BLESS Bluetooth driver can leak adjacent memory over the air",
+  "embargo": false
+ },
+ {
+  "cve": "2026-78118",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Race condition on kernel wait queues: unlocked z_waitq_head() read in the timer expiration handler can yield a stale or sentinel thread pointer on SMP",
+  "embargo": false
+ },
+ {
+  "cve": "2026-78119",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the Nuvoton NPCX eSPI Target-Attached-Flash receive path from an unvalidated host-supplied packet length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-79976",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "NULL pointer dereference in the MCTP I2C+GPIO target binding triggerable by a peer I2C controller",
+  "embargo": false
+ },
+ {
+  "cve": "2026-79977",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "WireGuard peer endpoint learned from unauthenticated transport-data messages allows off-path tunnel hijack in Zephyr",
+  "embargo": false
+ },
+ {
+  "cve": "2026-79978",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the ADXL345 sensor driver RTIO streaming FIFO read path",
+  "embargo": false
+ },
+ {
+  "cve": "2026-79979",
+  "mem": false,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Stale TLB entries after demand-paging page-out let arm64 user threads access reused physical frames",
+  "embargo": false
+ },
+ {
+  "cve": "2026-79980",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Predictable and reused DHCPv4 transaction identifier allows spoofed DHCP replies to reconfigure gateway and DNS",
+  "embargo": false
+ },
+ {
+  "cve": "2026-79981",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "DNS resolver reuses a single UDP source port for all queries, easing off-path answer spoofing",
+  "embargo": false
+ },
+ {
+  "cve": "2026-79982",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Out-of-bounds write in the USB Bluetooth HCI transport class when a controller-to-host HCI packet exceeds the bulk endpoint maximum packet size",
+  "embargo": false
+ },
+ {
+  "cve": "2026-81038",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth OTS server discloses uninitialized stack memory in failed Calculate Checksum responses",
+  "embargo": false
+ },
+ {
+  "cve": "2026-81039",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Host connection reservation leak when multiple connectable advertising sets share an identity",
+  "embargo": false
+ },
+ {
+  "cve": "2026-82388",
+  "mem": false,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Use of a released HFP HF object after a failed RFCOMM connect in the Bluetooth Classic host",
+  "embargo": false
+ },
+ {
+  "cve": "2026-82389",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Bluetooth Classic HFP AG wipes an object still linked in the SDP request list on connect failure, causing a NULL dereference",
+  "embargo": false
+ },
+ {
+  "cve": "2026-82390",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.5.0"
+  ],
+  "first": "Cross-session AES key confusion in the Espressif ESP32 hardware crypto driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-82391",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "fs"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in Zephyr HTTP/2 server static-filesystem handler via corrupted receive-buffer length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-82961",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Unvalidated pin index in GPIO syscall handlers allows out-of-bounds kernel writes from user mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-82962",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in Zephyr Ethernet L2 when adding the link-layer header to a forwarded packet",
+  "embargo": false
+ },
+ {
+  "cve": "2026-85032",
+  "mem": true,
+  "subs": [
+   "usb",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free in the MCTP over USB binding when the host disables the class while RX parsing is in progress",
+  "embargo": false
+ },
+ {
+  "cve": "2026-85033",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth Classic AVRCP Target: missing TX cleanup on disconnect permanently stalls vendor-dependent responses and leaks them to the next peer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-85034",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in the Bluetooth GATT client: oversized notification and indication values delivered to subscribers",
+  "embargo": false
+ },
+ {
+  "cve": "2026-85035",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free via dynamically allocated message queue retained by the CAN RX filter",
+  "embargo": false
+ },
+ {
+  "cve": "2026-85036",
+  "mem": false,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth Classic AVDTP session reuse re-initializes a queued work item, corrupting the system work queue",
+  "embargo": false
+ },
+ {
+  "cve": "2026-86086",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Unvalidated userspace pointer dereference in zsock_getsockopt syscall verifier allows limited kernel memory disclosure and system halt",
+  "embargo": false
+ },
+ {
+  "cve": "2026-86092",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free in the I2S configure system call when a dynamically allocated memory slab is retained by the driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87038",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Time-of-check/time-of-use double fetch in the Zephyr i3c_transfer() syscall handler allows kernel-mode control-flow hijack from user mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87039",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "I2S configure syscall handler passes an unvalidated user-supplied kernel object pointer to drivers",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87040",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth LE Controller accepts received PDUs whose length field exceeds the configured maximum receive length, causing out-of-bounds read and write",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87041",
+  "mem": false,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Inverted memory-permission check in the RTIO syscall verifier allows a user-mode thread to read and write arbitrary kernel memory",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87042",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Zephyr PTP: unvalidated Delay_Resp message interval lets an on-link peer wedge the PTP thread and flood the network",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87043",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "sys_rand_get() silently returns an unwritten buffer when the entropy device is not ready",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87044",
+  "mem": false,
+  "subs": [
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Memory leak in the Mbed TLS crypto shim on failed cipher/AEAD operations leads to remotely triggered crypto denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2026-87045",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in the Zephyr HTTP/2 server when a header block is completed by a CONTINUATION frame",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90585",
+  "mem": true,
+  "subs": [
+   "shell",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Renesas RA SCI UART driver: unacknowledged receive-error interrupt causes a permanent interrupt storm and CPU lockup",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90586",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Xtensa MMU userspace: uninitialized thread page-table pointer leads to out-of-bounds supervisor-mode writes",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90587",
+  "mem": true,
+  "subs": [
+   "usb"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in the Zephyr USB host stack when a device reports zero configurations",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90588",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds read in Zephyr HTTP client debug logging of response header fields",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90589",
+  "mem": false,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Memory-mapped thread stack is never unmapped when a thread is aborted by another thread, exhausting kernel virtual address space",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90590",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Permanent loss of transmit capability in the NXP ENET QoS Ethernet driver after an Ethernet link drop",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90591",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NXP ENET-QOS Ethernet driver re-arms RX descriptors with a clobbered DMA buffer address on packet drop",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90592",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds read in it51xxx I2C target FIFO ISR on oversized read transaction",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90832",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds read in Bluetooth Host periodic advertising report reassembly due to unvalidated report length",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90833",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Signed offset bypasses bounds check in simulated EEPROM driver, allowing out-of-bounds kernel memory read and write from user mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-90834",
+  "mem": false,
+  "subs": [
+   "shell",
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "UART wide-data syscall verifiers check the 8-bit driver op, allowing a user-mode thread to trigger a NULL function-pointer call in kernel mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-91007",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Arbitrary supervisor-mode function pointer injection via charger_set_prop() syscall in the charger driver API",
+  "embargo": false
+ },
+ {
+  "cve": "2026-92241",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth Classic AVRCP browsing channel can deadlock the Bluetooth receive thread, hanging the host",
+  "embargo": false
+ },
+ {
+  "cve": "2026-92242",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Permanent Bluetooth host hang via GOEP L2CAP RX buffer pool exhaustion",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93466",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Integer wraparound in bbram_read and bbram_write syscalls allows user threads to read and overwrite kernel memory below the BBRAM region",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93666",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth Classic SDP client can deadlock the Bluetooth workqueue on buffer allocation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93667",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Function pointer type confusion in Zephyr Virtual L2 when a VLAN-tagged frame finds no handling virtual interface",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93668",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth BR/EDR SDP server blocks the Bluetooth workqueue indefinitely when the SDP buffer pool is empty",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93669",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in the ITE IT8xxx2 SHI host-command backend when a host transaction arrives before backend initialization",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93670",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in the DesignWare I3C driver when the device address table is full",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93671",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds read logging a mismatched Sec-WebSocket-Accept header in the Zephyr websocket client",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93672",
+  "mem": true,
+  "subs": [
+   "bluetooth"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in the Bluetooth host ATT request lookup (bt_att_find_req_by_user_data)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-93673",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "usb"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "WebSocket client accepts a handshake without verifying the full Sec-WebSocket-Accept value",
+  "embargo": false
+ },
+ {
+  "cve": "2026-95821",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Dangling stack pointer left installed as TCP receive callback after a failed SOCKS5 handshake",
+  "embargo": false
+ },
+ {
+  "cve": "2026-95822",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds read and kernel stack disclosure in the SOCKS5 client when the destination address family differs from the proxy address family",
+  "embargo": false
+ },
+ {
+  "cve": "2026-95823",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free and net_buf leak in Zephyr TCP header linearization (tcp_pkt_linearize)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-95824",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Infinite loop in IPv6 Router Advertisement handling when the RA omits the source link-layer address option",
+  "embargo": false
+ },
+ {
+  "cve": "2026-95825",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Reference-count underflow in Zephyr network interface address removal releases an IP address that is still in use",
+  "embargo": false
+ },
+ {
+  "cve": "2026-95826",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in the SMSC911x Ethernet driver when transmitting frames larger than the staging buffer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-95827",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Network packet reference leak in IPv6 Router Advertisement handling leads to buffer pool exhaustion",
+  "embargo": false
+ },
+ {
+  "cve": "2026-100374",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Missing user buffer validation in SMBus block read and block process call syscalls allows kernel memory writes",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102948",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in Bluetooth LE Audio callbacks on BR/EDR connections",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102949",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Stale completion after I2C timeout causes use-after-return of transfer buffer in Intel SEDI I2C driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102950",
+  "mem": true,
+  "subs": [
+   "fs"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "ZMS mount recovery treats stored value data as allocation table entries, allowing forged entries and storage corruption",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102951",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Agilex5 System Manager registers mapped read/write for user mode threads",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102952",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "TFTP client accepts a transfer from any source, allowing hijack of TFTP get/put",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102953",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free of control transfer buffer on timeout in USB host usbh_req_setup",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102954",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write from peripheral-supplied block count in STM32 SMBus driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102955",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "OpenThread RCP transmits MAC-secured 802.15.4 frames without applying the MAC key when using the PSA crypto backend",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102956",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Ethernet L2 net_pkt reference-count error on ARP request send failure can free an unrelated packet",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102957",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "PWM capture syscall leaves callback armed on a dead kernel stack frame when called with K_NO_WAIT",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102958",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in I3C CCC handling reachable from user mode via the i3c_do_ccc() syscall",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102959",
+  "mem": true,
+  "subs": [
+   "shell",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Stack use-after-return on RX timeout in Grow R502-A fingerprint sensor driver",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102960",
+  "mem": true,
+  "subs": [
+   "shell",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Stack buffer overflow in Grow R502-A fingerprint sensor driver UART RX handler",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102961",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Race between IP fragment reassembly and its timeout handler causes use-after-free in the Zephyr IPv6, IPv4 and 6LoWPAN stacks",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102962",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "net-ip",
+   "shell",
+   "can",
+   "mgmt"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "MCUmgr SMP client accepts responses from any transport, allowing spoofed command results",
+  "embargo": false
+ },
+ {
+  "cve": "2026-102963",
+  "mem": true,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-return in getaddrinfo() when a DNS query that followed a CNAME cannot be cancelled",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104376",
+  "mem": true,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free write through dangling object-core list node in Zephyr kernel obj_core",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104377",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds read via unterminated TFTP ERROR message in Zephyr TFTP client",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104378",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in DesignWare I3C driver direct CCC handling via unbounded target count",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104379",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free of transmitted IPv6 packet in Zephyr net_if_try_send_data",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104928",
+  "mem": false,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Kernel object validation bypass in k_thread_stack_space_get syscall verifier with CONFIG_NO_RUNTIME_CHECKS",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104929",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Remote Bluetooth RX livelock in STM32WBA HCI driver when receive errors are reported as busy",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104930",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "STM32 Ethernet driver (HAL API v2) RX path stalls permanently after a dropped frame",
+  "embargo": false
+ },
+ {
+  "cve": "2026-104931",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in USB device_next class handlers on zero-length control OUT requests",
+  "embargo": false
+ },
+ {
+  "cve": "2026-105415",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write via unchecked channel index in ESP32 MCPWM PWM driver set_cycles syscall",
+  "embargo": false
+ },
+ {
+  "cve": "2026-105416",
+  "mem": false,
+  "subs": [
+   "shell",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "UART RX interrupt storm denial of service in ESP32 serial driver async API",
+  "embargo": false
+ },
+ {
+  "cve": "2026-105417",
+  "mem": false,
+  "subs": [
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Memory domain partition removal does not revoke user-thread access on ARMv8-R AArch64 MPU",
+  "embargo": false
+ },
+ {
+  "cve": "2026-105418",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "NULL pointer dereference in SocketCAN getsockopt/setsockopt on an unbound socket",
+  "embargo": false
+ },
+ {
+  "cve": "2026-105419",
+  "embargo": true
+ },
+ {
+  "cve": "2026-107467",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds read in Bluetooth Mesh Firmware Distribution Server Receivers Get handler",
+  "embargo": false
+ },
+ {
+  "cve": "2026-107468",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Predictable TCP initial sequence numbers in Zephyr TCP stack due to undersized RFC 6528 hash buffer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-107469",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "LwM2M client write handlers skip access checks for payload-supplied paths, allowing servers to write the Security object",
+  "embargo": false
+ },
+ {
+  "cve": "2026-107470",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in WINC1500 Wi-Fi offload driver via firmware-reported socket IDs on accept",
+  "embargo": false
+ },
+ {
+  "cve": "2026-107923",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Race in EC host command STM32 SPI backend lets the SPI host overwrite a request after validation",
+  "embargo": false
+ },
+ {
+  "cve": "2026-107924",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Zephyr CoAP client cancels all requests on a single malformed datagram",
+  "embargo": false
+ },
+ {
+  "cve": "2026-107925",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Race in IPv6 next-hop neighbor lookup leads to NULL interface dereference in net_ipv6_prepare_for_send",
+  "embargo": false
+ },
+ {
+  "cve": "2026-107926",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Single malformed or foreign-version packet resets the PTP port in Zephyr IEEE 1588 stack",
+  "embargo": false
+ },
+ {
+  "cve": "2026-108512",
+  "mem": true,
+  "subs": [
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in Quectel BG9x modem driver ICCID response handling",
+  "embargo": false
+ },
+ {
+  "cve": "2026-110173",
+  "mem": true,
+  "subs": [
+   "usb",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "EC host command request length truncation allows out-of-bounds read via USB backend",
+  "embargo": false
+ },
+ {
+  "cve": "2026-110174",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Uninitialized kernel stack disclosure in hwinfo reset-cause syscalls",
+  "embargo": false
+ },
+ {
+  "cve": "2026-110175",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Bluetooth host TX processor self-deadlock and assert when an HCI send fails",
+  "embargo": false
+ },
+ {
+  "cve": "2026-110731",
+  "mem": false,
+  "subs": [
+   "bluetooth",
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Type confusion in I2C target register/unregister syscalls allows user-mode kernel crash",
+  "embargo": false
+ },
+ {
+  "cve": "2026-111112",
+  "embargo": true
+ },
+ {
+  "cve": "2026-111176",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Attacker-controlled pointer write in PTP management TLV forwarding (tlv_mgmt_pre_send)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-111177",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "usb",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Use-after-free of USB transfer buffers in RP2040 and Renesas RA UDC drivers on transfer start failure",
+  "embargo": false
+ },
+ {
+  "cve": "2026-111394",
+  "embargo": true
+ },
+ {
+  "cve": "2026-112925",
+  "mem": false,
+  "subs": [
+   "net-ip"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Type confusion in PTP CLOCK_DESCRIPTION management TLV parsing corrupts the received message and dereferences a corrupted pointer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-112926",
+  "mem": true,
+  "subs": [
+   "bluetooth",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Out-of-bounds write in Bluetooth Host HCI command completion when a Command Complete response exceeds the command buffer",
+  "embargo": false
+ },
+ {
+  "cve": "2026-112927",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Unchecked control message length in NET_CMSG_NXTHDR allows kernel hang and out-of-bounds write from user mode via sendmsg/recvmsg",
+  "embargo": false
+ },
+ {
+  "cve": "2026-112928",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "PTP message pool exhaustion permanently deadlocks the PTP thread",
+  "embargo": false
+ },
+ {
+  "cve": "2026-112929",
+  "mem": true,
+  "subs": [
+   "net-ip",
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Remote deadlock of the PTP stack via a message with many TLVs",
+  "embargo": false
+ },
+ {
+  "cve": "2026-112930",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "net-app",
+   "shell",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Websocket context refcount corruption on non-final CLOSE frame enables remote denial of service",
+  "embargo": false
+ },
+ {
+  "cve": "2026-112931",
+  "mem": false,
+  "subs": [
+   "net-ip",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "IPv6 hosts relay foreign packets without hop-limit decrement, enabling a broadcast storm",
+  "embargo": false
+ },
+ {
+  "cve": "2026-112932",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can",
+   "wifi/driver"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Integer wraparound in LED write_channels syscall enables out-of-bounds kernel write from user mode",
+  "embargo": false
+ },
+ {
+  "cve": "2026-114480",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114481",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114482",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114483",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114484",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114587",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114588",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114589",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114590",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114591",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114592",
+  "embargo": true
+ },
+ {
+  "cve": "2026-114593",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115851",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115852",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115853",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115854",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115855",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115856",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115857",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115858",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115859",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115860",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115861",
+  "embargo": true
+ },
+ {
+  "cve": "2026-115862",
+  "embargo": true
+ },
+ {
+  "cve": "2026-118032",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120020",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120021",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120022",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120023",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120024",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120025",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120026",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120027",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120028",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120029",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120030",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120031",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120032",
+  "embargo": true
+ },
+ {
+  "cve": "2026-120669",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123401",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123402",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123403",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123404",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123405",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123406",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123407",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123408",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123409",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123410",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123411",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123412",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123413",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123414",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123415",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123444",
+  "embargo": true
+ },
+ {
+  "cve": "2026-123880",
+  "embargo": true
+ },
+ {
+  "cve": "2026-125418",
+  "embargo": true
+ },
+ {
+  "cve": "2026-125419",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126577",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126578",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126579",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126580",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126581",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126582",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126583",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126584",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126585",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126683",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126684",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126685",
+  "embargo": true
+ },
+ {
+  "cve": "2026-126686",
+  "embargo": true
+ },
+ {
+  "cve": "2026-127198",
+  "embargo": true
+ },
+ {
+  "cve": "2026-127199",
+  "embargo": true
+ },
+ {
+  "cve": "2026-129146",
+  "embargo": true
+ },
+ {
+  "cve": "2026-129147",
+  "embargo": true
+ },
+ {
+  "cve": "2026-129148",
+  "embargo": true
+ },
+ {
+  "cve": "2026-129463",
+  "embargo": true
+ },
+ {
+  "cve": "2026-130477",
+  "mem": true,
+  "subs": [
+   "kernel/syscall",
+   "can"
+  ],
+  "fixed": [
+   "4.6.0"
+  ],
+  "first": "Kernel user mode: dynamic thread and stack objects can be freed while their thread is still running or exiting (use-after-free)",
+  "embargo": false
+ },
+ {
+  "cve": "2026-131158",
+  "embargo": true
+ },
+ {
+  "cve": "2026-131159",
+  "embargo": true
+ },
+ {
+  "cve": "2026-131160",
+  "embargo": true
+ },
+ {
+  "cve": "2026-131161",
+  "embargo": true
+ },
+ {
+  "cve": "2026-131162",
+  "embargo": true
+ },
+ {
+  "cve": "2026-132628",
+  "embargo": true
+ },
+ {
+  "cve": "2026-132629",
+  "embargo": true
+ },
+ {
+  "cve": "2026-132630",
+  "embargo": true
+ },
+ {
+  "cve": "2026-132631",
+  "embargo": true
+ },
+ {
+  "cve": "2026-132632",
+  "embargo": true
+ },
+ {
+  "cve": "2026-132633",
+  "embargo": true
+ },
+ {
+  "cve": "2026-132786",
+  "embargo": true
+ },
+ {
+  "cve": "2026-133214",
+  "embargo": true
+ },
+ {
+  "cve": "2026-133215",
+  "embargo": true
+ },
+ {
+  "cve": "2026-133216",
+  "embargo": true
+ },
+ {
+  "cve": "2026-133969",
+  "embargo": true
+ },
+ {
+  "cve": "2026-133970",
+  "embargo": true
+ },
+ {
+  "cve": "2026-135682",
+  "embargo": true
+ },
+ {
+  "cve": "2026-135683",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137174",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137175",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137176",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137177",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137178",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137670",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137671",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137672",
+  "embargo": true
+ },
+ {
+  "cve": "2026-137673",
+  "embargo": true
+ },
+ {
+  "cve": "2026-138441",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140289",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140290",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140291",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140292",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140293",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140294",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140295",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140297",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140298",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140299",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140300",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140301",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140302",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140303",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140304",
+  "embargo": true
+ },
+ {
+  "cve": "2026-140306",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141389",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141390",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141391",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141392",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141393",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141394",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141395",
+  "embargo": true
+ },
+ {
+  "cve": "2026-141396",
+  "embargo": true
+ },
+ {
+  "cve": "2026-144289",
+  "embargo": true
+ },
+ {
+  "cve": "2026-144309",
+  "embargo": true
+ },
+ {
+  "cve": "2026-144310",
+  "embargo": true
+ },
+ {
+  "cve": "2026-144311",
+  "embargo": true
+ },
+ {
+  "cve": "2026-144312",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145838",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145839",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145840",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145841",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145842",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145843",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145844",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145845",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145846",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145847",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145848",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145849",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145850",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145851",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145852",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145853",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145854",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145856",
+  "embargo": true
+ },
+ {
+  "cve": "2026-145857",
+  "embargo": true
+ },
+ {
+  "cve": "2026-147620",
+  "embargo": true
+ },
+ {
+  "cve": "2026-147621",
+  "embargo": true
+ },
+ {
+  "cve": "2026-148483",
+  "embargo": true
+ },
+ {
+  "cve": "2026-148484",
+  "embargo": true
+ },
+ {
+  "cve": "2026-149655",
+  "embargo": true
+ },
+ {
+  "cve": "2026-149656",
+  "embargo": true
+ },
+ {
+  "cve": "2026-149657",
+  "embargo": true
+ },
+ {
+  "cve": "2026-149658",
+  "embargo": true
+ },
+ {
+  "cve": "2026-149659",
+  "embargo": true
+ },
+ {
+  "cve": "2026-149660",
+  "embargo": true
+ },
+ {
+  "cve": "2026-150166",
+  "embargo": true
+ },
+ {
+  "cve": "2026-150167",
+  "embargo": true
+ },
+ {
+  "cve": "2026-150168",
+  "embargo": true
+ },
+ {
+  "cve": "2026-150169",
+  "embargo": true
+ },
+ {
+  "cve": "2026-150170",
+  "embargo": true
+ },
+ {
+  "cve": "2026-150171",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151087",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151088",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151089",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151090",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151091",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151092",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151093",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151094",
+  "embargo": true
+ },
+ {
+  "cve": "2026-151095",
+  "embargo": true
+ },
+ {
+  "cve": "2026-152111",
+  "embargo": true
+ },
+ {
+  "cve": "2026-152698",
+  "embargo": true
+ }
+]

@@ -1,0 +1,659 @@
+################ cases_R9 (qemu_riscv64cheri) ################
+RUN|qemu_riscv64cheri|1
+== cases_R9 on qemu_riscv64cheri/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=96|offset_keypress_data=20|sizeof_frame=3188|sizeof_name_tab=64|sizeof_ptr=8
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000e728|size=96
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1|mtval=4141414141414140|mtval2=0|mepc=4141414141414140|obj=8000e728|size=96
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000e6f8|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000db04|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1|mtval=5a5a5a5a5a5a5a5a|mtval2=0|mepc=5a5a5a5a5a5a5a5a|obj=8000e770|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=7|mtval=83|mtval2=0|mepc=800007a4|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=7|mtval=0|mtval2=0|mepc=800007b4|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80009660|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80008beb|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000a090|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80008beb|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80008beb|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800081d8|size=64
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800081d8|size=64
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000a0d0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000dafc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000dafc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1|mtval=4141414141414140|mtval2=0|mepc=4141414141414140|obj=8000e728|size=96
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1|mtval=4141414141414140|mtval2=0|mepc=4141414141414140|obj=8000e728|size=96
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000e770|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=1
+DONE
+RUN|qemu_riscv64cheri|2
+== cases_R9 on qemu_riscv64cheri/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=96|offset_keypress_data=20|sizeof_frame=3188|sizeof_name_tab=64|sizeof_ptr=8
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000e728|size=96
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1|mtval=4141414141414140|mtval2=0|mepc=4141414141414140|obj=8000e728|size=96
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000e6f8|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000db04|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1|mtval=5a5a5a5a5a5a5a5a|mtval2=0|mepc=5a5a5a5a5a5a5a5a|obj=8000e770|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=7|mtval=83|mtval2=0|mepc=800007a4|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=7|mtval=0|mtval2=0|mepc=800007b4|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80009660|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80008beb|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000a090|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80008beb|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80008beb|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800081d8|size=64
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800081d8|size=64
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000a0d0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000dafc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000dafc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1|mtval=4141414141414140|mtval2=0|mepc=4141414141414140|obj=8000e728|size=96
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1|mtval=4141414141414140|mtval2=0|mepc=4141414141414140|obj=8000e728|size=96
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8000e770|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=1
+DONE
+NM|qemu_riscv64cheri|0000000080000000|__rom_start_address
+NM|qemu_riscv64cheri|0000000080000000|__start
+NM|qemu_riscv64cheri|000000008000001c|__reset
+NM|qemu_riscv64cheri|0000000080000024|_isr_wrapper
+NM|qemu_riscv64cheri|000000008000008e|is_kernel_syscall
+NM|qemu_riscv64cheri|000000008000009e|do_fault
+NM|qemu_riscv64cheri|00000000800000c8|is_interrupt
+NM|qemu_riscv64cheri|00000000800000e2|on_irq_stack
+NM|qemu_riscv64cheri|000000008000010a|irq_done
+NM|qemu_riscv64cheri|0000000080000122|check_reschedule
+NM|qemu_riscv64cheri|0000000080000138|reschedule
+NM|qemu_riscv64cheri|0000000080000140|might_have_rescheduled
+NM|qemu_riscv64cheri|0000000080000140|z_riscv_thread_start
+NM|qemu_riscv64cheri|0000000080000148|no_reschedule
+NM|qemu_riscv64cheri|0000000080000188|__initialize
+NM|qemu_riscv64cheri|0000000080000188|__text_region_start
+NM|qemu_riscv64cheri|0000000080000194|boot_first_core
+NM|qemu_riscv64cheri|0000000080000194|interrupt_stacks
+NM|qemu_riscv64cheri|00000000800001a2|prepc
+NM|qemu_riscv64cheri|00000000800001a2|wdog
+NM|qemu_riscv64cheri|00000000800001aa|stop
+NM|qemu_riscv64cheri|00000000800001ac|boot_secondary_core
+NM|qemu_riscv64cheri|00000000800001ae|loop_unconfigured_cores
+NM|qemu_riscv64cheri|00000000800001b4|z_riscv_switch
+NM|qemu_riscv64cheri|0000000080000220|z_riscv_write_pmp_entries
+NM|qemu_riscv64cheri|0000000080000230|pmpaddr_store
+NM|qemu_riscv64cheri|0000000080000330|pmpaddr_done
+NM|qemu_riscv64cheri|0000000080000346|pmpcfg_store
+NM|qemu_riscv64cheri|0000000080000366|pmpcfg_done
+NM|qemu_riscv64cheri|0000000080000376|pmpcfg_zerotail
+NM|qemu_riscv64cheri|000000008000037e|done
+NM|qemu_riscv64cheri|0000000080000380|_OffsetAbsSyms
+NM|qemu_riscv64cheri|0000000080000382|k_sys_fatal_error_handler
+NM|qemu_riscv64cheri|00000000800003c4|main
+NM|qemu_riscv64cheri|00000000800005d8|entry
+NM|qemu_riscv64cheri|00000000800005da|c_osdp70
+NM|qemu_riscv64cheri|000000008000062a|c_osdp200
+NM|qemu_riscv64cheri|000000008000067a|c_ocpp
+NM|qemu_riscv64cheri|00000000800006ea|c_esp
+NM|qemu_riscv64cheri|0000000080000758|c_gt911
+NM|qemu_riscv64cheri|00000000800007a2|c_intptr
+NM|qemu_riscv64cheri|00000000800007aa|c_null
+NM|qemu_riscv64cheri|00000000800007b8|c_uaf_slab
+NM|qemu_riscv64cheri|000000008000082a|c_uaf_heap
+NM|qemu_riscv64cheri|0000000080000878|c_uar
+NM|qemu_riscv64cheri|0000000080000890|c_subobj
+NM|qemu_riscv64cheri|00000000800008f4|c_mdns
+NM|qemu_riscv64cheri|0000000080000956|c_ctlpool
+NM|qemu_riscv64cheri|0000000080000a08|c_glob_idx
+NM|qemu_riscv64cheri|0000000080000a3a|c_glob_cpy
+NM|qemu_riscv64cheri|0000000080000a80|c_r9_01
+NM|qemu_riscv64cheri|0000000080000ab6|c_r9_02
+NM|qemu_riscv64cheri|0000000080000aee|c_r9_03
+NM|qemu_riscv64cheri|0000000080000b32|c_r9_04
+NM|qemu_riscv64cheri|0000000080000b76|c_r9_05
+NM|qemu_riscv64cheri|0000000080000bce|c_r9_06
+NM|qemu_riscv64cheri|0000000080000be2|c_r9_07
+NM|qemu_riscv64cheri|0000000080000bf8|c_r9_08
+NM|qemu_riscv64cheri|0000000080000c48|c_r9_09
+NM|qemu_riscv64cheri|0000000080000c98|c_r9_10
+NM|qemu_riscv64cheri|0000000080000cf4|arm
+NM|qemu_riscv64cheri|0000000080000d0c|reuse
+NM|qemu_riscv64cheri|0000000080000d60|c_r9_esp
+NM|qemu_riscv64cheri|0000000080000dde|mem_init
+NM|qemu_riscv64cheri|0000000080000e5a|mem_acquire
+NM|qemu_riscv64cheri|0000000080000eb2|sys_heap_free
+NM|qemu_riscv64cheri|0000000080000ee2|free_chunk
+NM|qemu_riscv64cheri|0000000080000fce|sys_heap_alloc
+NM|qemu_riscv64cheri|000000008000108a|alloc_chunk
+NM|qemu_riscv64cheri|00000000800011ac|free_list_add
+NM|qemu_riscv64cheri|000000008000127e|sys_heap_noalign_alloc
+NM|qemu_riscv64cheri|0000000080001288|sys_heap_init
+NM|qemu_riscv64cheri|0000000080001362|free_list_remove
+NM|qemu_riscv64cheri|00000000800013f0|free_list_remove_bidx
+NM|qemu_riscv64cheri|000000008000143e|__printk_hook_install
+NM|qemu_riscv64cheri|0000000080001448|char_out
+NM|qemu_riscv64cheri|0000000080001452|printk
+NM|qemu_riscv64cheri|0000000080001488|z_thread_entry
+NM|qemu_riscv64cheri|00000000800014a8|k_thread_abort
+NM|qemu_riscv64cheri|00000000800014b0|k_current_get
+NM|qemu_riscv64cheri|00000000800014b8|z_cbvprintf_impl
+NM|qemu_riscv64cheri|0000000080001d64|encode_uint
+NM|qemu_riscv64cheri|0000000080001e18|_ConfigAbsSyms
+NM|qemu_riscv64cheri|0000000080001e1a|arch_irq_enable
+NM|qemu_riscv64cheri|0000000080001e3a|z_riscv_irq_priority_set
+NM|qemu_riscv64cheri|0000000080001e62|arch_cpu_idle
+NM|qemu_riscv64cheri|0000000080001e86|z_riscv_fatal_error
+NM|qemu_riscv64cheri|0000000080001e8e|z_riscv_fatal_error_csf
+NM|qemu_riscv64cheri|0000000080001ea4|z_riscv_fault
+NM|qemu_riscv64cheri|0000000080001eb0|z_irq_spurious
+NM|qemu_riscv64cheri|0000000080001ede|z_prep_c
+NM|qemu_riscv64cheri|0000000080001efa|arch_new_thread
+NM|qemu_riscv64cheri|0000000080001f2c|z_riscv_pmp_init
+NM|qemu_riscv64cheri|0000000080001fe0|strncpy
+NM|qemu_riscv64cheri|0000000080002004|strchr
+NM|qemu_riscv64cheri|000000008000202a|strrchr
+NM|qemu_riscv64cheri|0000000080002046|strlen
+NM|qemu_riscv64cheri|0000000080002060|memcmp
+NM|qemu_riscv64cheri|0000000080002096|memcpy
+NM|qemu_riscv64cheri|00000000800020b0|memset
+NM|qemu_riscv64cheri|00000000800020c4|__stdout_hook_install
+NM|qemu_riscv64cheri|00000000800020ce|_stdout_hook_default
+NM|qemu_riscv64cheri|00000000800020d2|strnlen
+NM|qemu_riscv64cheri|0000000080002104|riscv_plic_irq_enable
+NM|qemu_riscv64cheri|0000000080002148|riscv_plic_set_priority
+NM|qemu_riscv64cheri|0000000080002164|riscv_plic_get_irq
+NM|qemu_riscv64cheri|000000008000217c|riscv_plic_get_dev
+NM|qemu_riscv64cheri|0000000080002194|plic_init
+NM|qemu_riscv64cheri|0000000080002214|plic_irq_config_func_0
+NM|qemu_riscv64cheri|0000000080002234|plic_irq_handler
+NM|qemu_riscv64cheri|00000000800022ba|uart_console_init
+NM|qemu_riscv64cheri|00000000800022fc|console_out
+NM|qemu_riscv64cheri|0000000080002342|uart_ns16550_poll_in
+NM|qemu_riscv64cheri|0000000080002374|uart_ns16550_poll_out
+NM|qemu_riscv64cheri|000000008000239e|uart_ns16550_err_check
+NM|qemu_riscv64cheri|00000000800023c2|uart_ns16550_configure
+NM|qemu_riscv64cheri|0000000080002574|uart_ns16550_config_get
+NM|qemu_riscv64cheri|000000008000259e|uart_ns16550_init
+NM|qemu_riscv64cheri|00000000800025a8|sys_clock_set_timeout
+NM|qemu_riscv64cheri|000000008000261a|sys_clock_elapsed
+NM|qemu_riscv64cheri|0000000080002654|sys_clock_driver_init
+NM|qemu_riscv64cheri|00000000800026be|timer_isr
+NM|qemu_riscv64cheri|0000000080002728|z_device_state_init
+NM|qemu_riscv64cheri|000000008000272a|z_impl_device_is_ready
+NM|qemu_riscv64cheri|0000000080002744|z_fatal_error
+NM|qemu_riscv64cheri|0000000080002780|z_bss_zero
+NM|qemu_riscv64cheri|000000008000279c|z_init_cpu
+NM|qemu_riscv64cheri|0000000080002832|z_cstart
+NM|qemu_riscv64cheri|0000000080002884|z_sys_init_run_level
+NM|qemu_riscv64cheri|0000000080002910|switch_to_main_thread
+NM|qemu_riscv64cheri|000000008000291e|prepare_multithreading
+NM|qemu_riscv64cheri|0000000080002994|z_swap_unlocked
+NM|qemu_riscv64cheri|00000000800029fa|bg_thread_main
+NM|qemu_riscv64cheri|0000000080002afc|boot_banner
+NM|qemu_riscv64cheri|0000000080002b0c|init_mem_slab_obj_core_list
+NM|qemu_riscv64cheri|0000000080002b4a|create_free_list
+NM|qemu_riscv64cheri|0000000080002b8c|k_mem_slab_alloc
+NM|qemu_riscv64cheri|0000000080002bf0|k_mem_slab_free
+NM|qemu_riscv64cheri|0000000080002c9c|idle
+NM|qemu_riscv64cheri|0000000080002cae|z_check_stack_sentinel
+NM|qemu_riscv64cheri|0000000080002cda|z_setup_new_thread
+NM|qemu_riscv64cheri|0000000080002d52|z_impl_k_thread_create
+NM|qemu_riscv64cheri|0000000080002da6|z_dummy_thread_init
+NM|qemu_riscv64cheri|0000000080002dd8|move_thread_to_end_of_prio_q
+NM|qemu_riscv64cheri|0000000080002eae|z_ready_thread
+NM|qemu_riscv64cheri|0000000080002ece|ready_thread
+NM|qemu_riscv64cheri|0000000080002f80|z_reschedule
+NM|qemu_riscv64cheri|0000000080003006|pend_locked
+NM|qemu_riscv64cheri|0000000080003048|z_unpend_thread_no_timeout
+NM|qemu_riscv64cheri|0000000080003078|z_sched_wake_thread
+NM|qemu_riscv64cheri|00000000800030c8|z_thread_timeout
+NM|qemu_riscv64cheri|00000000800030d6|z_pend_curr
+NM|qemu_riscv64cheri|000000008000314a|z_reschedule_irqlock
+NM|qemu_riscv64cheri|00000000800031c6|k_sched_lock
+NM|qemu_riscv64cheri|00000000800031e4|k_sched_unlock
+NM|qemu_riscv64cheri|000000008000326c|z_swap_next_thread
+NM|qemu_riscv64cheri|0000000080003276|z_get_next_switch_handle
+NM|qemu_riscv64cheri|00000000800032a0|z_unpend_all
+NM|qemu_riscv64cheri|000000008000330c|z_sched_init
+NM|qemu_riscv64cheri|000000008000331e|z_impl_k_wakeup
+NM|qemu_riscv64cheri|0000000080003386|z_impl_k_sched_current_thread_query
+NM|qemu_riscv64cheri|0000000080003390|z_thread_abort
+NM|qemu_riscv64cheri|0000000080003588|z_impl_k_thread_abort
+NM|qemu_riscv64cheri|0000000080003590|z_impl_k_thread_join
+NM|qemu_riscv64cheri|000000008000365e|add_to_waitq_locked
+NM|qemu_riscv64cheri|00000000800036d4|unready_thread
+NM|qemu_riscv64cheri|000000008000375a|z_reset_time_slice
+NM|qemu_riscv64cheri|0000000080003804|slice_timeout
+NM|qemu_riscv64cheri|0000000080003824|z_time_slice
+NM|qemu_riscv64cheri|00000000800038b8|z_add_timeout
+NM|qemu_riscv64cheri|00000000800039ee|z_abort_timeout
+NM|qemu_riscv64cheri|0000000080003a9e|remove_timeout
+NM|qemu_riscv64cheri|0000000080003ad6|sys_clock_announce
+NM|qemu_riscv64cheri|0000000080003bd8|k_free
+NM|qemu_riscv64cheri|0000000080003bee|k_malloc
+NM|qemu_riscv64cheri|0000000080003c30|k_thread_system_pool_assign
+NM|qemu_riscv64cheri|0000000080003c3e|statics_init
+NM|qemu_riscv64cheri|0000000080003c84|k_heap_free
+NM|qemu_riscv64cheri|0000000080003cd4|__rodata_region_start
+NM|qemu_riscv64cheri|0000000080003cd4|__text_region_end
+INSN|qemu_riscv64cheri|800007a4:      	sw	a0, 131(zero)
+INSN|qemu_riscv64cheri|800007b4:      	sw	a1, 0(a0)
+################ cases_R9 (qemu_riscv64cheri_zcheripurecap) ################
+RUN|qemu_riscv64cheri_zcheripurecap|1
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80003064|obj=800212e0|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80000930|obj=800206ec|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=800009f0|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000a08|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8001c330|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=800031e4|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef95|mtval2=10004|mepc=80000d9c|obj=8000ef6d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cda0|mtval2=10004|mepc=800031b4|obj=8001cd60|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7a|mtval2=10004|mepc=80000e48|obj=8000ef6d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7c|mtval2=10004|mepc=80000e98|obj=8000ef6d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025b60|mtval2=10004|mepc=80000eec|obj=80025ae0|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025cd0|mtval2=10004|mepc=80000f50|obj=80025ae0|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d38a|mtval2=10004|mepc=80003148|obj=8001cda0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800206dc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800012d8|obj=800206dc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+RUN|qemu_riscv64cheri_zcheripurecap|2
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80003064|obj=800212e0|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80000930|obj=800206ec|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=800009f0|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000a08|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8001c330|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=800031e4|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef95|mtval2=10004|mepc=80000d9c|obj=8000ef6d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cda0|mtval2=10004|mepc=800031b4|obj=8001cd60|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7a|mtval2=10004|mepc=80000e48|obj=8000ef6d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7c|mtval2=10004|mepc=80000e98|obj=8000ef6d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025b60|mtval2=10004|mepc=80000eec|obj=80025ae0|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025cd0|mtval2=10004|mepc=80000f50|obj=80025ae0|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d38a|mtval2=10004|mepc=80003148|obj=8001cda0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800206dc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800012d8|obj=800206dc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000000|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000000|__rom_start_address
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000000|__start
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000004|boundpcc
+NM|qemu_riscv64cheri_zcheripurecap|000000008000005c|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|000000008000005c|__reset
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000064|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000064|_isr_wrapper
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000104|is_kernel_syscall
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000120|do_fault
+NM|qemu_riscv64cheri_zcheripurecap|000000008000016c|is_interrupt
+NM|qemu_riscv64cheri_zcheripurecap|000000008000018c|on_irq_stack
+NM|qemu_riscv64cheri_zcheripurecap|00000000800001bc|irq_done
+NM|qemu_riscv64cheri_zcheripurecap|00000000800001d8|check_reschedule
+NM|qemu_riscv64cheri_zcheripurecap|00000000800001fc|reschedule
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000204|might_have_rescheduled
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000204|z_riscv_thread_start
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000210|no_reschedule
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000270|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000280|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000280|__initialize
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000280|__text_region_start
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000290|boot_first_core
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000290|interrupt_stacks
+NM|qemu_riscv64cheri_zcheripurecap|00000000800002bc|cheribss
+NM|qemu_riscv64cheri_zcheripurecap|00000000800002f0|initrelocs
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000314|initcap
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000334|prepc
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000334|wdog
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000340|stop
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000344|boot_secondary_core
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000348|loop_unconfigured_cores
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000350|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000350|_OffsetAbsSyms
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000354|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000354|k_sys_fatal_error_handler
+NM|qemu_riscv64cheri_zcheripurecap|00000000800003c8|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|00000000800003c8|main
+NM|qemu_riscv64cheri_zcheripurecap|000000008000072c|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|000000008000072c|entry
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000730|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000730|c_osdp70
+NM|qemu_riscv64cheri_zcheripurecap|00000000800007ac|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|00000000800007ac|c_osdp200
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000828|$x<capmode>.5
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000828|c_ocpp
+NM|qemu_riscv64cheri_zcheripurecap|00000000800008c8|$x<capmode>.6
+NM|qemu_riscv64cheri_zcheripurecap|00000000800008c8|c_esp
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000964|$x<capmode>.7
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000964|c_gt911
+NM|qemu_riscv64cheri_zcheripurecap|00000000800009ec|$x<capmode>.8
+NM|qemu_riscv64cheri_zcheripurecap|00000000800009ec|c_intptr
+NM|qemu_riscv64cheri_zcheripurecap|00000000800009f8|$x<capmode>.9
+NM|qemu_riscv64cheri_zcheripurecap|00000000800009f8|c_null
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000a10|$x<capmode>.10
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000a10|c_uaf_slab
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000ac4|$x<capmode>.11
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000ac4|c_uaf_heap
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000b3c|$x<capmode>.12
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000b3c|c_uar
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000b5c|$x<capmode>.13
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000b5c|c_subobj
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000be4|$x<capmode>.14
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000be4|c_mdns
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000c60|$x<capmode>.15
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000c60|c_ctlpool
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000d68|$x<capmode>.16
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000d68|c_glob_idx
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000db0|$x<capmode>.17
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000db0|c_glob_cpy
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000e10|$x<capmode>.18
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000e10|c_r9_01
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000e5c|$x<capmode>.19
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000e5c|c_r9_02
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000eac|$x<capmode>.20
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000eac|c_r9_03
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000f10|$x<capmode>.21
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000f10|c_r9_04
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000f74|$x<capmode>.22
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000f74|c_r9_05
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000fec|$x<capmode>.23
+NM|qemu_riscv64cheri_zcheripurecap|0000000080000fec|c_r9_06
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001004|$x<capmode>.24
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001004|c_r9_07
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001020|$x<capmode>.25
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001020|c_r9_08
+NM|qemu_riscv64cheri_zcheripurecap|000000008000109c|$x<capmode>.26
+NM|qemu_riscv64cheri_zcheripurecap|000000008000109c|c_r9_09
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001118|$x<capmode>.27
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001118|c_r9_10
+NM|qemu_riscv64cheri_zcheripurecap|00000000800011bc|$x<capmode>.28
+NM|qemu_riscv64cheri_zcheripurecap|00000000800011bc|arm
+NM|qemu_riscv64cheri_zcheripurecap|00000000800011e8|$x<capmode>.29
+NM|qemu_riscv64cheri_zcheripurecap|00000000800011e8|reuse
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001264|$x<capmode>.30
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001264|c_r9_esp
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001318|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001318|mem_init
+NM|qemu_riscv64cheri_zcheripurecap|00000000800013d8|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|00000000800013d8|mem_acquire
+NM|qemu_riscv64cheri_zcheripurecap|00000000800013e0|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|00000000800013e0|sys_heap_free
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001434|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001434|free_chunk
+NM|qemu_riscv64cheri_zcheripurecap|00000000800015a0|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|00000000800015a0|sys_heap_raw_alloc
+NM|qemu_riscv64cheri_zcheripurecap|00000000800016b8|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|00000000800016b8|alloc_chunk
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001838|$x<capmode>.5
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001838|free_list_add
+NM|qemu_riscv64cheri_zcheripurecap|000000008000195c|$x<capmode>.7
+NM|qemu_riscv64cheri_zcheripurecap|000000008000195c|sys_heap_aligned_alloc
+NM|qemu_riscv64cheri_zcheripurecap|00000000800019d8|$x<capmode>.8
+NM|qemu_riscv64cheri_zcheripurecap|00000000800019d8|sys_heap_noalign_alloc
+NM|qemu_riscv64cheri_zcheripurecap|00000000800019e4|$x<capmode>.9
+NM|qemu_riscv64cheri_zcheripurecap|00000000800019e4|sys_heap_raw_aligned_alloc
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001c60|$x<capmode>.13
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001c60|sys_heap_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001dc0|$x<capmode>.14
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001dc0|free_list_remove
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001e78|$x<capmode>.15
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001e78|free_list_remove_bidx
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001ee0|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001ee8|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001ee8|__printk_hook_install
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001ef8|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001ef8|char_out
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f08|$x<capmode>.6
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f08|printk
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f4c|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f4c|z_thread_entry
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f7c|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f7c|k_thread_abort
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f84|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f84|k_current_get
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f8c|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080001f8c|z_cbvprintf_impl
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002c18|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002c18|encode_uint
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d04|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d04|_ConfigAbsSyms
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d08|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d08|arch_irq_enable
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d30|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d30|z_riscv_irq_priority_set
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d4c|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d5c|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d60|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d64|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d64|arch_cpu_idle
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d94|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d94|z_riscv_fatal_error
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d9c|$x<capmode>.5
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002d9c|z_riscv_fatal_error_csf
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002dbc|$x<capmode>.6
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002dbc|z_riscv_fault
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002dcc|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002dcc|z_irq_spurious
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002e08|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002e08|z_prep_c
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002e20|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002e20|z_riscv_switch
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002e98|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002e98|arch_new_thread
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002f08|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002f08|init_cap_relocs
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002fdc|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080002fdc|init_cap_roots
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003004|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003004|cheri_build_device_cap
+NM|qemu_riscv64cheri_zcheripurecap|000000008000301c|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|000000008000301c|strncpy
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003058|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003058|strchr
+NM|qemu_riscv64cheri_zcheripurecap|000000008000308c|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|000000008000308c|strrchr
+NM|qemu_riscv64cheri_zcheripurecap|00000000800030b8|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|00000000800030b8|strlen
+NM|qemu_riscv64cheri_zcheripurecap|00000000800030dc|$x<capmode>.10
+NM|qemu_riscv64cheri_zcheripurecap|00000000800030dc|memcmp
+NM|qemu_riscv64cheri_zcheripurecap|000000008000311c|$x<capmode>.12
+NM|qemu_riscv64cheri_zcheripurecap|000000008000311c|memcpy
+NM|qemu_riscv64cheri_zcheripurecap|00000000800031d4|$x<capmode>.13
+NM|qemu_riscv64cheri_zcheripurecap|00000000800031d4|memset
+NM|qemu_riscv64cheri_zcheripurecap|00000000800031f4|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|00000000800031f4|__stdout_hook_install
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003204|$x<capmode>.9
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003204|_stdout_hook_default
+NM|qemu_riscv64cheri_zcheripurecap|000000008000320c|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|000000008000320c|strnlen
+NM|qemu_riscv64cheri_zcheripurecap|000000008000324c|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|000000008000324c|riscv_plic_irq_enable
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003280|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003280|plic_irq_enable_set_state
+NM|qemu_riscv64cheri_zcheripurecap|00000000800032f0|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|00000000800032f0|riscv_plic_set_priority
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003328|$x<capmode>.5
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003328|riscv_plic_get_irq
+NM|qemu_riscv64cheri_zcheripurecap|000000008000334c|$x<capmode>.6
+NM|qemu_riscv64cheri_zcheripurecap|000000008000334c|riscv_plic_get_dev
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003370|$x<capmode>.7
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003370|plic_irq_handler
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003450|$x<capmode>.8
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003450|plic_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003588|$x<capmode>.9
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003588|plic_irq_config_func_0
+NM|qemu_riscv64cheri_zcheripurecap|00000000800035b8|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|00000000800035b8|uart_console_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003614|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003614|console_out
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003670|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003670|uart_ns16550_poll_in
+NM|qemu_riscv64cheri_zcheripurecap|000000008000370c|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|000000008000370c|uart_ns16550_poll_out
+NM|qemu_riscv64cheri_zcheripurecap|000000008000379c|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|000000008000379c|uart_ns16550_err_check
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003808|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003808|uart_ns16550_configure
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003bbc|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003bbc|uart_ns16550_config_get
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003bf0|$x<capmode>.5
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003bf0|uart_ns16550_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003bfc|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003bfc|timer_isr
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003cb4|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003cb4|sys_clock_set_timeout
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003d7c|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003d7c|sys_clock_elapsed
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003df4|$x<capmode>.5
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003df4|sys_clock_driver_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003eb0|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003eb0|z_device_state_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003ed4|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003ed4|z_impl_device_is_ready
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003efc|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003efc|z_fatal_error
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003f48|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080003f48|z_init_cpu
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004038|$x<capmode>.6
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004038|z_cstart
+NM|qemu_riscv64cheri_zcheripurecap|000000008000408c|$x<capmode>.7
+NM|qemu_riscv64cheri_zcheripurecap|000000008000408c|z_sys_init_run_level
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004160|$x<capmode>.8
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004160|switch_to_main_thread
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004174|$x<capmode>.9
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004174|prepare_multithreading
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004210|$x<capmode>.10
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004210|z_swap_unlocked
+NM|qemu_riscv64cheri_zcheripurecap|00000000800042a8|$x<capmode>.11
+NM|qemu_riscv64cheri_zcheripurecap|00000000800042a8|bg_thread_main
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004404|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004404|boot_banner
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004414|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004414|init_mem_slab_obj_core_list
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004470|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004470|create_free_list
+NM|qemu_riscv64cheri_zcheripurecap|00000000800044e0|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|00000000800044e0|k_mem_slab_alloc
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004588|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004588|k_mem_slab_free
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004680|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004680|idle
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004698|$x<capmode>.7
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004698|z_check_stack_sentinel
+NM|qemu_riscv64cheri_zcheripurecap|00000000800046e4|$x<capmode>.8
+NM|qemu_riscv64cheri_zcheripurecap|00000000800046e4|z_setup_new_thread
+NM|qemu_riscv64cheri_zcheripurecap|00000000800047a0|$x<capmode>.10
+NM|qemu_riscv64cheri_zcheripurecap|00000000800047a0|z_impl_k_thread_create
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004814|$x<capmode>.15
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004814|z_dummy_thread_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004860|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004860|move_thread_to_end_of_prio_q
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004978|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004978|z_ready_thread
+NM|qemu_riscv64cheri_zcheripurecap|00000000800049a8|$x<capmode>.3
+NM|qemu_riscv64cheri_zcheripurecap|00000000800049a8|ready_thread
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004aa0|$x<capmode>.7
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004aa0|z_reschedule
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004b60|$x<capmode>.9
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004b60|pend_locked
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004bc4|$x<capmode>.10
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004bc4|z_unpend_thread_no_timeout
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004c04|$x<capmode>.11
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004c04|z_sched_wake_thread
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004c74|$x<capmode>.12
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004c74|z_thread_timeout
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004c84|$x<capmode>.13
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004c84|z_pend_curr
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004d30|$x<capmode>.17
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004d30|z_reschedule_irqlock
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004de0|$x<capmode>.18
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004de0|k_sched_lock
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004e08|$x<capmode>.19
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004e08|k_sched_unlock
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004eb4|$x<capmode>.20
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004eb4|z_swap_next_thread
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004ec4|$x<capmode>.21
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004ec4|z_get_next_switch_handle
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004f08|$x<capmode>.22
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004f08|z_unpend_all
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004fa4|$x<capmode>.24
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004fa4|z_sched_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004fbc|$x<capmode>.32
+NM|qemu_riscv64cheri_zcheripurecap|0000000080004fbc|z_impl_k_wakeup
+NM|qemu_riscv64cheri_zcheripurecap|000000008000504c|$x<capmode>.33
+NM|qemu_riscv64cheri_zcheripurecap|000000008000504c|z_impl_k_sched_current_thread_query
+NM|qemu_riscv64cheri_zcheripurecap|000000008000505c|$x<capmode>.34
+NM|qemu_riscv64cheri_zcheripurecap|000000008000505c|z_thread_abort
+NM|qemu_riscv64cheri_zcheripurecap|00000000800052d0|$x<capmode>.35
+NM|qemu_riscv64cheri_zcheripurecap|00000000800052d0|z_impl_k_thread_abort
+NM|qemu_riscv64cheri_zcheripurecap|00000000800052d8|$x<capmode>.36
+NM|qemu_riscv64cheri_zcheripurecap|00000000800052d8|z_impl_k_thread_join
+NM|qemu_riscv64cheri_zcheripurecap|00000000800053f0|$x<capmode>.37
+NM|qemu_riscv64cheri_zcheripurecap|00000000800053f0|add_to_waitq_locked
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005498|$x<capmode>.42
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005498|unready_thread
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005544|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005544|z_reset_time_slice
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005634|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005634|slice_timeout
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005660|$x<capmode>.4
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005660|z_time_slice
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005728|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005728|z_add_timeout
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005904|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005904|z_abort_timeout
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005a00|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005a00|remove_timeout
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005a58|$x<capmode>.6
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005a58|sys_clock_announce
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005bc8|$x<capmode>.0
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005bc8|k_free
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005bec|$x<capmode>.2
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005bec|k_malloc
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005c6c|$x<capmode>.5
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005c6c|k_thread_system_pool_assign
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005c7c|$x<capmode>.1
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005c7c|statics_init
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005ce8|$x<capmode>.6
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005ce8|k_heap_free
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005d5c|__rodata_region_start
+NM|qemu_riscv64cheri_zcheripurecap|0000000080005d5c|__text_region_end
+INSN|qemu_riscv64cheri_zcheripurecap|80000930:      	lb	a3, 0(ca3)
+INSN|qemu_riscv64cheri_zcheripurecap|800009f0:      	sw	a0, 147(cnull)
+INSN|qemu_riscv64cheri_zcheripurecap|80000a08:      	sw	a1, 0(ca0)
+INSN|qemu_riscv64cheri_zcheripurecap|80000d9c:      	lb	a0, 0(ca0)
+INSN|qemu_riscv64cheri_zcheripurecap|80000e48:      	lb	a0, 0(ca0)
+INSN|qemu_riscv64cheri_zcheripurecap|80000e98:      	lb	a0, 0(ca0)
+INSN|qemu_riscv64cheri_zcheripurecap|80000eec:      	lc	ca0, 0(ca0)
+INSN|qemu_riscv64cheri_zcheripurecap|80000f50:      	lc	ca0, 0(ca0)
+INSN|qemu_riscv64cheri_zcheripurecap|800012d8:      	lb	a2, 0(ca2)
+INSN|qemu_riscv64cheri_zcheripurecap|80003064:      	lbu	a3, 0(ca2)
+INSN|qemu_riscv64cheri_zcheripurecap|80003148:      	sb	a3, 0(ca5)
+INSN|qemu_riscv64cheri_zcheripurecap|800031b4:      	sc	ca7, 0(ca3)
+INSN|qemu_riscv64cheri_zcheripurecap|800031e4:      	sb	a1, 0(ca3)

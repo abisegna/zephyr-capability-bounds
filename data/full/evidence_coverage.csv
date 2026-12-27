@@ -1,0 +1,5 @@
+inspection_outcome,n,reread_only,executed_only,both,neither,port_same,port_file_absent,port_decl_absent,port_differs
+supported,33,9,5,0,19,27,4,1,1
+conditional,26,11,1,1,13,23,1,1,1
+unresolved,6,1,0,0,5,2,2,2,0
+all,65,21,6,1,37,52,7,4,2

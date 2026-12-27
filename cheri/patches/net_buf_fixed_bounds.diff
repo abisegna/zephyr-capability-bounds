@@ -1,0 +1,17 @@
+diff --git a/lib/net_buf/buf.c b/lib/net_buf/buf.c
+index fc861012..603fb017 100644
+--- a/lib/net_buf/buf.c
++++ b/lib/net_buf/buf.c
+@@ -153,7 +153,12 @@ static uint8_t *fixed_data_alloc(struct net_buf *buf, size_t *size,
+ 
+ 	*size = pool->alloc->max_alloc_size;
+ 
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(NETBUF_CHERI_BOUNDS)
++	/* Experiment: narrow the capability to the slot of this buffer. */
++	return __builtin_cheri_bounds_set(fixed->data_pool + *size * net_buf_id(buf), *size);
++#else
+ 	return fixed->data_pool + *size * net_buf_id(buf);
++#endif
+ }
+ 
+ static void fixed_data_unref(struct net_buf *buf, uint8_t *data)

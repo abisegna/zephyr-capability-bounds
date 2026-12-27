@@ -1,0 +1,4 @@
+ROW|qemu_riscv64cheri|12140|16760|17864|RESULT|compute=1605172|kobj=63811|ping=1167561|loop=1503698|list=1088279|hz=10000000|shift=6|same=yes
+ROW|qemu_riscv64cheri_zcheripurecap|63452|35160|19200|RESULT|compute=1092971|kobj=64311|ping=1379592|loop=1513645|list=1505966|hz=10000000|shift=6|same=yes
+ROW|qemu_riscv32cheri|13000|8392|17216|RESULT|compute=1606071|kobj=59116|ping=1362826|loop=1504538|list=1254529|hz=10000000|shift=6|same=yes
+ROW|qemu_riscv32cheri_zcheripurecap|42108|17656|17824|RESULT|compute=1133423|kobj=59666|ping=1595419|loop=1513257|list=1503017|hz=10000000|shift=6|same=yes

@@ -1,0 +1,382 @@
+{
+ "statements": {
+  "R8": {
+   "n": 15,
+   "evaluable": 14,
+   "capability_only": 4,
+   "both": 4,
+   "neither": 6,
+   "integer_only": 0
+  },
+  "R9": {
+   "n": 25,
+   "evaluable": 24,
+   "capability_only": 11,
+   "both": 5,
+   "neither": 7,
+   "integer_only": 1
+  },
+  "R8_outcomes_reproduced_in_R9": true,
+  "ids_R8": 16,
+  "ids_R8_evaluable": 15,
+  "differential_R8": {
+   "pairs": 4,
+   "advisories": 5
+  },
+  "differential_R9": {
+   "pairs": 11,
+   "advisories": 6
+  },
+  "capability_exceptions": {
+   "CHERI exception, data fault, bounds violation": 14,
+   "CHERI exception, data fault, tag violation": 2
+  },
+  "bounds_at_object_end": 11,
+  "bounds_at_indexed_address": 3,
+  "integer_exceptions": {
+   "instruction access fault": 4,
+   "store access fault": 2
+  },
+  "new_expectations": {
+   "n": 10,
+   "met": 10
+  }
+ },
+ "library": {
+  "operations": 9,
+  "new_in_R9": 7,
+  "new_expectations_met": 7
+ },
+ "links": {
+  "rows": 35,
+  "advisories": 19,
+  "by_best_correspondence": {
+   "pattern": 6,
+   "not usable for a comparison": 4,
+   "as register": 8,
+   "as reading, estimated": 1
+  },
+  "rows_by_group": {
+   "as register": 17,
+   "not usable for a comparison": 9,
+   "pattern": 6,
+   "as reading, estimated": 3
+  },
+  "advisories_with_links_in_two_groups": [
+   "CVE-2026-10773",
+   "CVE-2026-12630",
+   "CVE-2026-18415",
+   "CVE-2026-79982",
+   "CVE-2026-95826"
+  ],
+  "R8_nominal": {
+   "links": 20,
+   "advisories": 19
+  }
+ },
+ "as_register": {
+  "matrix": {
+   "n": 15,
+   "evaluable": 15,
+   "capability_only": 9,
+   "both": 3,
+   "neither": 2,
+   "integer_only": 1
+  },
+  "differential": {
+   "pairs": 9,
+   "advisories": 6,
+   "tests": [
+    "cases-03",
+    "cases-04",
+    "r9-01",
+    "r9-02",
+    "r9-03",
+    "r9-04",
+    "r9-05",
+    "r9-07",
+    "r9-10"
+   ]
+  },
+  "differential_outside": [
+   "cases-06",
+   "cases-07"
+  ]
+ },
+ "register": {
+  "rows": 34,
+  "statements": 25,
+  "library_rows": 9,
+  "legacy_library_rows": 2,
+  "controls_without_link": 2,
+  "executions": 142,
+  "statement_executions": 100
+ },
+ "expectations_R9": {
+  "rows": 17,
+  "integer_outcome_unspecified": [
+   "r9-08",
+   "r9-09",
+   "r9-10"
+  ]
+ },
+ "among_the_65": {
+  "n": 7,
+  "as_register": 7,
+  "exception_in_every_variant": [
+   "CVE-2026-10773",
+   "CVE-2026-10848",
+   "CVE-2026-12630",
+   "CVE-2026-19576",
+   "CVE-2026-95826"
+  ],
+  "mixed": [
+   "CVE-2026-17054",
+   "CVE-2026-76788"
+  ],
+  "reading": {
+   "CVE-2026-10773": "supported",
+   "CVE-2026-10848": "supported",
+   "CVE-2026-12630": "supported",
+   "CVE-2026-17054": "conditional",
+   "CVE-2026-19576": "supported",
+   "CVE-2026-76788": "conditional",
+   "CVE-2026-95826": "supported"
+  }
+ },
+ "per_advisory": {
+  "CVE-2026-10637": {
+   "links": 1,
+   "best": "pattern",
+   "groups": [
+    "pattern"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "not read (not spatial)",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-10"
+  },
+  "CVE-2026-10639": {
+   "links": 1,
+   "best": "pattern",
+   "groups": [
+    "pattern"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "not read (not spatial)",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-10"
+  },
+  "CVE-2026-10646": {
+   "links": 1,
+   "best": "pattern",
+   "groups": [
+    "pattern"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "not read (not spatial)",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-12"
+  },
+  "CVE-2026-10657": {
+   "links": 1,
+   "best": "not usable for a comparison",
+   "groups": [
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "undetermined",
+   "among_the_65": "no",
+   "reading": "no_oob_access",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-14"
+  },
+  "CVE-2026-10659": {
+   "links": 1,
+   "best": "pattern",
+   "groups": [
+    "pattern"
+   ],
+   "baseline_rule": "reported separately (null)",
+   "among_the_65": "no",
+   "reading": "not read (not spatial)",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-09"
+  },
+  "CVE-2026-10680": {
+   "links": 1,
+   "best": "not usable for a comparison",
+   "groups": [
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "conditional",
+   "outcomes_of_tests_as_register": "",
+   "tests": "pool-pull"
+  },
+  "CVE-2026-10773": {
+   "links": 3,
+   "best": "as register",
+   "groups": [
+    "as register",
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "stopped",
+   "among_the_65": "yes",
+   "reading": "supported",
+   "outcomes_of_tests_as_register": "exception",
+   "tests": "cases-06 r9-03 r9-04"
+  },
+  "CVE-2026-10848": {
+   "links": 1,
+   "best": "as register",
+   "groups": [
+    "as register"
+   ],
+   "baseline_rule": "stopped",
+   "among_the_65": "yes",
+   "reading": "supported",
+   "outcomes_of_tests_as_register": "exception",
+   "tests": "cases-03"
+  },
+  "CVE-2026-12366": {
+   "links": 1,
+   "best": "pattern",
+   "groups": [
+    "pattern"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "not read (not spatial)",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-11"
+  },
+  "CVE-2026-12630": {
+   "links": 3,
+   "best": "as register",
+   "groups": [
+    "as register",
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "stopped",
+   "among_the_65": "yes",
+   "reading": "supported",
+   "outcomes_of_tests_as_register": "exception",
+   "tests": "cases-06 r9-01 r9-02"
+  },
+  "CVE-2026-13480": {
+   "links": 1,
+   "best": "not usable for a comparison",
+   "groups": [
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "no_trap",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-13"
+  },
+  "CVE-2026-17054": {
+   "links": 3,
+   "best": "as register",
+   "groups": [
+    "as register"
+   ],
+   "baseline_rule": "stopped",
+   "among_the_65": "yes",
+   "reading": "conditional",
+   "outcomes_of_tests_as_register": "mixed",
+   "tests": "cases-04 r9-06 r9-07"
+  },
+  "CVE-2026-18415": {
+   "links": 3,
+   "best": "as register",
+   "groups": [
+    "as register",
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "supported",
+   "outcomes_of_tests_as_register": "exception",
+   "tests": "pool-append r9-14 r9-15"
+  },
+  "CVE-2026-18417": {
+   "links": 1,
+   "best": "pattern",
+   "groups": [
+    "pattern"
+   ],
+   "baseline_rule": "undetermined",
+   "among_the_65": "no",
+   "reading": "not read (not spatial)",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-08"
+  },
+  "CVE-2026-19576": {
+   "links": 2,
+   "best": "as register",
+   "groups": [
+    "as register"
+   ],
+   "baseline_rule": "stopped",
+   "among_the_65": "yes",
+   "reading": "supported",
+   "outcomes_of_tests_as_register": "exception",
+   "tests": "cases-05 r9-10"
+  },
+  "CVE-2026-76788": {
+   "links": 4,
+   "best": "as register",
+   "groups": [
+    "as register"
+   ],
+   "baseline_rule": "stopped",
+   "among_the_65": "yes",
+   "reading": "conditional",
+   "outcomes_of_tests_as_register": "mixed",
+   "tests": "cases-01 cases-02 r9-08 r9-09"
+  },
+  "CVE-2026-79982": {
+   "links": 4,
+   "best": "as reading, estimated",
+   "groups": [
+    "as reading, estimated",
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "not stopped",
+   "among_the_65": "no",
+   "reading": "conditional",
+   "outcomes_of_tests_as_register": "mixed",
+   "tests": "pool-append r9-11 r9-12 r9-13"
+  },
+  "CVE-2026-9263": {
+   "links": 1,
+   "best": "not usable for a comparison",
+   "groups": [
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "undetermined",
+   "among_the_65": "no",
+   "reading": "conditional",
+   "outcomes_of_tests_as_register": "",
+   "tests": "cases-15"
+  },
+  "CVE-2026-95826": {
+   "links": 2,
+   "best": "as register",
+   "groups": [
+    "as register",
+    "not usable for a comparison"
+   ],
+   "baseline_rule": "stopped",
+   "among_the_65": "yes",
+   "reading": "supported",
+   "outcomes_of_tests_as_register": "exception",
+   "tests": "cases-07 r9-05"
+  }
+ }
+}

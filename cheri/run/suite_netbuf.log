@@ -1,0 +1,96 @@
+################ tests/lib/net_buf/buf (asis) ################
+             RAM:      215872 B       256 MB      0.08%
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+Running TESTSUITE net_buf_tests
+ PASS - test_net_buf_1 in 0.002 seconds
+ PASS - test_net_buf_2 in 0.002 seconds
+ PASS - test_net_buf_3 in 0.002 seconds
+ PASS - test_net_buf_4 in 0.002 seconds
+ PASS - test_net_buf_big_buf in 0.001 seconds
+ PASS - test_net_buf_byte_order in 0.001 seconds
+ PASS - test_net_buf_clone_no_ref_count in 0.001 seconds
+ PASS - test_net_buf_clone_ref_count in 0.001 seconds
+ PASS - test_net_buf_clone_reference_counted_zero_sized_buffer in 0.001 seconds
+ PASS - test_net_buf_clone_user_data in 0.001 seconds
+ PASS - test_net_buf_comparison in 0.001 seconds
+ PASS - test_net_buf_fixed_append in 0.001 seconds
+ PASS - test_net_buf_fixed_pool in 0.001 seconds
+ PASS - test_net_buf_multi_frags in 0.002 seconds
+ PASS - test_net_buf_user_data in 0.001 seconds
+ PASS - test_net_buf_user_data_copy in 0.001 seconds
+ PASS - test_net_buf_var_pool in 0.001 seconds
+TESTSUITE net_buf_tests succeeded
+------ TESTSUITE SUMMARY START ------
+SUITE PASS - 100.00% [net_buf_tests]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.022 seconds
+ - PASS - [net_buf_tests.test_net_buf_1] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_2] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_3] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_4] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_big_buf] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_byte_order] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_no_ref_count] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_ref_count] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_reference_counted_zero_sized_buffer] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_user_data] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_comparison] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_fixed_append] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_fixed_pool] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_multi_frags] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_user_data] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_user_data_copy] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_var_pool] duration = 0.001 seconds
+------ TESTSUITE SUMMARY END ------
+PROJECT EXECUTION SUCCESSFUL
+################ tests/lib/net_buf/buf (bounds) ################
+             RAM:      215872 B       256 MB      0.08%
+        IDT_LIST:          0 GB         2 KB      0.00%
+Generating files from /tmp/b/zephyr/zephyr.elf for board: qemu_riscv64cheri_zcheripurecap
+Running TESTSUITE net_buf_tests
+ PASS - test_net_buf_1 in 0.002 seconds
+ PASS - test_net_buf_2 in 0.002 seconds
+ PASS - test_net_buf_3 in 0.002 seconds
+ PASS - test_net_buf_4 in 0.002 seconds
+ PASS - test_net_buf_big_buf in 0.001 seconds
+ PASS - test_net_buf_byte_order in 0.001 seconds
+ PASS - test_net_buf_clone_no_ref_count in 0.001 seconds
+ PASS - test_net_buf_clone_ref_count in 0.001 seconds
+ PASS - test_net_buf_clone_reference_counted_zero_sized_buffer in 0.001 seconds
+ PASS - test_net_buf_clone_user_data in 0.001 seconds
+ PASS - test_net_buf_comparison in 0.001 seconds
+ PASS - test_net_buf_fixed_append in 0.001 seconds
+ PASS - test_net_buf_fixed_pool in 0.001 seconds
+ PASS - test_net_buf_multi_frags in 0.002 seconds
+ PASS - test_net_buf_user_data in 0.001 seconds
+ PASS - test_net_buf_user_data_copy in 0.001 seconds
+ PASS - test_net_buf_var_pool in 0.001 seconds
+TESTSUITE net_buf_tests succeeded
+------ TESTSUITE SUMMARY START ------
+SUITE PASS - 100.00% [net_buf_tests]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.022 seconds
+ - PASS - [net_buf_tests.test_net_buf_1] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_2] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_3] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_4] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_big_buf] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_byte_order] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_no_ref_count] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_ref_count] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_reference_counted_zero_sized_buffer] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_clone_user_data] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_comparison] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_fixed_append] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_fixed_pool] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_multi_frags] duration = 0.002 seconds
+ - PASS - [net_buf_tests.test_net_buf_user_data] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_user_data_copy] duration = 0.001 seconds
+ - PASS - [net_buf_tests.test_net_buf_var_pool] duration = 0.001 seconds
+------ TESTSUITE SUMMARY END ------
+PROJECT EXECUTION SUCCESSFUL
+################ tests/lib/net_buf/buf_simple (asis) ################
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -DWEST_PYTHON=/home/user/zephyrproject/.venv/bin/python3 -B/tmp/b -GNinja -DBOARD=qemu_riscv64cheri_zcheripurecap -S/home/user/zephyrproject/zephyr/tests/lib/net_buf/buf_simple
+################ tests/lib/net_buf/buf_simple (bounds) ################
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -DWEST_PYTHON=/home/user/zephyrproject/.venv/bin/python3 -B/tmp/b -GNinja -DBOARD=qemu_riscv64cheri_zcheripurecap -DEXTRA_CFLAGS=-DNETBUF_CHERI_BOUNDS=1 -S/home/user/zephyrproject/zephyr/tests/lib/net_buf/buf_simple
