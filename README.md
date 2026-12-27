@@ -1,18 +1,18 @@
 # Capability bounds in Zephyr RTOS: research archive
 
-One command regenerates every table of the paper from the delivered inputs and checks it (section 1):
+One command regenerates every derived table from the delivered inputs and checks that nothing has changed (section 1):
 
     bash reproduce.sh
 
 ## Guide: from the paper to the files
 
-Each row gives a part of the paper, the files that hold its numbers, and the script that writes or checks them. Paths start at the root of the archive; `full/` stands for `data/full/` and `run/` for `cheri/run/`. Scripts without a folder are in `scripts/`. The rows marked *container* come from experiments in emulation: their logs are delivered and `reproduce.sh` reads them, and section 6 says how they were run.
+Each row gives a part of the paper, the files that hold its numbers, and the script that writes or checks them. The manuscript is not part of the archive; `supplement/online_resource_1.pdf` is its Online Resource 1, with the methodology and the results in full and every table. Section and table numbers in the rows below are those of the first submitted version, which that document keeps in the same order (Sections S1 and S2, Tables S1 to S16). Paths start at the root of the archive; `full/` stands for `data/full/` and `run/` for `cheri/run/`. Scripts without a folder are in `scripts/`. The rows marked *container* come from experiments in emulation: their logs are delivered and `reproduce.sh` reads them, and section 6 says how they were run.
 
 | Paper | Content | Files | Written or checked by |
 |---|---|---|---|
-| Sec. 1, Fig. 1 | advisories per year | `draft/fig_years.pdf`, `draft/figures/src/data.json` | `draft/figures/src/make_data.py`, `make_figures.py` |
-| Sec. 3, Table 1 | related studies | text of `draft/03-related.tex` | none |
-| Sec. 4, Fig. 2 | steps of the study | drawn in `draft/04-methodology.tex` | none |
+| Sec. 1, Fig. 1 | advisories per year | `figures/fig_years.pdf`, `figures/data.json` | `figures/make_data.py`, `make_figures.py` |
+| Sec. 3, Table 1 | related studies | text of the article | none |
+| Sec. 4, Fig. 2 | steps of the study | drawn in the article | none |
 | Sec. 4.1 | corpus: 435 advisories, 339 of 2026, 224 by CWE; advisories that share a fix | `data/advisories.json`, `full/common_cause_groups.csv`, `full/excluded_screen.csv` | `excluded_check.py` |
 | Sec. 4.2, Table 2 | codebook and labels | `full/codebook.md`, `full/batch_*.json`, `full/out_*.json`, `full/classification_224.csv` | `merge_full.py` |
 | Sec. 4.2 | pilot of 30, presence sample of 40, three advisories reproduced with sanitizers | `data/pilot/`, `data/presence*.{json,csv}`, `data/source/`, `repro/` | `pilot_sample.py`, `presence.py`; `repro/run.sh` (*container*, `docker/`) |
@@ -21,13 +21,13 @@ Each row gives a part of the paper, the files that hold its numbers, and the scr
 | Sec. 4.4 | versions, boards, environment | section 6 of this file, `run/env_manifest_R12.log`, `docker/` | none |
 | Sec. 5.1, Table 3 | bounds given by the three allocators; out-of-bounds operations on a buffer | `run/netbuf_pools.log`, `run/netbuf_overflow.log`, `run/bounds_probe.log`, `run/samples/` | `run/run_probe.sh` (*container*) |
 | Sec. 5.1 | buffer library suite, 17 of 17 with both allocators | `run/suite_netbuf.log` | `run/suite_netbuf.sh` (*container*) |
-| Sec. 5.1, Table 4 | packet suite of the network stack | `run/suite_net_R10b.log`, `run/suite_net_R10c.log`, `run/suite_net_control_R8.log`, `full/tests/NETWORK_SUITE_R10.md` | `run/suite_net_R10*.sh` (*container*); `verify_tables.py` |
+| Sec. 5.1, Table 4 | packet suite of the network stack | `run/suite_net_R10b.log`, `run/suite_net_R10c.log`, `run/suite_net_control_R8.log`, `full/tests/NETWORK_SUITE_R10.md` | `run/suite_net_R10*.sh` (*container*) |
 | Sec. 5.1, Table 5 | UDP, TCP and IPv6 suites | `full/tests/traffic_runs.csv`, `full/tests/traffic_summary.csv`, `run/traffic*_R11.log`, `full/tests/NETWORK_TRAFFIC_R11.md` | `run/traffic_all*_R11.sh` (*container*); `traffic_register.py` |
-| Sec. 5.1, Fig. 3 | layout of a fixed pool | drawn in `draft/05-results.tex` | none |
+| Sec. 5.1, Fig. 3 | layout of a fixed pool | drawn in the article | none |
 | Sec. 5.1, Table 6 | cost of per-buffer bounds | `full/cost_pairs.csv`, `run/netbuf_cost_R7.log`, `run/netbuf_cost_disasm.log`, `cheri/patches/net_buf_fixed_bounds.diff` | `run/cost_netbuf.sh` (*container*); `cost_pairs.py` |
-| Sec. 5.2, Fig. 4 | classes of the 224, age of the defects | `full/classification_224_current.csv`, `draft/fig_age.pdf`, `data/tags.txt` | `draft/figures/src/make_data.py`, `make_figures.py` |
-| Sec. 5.3, Table 7 | user threads and kernel | `full/classification_224_current.csv` | `verify_tables.py` |
-| Sec. 5.4, Tables 8 and 9 | rules and baseline estimate by attack vector | `full/classification_224_current.csv`, `full/scenarios_summary.json` | `scenarios.py`, `verify_tables.py` |
+| Sec. 5.2, Fig. 4 | classes of the 224, age of the defects | `full/classification_224_current.csv`, `figures/fig_age.pdf`, `data/tags.txt` | `figures/make_data.py`, `make_figures.py` |
+| Sec. 5.3, Table 7 | user threads and kernel | `full/classification_224_current.csv` | `current_labels.py` |
+| Sec. 5.4, Tables 8 and 9 | rules and baseline estimate by attack vector | `full/classification_224_current.csv`, `full/scenarios_summary.json` | `scenarios.py` |
 | Sec. 5.4, Table 10 | inspection of the 65 predicted as stopped | `full/inspection.csv`, `full/inspection_variants.csv`, `full/strict_count.json`, `full/objects_check/` | `build_inspection.py`, `strict_count.py` |
 | Sec. 5.4, Table 11 | rules against source reading, 117 spatial advisories | `full/reconciliation_117.csv`, `full/reconciliation_matrix.csv`, `full/negatives_check/` | `reconcile_117.py` |
 | Sec. 5.4, Table 12 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
@@ -35,16 +35,13 @@ Each row gives a part of the paper, the files that hold its numbers, and the scr
 | Sec. 5.5, Tables 14 and 15 | cost of the defences on Cortex-M3 and RISC-V | `overhead/arm_rows.txt`, `overhead/riscv_rows.txt`, `overhead/app/` | `overhead/run_arm.sh`, `overhead/run_riscv.sh` (*container*); `overhead/table.py` |
 | Sec. 6 | which advisories have a second reading or an execution | `full/evidence_coverage.csv`, `full/subsets.csv` | `coverage.py`, `subsets.py` |
 | App. A, Table A1 | sensitivity grids | `full/scenarios_*.csv`, `full/tipping_points.csv`, `full/excluded30/scenarios_254_summary.json` | `scenarios.py`, `tipping.py`, `scenarios_254.py` |
-| every table with numbers | each numeric cell against the regenerated data | `draft/05-results.tex`, `draft/09-appendix.tex` | `verify_tables.py` |
 
 ## 1. From start to finish
 
     bash reproduce.sh            # tables, registers, checks, unit tests: Python 3.9 or later, no package, no network
     bash reproduce.sh figures    # also the three figures (matplotlib; PYTHON=<interpreter> selects a Python that has it)
-    bash reproduce.sh pdf        # also the PDF of the paper, with the figures of the archive (latexmk and a TeX distribution)
-    bash reproduce.sh all        # figures, then the PDF
 
-The command reruns every script of the analysis on the delivered inputs, compares each numeric cell of the tables of the paper with the regenerated data (`scripts/verify_tables.py`), runs the unit tests of the audit scoring on fictitious data, and compares the regenerated files with `MANIFEST.sha256`. It ends with `REPRODUCTION OK` and exit code 0, or names what failed.
+The command reruns every script of the analysis on the delivered inputs, runs the unit tests of the audit scoring on fictitious data, and compares the regenerated files with `MANIFEST.sha256`. It ends with `REPRODUCTION OK` and exit code 0, or names what failed.
 
 It does not rerun the experiments on the port. Those need the container of section 6; their logs are delivered and are the inputs of the registers.
 
@@ -63,7 +60,8 @@ Four things are different and are kept apart here:
 
 | Folder | Content |
 |---|---|
-| `draft/` | LaTeX sources of the paper, bibliography, class and style files, the figures as PDF, `figures/src/` with the scripts and the data of the figures |
+| `figures/` | the scripts and the data of the figures, and the figures as PDF |
+| `supplement/` | `online_resource_1.pdf`: Online Resource 1 of the article, the methodology and the results in full |
 | `data/` | raw corpus (`advisories.json`, pages `adv_1..5.json`), release tags, pilot sample with the patches (`pilot/`), the frozen vulnerability list behind the two samples (`source/`, with its provenance) |
 | `data/full/` | labelling inputs and outputs, labels, refinements, inspection and reconciliation registers, scenarios, the 30 excluded candidates, test registers |
 | `scripts/` | every script of the analysis and of the audit; each finds its inputs by a path relative to its own file |
@@ -109,16 +107,15 @@ Advisory text is data. Some advisories contain imperative sentences; no script e
 | `cost_pairs.py` | paired cost of the allocator change, from `cheri/run/netbuf_cost_R7.log` |
 | `tests_register.py` | registers of the executed tests, from the logs in `cheri/run/` |
 | `traffic_register.py` | `tests/traffic_runs.csv` and `tests/traffic_summary.csv`, from the logs of the protocol suites |
-| `draft/figures/src/make_data.py`, `make_figures.py` | numbers and PDF of the figures |
-| `verify_tables.py` | nothing: compares the tables of `draft/05-results.tex` with the data, exit code 1 on a mismatch |
+| `figures/make_data.py`, `make_figures.py` | numbers and PDF of the figures |
 | `make_audit_sheets.py`, `audit_sample.py`, `audit_key.py`, `build_audit_packages.py`, `score_audit.py`, `freeze_ratings.py`, `test_score_audit.py` | the human audit (section 7) |
 | `build_artifact.py`, `check_manifest.py` | this archive and its check |
 | `pilot_sample.py`, `presence.py` | without arguments: offline check of the two samples against the frozen list (part of `reproduce.sh`), writing `pilot/candidates_129.csv`, `presence_frame.csv`, `presence_in_corpus.csv`. With `download <new folder>` they repeat the downloads over the network into a new folder; they never overwrite a delivered file, and a missing input ends with exit code 2 |
 | `parse_cves.py`, `origin_age.py`, `stats.py`, `show.py` | first steps of the study; not part of `reproduce.sh` |
 
-## 5. Paper
+## 5. Figures
 
-`draft/main.tex` includes the ten section files. `sn-jnl.cls` and `sn-basic.bst` are the Springer Nature template files (LaTeX Project Public License, as their headers state). The figures `fig_years.pdf`, `fig_age.pdf` and `fig_cheri_vector.pdf` are delivered and can be redrawn with `bash reproduce.sh figures`; the current text uses the first two.
+`figures/make_data.py` writes `figures/data.json` from the data, and `figures/make_figures.py` draws `fig_years.pdf`, `fig_age.pdf` and `fig_cheri_vector.pdf` from it (matplotlib). The three PDF are delivered and can be redrawn with `bash reproduce.sh figures`. The manuscript is not part of this archive.
 
 ## 6. Experiments on the port
 
@@ -179,14 +176,12 @@ The material for a blind re-rating by two independent raters is delivered for wh
 | Material | Terms |
 |---|---|
 | Zephyr and CHERI-Zephyr (not in the archive; `cheri/patches/net_buf_fixed_bounds.diff` is a change to one of their files) | Apache License 2.0 |
-| `draft/sn-jnl.cls`, `draft/sn-basic.bst` | LaTeX Project Public License 1.3c |
 | Advisory records in `data/` | published by the Zephyr project on GitHub; redistributed here as downloaded. The terms of redistribution are to be confirmed by the authors before publication |
 | `data/source/vulnerabilities_2026-12-26.rst`, the patches in `data/pilot/` | part of the Zephyr documentation and changes to Zephyr source: Apache License 2.0 |
 | `cheri/patches/docker_release_arm64.diff` | a change to two recipes of the branch `docker-release` of CHERI-Zephyr; the terms of that branch apply |
 | Scripts, test programs and container recipe written for this study | MIT License (`LICENSE`) |
 | Files that reproduce lines of Zephyr: the harnesses in `repro/`, the configuration files in `cheri/run/` adapted from Zephyr tests | Apache License 2.0, as Zephyr |
 | Registers, labels, logs and documentation written for this study | Creative Commons Attribution 4.0 International (`LICENSE-DATA.md`) |
-| Manuscript sources in `draft/` | copyright of the authors; no licence is granted before publication |
 
 ---
 

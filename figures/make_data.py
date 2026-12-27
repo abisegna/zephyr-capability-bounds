@@ -1,6 +1,7 @@
 """Extract the numbers behind the figures and the paper tables from the raw data. Writes figures/src/data.json."""
 import json, re, collections, statistics, datetime, csv, os
-P = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+H = os.path.dirname(os.path.abspath(__file__)); P = H
+while not os.path.isdir(os.path.join(P, 'data')) and P != os.path.dirname(P): P = os.path.dirname(P)      # root: the folder that holds data/
 adv = json.load(open(P + '/data/advisories.json'))
 tags = {}
 for l in open(P + '/data/tags_all.txt'):
@@ -99,6 +100,6 @@ out['usermode_only_by_vector'] = dict(collections.Counter(o['vettore'] for o in 
 out['context_by_vector'] = {c: dict(collections.Counter(o['vettore'] for o in rows if o['contesto'] == c)) for c in out['contesto']}
 out['usermode_only_cheri'] = dict(collections.Counter(grp(o['cheri']) for o in us))
 out['sev_not_usermode'] = dict(collections.Counter(o['severity'] for o in nu))
-json.dump(out, open(P + '/draft/figures/src/data.json', 'w'), indent=1)
+json.dump(out, open(os.path.join(H, 'data.json'), 'w'), indent=1)
 for k, v in out.items():
     if k != 'ages': print(k, json.dumps(v))

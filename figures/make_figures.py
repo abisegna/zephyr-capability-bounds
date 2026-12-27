@@ -3,7 +3,7 @@ import json, os
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(os.path.dirname(H))
+H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(os.path.dirname(H)) if os.path.basename(H) == 'src' else H
 d = json.load(open(os.path.join(H, 'data.json')))
 INK, MUTED, GRID = '#191919', '#666666', '#dddddd'
 BLUE, ORANGE, AQUA, YELLOW, LIGHT = '#257de0', '#f47230', '#00b894', '#f2a600', '#b6d5f8'
