@@ -320,11 +320,11 @@ cf7dd041b9a3522afd76df369047afb35ae2a9daa8e348f0b5307d7abe40594c        671  dat
 2d541a4eae4a5103768e25588a262c8c99bd76911fbd3aea71cae6f859f199d8       1376  docker/Dockerfile
 89a87dc2e4717e767d7e7089ab573ff8200d25c9072989ab01e6cf22b787f22d       1075  docker/smoke.sh
 b946957387dfc6f03002305b92afd415206454604fcc84f5f0a3560c75e56c15      11036  figures/data.json
-69fca54c41d40a16bcb96efb1869bc2fd019144865c5bc090823798c0d823108      19880  figures/fig_age.pdf
-5130db45562572d38f7175226a1e43b6e52e0c3ce1631f10c2156d6f0bb3965f      43337  figures/fig_cheri_vector.pdf
-82ccbb17512b6f5188e5655935272462926ae26e6747a495ea22976c418aa622      14909  figures/fig_years.pdf
+3c5f164589985a484491bea20a9093b0b5f2975e099a2e3c9ceaee95b04082db      19880  figures/fig_age.pdf
+26b6d88e68fd1d2d28e4f2e02d3e8580b2ed20d7f3312c0f2a93c3af95b8d8b7      43337  figures/fig_cheri_vector.pdf
+48d6b1420e86ae4ea505b2fae3f62200fe031e1845260a0d4a12cfc64c8c141e      14909  figures/fig_years.pdf
 955f38111b335570019e7c75501146cd96b5f884d49cb1313602f23b3e8a5e04      10282  figures/make_data.py
-639408dfba17103edae2c2fe93a53f61cdaab2c95d8e74c3a647c9cd761328db       3922  figures/make_figures.py
+87507b55100b306438471ec2753c8ba9c96d531aeccb5a957bd10ef4dbe8df19       3905  figures/make_figures.py
 8bbcce69125e2080baf215b3d554c61ac5b12fa84951a5f7be9977dda08145a5        150  overhead/app/CMakeLists.txt
 5a9effdc14996e8cce56bd23ea789667faeb65719505da0a4e38bb69587984ea         17  overhead/app/conf/base.conf
 670feda3ec79c119985653bd6125273cc3da73f3914f4a7ff187576c8bd657ea         48  overhead/app/conf/base_rng.conf
@@ -364,7 +364,7 @@ de5bfe35d8bc4055f795b7e2c4a7d766138db4ff537a10a1d6667cc99d752024        669  rep
 ea2f7053495345e4f7c550cf381dcfa1ba769710747b6ec40105077c5965a743       2281  reproduce.sh
 3a14941f968bd3cac52f12ac87af2cb71033cfafc858692297e59b0fcc37e257       4562  scripts/audit_key.py
 a973094fc45ff593e393f6bf817fe9b72ce16427c9820e00587fecd11f7e1f5e       5848  scripts/audit_sample.py
-33844884508b40ee0e0f2d9203607680bfea0b7c5ca30888986c7eab3f864d49       3626  scripts/build_artifact.py
+aa7d8e9c4abfa61487e61a9afd3df40b2200493a4788f7a0a7455b67c01e6a27       3634  scripts/build_artifact.py
 0be7a9b38e44d9a5f0410fbe441a00c4ff2c17550ced19f802d6bc4fb4ccb02b       3758  scripts/build_audit_packages.py
 e733acf324a2d0b2000d70dd8ced596d9c0c94c820b622a6092382739c7e3872      12564  scripts/build_inspection.py
 154614b3119adb25275dd56febc9e1f7e4b87a6c037c37bbc683c6ed01733c52       1430  scripts/check_manifest.py
@@ -393,4 +393,4 @@ b33d663925cd001941505bf111dff32d127e50bc56a6899885b50269378b8ec4      17709  scr
 988e12a0baa8f7cc2d058a4929bb7aa207608b080dac2d4def86b551d3656ffe      25467  scripts/tests_register.py
 0678a0048d4a4ae8162977ce303c3e6986bd97ec78a812394dde863b54ded944       2032  scripts/tipping.py
 6a707ba4c60d44e022fa400e1115815559ffbc39351be6c9ba5eca0cecea810b       7237  scripts/traffic_register.py
-c7910cbcd62be8b4ca7f67e9c34a80157cbf15fe877eceeb39eee1be0617fde8     395940  supplement/online_resource_1.pdf
+c837c4ec1b506070cfd6c79c99726735bfb3608c2bd81722aa19910c78290c94     395948  supplement/online_resource_1.pdf

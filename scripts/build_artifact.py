@@ -29,7 +29,7 @@ for t in TREES:
             if rel.startswith('artifact_docs/'): rel = rel[len('artifact_docs/'):]      # README, reproduce.sh, licences: at the root of the archive
             dst = os.path.join(OUT, rel); os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copyfile(src, dst); n += 1
             if rel.endswith('.sh'): os.chmod(dst, 0o755)
-for src in sorted(glob.glob(os.path.join(R, 'draft/figures/src/*')) + glob.glob(os.path.join(R, 'draft/fig_*.pdf'))):
+for src in sorted(glob.glob(os.path.join(R, 'draft/figures/src/*')) + glob.glob(os.path.join(R, 'draft/figures/fig_*.pdf'))):
     if os.path.isfile(src) and want(os.path.relpath(src, R)):
         dst = os.path.join(OUT, 'figures', os.path.basename(src)); os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copyfile(src, dst); n += 1
 sp = os.path.join(R, 'draft/supplement.pdf')      # Online Resource 1 of the article: methodology and results in full
