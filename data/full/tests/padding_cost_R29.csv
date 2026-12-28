@@ -1,0 +1,9 @@
+measure,board,setting,buffer_bytes,routine_bytes,routine_bytes_padded,routine_instructions,routine_instructions_padded,cycles,cycles_padded,difference,instructions_per_allocation
+routine,qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,,112,136,28,34,,,,
+routine,qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,,112,136,28,34,,,,
+routine,qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,,112,136,28,34,,,,
+routine,qemu_riscv32cheri_zcheripurecap,default,,108,132,27,33,,,,
+cycles,qemu_riscv64cheri_zcheripurecap,default,64,,,,,349897,352457,2560,2.00
+"cycles, phase without allocation",qemu_riscv64cheri_zcheripurecap,default,64,,,,,73150,73152,2,
+cycles,qemu_riscv64cheri_zcheripurecap,default,1500,,,,,349897,352457,2560,2.00
+"cycles, phase without allocation",qemu_riscv64cheri_zcheripurecap,default,1500,,,,,332594,332595,1,

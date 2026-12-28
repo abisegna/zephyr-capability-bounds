@@ -1,0 +1,5 @@
+suite,board,build,run,pass_lines,fail_lines,skip_lines,fatal,capability_faults,result,tests_passed
+tests/lib/net_buf/buf,qemu_riscv64cheri_zcheripurecap,padded,1,35,0,0,0,0,PROJECT EXECUTION SUCCESSFUL,17
+tests/lib/net_buf/buf,qemu_riscv64cheri_zcheripurecap,padded,2,35,0,0,0,0,PROJECT EXECUTION SUCCESSFUL,17
+tests/lib/net_buf/buf,qemu_riscv32cheri_zcheripurecap,padded,1,35,0,0,0,0,PROJECT EXECUTION SUCCESSFUL,17
+tests/lib/net_buf/buf,qemu_riscv32cheri_zcheripurecap,padded,2,35,0,0,0,0,PROJECT EXECUTION SUCCESSFUL,17

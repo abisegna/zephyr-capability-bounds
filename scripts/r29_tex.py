@@ -77,9 +77,66 @@ for w in ('64', '32'):
             ' & '.join('%.2f\\x' % (int(cap[k]) / float(s[k])) for k in ('c_library', 'loops', 'list', 'kernel_objects', 'switches')))
     if w == '64': rv_rows += '\\midrule\n'
 
+
+# ---- padded pools and memset (tables of scripts/r29b_tables.py)
+def _pad_tables():
+    B64, B32 = 'qemu_riscv64cheri_zcheripurecap', 'qemu_riscv32cheri_zcheripurecap'
+    PS = rd('padding_summary_R29.csv')
+    def ptot(b, v, k): return sum(int(r[k]) for r in PS if r['board'] == b and r['build'] == v)
+    pad_rows = ''
+    for b, nm in ((B64, '64-bit, three settings'), (B32, '32-bit, one setting')):
+        for v, vn in (('per_buffer_bounds', 'per-buffer bounds'), ('padded', 'padded slots')):
+            pad_rows += '%s & %s & %d & %d & %d & %d & %d & %d \\\\\n' % (nm, vn, ptot(b, v, 'combinations'), ptot(b, v, 'legitimate_complete'),
+                ptot(b, v, 'capability_is_own_slot'), ptot(b, v, 'V2_trap'), ptot(b, v, 'V4_trap'), ptot(b, v, 'next_buffer_written'))
+        if b == B64: pad_rows += '\\midrule\n'
+    assert ptot(B64, 'per_buffer_bounds', 'capability_is_own_slot') == 210 and ptot(B32, 'per_buffer_bounds', 'capability_is_own_slot') == 52
+    assert ptot(B64, 'padded', 'capability_is_own_slot') == 228 and ptot(B32, 'padded', 'capability_is_own_slot') == 76
+    assert ptot(B64, 'padded', 'V4_trap') + ptot(B32, 'padded', 'V4_trap') == 304
+    assert ptot(B64, 'per_buffer_bounds', 'V4_trap') + ptot(B32, 'per_buffer_bounds', 'V4_trap') == 263
+    assert ptot(B64, 'per_buffer_bounds', 'next_buffer_written') + ptot(B32, 'per_buffer_bounds', 'next_buffer_written') == 27
+    assert ptot(B64, 'padded', 'next_buffer_written') + ptot(B32, 'padded', 'next_buffer_written') == 0
+    assert ptot(B64, 'padded', 'as_expected_before_run') + ptot(B32, 'padded', 'as_expected_before_run') == 304
+    assert ptot(B64, 'padded', 'positions_with_padding') == 18 and ptot(B32, 'padded', 'positions_with_padding') == 18
+    D = [r for r in rd('padding_R29.csv') if r['valid_size'] == 'yes' and r['setting'] in ('SIZE_OPTIMIZATIONS', 'default')]
+    v1 = {v: sum(1 for r in D if r['build'] == v and r['V1_append_one_more'] == 'trap') for v in ('per_buffer_bounds', 'padded')}
+    assert len(D) == 304 and v1 == {'per_buffer_bounds': 123, 'padded': 128}, v1
+    PM = [r for r in rd('padding_memory_R29.csv') if r['buffers'] == '3']
+    pm = {(r['board'], int(r['buffer_bytes'])): r for r in PM}
+    mem_rows = ''
+    mem_sizes = sorted({int(r['buffer_bytes']) for r in PM if int(r['padding_per_buffer']) > 0 or int(r['array_alignment']) > 16})
+    assert mem_sizes == [1500, 2047, 2048, 4095, 4096, 4097, 5000, 16385], mem_sizes
+    for n in [1000] + mem_sizes:
+        c = []
+        for b in (B64, B32):
+            r = pm[(b, n)]
+            c += [str(n + int(r['padding_per_buffer'])), r['padding_per_buffer'], r['array_alignment']]
+        mem_rows += '%s & %s \\\\\n' % (fmt(n), ' & '.join(c))
+    assert pm[(B32, 1500)]['padding_per_buffer'] == '4' and pm[(B64, 1500)]['padding_per_buffer'] == '0'
+    assert max(int(r['padding_per_buffer']) for r in PM if r['board'] == B32) == 255 and max(int(r['padding_per_buffer']) for r in PM if r['board'] == B64) == 31
+    assert max(float(r['padding_percent']) for r in PM) < 1.6
+    PC = rd('padding_cost_R29.csv')
+    assert all((r['routine_instructions'], r['routine_instructions_padded']) in (('28', '34'), ('27', '33')) for r in PC if r['measure'] == 'routine')
+    assert all(r['instructions_per_allocation'] == '2.00' for r in PC if r['measure'] == 'cycles')
+    assert all(r['tests_passed'] == '17' and r['capability_faults'] == '0' for r in rd('padding_suite_R29.csv'))
+    MS = rd('memset_R29.csv')
+    ms_rows = ''
+    for b, nm in ((B64, '64-bit, pure capability'), (B32, '32-bit, pure capability'), ('qemu_riscv64cheri', '64-bit, integer pointers'), ('qemu_riscv32cheri', '32-bit, integer pointers')):
+        for o, on in (('SIZE_OPTIMIZATIONS', 'byte loop'), ('SPEED_OPTIMIZATIONS', 'word by word')):
+            x = [r for r in MS if r['board'] == b and r['setting'] == o]
+            assert len(x) == 78 and all(r['bytes_changed_outside'] == '0' for r in x)
+            assert all((r['size_optimised_string_functions'] == '1') == (o == 'SIZE_OPTIMIZATIONS') for r in x)
+            w = {v: sum(1 for r in x if r['value'] == v and r['wrong_bytes_in_range'] != '0') for v in ('00', 'a5', 'ff')}
+            ms_rows += '%s & %s & %s & %d of 26 & %d of 26 & %d of 26 \\\\\n' % (nm, x[0]['pointer_bytes'], on, w['00'], w['a5'], w['ff'])
+            assert (w['a5'] > 0) == (b in (B64, B32) and o == 'SPEED_OPTIMIZATIONS') and w['00'] == 0 and w['a5'] == w['ff']
+            if b == B64 and o == 'SPEED_OPTIMIZATIONS': assert w['a5'] == 13
+            if b == B32 and o == 'SPEED_OPTIMIZATIONS': assert w['a5'] == 20
+        if b == B32: ms_rows += '\\midrule\n'
+    return pad_rows, mem_rows, ms_rows
+pad_rows, mem_rows, ms_rows = _pad_tables()
+
 TEX = r"""\section{Presence of the vulnerable code in the port, sub-object bounds, the software hardening of the buffer library and the RISC-V comparison without compressed instructions}\label{app:r29}
 
-This section reports a fifth group of runs, made on 28 December 2026 after those of Section~\ref{app:r28}. They answer four questions that the earlier sections left open: how much of the vulnerable code of the corpus is in the tree of the port; what the sub-object bounds of the compiler change; what the software hardening of the buffer library that Zephyr added after release 4.5.0 stops and costs; and how much of the RISC-V comparison of the article is due to compressed instructions and to the copy routine. The archive holds the programs, the scripts, the logs and the tables (\code{data/full/tests/*\_R29.csv}); \code{experiments\_R29.csv} lists what we planned and what we executed. The expected outcomes of the two test programs were written before their first run (\code{expectations\_R29.csv}, \code{expectations\_hardening\_R29.csv}, with their SHA-256 digests). The authors compared by hand the outcomes reported in this section with the logs and confirm them.
+This section reports a fifth group of runs, made on 28 December 2026 after those of Section~\ref{app:r28}. They answer four questions that the earlier sections left open: how much of the vulnerable code of the corpus is in the tree of the port; what the sub-object bounds of the compiler change; what the software hardening of the buffer library that Zephyr added in release 4.5.0 stops and costs; and how much of the RISC-V comparison of the article is due to compressed instructions and to the copy routine. The archive holds the programs, the scripts, the logs and the tables (\code{data/full/tests/*\_R29.csv}); \code{experiments\_R29.csv} lists what we planned and what we executed. The expected outcomes of the two test programs were written before their first run (\code{expectations\_R29.csv}, \code{expectations\_hardening\_R29.csv}, with their SHA-256 digests). The authors compared by hand the outcomes of the first four subsections with the logs and confirm them. Two further runs of the same day close the section: fixed pools with slots padded to a representable length (Section~\ref{app:r29pad}), with expectations written before the first padded build (\code{expectations\_pad\_R29.csv}), and a check of the \code{memset} of the port (Section~\ref{app:r29memset}).
 
 \subsection{Presence of the vulnerable code in three trees}
 
@@ -137,7 +194,7 @@ Third, the statement program with the option on every file of the image, kernel 
 
 Release 4.5.0 of Zephyr adds the option \code{CONFIG\_NET\_BUF\_HARDENING}, off by default. With it, the helpers of the buffer library that add, push, pull or remove bytes check the request against the space of the buffer in every build, not only when assertions are on. A rejected helper returns a null pointer, or zero, and leaves the buffer unchanged; it does not stop the system, and the documentation of the option notes that the caller cannot always tell. The checks are in the helpers: an access through the data pointer of a buffer does not pass through them.
 
-We built two programs on the main branch of Zephyr at commit \code{2639447b} (version 4.5.99, 28 December 2026), for a Cortex-M3 board in emulation (\code{mps2/an385}), without and with the option, and ran each image three times with identical output. The tree is outside our west workspace, so the builds call \code{cmake} and \code{ninja} with the two CMSIS modules of the workspace of release 4.4.0.
+We built two programs on the main branch of Zephyr at commit \code{2639447b} (version 4.5.99, 28 December 2026), for a Cortex-M3 board in emulation (\code{mps2/an385}), without and with the option, and ran each image three times with identical output. The tree is outside our west workspace, so the builds call \code{cmake} and \code{ninja} with the two CMSIS modules of the workspace of release 4.4.0. The source file with the checks (\code{lib/net\_buf/buf\_simple.c}) and the definition of the option are byte for byte those of the tag of release 4.5.0.
 
 The first program repeats the 40 accesses of the 19 conditional fixed-pool advisories of Section~\ref{app:r25}, with the same buffer sizes and lengths. Nothing traps on this board, so each case counts the bytes written or read outside the buffer, the bytes read past the received data, and the bytes written or read in the first 512 bytes of memory. The operation of each case has the form of the statement that a reading of the source of release 4.4.0 cites for the advisory, including whether the caller uses the value that the helper returns (\code{hardening\_reading\_R29.md}; the reading was model-assisted, and we checked that each of its 41 quoted statements occurs in the cited file). Three forms are models of a loop; the vulnerable callers are not built. Table~\ref{tab:s-r29hard} gives the result by advisory.
 
@@ -172,6 +229,57 @@ Standard build & Text & Image & RAM & C library & Loops & List & Kernel obj. & S
 \end{table}
 
 Compressed instructions account for 44 of the 241 points of image overhead on the 64-bit board and for 49 of the 179 on the 32-bit board; they do not change the instruction counts. The copy routine accounts for the C-library column: with a word-sized copy in the standard build the ratio moves from 0.68 to 0.97 and from 0.71 to 0.94. The pure-capability target also enables the floating-point extensions F and D, which we did not change; the benchmark has no floating-point code.
+
+
+\subsection{Fixed pools with slots padded to a representable length}\label{app:r29pad}
+
+Sections~\ref{app:r25} and~\ref{app:r26} report that per-buffer bounds are not exact where the capability format cannot represent the length or the address of a buffer: 18 of the 228 combinations on the 64-bit board and 24 of the 76 on the 32-bit board. We first measured the rule. A program asks the compiler, for every length from 1 to $2^{20}$ bytes, the representable length and the alignment that it needs (\code{crrl\_probe\_R29}; two runs per board, equal). On the 64-bit board every length below 4096 bytes is exact at any address; from 4096 to 8184 bytes the bounds are multiples of 8, and the multiple doubles at each further doubling of the length. On the 32-bit board the exact range ends at 511 bytes: the multiple is 8 from 512 to 1016 bytes, 16 up to 2032, 32 up to 4064 and 64 up to 8128. In every case the representable length is the length rounded up to that multiple (\code{capability\_rounding\_R29.csv}).
+
+The padded variant (\code{cheri/patches/net\_buf\_fixed\_padded\_R29.diff}, option \code{NETBUF\_CHERI\_PAD}) applies the rule at compile time. The macro that defines a fixed pool rounds the length of each slot up to the multiple, aligns the array to it and stores the length of the slot in the descriptor of the pool; the allocation routine sets the bounds to the slot with the builtin that traps if they are not exact. The buffer keeps its declared size: the library does not use the padding. The test program compares the two macros with the builtins of the compiler for the same $2^{20}$ lengths and finds no difference on either board. Table~\ref{tab:s-r29pad} repeats the 27 pools and 76 positions of Section~\ref{app:r25} with and without padding; the last test now fills the next buffer, writes every byte of the padding and then the first byte of the next slot.
+
+\begin{table}[!ht]
+\caption{Per-buffer bounds without and with padded slots: combinations in which the capability is the slot of the buffer, in which a write raises an exception, and in which the next buffer is written}\label{tab:s-r29pad}
+\small
+\begin{tabularx}{\linewidth}{@{}lXrrrrrr@{}}
+\toprule
+Board & Build & Comb. & Legal use & Own slot & Push, trap & Next slot, trap & Next written \\
+\midrule
+""" + pad_rows + r"""\bottomrule
+\end{tabularx}
+\end{table}
+
+With padded slots the capability of the buffer is its own slot in all 304 combinations (262 without padding), the write to the first byte of the next slot raises an exception in all 304 (263), and the next buffer is never written (27 combinations without padding). The 304 results are those written before the first padded build. Legal use completes in every combination, the bounds are the same after the buffer is freed and allocated again, and the 17 tests of the suite of the library pass on both boards, twice, with no capability exception. One difference from an exact length remains: an overflow shorter than the padding stays inside the slot and raises no exception. The append of one byte too many raises one in 128 of the 152 combinations of the size-optimised setting on the two boards (123 without padding); in the other 24 the byte lands in the padding and reaches no other buffer.
+
+\begin{table}[!ht]
+\caption{Slot, padding per buffer and alignment of the array, in bytes, for the tested sizes that the format rounds on at least one board, and for 1000 bytes}\label{tab:s-r29padmem}
+\small
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{64-bit board} & \multicolumn{3}{c}{32-bit board} \\
+Buffer & Slot & Padding & Alignment & Slot & Padding & Alignment \\
+\midrule
+""" + mem_rows + r"""\bottomrule
+\end{tabularx}
+\end{table}
+
+The memory cost is in Table~\ref{tab:s-r29padmem}. A buffer of 1500 bytes, the size of an Ethernet frame, needs 4 bytes of padding on the 32-bit board and none on the 64-bit board; the largest padding among the tested sizes is 255 bytes for 16,385 bytes on the 32-bit board and 31 bytes on the 64-bit board, less than 1.6\% of the buffer in every case. Sizes below 512 bytes on the 32-bit board and below 4096 bytes on the 64-bit board need none. The allocation routine grows from 28 to 34 instructions on the 64-bit board (112 to 136 bytes) and from 27 to 33 on the 32-bit board, and executes 2 more instructions per allocation in the cost program of Section~\ref{app:r27}, for buffers of 64 and of 1500 bytes (three runs, equal); the phase without allocation is unchanged. The pull requests of the article do not contain the padded variant.
+
+\subsection{The memset of the port}\label{app:r29memset}
+
+The first run of the padded pools filled the next buffer with \code{memset} and the value \code{0xA5}. In the speed and debug builds the check reported changed bytes in the next buffer for every size from 16 bytes, also in the padded build, where the write had raised an exception before reaching it (\code{pad\_R29\_attempt1.log}). The bytes were not written by the test: they were those of the fill. We replaced the fill with a byte loop, repeated the run (Table~\ref{tab:s-r29pad}) and wrote a separate program for the routine (\code{memset\_probe\_R29}: 13 lengths, 3 values, 2 start offsets, two runs per build, equal).
+
+\begin{table}[!ht]
+\caption{\code{memset} of the minimal C library of the port: cases, of 26 per value, in which bytes of the range do not hold the value}\label{tab:s-r29memset}
+\small
+\begin{tabularx}{\linewidth}{@{}Xrlrrr@{}}
+\toprule
+Board & Pointer bytes & Routine & \code{0x00} & \code{0xA5} & \code{0xFF} \\
+\midrule
+""" + ms_rows + r"""\bottomrule
+\end{tabularx}
+\end{table}
+
+In a pure-capability build that is not optimised for size, \code{memset} with a value other than zero leaves zeros in half of the bytes of every full word: 32 bytes filled with \code{0xA5} read \code{a5} in bytes 0 to 7 and 16 to 23 and \code{00} in the others on the 64-bit board, and alternate four bytes of each on the 32-bit board. The routine writes word by word and its word type is \code{uintptr\_t}, which in these builds is a capability; the value is replicated by shifts, which fill the address, and the remaining bytes of the stored word are zero. The value zero, the size-optimised byte loop and the builds with integer pointers are correct, and no byte outside the range changes. The two source files are those of the default branch of the repository of the port on 28 December 2026. No result of the earlier sections depends on it: the programs that run in speed or debug builds compare copies of the same buffer or do not read the filled bytes back.
 """
 open(os.path.join(R, 'draft', 'sections', 's14-baselines.tex'), 'w').write(TEX)
 print('s14-baselines.tex written;', len(TEX.split()), 'words')

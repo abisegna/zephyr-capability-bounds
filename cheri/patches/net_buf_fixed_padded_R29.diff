@@ -1,0 +1,88 @@
+diff --git a/include/zephyr/net_buf.h b/include/zephyr/net_buf.h
+index c4cc6a71e..de9a5f4ff 100644
+--- a/include/zephyr/net_buf.h
++++ b/include/zephyr/net_buf.h
+@@ -1188,8 +1188,29 @@ extern const struct net_buf_data_alloc net_buf_heap_alloc;
+ 
+ struct net_buf_pool_fixed {
+ 	uint8_t *data_pool;
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(NETBUF_CHERI_PAD)
++	/* Experiment: distance between two buffers, padded to a representable length. */
++	size_t stride;
++#endif
+ };
+ 
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(NETBUF_CHERI_PAD)
++/*
++ * Experiment: a capability of n bytes is exact below 2^Z_NET_BUF_CAP_EXACT_BITS bytes; above, its base
++ * and its length are multiples of a power of two that doubles with the length. The three macros are
++ * integer constant expressions, so they can size and align a static array.
++ */
++#if __SIZEOF_POINTER__ == 16
++#define Z_NET_BUF_CAP_EXACT_BITS 12
++#else
++#define Z_NET_BUF_CAP_EXACT_BITS 9
++#endif
++#define Z_NET_BUF_CAP_GRAIN(n) ((n) < (1UL << Z_NET_BUF_CAP_EXACT_BITS) ? 1UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 1)) ? 8UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 2)) ? 16UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 3)) ? 32UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 4)) ? 64UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 5)) ? 128UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 6)) ? 256UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 7)) ? 512UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 8)) ? 1024UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 9)) ? 2048UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 10)) ? 4096UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 11)) ? 8192UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 12)) ? 16384UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 13)) ? 32768UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 14)) ? 65536UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 15)) ? 131072UL : (n) < (1UL << (Z_NET_BUF_CAP_EXACT_BITS + 16)) ? 262144UL : (8UL << 16))
++#define Z_NET_BUF_SLOT(n) ((((n) + Z_NET_BUF_CAP_GRAIN(n) - 1UL) / Z_NET_BUF_CAP_GRAIN(n)) * Z_NET_BUF_CAP_GRAIN(n))
++#define Z_NET_BUF_SLOT_ALIGN(n) (Z_NET_BUF_CAP_GRAIN(Z_NET_BUF_SLOT(n)) > sizeof(void *) ? \
++				 Z_NET_BUF_CAP_GRAIN(Z_NET_BUF_SLOT(n)) : sizeof(void *))
++#endif
++
+ extern const struct net_buf_data_cb net_buf_fixed_cb;
+ 
+ /** @endcond */
+@@ -1222,12 +1243,25 @@ extern const struct net_buf_data_cb net_buf_fixed_cb;
+  * @param _ud_size   User data space to reserve per buffer.
+  * @param _destroy   Optional destroy callback when buffer is freed.
+  */
+-#define NET_BUF_POOL_FIXED_DEFINE(_name, _count, _data_size, _ud_size, _destroy) \
+-	_NET_BUF_ARRAY_DEFINE(_name, _count, _ud_size);                        \
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(NETBUF_CHERI_PAD)
++#define Z_NET_BUF_FIXED_DATA_DEFINE(_name, _count, _data_size)                 \
++	static uint8_t __noinit net_buf_data_##_name[_count][Z_NET_BUF_SLOT(_data_size)] \
++		__aligned(Z_NET_BUF_SLOT_ALIGN(_data_size));                   \
++	static const struct net_buf_pool_fixed net_buf_fixed_##_name = {       \
++		.data_pool = (uint8_t *)net_buf_data_##_name,                  \
++		.stride = Z_NET_BUF_SLOT(_data_size),                          \
++	}
++#else
++#define Z_NET_BUF_FIXED_DATA_DEFINE(_name, _count, _data_size)                 \
+ 	static uint8_t __noinit net_buf_data_##_name[_count][_data_size] __net_buf_align; \
+ 	static const struct net_buf_pool_fixed net_buf_fixed_##_name = {       \
+ 		.data_pool = (uint8_t *)net_buf_data_##_name,                  \
+-	};                                                                     \
++	}
++#endif
++
++#define NET_BUF_POOL_FIXED_DEFINE(_name, _count, _data_size, _ud_size, _destroy) \
++	_NET_BUF_ARRAY_DEFINE(_name, _count, _ud_size);                        \
++	Z_NET_BUF_FIXED_DATA_DEFINE(_name, _count, _data_size);                \
+ 	static const struct net_buf_data_alloc net_buf_fixed_alloc_##_name = { \
+ 		.cb = &net_buf_fixed_cb,                                       \
+ 		.alloc_data = (void *)&net_buf_fixed_##_name,                  \
+diff --git a/lib/net_buf/buf.c b/lib/net_buf/buf.c
+index fc861012e..f97eed61f 100644
+--- a/lib/net_buf/buf.c
++++ b/lib/net_buf/buf.c
+@@ -153,7 +153,20 @@ static uint8_t *fixed_data_alloc(struct net_buf *buf, size_t *size,
+ 
+ 	*size = pool->alloc->max_alloc_size;
+ 
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(NETBUF_CHERI_PAD)
++	/* Experiment: the slots are padded to a representable length, so the bounds of a slot are exact. */
++	if (fixed->stride != 0U) {
++		return __builtin_cheri_bounds_set_exact(fixed->data_pool + fixed->stride * net_buf_id(buf),
++							fixed->stride);
++	}
++	/* A pool defined by another macro has no padding: bounds of the buffer, rounded by the format. */
++	return __builtin_cheri_bounds_set(fixed->data_pool + *size * net_buf_id(buf), *size);
++#elif defined(__CHERI_PURE_CAPABILITY__) && defined(NETBUF_CHERI_BOUNDS)
++	/* Experiment: narrow the capability to the slot of this buffer. */
++	return __builtin_cheri_bounds_set(fixed->data_pool + *size * net_buf_id(buf), *size);
++#else
+ 	return fixed->data_pool + *size * net_buf_id(buf);
++#endif
+ }
+ 
+ static void fixed_data_unref(struct net_buf *buf, uint8_t *data)

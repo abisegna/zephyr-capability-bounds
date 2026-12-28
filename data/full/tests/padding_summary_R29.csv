@@ -1,0 +1,9 @@
+board,setting,build,combinations,legitimate_complete,capability_is_own_slot,capability_equals_buffer,V2_trap,V4_trap,next_buffer_written,next_buffer_intact,no_next_buffer,positions_with_padding,as_expected_before_run
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,76,76,70,70,71,70,4,45,27,,
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,76,76,76,70,76,76,0,49,27,6,76
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,76,76,70,70,71,70,4,45,27,,
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,76,76,76,70,76,76,0,49,27,6,76
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,76,76,70,70,71,70,4,45,27,,
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,76,76,76,70,76,76,0,49,27,6,76
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,76,76,52,52,54,53,15,34,27,,
+qemu_riscv32cheri_zcheripurecap,default,padded,76,76,76,58,76,76,0,49,27,18,76

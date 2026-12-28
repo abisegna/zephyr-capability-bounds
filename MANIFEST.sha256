@@ -1,7 +1,7 @@
 2aa27a2025d727e57ac90c9d01c7d01e054b15e096cf3075b233d16c27d06211        241  .gitignore
 aabb0b614aaab4879a2021b22ab268e8832290479f47d81b59101382753ae70d       1099  LICENSE
 1bb300208376b3ba24134bfb05b548624459ea9d45886af01e3d6fe424b13235        467  LICENSE-DATA.md
-3c1940df38f7b83197da94c67cbcdf90fa00beaea1f0b7e72f8b2e4a61a4e4d0      40251  README.md
+bec9d3f69e76edcbe9ccca944aa0d1d39ed84a69c40cce941e12d0f4737f980f      42064  README.md
 266280d851572166626e34edbf4126d1d07a81bf509adfbc12083e3fbc442526          4  VERSION.txt
 744007d08cfd888a28d5857f147a10cd2ad649d63cd31216ded00fa18d8290db       3512  audit/COORDINATOR_README.md
 de0cf024b356bcfcab6cc414d4a813d4a9313f594f7c9634fdfcba448ed7cffa       4811  audit/MAPPING.md
@@ -80,6 +80,7 @@ ef15dc5e69de84b5f38caf987ff1500f65b0154e9c40bd846c667c42bf7a1e99       9465  aud
 c3d48f04a3e2a7c6cb8636954b5be453f7bd1738bf4a9d4a4ab277b8a2b6293b        769  cheri/patches/cheribuild_no_relax_R27.diff
 07811eeaa5343a5e9eb14a735c70b96c66063477c59960cc9d18a8ec2d2f2cdc       2175  cheri/patches/docker_release_arm64.diff
 e1dcf2e351b8543d09d515a46037316697eed057bffaf33084e0f76c8c66c1cf        632  cheri/patches/net_buf_fixed_bounds.diff
+a260af2b9f9a1fc146fb1470c9bf423916a78e5cac49aea9727baeb446a85f31       5220  cheri/patches/net_buf_fixed_padded_R29.diff
 d02fa8701b493cf0f205993234cc79373376cbc84d572ca27df5f8cc77f21da2       2457  cheri/patches/object-bounds-ring-pbuf-blocks_R26.patch
 95edfdd040e64da013f078294a4cf50638d6852dc5831ae2963ad0cb532cbf43       2808  cheri/patches/ring_pbuf_blocks_bounds.diff
 60a708b09638163234cc343df3a2ae3c1f9e9e7978dc755576a4dd4fe999f5e9       1217  cheri/patches/ztress_progress_index.diff
@@ -108,6 +109,8 @@ ba40cf5080a4217692f95ce8b3cbc14f068a450237c0ee4601063b429d609cd1       1709  che
 c43c95778a47a2d90f00efb287761a7be58114bf80c44034d6fdce4ef45246a2       1580  cheri/run/cost_netbuf.sh
 921d27c48a1c4608b4b2aa34f457042b8daeb2c25052e4ddc9a444ee4f1c6b01       1212  cheri/run/cover_probe_R11.log
 f6f6a5fb90b9d74d84ae01b3da0d93ec8cfb63fc7568e02acd0d7ae2e0694d48       1368  cheri/run/cover_probe_R11.sh
+b447c9475c3dd62e3091073cf1947f512fd23af595297b24e9d1d5565fd3c868       2573  cheri/run/crrl_probe_R29.log
+086f85ff9938ec516f3608a7c0b0d31b5e42b86223a65bd268561967fa192bf1        775  cheri/run/crrl_probe_R29.sh
 c8163147e9ee8ca40a65dae560ded14770670b275590facb750a5b4f06d44217       1468  cheri/run/env_manifest.sh
 1214e38b36120dd2f12db5d6b643656d292bf993b1b1ee412036d680b1ce6520      24214  cheri/run/env_manifest_R12.log
 a6f5c69c2efc8c06dfe256501f3961d7c18873510d5b24795ae4514f1e92616b        883  cheri/run/freertos_R25.log
@@ -141,6 +144,8 @@ cc97063ac2bbe846157752bd4df422efdfb7e5040391889dd8adef8d8b66cd77       2971  che
 2cb814eed3325ffa8283bdabdccf632ecdb2097476a7d176f7a43fa62a8081dd       4379  cheri/run/heap_slack.log
 bdbe1d39505936c9cdb13392bf3004eb49608de0d60974d4f1ff313a5e488b84      31022  cheri/run/links_R9.log
 e5e298503be367ab7d82fa7364d66b15820bbe5b8c9dfb7a7fb3488c9ab6d38e       1420  cheri/run/links_R9.sh
+36d445eccb11fa8e3988cded42e2a30c64ba28e8de300693c8fff7bd98a8f401      92573  cheri/run/memset_probe_R29.log
+97e287c0b0c0023c0f8c21b59ec262677a951a0372156da0b49eaf06dc8a7603        957  cheri/run/memset_probe_R29.sh
 c3de6c44ea34a08a2a16e4b7e68cff606aa34507ec5b6c2257a84cc12d4fcf1b        404  cheri/run/net_pkt_stacks.conf
 a7ab2b79ff09568442f537dfce071b1c1c24f26823e857df2984d9f1e6ab2449       4125  cheri/run/netbuf_cost.log
 a7ab2b79ff09568442f537dfce071b1c1c24f26823e857df2984d9f1e6ab2449       4125  cheri/run/netbuf_cost_R6.log
@@ -168,6 +173,9 @@ ba15d404ec45ce7b336978d77ce3ffb9180c524cb5ef3c68275231653170f58b       1640  che
 a5ef7f32847507b8b96156c7247bb1d34dd7103973d07aad5589cb689a81ad5d       4406  cheri/run/orig_ws_R28.log
 2dcddbc3e38db95b72f5d128d72259735dcc7a452cb7152a984255d5e4d08aef      11433  cheri/run/overhead_R25.log
 223e4a588e9b1fe70eabc9eb5c872eabbd213cf43774255a7a6090ddb6f4a9e6       1469  cheri/run/overhead_R25.sh
+36cd12b9565138cbeef52526385276d98bd7766810392897db05ad4460aa152b     326605  cheri/run/pad_R29.log
+995dae6e90c88c4b35b0c3bd97b4e2c1e364ba8d86f45b727c04aa58d77c9351       4975  cheri/run/pad_R29.sh
+fcccb7159894965f86ffdf990f4482364c19945bb01dee297e7f48ab444e5bb3     326923  cheri/run/pad_R29_attempt1.log
 5e2356a54366915d1cffdd3e8ca537346d46a0931c6117ce34db10410fb6a225      49338  cheri/run/paired_R9.log
 b354dcbee1d274bd70d75632b4b2a92f7f8e2322b01b77dc3e0ce7a7c1dcdc80       1220  cheri/run/paired_R9.sh
 4542adf9c8224cc178bc148d568be2cfc33616ebde8e49f760392f1bab988ec7       3345  cheri/run/paired_abi_R8.log
@@ -277,6 +285,9 @@ a65e8ac5c4d70593dacf5df78b09f947cc29cf54fc37ae15b496983167918785        293  che
 a27bb60c39f4d598e00456d70a08f62f76ba71c224cd94c23ef271a6bae77954        619  cheri/run/samples/cases_subobj_R29/CMakeLists.txt
 9fd19dea05784f6e87351b252744e6977ffbb964b85714fca6a02cca8e684b54         91  cheri/run/samples/cases_subobj_R29/prj.conf
 6c6b4160ec598c06aaec5ed76dc67a2de9525ef6e05ab5fc0533a5dd305e868a      12884  cheri/run/samples/cases_subobj_R29/src/main.c
+3d094291c3308a4e04704aff1878e699bddd28df00734cd5f3d4b67c9d818c6a        156  cheri/run/samples/crrl_probe_R29/CMakeLists.txt
+9de610d7578baf161c3c03805aa1f022e02d0b63e3092de2c3fa0269e1d36ad4         32  cheri/run/samples/crrl_probe_R29/prj.conf
+05ab2dfc47593ab2fcb185f591abb56e8b3684d0ec9aa28c2b3f743a66c04999       1295  cheri/run/samples/crrl_probe_R29/src/main.c
 e86977d27fa9b7e4b61f8ad0f3f9d7349371ac259bb06a771198df3c9878be1b        367  cheri/run/samples/freertos_netbuf_R25/CMakeLists.txt
 8adbee1a625b04ec50968c821a0c9d85a89a2e04d480ef06bd500cf474f26496         61  cheri/run/samples/freertos_netbuf_R25/prj.conf
 74e6a6fc213778bfc8d26bce0a601c51303e4160dc8b71a4c518b038bca5d7a4       2708  cheri/run/samples/freertos_netbuf_R25/src/main.c
@@ -289,6 +300,9 @@ ff335bb34910c8fe38099cd9fcc6a1debeac0d4f836f66de0593d991cd2239bc        295  che
 aa8f1bbd0da60c517e3a39ddfbcdc99b377531695cda937a9f98e4ba6dfa2f58        155  cheri/run/samples/heap_var_pool/CMakeLists.txt
 d120c806ee41cf915b2eddcf05e7499d821150415d0f5a57493f496997982596         77  cheri/run/samples/heap_var_pool/prj.conf
 2543ae5424dc97eb225569151bdb6005f78560ca950c687090978a0df8f45f71       1951  cheri/run/samples/heap_var_pool/src/main.c
+56ec532cf4aef5817597acc99877b6cd688771fdf36b79fc2201e21324124c46        158  cheri/run/samples/memset_probe_R29/CMakeLists.txt
+9de610d7578baf161c3c03805aa1f022e02d0b63e3092de2c3fa0269e1d36ad4         32  cheri/run/samples/memset_probe_R29/prj.conf
+04fddc7331a51aa7c59604839e777e7c430f73808c5c74ae98f1e1b05cd03e17       1776  cheri/run/samples/memset_probe_R29/src/main.c
 a2d3cdc70597c54d32aec49515e39d4ee7d5799505fb82905d6f4bbe73120fe5        325  cheri/run/samples/netbuf_cost/CMakeLists.txt
 6b79ddf5f61d7ba9484517a9d6ba10f6608eaaa4f8de3270ced83ce2c1e424c0         77  cheri/run/samples/netbuf_cost/prj.conf
 26830495c040b105afe0a005edfb8eb5f9fed5fb7b130463ddf77aa54703e1e9       4008  cheri/run/samples/netbuf_cost/src/main.c
@@ -307,6 +321,9 @@ b6422eb113495bd76112462ae50170c91adfe3cb24fecc5f10688f62260e9171        245  che
 49d9ab5039e9d39f99afdb3e626a8fb05e559cd0614f48e45504d2501e8c789e        153  cheri/run/samples/objcost_R27/CMakeLists.txt
 41c7d996f5c3844188803cd5e6f9913e5626ca6b61209895d8217734d13c524b        143  cheri/run/samples/objcost_R27/prj.conf
 c07d44ee6c001406c20bdbabfb351d2a63e0355174c7d14f941b1f44a027b142       3863  cheri/run/samples/objcost_R27/src/main.c
+5b60610dbc3c93b02b8c5621ca1339bebc21fb6aaaf5feb0a79ad33aac08e674        149  cheri/run/samples/pad_R29/CMakeLists.txt
+b72fa76019c38b9ef2d9acfffc726707a6eba4724cbb4baa8b5c082009c717ff        109  cheri/run/samples/pad_R29/prj.conf
+426c19685e3158cc21a9e557d47afc2286548e75d97349a69f10d1d9f9e67fbf      10347  cheri/run/samples/pad_R29/src/main.c
 a3c677c0450af8fca704108595feb1121537cde9fa25b9dd9ae836ff9a46e1af        296  cheri/run/samples/pilot_cases/CMakeLists.txt
 9fd19dea05784f6e87351b252744e6977ffbb964b85714fca6a02cca8e684b54         91  cheri/run/samples/pilot_cases/prj.conf
 10c305fdcbb847493e3a2199c84b09e3f6042b46d8bf9d18e6ddff353c89b2df       7629  cheri/run/samples/pilot_cases/src/main.c
@@ -520,6 +537,7 @@ daea6d489bc435fda7542affd67de21be95c9ef9ca7e69ae3ba5e191732a2f92       1999  dat
 fbf7ef8436034250219810457c48453372a3a1d8e6fd69e46f8466986505d8fd       2149  data/full/tests/alloc_paths_R25.csv
 ff35adde02e6e31e81d32457a2824102e861230cfa6b2efc0499d56c477a3ab2       1808  data/full/tests/allocators_R25.csv
 f711162c73107e8a7dfe560c99d193c97231e2b41bfe1ce60974a67736ea8467      14452  data/full/tests/allocators_R26.csv
+8f43b0b3b26d996706292ea8b822bb6eff29b7bed1958d5254e6e66514cf2e1a       1273  data/full/tests/capability_rounding_R29.csv
 6813791758c5907e14d49b0b72729a1f773b8e3d28a84f2d0367028943a8df24       4232  data/full/tests/cases_R25.csv
 ce2c94b584ae05ad24ad8bf975bc0b74c1507753a2d9f204ce808445bb784bf3       3996  data/full/tests/cases_R29.csv
 2f5f3f4d920e02909500ed7b1ad3718f18ddd2fb4defa33c34319f3d0dbc5154       4380  data/full/tests/census_R25.csv
@@ -542,11 +560,15 @@ d0683b3001a43fac92395fa50dc7d23584e6c9cf94d83d5671c8696442d1f53c       2059  dat
 5c4c19d85d0d73ed844de3132ceabe328006cdc5da34dae4b6265e24043edb39        156  data/full/tests/expectations_R9.sha256
 ce773f3a68997aec6077ec89b92eb744ce5d0f6ca95d7c14b30afa72b7058e03       3942  data/full/tests/expectations_hardening_R29.csv
 445d95af3b81b53a56594727400343257b99dc3c9e33aeddae44d99d4f3e7f95         97  data/full/tests/expectations_hardening_R29.sha256
+b7d4394d5942388c6c3ebf23adbba1fc5e3832ea74f019d6244bc4b9a06e0db8       4093  data/full/tests/expectations_pad_R29.csv
+c1553a5908cfb22d53b86c44c187e7a8289d5a8012ac6fce39ad8fd784243bdb         91  data/full/tests/expectations_pad_R29.csv.sha256
+b48b4fa9eb2337ab28f0af57931d7415c9d4d7a304c9c4eacf2c724bbd70ccc6       1327  data/full/tests/expectations_pad_R29.md
+81f40e652663f03566b77ae65de088cf8324da95c5a8e865f433c3998218078b         90  data/full/tests/expectations_pad_R29.md.sha256
 b655ba2283a15dca7fcec799208165229adb9bca29160bbcc7d4218e300e1f3d       5419  data/full/tests/experiments_R25.csv
 74978a61c563ce59e814fe0437ba6613b7bc887154df2317ed890781c0139ef0       2131  data/full/tests/experiments_R26.csv
 de8176bbbdf0edce35db2ca568350bc14e7451357894b44cbfb38f631d553b0c       3028  data/full/tests/experiments_R27.csv
 0d47fe80c16b4519cc2d53d5bd075548e7f4e3956eb36f843ecda5c618e063bf       3581  data/full/tests/experiments_R28.csv
-6d721ece3b2e01cdf2cbec4f9407c3b067e34882afc97e2c26c594ffaea6e41e       2735  data/full/tests/experiments_R29.csv
+3fb3741fe276f37b6e95b6acb8ff56cf62281e9632d79bb4582e4f81f7ad44fc       5037  data/full/tests/experiments_R29.csv
 44fcc2af51127510716fdd73beaa37d152cb77cb00b36524ce14089f0266c980       1124  data/full/tests/fragments_R25.csv
 cc552b559b22d9ead213d8ed6de25647b6d12edf1616cf002184d06e276bf3b5        431  data/full/tests/freertos_R25.csv
 c72801d20525c151f70d48f4f3ab2cb1e4648ca43e4e24512c1cd74dce95c13d       1389  data/full/tests/freertos_R27.csv
@@ -557,6 +579,7 @@ c72801d20525c151f70d48f4f3ab2cb1e4648ca43e4e24512c1cd74dce95c13d       1389  dat
 7060823dcb088300318d0611b9f61f2f3b0767547342a7b30713bdacbe12dc75       1899  data/full/tests/hardening_advisories_R29.csv
 cb57fc7ce5ee1dc00d343785270fd90fd7e5bc755b6c25d85cc7d9017cb6cf29        242  data/full/tests/hardening_cost_R29.csv
 1e81b12e32aea5f8d1c91a491737d3b164345d9013f2614d949962e8c73e9a49       9210  data/full/tests/hardening_reading_R29.md
+601c3e3dbfada31f671b416a418b6df9f9483d9026cbb8aea51ea17debe1ba20      41014  data/full/tests/memset_R29.csv
 c3de6c44ea34a08a2a16e4b7e68cff606aa34507ec5b6c2257a84cc12d4fcf1b        404  data/full/tests/net_pkt_stacks.conf
 cbf0ade44a86b7d3e031279c740b576020bf5d8701c8fa563eab5053cc59f7c7      10029  data/full/tests/original_functions_R25.csv
 e5d658409eb24f24e6c70d8a92ff46981e80bd856b8c96e43273198685cc0131      38207  data/full/tests/original_functions_R26.csv
@@ -567,6 +590,11 @@ becef1367bb1163499cd3f73b4c12a74ae3e59cf2bf5b52dc02a39128000bff9      28391  dat
 e9e2889d8c6257dda1e442c072a34be027ee21f14efed71910916ea7a778b316       2722  data/full/tests/original_sites_R26.csv
 1070be1e29fa4688bb15ab1b26e630980225576a4c4c0e92f12d91874e506823       1075  data/full/tests/original_sites_R27.csv
 b55015be83ab09a195307f0eeaadf3a03414b5ea6de02df9f68ab969a28d5c9f       1433  data/full/tests/overhead_R25.csv
+b1423cf0549e00bc8f066312ff4374e3b0515da9348379069e5a697120fe0413      90591  data/full/tests/padding_R29.csv
+85386c4606d8258966ec1c872f200a6a956822bbe587f53ed68dde542ae6e393        847  data/full/tests/padding_cost_R29.csv
+f3657dbabb5071c3c7984a8792f0d9adccba483628b7ded9ae04bc2ca9fe46d2       3209  data/full/tests/padding_memory_R29.csv
+8c4db37eff7b4a5a86f023c5d12b69b41e0532cd128d3ad73242076d4cb6de39        528  data/full/tests/padding_suite_R29.csv
+f2dd2350c24399ee61671d7c9012f6bd6f958f9b21b0bd4dbae2ffa9897a5f0e        954  data/full/tests/padding_summary_R29.csv
 9d77efe8536fe84c2afc77a4c46b6285042aaa0fbb32c39b082df89dbd06ab27       5162  data/full/tests/r25_summary.json
 372e38e3cb85c144199f49a73a5045f3e3232af925c267c284ada2a79b87b9d1      10894  data/full/tests/r26_summary.json
 3846a7211e842989ff3b494bdabca0cb39ca4fbb09f05e7f2d207ee476c9414d      10302  data/full/tests/r27_summary.json
@@ -698,7 +726,7 @@ b1694a9ac74023c7d98754485848395edd4588c820944eee922221db61c2458b        504  rep
 a4de7120914b16f908fd203c257f1d44ba22fd5b9098a994f57146da19093a82        722  repro/osdp_vuln.c
 aba5ce1da4f55ebee7c21a5228ffd7721e5f32e24419facd9914a0e94d579ff2       1007  repro/results.md
 de5bfe35d8bc4055f795b7e2c4a7d766138db4ff537a10a1d6667cc99d752024        669  repro/run.sh
-4a84612de140acc8971c84e48c06c09205c530bde7b0b932978dc1ae1cc23af1       2335  reproduce.sh
+d2e74445203f5b2c51f7c51468205ee467b5e11e96a52f5521bb1d9a0bd5ee43       2362  reproduce.sh
 3a14941f968bd3cac52f12ac87af2cb71033cfafc858692297e59b0fcc37e257       4562  scripts/audit_key.py
 a973094fc45ff593e393f6bf817fe9b72ce16427c9820e00587fecd11f7e1f5e       5848  scripts/audit_sample.py
 80d78cdd76cbd492af152ab75cd2ae5c5e659456f0d67add1d18b432a0965d21       3909  scripts/build_artifact.py
@@ -731,7 +759,8 @@ f66e51d1afe9fc33fab5d0ecc1275c944cb2d73d4e8e9e35d596a23bafa1ac39      11437  scr
 b711263eeb9c7b5039faa7972f53e924364bd6a3f83faa73ee22bf32afb155d2      23469  scripts/r28_tables.py
 aeefc8b70b521956ab5342a05a6f6350f3114afe6119928bb3c3e1182603242c      24061  scripts/r28_tex.py
 71dd681e99a5df17567901eba612db0763636e0aa2a85c627e6b9fb6500bf0c4       9149  scripts/r29_tables.py
-e66bc3ce0c342ead4f524b3000c2377c7c8ef35ac3682e87be851804c88b4165      19993  scripts/r29_tex.py
+1848211d6552b2c0f6b38d52035415d366ff6b2f26c44328cfeed00c40070ff7      31775  scripts/r29_tex.py
+568656727a18f20cda6cd81eda10583cfa7061f13241cf39fe7a700605be4046      12592  scripts/r29b_tables.py
 753ed6efd73d687ee4771d83d8e679533821f64af64b1346aac7dc84d9c29fe5       3006  scripts/readings_sensitivity.py
 0065e20c72ed60c3262fbbb7047b8148a04c3545c993ab8dec5e236cb268a776       7385  scripts/reconcile_117.py
 98fcd2c0e67fc41a776d0fce2529154ca2e439b8e9d0a6bd9085d2b620bb5a63       6418  scripts/relabel_agreement.py
@@ -746,5 +775,5 @@ b33d663925cd001941505bf111dff32d127e50bc56a6899885b50269378b8ec4      17709  scr
 988e12a0baa8f7cc2d058a4929bb7aa207608b080dac2d4def86b551d3656ffe      25467  scripts/tests_register.py
 0678a0048d4a4ae8162977ce303c3e6986bd97ec78a812394dde863b54ded944       2032  scripts/tipping.py
 6a707ba4c60d44e022fa400e1115815559ffbc39351be6c9ba5eca0cecea810b       7237  scripts/traffic_register.py
-1728ff2380367938429690812279fbc25faeb7077be09bc12267b6880c46174c     543610  supplement/extended_report.pdf
+bda61560b635e4222e9459bbf0e16987c95cd46aff838066da523370af6cc1d5     558035  supplement/extended_report.pdf
 5a9b4ec80567886280e6ffe66f585101e52cef8232cb57b40bbad7bbaf1ffc00     292292  supplement/online_resource_1.pdf

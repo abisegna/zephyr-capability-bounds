@@ -255,13 +255,23 @@ Four questions that the earlier groups left open. What was planned and what was 
 
 `scripts/r29_tables.py` writes the tables from the logs; `scripts/r29_tex.py` writes Section S9 of the report and stops if a count differs from the one its text states.
 
+Two further runs of the same day close Section S9 (its two last subsections). The expected outcomes of the padded pools were written after the probe of the rounding rule and before the first padded build (`expectations_pad_R29.csv`, `expectations_pad_R29.md`, each with its `.sha256`).
+
+| Run | Script | Log | Table |
+|---|---|---|---|
+| Rounding rule of the capability format, lengths 1 to 2^20, both pure-capability boards | `cheri/run/crrl_probe_R29.sh` | `crrl_probe_R29.log` | `capability_rounding_R29.csv` |
+| Fixed pools with slots padded to a representable length: 27 pools, 76 positions, without and with padding; suite of the buffer library; cost program | `cheri/run/pad_R29.sh` | `pad_R29.log` (first run, with the check that failed: `pad_R29_attempt1.log`) | `padding_R29.csv`, `padding_summary_R29.csv`, `padding_memory_R29.csv`, `padding_cost_R29.csv`, `padding_suite_R29.csv` |
+| `memset` of the minimal C library of the port, four boards, two settings | `cheri/run/memset_probe_R29.sh` | `memset_probe_R29.log` | `memset_R29.csv` |
+
+`scripts/r29b_tables.py` writes these tables and stops if a padded combination differs from its expectation. The padded variant is `cheri/patches/net_buf_fixed_padded_R29.diff` (option `NETBUF_CHERI_PAD`, together with `NETBUF_CHERI_BOUNDS`); it is not part of the pull requests. The first run of the padded pools filled the next buffer with `memset` and the value `0xA5`; in the speed and debug builds the word-wise `memset` of the port leaves zeros in half of the bytes of each word, so the check of the next buffer failed also where the write had raised an exception. The check now uses a byte loop; `memset_probe_R29` documents the routine.
+
 The sub-object program is `cheri/run/samples/subobj13_R29/`: it declares each structure with the overflowed member and its neighbours and does not build the vulnerable functions; `data/full/tests/subobject_sites_R29.md` has the notes on the 13 code sites. `cheri/run/samples/cases_subobj_R29/` is the statement program of `cases_R9` with the compiler option added.
 
 The hardening runs need a Zephyr tree that has the option: the main branch at commit `2639447b4c29dc5e2c110dc81abd2003c680041e`, mounted read-only at `/up` in the container of section 8, together with the workspace of release 4.4.0 at `/work` for the two CMSIS modules. The tree is outside the west workspace, so the script calls `cmake` and `ninja`. The programs are in `overhead/hardening_R29/`; `data/full/tests/hardening_reading_R29.md` is the reading of the source that fixes the form of each of the 40 cases.
 
 ## 7. Review of the labels, and material for an independent re-rating
 
-The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; report, Sections S5 to S9). No independent human rating exists, and the paper reports no agreement between raters.
+The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; report, Sections S5 to S9, except the two last subsections of S9, on padded pools and on `memset`, which are reported from the logs and tables). No independent human rating exists, and the paper reports no agreement between raters.
 
 The material for a blind re-rating by two independent raters is delivered for whoever wants to repeat that step: `audit/PROTOCOL.md` (version 4; `PROTOCOL_HISTORY.md` keeps the earlier text) is the protocol, `audit/RATER_INSTRUCTIONS.md` what a rater receives, `audit_packages/coordinator/README.md` the procedure of the coordinator. The unit tests of the scoring use identifiers that start with `FAKE-` in a temporary folder; nothing fictitious is stored with the data.
 

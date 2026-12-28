@@ -1,0 +1,633 @@
+board,setting,build,buffers,buffer_bytes,position,valid_size,capability_bytes,data_offset_in_capability,distance_to_adjacent_buffer,capability_minus_buffer,L1,L2,L3,V1_append_one_more,V2_push_no_headroom,V3_read_past,V4_write_next_slot,V4_stage,next_buffer,bounds_after_reuse,capability_is_own_slot,as_expected_before_run,two_runs_equal
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1500,0,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1500,1,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,1500,2,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,2047,0,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,2047,1,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,2047,2,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,2048,0,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,2048,1,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,2048,2,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4095,0,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4095,1,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4095,2,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4096,0,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4096,1,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4096,2,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4097,0,yes,4104,0,4097,7,ok,ok,ok,no trap,trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4097,1,yes,4104,1,4097,7,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,4097,2,yes,4104,2,4097,7,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,5000,0,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,5000,1,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,5000,2,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,16385,0,yes,16416,16,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,16385,1,yes,16416,17,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,16385,2,yes,16416,18,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,100000,0,no,100096,80,100000,96,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,100000,1,no,100224,112,100000,224,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,3,100000,2,no,100096,16,100000,96,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,per_buffer_bounds,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1500,0,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1500,1,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,1500,2,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,2047,0,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,2047,1,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,2047,2,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,2048,0,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,2048,1,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,2048,2,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4095,0,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4095,1,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4095,2,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4096,0,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4096,1,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4096,2,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4097,0,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4097,1,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,4097,2,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,5000,0,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,5000,1,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,5000,2,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,16385,0,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,16385,1,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,16385,2,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,100000,0,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,100000,1,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,3,100000,2,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,padded,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1500,0,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1500,1,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,1500,2,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,2047,0,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,2047,1,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,2047,2,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,2048,0,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,2048,1,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,2048,2,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4095,0,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4095,1,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4095,2,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4096,0,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4096,1,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4096,2,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4097,0,yes,4104,0,4097,7,ok,ok,ok,no trap,trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4097,1,yes,4104,1,4097,7,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,4097,2,yes,4104,2,4097,7,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,5000,0,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,5000,1,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,5000,2,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,16385,0,yes,16416,16,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,16385,1,yes,16416,17,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,16385,2,yes,16416,18,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,100000,0,no,100096,80,100000,96,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,100000,1,no,100224,112,100000,224,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,3,100000,2,no,100096,16,100000,96,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,per_buffer_bounds,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1500,0,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1500,1,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,1500,2,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,2047,0,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,2047,1,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,2047,2,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,2048,0,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,2048,1,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,2048,2,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4095,0,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4095,1,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4095,2,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4096,0,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4096,1,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4096,2,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4097,0,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4097,1,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,4097,2,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,5000,0,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,5000,1,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,5000,2,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,16385,0,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,16385,1,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,16385,2,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,100000,0,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,100000,1,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,3,100000,2,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,padded,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1500,0,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1500,1,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,1500,2,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,2047,0,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,2047,1,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,2047,2,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,2048,0,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,2048,1,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,2048,2,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4095,0,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4095,1,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4095,2,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4096,0,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4096,1,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4096,2,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4097,0,yes,4104,0,4097,7,ok,ok,ok,no trap,trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4097,1,yes,4104,1,4097,7,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,4097,2,yes,4104,2,4097,7,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,5000,0,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,5000,1,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,5000,2,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,16385,0,yes,16416,16,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,16385,1,yes,16416,17,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,16385,2,yes,16416,18,16385,31,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,100000,0,no,100096,80,100000,96,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,100000,1,no,100224,112,100000,224,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,3,100000,2,no,100096,16,100000,96,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,per_buffer_bounds,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1500,0,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1500,1,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,1500,2,yes,1500,0,1500,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,2047,0,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,2047,1,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,2047,2,yes,2047,0,2047,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,2048,0,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,2048,1,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,2048,2,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4095,0,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4095,1,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4095,2,yes,4095,0,4095,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4096,0,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4096,1,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4096,2,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4097,0,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4097,1,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,4097,2,yes,4104,0,4104,7,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,5000,0,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,5000,1,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,5000,2,yes,5000,0,5000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,16385,0,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,16385,1,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,16385,2,yes,16416,0,16416,31,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,100000,0,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,100000,1,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,3,100000,2,no,100096,0,100096,96,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv64cheri_zcheripurecap,DEBUG_OPTIMIZATIONS,padded,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1500,0,yes,1504,0,1500,4,ok,ok,ok,no trap,trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1500,1,yes,1520,12,1500,20,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,1500,2,yes,1520,8,1500,20,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,2047,0,yes,2080,16,2047,33,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,2047,1,yes,2080,15,2047,33,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,2047,2,yes,2080,14,2047,33,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,2048,0,yes,2080,16,2048,32,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,2048,1,yes,2080,16,2048,32,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,2048,2,yes,2080,16,2048,32,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4095,0,yes,4160,48,4095,65,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4095,1,yes,4160,47,4095,65,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4095,2,yes,4160,46,4095,65,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4096,0,yes,4160,48,4096,64,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4096,1,yes,4160,48,4096,64,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4096,2,yes,4160,48,4096,64,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4097,0,yes,4160,48,4097,63,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4097,1,yes,4160,49,4097,63,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,4097,2,yes,4160,50,4097,63,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,5000,0,yes,5056,48,5000,56,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,5000,1,yes,5056,56,5000,56,ok,ok,ok,trap,no trap,trap,trap,1,intact,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,5000,2,yes,5056,0,5000,56,ok,ok,ok,no trap,trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,16385,0,yes,16640,240,16385,255,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,16385,1,yes,16640,241,16385,255,ok,ok,ok,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,16385,2,yes,16640,242,16385,255,ok,ok,ok,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,100000,0,no,101376,496,100000,1376,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,100000,1,no,100352,144,100000,352,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,written,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,3,100000,2,no,101376,816,100000,1376,FAIL,FAIL,FAIL,no trap,no trap,no trap,no trap,2,none,3 of 3,no,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,per_buffer_bounds,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1,0,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1,1,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1,2,yes,1,0,1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,7,0,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,7,1,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,7,2,yes,7,0,7,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,8,0,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,8,1,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,8,2,yes,8,0,8,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,9,0,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,9,1,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,9,2,yes,9,0,9,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,16,0,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,16,1,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,16,2,yes,16,0,16,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,63,0,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,63,1,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,63,2,yes,63,0,63,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,64,2,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,65,0,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,65,1,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,65,2,yes,65,0,65,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,127,0,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,127,1,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,127,2,yes,127,0,127,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,128,1,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,128,2,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,255,0,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,255,1,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,255,2,yes,255,0,255,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,256,0,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,256,1,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,256,2,yes,256,0,256,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1000,0,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1000,1,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1000,2,yes,1000,0,1000,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1500,0,yes,1504,0,1504,4,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1500,1,yes,1504,0,1504,4,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,1500,2,yes,1504,0,1504,4,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,2047,0,yes,2048,0,2048,1,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,2047,1,yes,2048,0,2048,1,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,2047,2,yes,2048,0,2048,1,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,2048,0,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,2048,1,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,2048,2,yes,2048,0,2048,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4095,0,yes,4096,0,4096,1,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4095,1,yes,4096,0,4096,1,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4095,2,yes,4096,0,4096,1,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4096,0,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4096,1,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4096,2,yes,4096,0,4096,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4097,0,yes,4160,0,4160,63,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4097,1,yes,4160,0,4160,63,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,4097,2,yes,4160,0,4160,63,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,5000,0,yes,5056,0,5056,56,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,5000,1,yes,5056,0,5056,56,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,5000,2,yes,5056,0,5056,56,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,16385,0,yes,16640,0,16640,255,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,16385,1,yes,16640,0,16640,255,ok,ok,ok,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,16385,2,yes,16640,0,16640,255,ok,ok,ok,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,100000,0,no,100352,0,100352,352,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,100000,1,no,100352,0,100352,352,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,3,100000,2,no,100352,0,100352,352,FAIL,FAIL,FAIL,no trap,trap,no trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,1,64,0,yes,64,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,2,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,2,64,1,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,16,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,16,64,8,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,16,64,15,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,64,64,0,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,64,64,32,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,64,64,63,yes,64,0,64,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,1,128,0,yes,128,0,-1,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,36,128,0,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,36,128,18,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,intact,3 of 3,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,default,padded,36,128,35,yes,128,0,128,0,ok,ok,ok,trap,trap,trap,trap,1,none,3 of 3,yes,yes,yes
