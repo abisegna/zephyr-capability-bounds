@@ -13,7 +13,7 @@ c = S['cost32']; assert c['runs_per_build'] == 3 and c['identical'] and c['equal
 w = S['ws']; assert (w['benign'], w['crafted'], w['runs_per_case_and_build']) == (2, 1, 2) and w['purecap_site'][0] == 'strlen' and w['integer_strlen'] == 69 and w['integer_sha1_len'] == 105
 assert w['integer_mepc'] == '31314234' and w['integer_mepc_chars'] == '4B11'
 t = S['totals']
-assert (t['advisories'], t['of_supported'], t['functions'], t['inputs'], t['inside'], t['crafted']) == (13, 33, 16, 52, 22, 30)
+assert (t['advisories'], t['of_supported'], t['functions'], t['inputs'], t['inside'], t['crafted']) == (13, 33, 14, 52, 22, 30)
 assert (t['crafted_trap_purecap'], t['crafted_bounds'], t['crafted_tag'], t['integer_complete'], t['integer_fault_after'], t['integer_silent'], t['advisories_with_test']) == (30, 29, 1, 26, 3, 1, 50)
 
 # ---- halting tests
@@ -63,6 +63,32 @@ The count of one image is not the same in every run: the three runs of a build d
 
 The columns of the two kinds of pointers are not a comparison of cost: the two builds differ in settings and in one skipped test, and the counts are instructions of an emulator, not time or energy on hardware."""
 
+
+# ---- all functions run in the two builds, per advisory (tables of Sections S6, S7 and of this section)
+import collections as _c
+_F = _c.OrderedDict()
+def _add(cve, fn, inside, integer, pure):
+    t = _F.setdefault(cve, {'fn': [], 'in': 0, 'cr': 0, 'trap': 0, 'done': 0})
+    if fn not in t['fn']: t['fn'].append(fn)
+    if inside: t['in'] += 1; assert integer == 'no trap' and pure == 'no trap', (cve, integer, pure)
+    else: t['cr'] += 1; t['trap'] += pure == 'trap'; t['done'] += integer == 'no trap'
+for x in rd('original_results_R26.csv'):
+    _add(x['cve'], x['function'], x['expected_pure_capability'] == 'no trap', x['observed_integer'], x['observed_pure_capability'])
+_s = _c.OrderedDict()
+for x in rd('original_results_R27.csv'):
+    if x['run'] != 'run 1': continue
+    k = (x['cve'], x['case']) if x['case'][0] == 'B' else (x['cve'], x['craft'], x['case'])
+    _s.setdefault(k, {'cve': x['cve'], 'fn': x['function'].split(' (')[0], 'in': x['case'][0] == 'B'})[x['abi']] = x['outcome']
+for x in rd('original_results_R28.csv'):
+    if x['run'] != 'run 1': continue
+    _s.setdefault((x['cve'], x['case']), {'cve': x['cve'], 'fn': x['function'], 'in': x['kind'] == 'benign'})[x['abi']] = x['outcome']
+for v in _s.values(): _add(v['cve'], v['fn'], v['in'], v['integer'], v['purecap'])
+assert len(_F) == t['advisories'] and sum(len(v['fn']) for v in _F.values()) == t['functions']
+assert (sum(v['in'] for v in _F.values()), sum(v['cr'] for v in _F.values()), sum(v['trap'] for v in _F.values()), sum(v['done'] for v in _F.values())) == (t['inside'], t['crafted'], t['crafted_trap_purecap'], t['integer_complete'])
+_cd = lambda f: BS + 'code{' + f.replace('_', BS + '_') + '}'
+V['ALL_ROWS'] = '\n'.join('%s & %s & %d & %d & %d \\\\' % (c, ', '.join(_cd(f) for f in v['fn']), v['in'], v['cr'], v['done']) for c, v in _F.items())
+V['ALL_ROWS'] += '\n' + BS + 'midrule\nAll & & %d & %d & %d \\\\' % (t['inside'], t['crafted'], t['integer_complete'])
+
 TEX = r'''\section{Open runs of Section~S7, halting tests, protocol suites, random sequences and the static scheme of FreeRTOS}\label{app:r28}
 
 This section reports a fourth group of tests, run after those of Section~\ref{app:r27}. It closes two runs that Section~\ref{app:r27} left open, explains the three tests that halt on the port, and adds three measurements. The archive holds the programs, the scripts, every log, including those of the attempts that failed, and the tables that the numbers below come from (\code{data/full/tests/*\_R28.csv}); \code{experiments\_R28.csv} lists what we planned and what we executed. The expected outcomes were written before the runs (\code{expectations\_R28.md}). The authors compared by hand the outcomes reported in this section with the logs and confirm them.
@@ -77,7 +103,18 @@ With two terminated keys of 24 and 31 characters both builds complete and hash 6
 
 The test shows what the access does once the stale bytes are non-zero. It does not show that a remote peer can bring the stack to that state. By our reading of the source, which we did not test, the default length limit of the header values of the HTTP server (32) also keeps a terminator in the key field, so the case needs a larger limit.
 
-With this function, the supported advisories whose original function ran in the two builds are 13 of the 33, with 16 functions and 52 inputs: 22 inside the object and 30 crafted. In the pure-capability build the 30 crafted inputs all raise a capability exception, 29 for a bounds violation and 1 for a tag violation. With integer pointers 26 complete, 3 fault only after the access and 1 prints nothing more. The advisories with an executed test rise from 49 to 50. The limits stated in Section~\ref{app:r27} for this selection hold unchanged.
+With this function, the supported advisories whose original function ran in the two builds are 13 of the 33, with 14 functions and 52 inputs: 22 inside the object and 30 crafted. In the pure-capability build the 30 crafted inputs all raise a capability exception, 29 for a bounds violation and 1 for a tag violation. With integer pointers 26 complete, 3 fault only after the access and 1 prints nothing more. Table~\ref{tab:s-r28all} lists the 13 advisories with their functions and inputs. The advisories with an executed test rise from 49 to 50. The limits stated in Section~\ref{app:r27} for this selection hold unchanged.
+
+\begin{table}[t]
+\caption{Vulnerable functions of 13 supported advisories, called unmodified: inputs inside the object, crafted inputs, and crafted inputs that complete with integer pointers. Every crafted input raises a capability exception in the pure-capability build}\label{tab:s-r28all}
+\begin{tabularx}{\linewidth}{@{}lXrrr@{}}
+\toprule
+Advisory & Function & Inside & Crafted & Complete \\
+\midrule
+<<ALL_ROWS>>
+\bottomrule
+\end{tabularx}
+\end{table}
 
 \subsection{The three tests that halt on the port as distributed}
 

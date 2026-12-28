@@ -60,7 +60,7 @@ S['ws'] = {'cve': 'CVE-2026-5067', 'benign': 2, 'crafted': 1, 'runs_per_case_and
            'purecap_mtval': cp[3], 'integer_strlen': 69, 'integer_sha1_len': 105, 'integer_mepc': ci[5], 'integer_mepc_chars': chars, 'integer_mcause': 'illegal instruction'}
 f27 = S27['functions']; r26 = list(csv.DictReader(open(os.path.join(T, 'original_functions_R26.csv'))))
 tot27 = json.load(open(os.path.join(T, 'r27_totals.json'))) if os.path.exists(os.path.join(T, 'r27_totals.json')) else None
-S['totals'] = {'advisories_27': 12, 'advisories': 13, 'of_supported': 33, 'functions': 16, 'inputs': 49 + 3, 'inside': 20 + 2, 'crafted': 29 + 1, 'crafted_trap_purecap': 29 + 1,
+S['totals'] = {'advisories_27': 12, 'advisories': 13, 'of_supported': 33, 'functions': 14, 'inputs': 49 + 3, 'inside': 20 + 2, 'crafted': 29 + 1, 'crafted_trap_purecap': 29 + 1,
                'crafted_bounds': 28 + 1, 'crafted_tag': 1, 'integer_complete': 26, 'integer_fault_after': 2 + 1, 'integer_silent': 1, 'advisories_with_test': 49 + 1}
 
 # ---- 3. the three halting tests of the packet-buffer suites

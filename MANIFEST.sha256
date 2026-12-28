@@ -541,7 +541,7 @@ b55015be83ab09a195307f0eeaadf3a03414b5ea6de02df9f68ab969a28d5c9f       1433  dat
 9d77efe8536fe84c2afc77a4c46b6285042aaa0fbb32c39b082df89dbd06ab27       5162  data/full/tests/r25_summary.json
 372e38e3cb85c144199f49a73a5045f3e3232af925c267c284ada2a79b87b9d1      10894  data/full/tests/r26_summary.json
 3846a7211e842989ff3b494bdabca0cb39ca4fbb09f05e7f2d207ee476c9414d      10302  data/full/tests/r27_summary.json
-c9774bc6761330802423992a52ac5e46676c34e2199415a847d443627418e578       6865  data/full/tests/r28_summary.json
+f6d74423754e78459fd2d0a265b56e1398f414ea2b5a0b4e9c6ebee310db4028       6865  data/full/tests/r28_summary.json
 300f695131c9b8dfe02786ef7a3a301a32e460dc98244886d87e4f684ee6d681        685  data/full/tests/representability_R25.csv
 5538d6937dcfbc4ec7b776711754b50de57d6ce5dbb37147a764474543bb4fb6        540  data/full/tests/representability_rv32_R26.csv
 92e24b1ce473cdf3887b273b7b77dc59357b76470bdabf3c1b6ba6e50462b89a       3395  data/full/tests/screen_R25.csv
@@ -678,8 +678,8 @@ b6ba654ae8ae12a6c8b91a573d7de35ba5ba10891cc5002000f4b1996dc5b027       9162  scr
 80556de0b9de17c986dd1e227cb7d935c8478028b1c65de25f6edc4616838eb3      18766  scripts/r26_tex.py
 f66e51d1afe9fc33fab5d0ecc1275c944cb2d73d4e8e9e35d596a23bafa1ac39      11437  scripts/r27_tables.py
 e66aada99706df5b4415956b5ee823dc67c7e958ad6d978afefeda95edc637bf      26489  scripts/r27_tex.py
-7ea3af8459fd501ba369f0773688cc413a91de7d93d2fd0524e4fb825e540315      23469  scripts/r28_tables.py
-c6f2eca6c4c8ef47ec14ea991f24f872d7ae9db144e553b490b06aeb5d84009e      21191  scripts/r28_tex.py
+b711263eeb9c7b5039faa7972f53e924364bd6a3f83faa73ee22bf32afb155d2      23469  scripts/r28_tables.py
+f3642f5239cf5d12a0849d024ff6d5625f5dc8786cf26e326f47a0d19286dc95      23688  scripts/r28_tex.py
 753ed6efd73d687ee4771d83d8e679533821f64af64b1346aac7dc84d9c29fe5       3006  scripts/readings_sensitivity.py
 0065e20c72ed60c3262fbbb7047b8148a04c3545c993ab8dec5e236cb268a776       7385  scripts/reconcile_117.py
 98fcd2c0e67fc41a776d0fce2529154ca2e439b8e9d0a6bd9085d2b620bb5a63       6418  scripts/relabel_agreement.py
@@ -694,4 +694,4 @@ b33d663925cd001941505bf111dff32d127e50bc56a6899885b50269378b8ec4      17709  scr
 988e12a0baa8f7cc2d058a4929bb7aa207608b080dac2d4def86b551d3656ffe      25467  scripts/tests_register.py
 0678a0048d4a4ae8162977ce303c3e6986bd97ec78a812394dde863b54ded944       2032  scripts/tipping.py
 6a707ba4c60d44e022fa400e1115815559ffbc39351be6c9ba5eca0cecea810b       7237  scripts/traffic_register.py
-73b2e178f185d4a783ad2292ec5c38b8e540eaf7a5dd132872ff0110d1e4bfba     521803  supplement/online_resource_1.pdf
+ba1b64f99e875ccc2bdb33ac39467bd33b5a1662968b4273e9f3b629db767be3     522822  supplement/online_resource_1.pdf
