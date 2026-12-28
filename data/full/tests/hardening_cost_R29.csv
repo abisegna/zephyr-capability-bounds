@@ -1,0 +1,3 @@
+hardening,text,data,bss,iterations,alloc_cycles,sequence_cycles,data_path_cycles,checksum,hz,icount_shift
+off,14940,216,13534,2000,1732989,2901212,1029902,814216,25000000,7
+on,15100,216,13534,2000,1732989,3552500,1273101,814216,25000000,7

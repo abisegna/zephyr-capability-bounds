@@ -1,0 +1,41 @@
+id,cve,form,buffer_size,offset,length,off_rejected,off_written_outside,off_written_at_null,off_read_past_data,off_read_outside,off_read_at_null,off_header_outside,on_rejected,on_written_outside,on_written_at_null,on_read_past_data,on_read_outside,on_read_at_null,on_header_outside,result_with_hardening,reading_class,expected_with_hardening,as_expected
+r25-01,CVE-2026-79982,add_mem,64,0,70,0,6,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-02,CVE-2026-79982,add_mem,64,0,255,0,191,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-03,CVE-2026-115858,add_ptr_att,69,65,8,0,4,0,0,0,0,0,1,0,8,0,0,0,0,moved to address zero,H-then-D,"rejected, then access through the null result",yes
+r25-04,CVE-2026-115858,add_ptr_att,69,65,44,0,40,0,0,0,0,0,1,0,44,0,0,0,0,moved to address zero,H-then-D,"rejected, then access through the null result",yes
+r25-05,CVE-2026-114592,add_mem,56,0,57,0,1,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-06,CVE-2026-114592,add_mem,56,0,63,0,7,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-07,CVE-2026-112926,add_mem,71,0,72,0,1,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-08,CVE-2026-112926,add_mem,71,0,252,0,181,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-09,CVE-2026-1678,dns,255,200,155,0,101,0,0,0,0,0,2,1,0,0,0,0,0,reduced,H-then-D,"rejected, 1 byte still written past the buffer",yes
+r25-10,CVE-2026-1678,dns,255,200,255,0,201,0,0,0,0,0,4,1,0,0,0,0,0,reduced,H-then-D,"rejected, 1 byte still written past the buffer",yes
+r25-11,CVE-2026-82962,push,128,0,14,0,14,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-12,CVE-2026-82962,push,128,0,18,0,18,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-13,CVE-2026-75084,direct_w,128,0,129,0,1,0,0,0,0,0,1,1,0,0,0,0,0,not stopped,D,not covered,yes
+r25-14,CVE-2026-75084,direct_w,128,0,255,0,127,0,0,0,0,0,1,127,0,0,0,0,0,not stopped,D,not covered,yes
+r25-15,CVE-2026-75083,direct_w,128,0,129,0,1,0,0,0,0,0,1,1,0,0,0,0,0,not stopped,D,not covered,yes
+r25-16,CVE-2026-75083,direct_w,128,0,255,0,127,0,0,0,0,0,1,127,0,0,0,0,0,not stopped,D,not covered,yes
+r25-17,CVE-2026-10652,direct_r,512,100,6,0,0,0,6,0,0,0,0,0,0,6,0,0,0,not stopped,D,not covered,yes
+r25-18,CVE-2026-10652,direct_r,512,100,64,0,0,0,64,0,0,0,0,0,0,64,0,0,0,not stopped,D,not covered,yes
+r25-19,CVE-2026-10652,direct_r,512,500,64,0,0,0,12,52,0,0,0,0,0,12,52,0,0,not stopped,D,not covered,yes
+r25-20,CVE-2026-19186,direct_r,128,64,300,0,0,0,64,236,0,0,0,0,0,64,236,0,0,not stopped,D,not covered,yes
+r25-21,CVE-2026-19186,inplace_w,128,64,240,0,176,0,0,0,0,0,0,176,0,0,0,0,0,not stopped,D,not covered,yes
+r25-22,CVE-2026-19186,inplace_w,128,64,255,0,191,0,0,0,0,0,0,191,0,0,0,0,0,not stopped,D,not covered,yes
+r25-23,CVE-2026-19673,direct_r,128,14,4,0,0,0,4,0,0,0,0,0,0,4,0,0,0,not stopped,D,not covered,yes
+r25-24,CVE-2026-19673,pull_under,128,18,65516,0,0,0,110,65406,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-25,CVE-2026-10680,optwalk,77,64,2,0,0,0,2,0,0,0,1,0,0,0,0,2,0,moved to address zero,H-then-D,"rejected, then access through the null result",yes
+r25-26,CVE-2026-10680,optwalk,77,64,65532,0,0,0,13,65518,0,0,2221,0,0,14430,48840,2222,0,not stopped,H-then-D,"rejected, then access through the null result",no
+r25-27,CVE-2026-18747,smp,384,0,7,0,0,0,7,0,0,0,1,0,0,6,0,0,0,reduced,H-then-D,not covered,no
+r25-28,CVE-2026-18747,smp,384,7,300,0,0,0,300,0,0,0,1,0,0,299,0,0,0,reduced,H-then-D,not covered,no
+r25-29,CVE-2026-18747,smp,384,7,65528,0,0,0,376,65151,0,0,1,0,0,383,65144,0,0,not stopped,H-then-D,not covered,yes
+r25-30,CVE-2026-16514,direct_r,128,64,8,0,0,0,8,0,0,0,0,0,0,8,0,0,0,not stopped,D,not covered,yes
+r25-31,CVE-2026-16514,direct_r,128,64,2048,0,0,0,64,1984,0,0,0,0,0,64,1984,0,0,not stopped,D,not covered,yes
+r25-32,CVE-2026-90832,src_r,68,8,32,0,0,0,24,0,0,0,0,0,0,24,0,0,0,not stopped,D,not covered,yes
+r25-33,CVE-2026-90832,src_r,68,8,255,0,0,0,60,187,0,0,0,0,0,60,187,0,0,not stopped,D,not covered,yes
+r25-34,CVE-2026-77685,add_mem,77,70,15,0,8,0,0,0,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-35,CVE-2026-77685,rfcomm_r,77,0,255,0,0,0,77,178,0,0,1,0,0,0,0,0,0,stopped,H,rejected,yes
+r25-36,CVE-2026-87040,add_ptr,77,0,78,0,1,0,0,0,0,0,1,0,78,0,0,0,0,moved to address zero,H-then-D,"rejected, then access through the null result",yes
+r25-37,CVE-2026-87040,add_ptr,77,0,305,0,228,0,0,0,0,0,1,0,305,0,0,0,0,moved to address zero,H-then-D,"rejected, then access through the null result",yes
+r25-38,CVE-2026-16512,direct_r,128,64,1,0,0,0,1,0,0,0,0,0,0,1,0,0,0,not stopped,D,not covered,yes
+r25-39,CVE-2026-16512,direct_r,128,64,40,0,0,0,40,0,0,0,0,0,0,40,0,0,0,not stopped,D,not covered,yes
+r25-40,CVE-2026-5068,userdata,64,0,2,0,0,0,0,0,0,2,0,0,0,0,0,0,2,not stopped,D,not covered,yes

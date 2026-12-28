@@ -14,6 +14,8 @@ run scripts/excluded_check.py
 run scripts/excluded30.py
 run scripts/pilot_sample.py
 run scripts/presence.py
+run scripts/presence_all.py
+run scripts/r29_tables.py
 # 3. inspection of the 65, reconciliation of the 117, scenarios, tipping points, subsets, coverage, extended set, sensitivity
 for s in build_inspection strict_count reconcile_117 scenarios tipping subsets coverage scenarios_254 readings_sensitivity; do run scripts/$s.py; done
 # 4. experiments: registers and cost table from the logs

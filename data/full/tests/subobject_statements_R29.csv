@@ -1,0 +1,26 @@
+id,cve,conservative,conservative_two_runs_equal,subobject-safe,subobject-safe_two_runs_equal,aggressive,aggressive_two_runs_equal,very-aggressive,very-aggressive_two_runs_equal
+cases-02,76788 OSDP +6 byte (dentro la union),no trap,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-01,76788 OSDP +136 byte,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-03,10848 OCPP strchr oltre uid[128],TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-04,17054 esp_hosted lettura oltre oggetto stack,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-05,19576 GT911 indice oltre array stack,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-08,18417 intero usato come puntatore,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-09,10659 NULL deref,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-10,10637/10639 use-after-free slab,no trap,yes,no trap,yes,no trap,yes,no trap,yes
+cases-11,12366 use-after-free heap,no trap,yes,no trap,yes,no trap,yes,no trap,yes
+cases-12,10646 use-after-return,no trap,yes,no trap,yes,no trap,yes,no trap,yes
+cases-13,13480 sub-object (membro di struct),no trap,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-14,10657 mDNS memcmp,no trap,yes,no trap,yes,no trap,yes,no trap,yes
+cases-15,9263 pool controller BT (mem.c reale),TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-06,12630/10773 indice oltre tabella statica,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+cases-07,95826 copia oltre buffer statico,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-01,12630 index 13 of uint8_t[13],TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-02,12630 index 15 of uint8_t[13],TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-03,10773 entry 8 of a table of 8 pointers,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-04,10773 entry 31 of a table of 8 pointers,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-05,95826 copy of 1515 bytes into static uint8_t[1514],TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-06,17054 read of 2000 bytes inside the 3188-byte object,no trap,yes,no trap,yes,no trap,yes,no trap,yes
+r9-07,"17054 read of 3163 bytes, 1 past the object",TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-08,"76788 copy of 84 bytes, to the end of the variable",no trap,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-09,"76788 copy of 85 bytes, 1 past the variable",TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes
+r9-10,19576 2 points into a one-point array,TRAP,yes,TRAP,yes,TRAP,yes,TRAP,yes

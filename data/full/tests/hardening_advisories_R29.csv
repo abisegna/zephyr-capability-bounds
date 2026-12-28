@@ -1,0 +1,20 @@
+cve,cases,case_results,with_hardening,with_per_buffer_bounds_R25
+CVE-2026-79982,2,stopped / stopped,stopped,stopped at every documented length
+CVE-2026-115858,2,moved to address zero / moved to address zero,moved to address zero,stopped at every documented length
+CVE-2026-114592,2,stopped / stopped,stopped,stopped at every documented length
+CVE-2026-112926,2,stopped / stopped,stopped,stopped at every documented length
+CVE-2026-1678,2,reduced / reduced,reduced,stopped at every documented length
+CVE-2026-82962,2,stopped / stopped,stopped,stopped at every documented length
+CVE-2026-75084,2,not stopped / not stopped,not stopped,stopped at every documented length
+CVE-2026-75083,2,not stopped / not stopped,not stopped,"buffer write stopped, another access not executed or dependent on a size not computed"
+CVE-2026-10652,3,not stopped / not stopped / not stopped,not stopped,stopped only beyond a length
+CVE-2026-19186,3,not stopped / not stopped / not stopped,not stopped,stopped at every documented length
+CVE-2026-19673,2,not stopped / stopped,one of two accesses stopped,stopped only beyond a length
+CVE-2026-10680,2,moved to address zero / not stopped,not stopped,stopped only beyond a length
+CVE-2026-18747,3,reduced / reduced / not stopped,not stopped,stopped only beyond a length
+CVE-2026-16514,2,not stopped / not stopped,not stopped,stopped only beyond a length
+CVE-2026-90832,2,not stopped / not stopped,not stopped,stopped only beyond a length
+CVE-2026-77685,2,stopped / stopped,stopped,"buffer write stopped, another access not executed or dependent on a size not computed"
+CVE-2026-87040,2,moved to address zero / moved to address zero,moved to address zero,"buffer write stopped, another access not executed or dependent on a size not computed"
+CVE-2026-16512,2,not stopped / not stopped,not stopped,unchanged
+CVE-2026-5068,1,not stopped,not stopped,unchanged

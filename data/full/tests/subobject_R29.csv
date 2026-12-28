@@ -1,0 +1,27 @@
+id,cve,access,expected_default,expected_subobject,conservative,conservative_neighbour_bytes_changed,conservative_bytes_read_past,conservative_two_runs_equal,subobject-safe,subobject-safe_neighbour_bytes_changed,subobject-safe_bytes_read_past,subobject-safe_two_runs_equal,aggressive,aggressive_neighbour_bytes_changed,aggressive_bytes_read_past,aggressive_two_runs_equal,very-aggressive,very-aggressive_neighbour_bytes_changed,very-aggressive_bytes_read_past,very-aggressive_two_runs_equal
+so-01,CVE-2026-14986,write of 16 bytes at index 256 of target_in_buffer[256],no,trap,no trap,16,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-02,CVE-2026-14986,control: write of 16 bytes at index 240,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-03,CVE-2026-90592,read of 16 bytes at index 256 of target_out_buffer[256],no,trap,no trap,0,16,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-04,CVE-2026-90592,control: read of 16 bytes at index 240,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-05,CVE-2026-13481,"10-byte read and write, TLV at the end of mtu[1500], 4 bytes past it",no,?,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-06,CVE-2026-13481,"10-byte read and write, TLV at the start of the suffix, inside mtu[1500]",no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-07,CVE-2026-1679,copy of 1600 bytes at offset 9 of buf[1600],no,trap,no trap,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-08,CVE-2026-1679,control: copy of 1500 bytes at offset 9,no,no,no trap,0,0,yes,no trap,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-09,CVE-2026-13480,read of 232 bytes at offset 250 of RxPayload[255],no,trap,no trap,0,227,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-10,CVE-2026-13480,control: read of 232 bytes at offset 3,no,no,no trap,0,0,yes,no trap,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-11,CVE-2026-105419,copy of 46 bytes into the 24-byte member remote,no,trap,no trap,22,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-12,CVE-2026-105419,control: copy of 24 bytes,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-13,CVE-2026-107470,copy of one entry at index 2 of socket_data[2],trap,trap,TRAP,64,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-14,CVE-2026-107470,control: copy of one entry at index 1,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-15,CVE-2026-85034,append of 520 bytes to the buffer over att_buf[512],no,trap,no trap,10,0,yes,TRAP,2,0,yes,TRAP,2,0,yes,TRAP,2,0,yes
+so-16,CVE-2026-85034,control: append of 512 bytes,no,no,no trap,1,0,yes,no trap,1,0,yes,no trap,1,0,yes,no trap,1,0,yes
+so-17,CVE-2026-82391,memmove of 1000 bytes into buffer[256],no,trap,no trap,28,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-18,CVE-2026-82391,control: memmove of 100 bytes,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-19,CVE-2026-104378,17 targets into cmds[16],no,trap,no trap,28,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-20,CVE-2026-104378,control: 16 targets,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-21,CVE-2026-12363,store at index -1 of FragNbMissingIndex[],no,trap,no trap,2,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-22,CVE-2026-12363,control: store at index 0,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-23,CVE-2026-10672,strlen of uri[128] filled by a 200-character URI,no,trap,no trap,0,2,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-24,CVE-2026-10672,control: URI of 100 characters,no,no,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes,no trap,0,0,yes
+so-25,CVE-2026-10641,store at index 20 of ind_table[20],no,trap,no trap,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes
+so-26,CVE-2026-10641,control: store at index 19,no,?,no trap,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes,TRAP,0,0,yes

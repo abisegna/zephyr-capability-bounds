@@ -1,0 +1,41 @@
+id,cve,pool,form,offset,length,reading_class,expected_with_hardening,expected_without
+r25-01,CVE-2026-79982,P_3x64,add_mem,0,70,H,rejected,out-of-bounds access completes
+r25-02,CVE-2026-79982,P_3x64,add_mem,0,255,H,rejected,out-of-bounds access completes
+r25-03,CVE-2026-115858,P_ATT,add_ptr_att,65,8,H-then-D,"rejected, then access through the null result",out-of-bounds access completes
+r25-04,CVE-2026-115858,P_ATT,add_ptr_att,65,44,H-then-D,"rejected, then access through the null result",out-of-bounds access completes
+r25-05,CVE-2026-114592,P_ISOTP,add_mem,0,57,H,rejected,out-of-bounds access completes
+r25-06,CVE-2026-114592,P_ISOTP,add_mem,0,63,H,rejected,out-of-bounds access completes
+r25-07,CVE-2026-112926,P_CMD,add_mem,0,72,H,rejected,out-of-bounds access completes
+r25-08,CVE-2026-112926,P_CMD,add_mem,0,252,H,rejected,out-of-bounds access completes
+r25-09,CVE-2026-1678,P_QNAME,dns,200,155,H-then-D,"rejected, 1 byte still written past the buffer",out-of-bounds access completes
+r25-10,CVE-2026-1678,P_QNAME,dns,200,255,H-then-D,"rejected, 1 byte still written past the buffer",out-of-bounds access completes
+r25-11,CVE-2026-82962,P_RX,push,0,14,H,rejected,out-of-bounds access completes
+r25-12,CVE-2026-82962,P_RX,push,0,18,H,rejected,out-of-bounds access completes
+r25-13,CVE-2026-75084,P_RX,direct_w,0,129,D,not covered,out-of-bounds access completes
+r25-14,CVE-2026-75084,P_RX,direct_w,0,255,D,not covered,out-of-bounds access completes
+r25-15,CVE-2026-75083,P_RX,direct_w,0,129,D,not covered,out-of-bounds access completes
+r25-16,CVE-2026-75083,P_RX,direct_w,0,255,D,not covered,out-of-bounds access completes
+r25-17,CVE-2026-10652,P_MSG,direct_r,100,6,D,not covered,out-of-bounds access completes
+r25-18,CVE-2026-10652,P_MSG,direct_r,100,64,D,not covered,out-of-bounds access completes
+r25-19,CVE-2026-10652,P_MSG,direct_r,500,64,D,not covered,out-of-bounds access completes
+r25-20,CVE-2026-19186,P_RX,direct_r,64,300,D,not covered,out-of-bounds access completes
+r25-21,CVE-2026-19186,P_RX,inplace_w,64,240,D,not covered,out-of-bounds access completes
+r25-22,CVE-2026-19186,P_RX,inplace_w,64,255,D,not covered,out-of-bounds access completes
+r25-23,CVE-2026-19673,P_RX,direct_r,14,4,D,not covered,out-of-bounds access completes
+r25-24,CVE-2026-19673,P_RX,pull_under,18,65516,H,rejected,out-of-bounds access completes
+r25-25,CVE-2026-10680,P_ACL,optwalk,64,2,H-then-D,"rejected, then access through the null result",out-of-bounds access completes
+r25-26,CVE-2026-10680,P_ACL,optwalk,64,65532,H-then-D,"rejected, then access through the null result",out-of-bounds access completes
+r25-27,CVE-2026-18747,P_SMP,smp,0,7,H-then-D,not covered,out-of-bounds access completes
+r25-28,CVE-2026-18747,P_SMP,smp,7,300,H-then-D,not covered,out-of-bounds access completes
+r25-29,CVE-2026-18747,P_SMP,smp,7,65528,H-then-D,not covered,out-of-bounds access completes
+r25-30,CVE-2026-16514,P_RX,direct_r,64,8,D,not covered,out-of-bounds access completes
+r25-31,CVE-2026-16514,P_RX,direct_r,64,2048,D,not covered,out-of-bounds access completes
+r25-32,CVE-2026-90832,P_EVT,src_r,8,32,D,not covered,out-of-bounds access completes
+r25-33,CVE-2026-90832,P_EVT,src_r,8,255,D,not covered,out-of-bounds access completes
+r25-34,CVE-2026-77685,P_ACL,add_mem,70,15,H,rejected,out-of-bounds access completes
+r25-35,CVE-2026-77685,P_ACL,rfcomm_r,0,255,H,rejected,out-of-bounds access completes
+r25-36,CVE-2026-87040,P_ACL,add_ptr,0,78,H-then-D,"rejected, then access through the null result",out-of-bounds access completes
+r25-37,CVE-2026-87040,P_ACL,add_ptr,0,305,H-then-D,"rejected, then access through the null result",out-of-bounds access completes
+r25-38,CVE-2026-16512,P_RX,direct_r,64,1,D,not covered,out-of-bounds access completes
+r25-39,CVE-2026-16512,P_RX,direct_r,64,40,D,not covered,out-of-bounds access completes
+r25-40,CVE-2026-5068,P_3x64,userdata,0,2,D,not covered,out-of-bounds access completes

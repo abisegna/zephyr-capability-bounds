@@ -1,0 +1,202 @@
+cve,pull_request,port,zephyr_4.4.0,zephyr_4.5.0,rule_outcome,inspection_outcome,files
+CVE-2026-0849,103163,unclear(add 0.3 rem 0.0),fixed,fixed,stopped,supported,drivers/crypto/crypto_ataes132a.c
+CVE-2026-100374,119850,unclear(add 0.1 rem 0.0),vulnerable,fixed,scenario,,drivers/smbus/smbus_handlers.c drivers/smbus/smbus_stm32.c include/zephyr/drivers/smbus.h
+CVE-2026-102948,114459,vulnerable,vulnerable,fixed,separate,,subsys/bluetooth/audio/aics_client.c subsys/bluetooth/audio/bap_broadcast_assistant.c subsys/bluetooth/audio/bap_scan_delegator.c subsys/bluetooth/audio/bap_unicast_client.c
+CVE-2026-102949,119674,vulnerable,vulnerable,fixed,not_stopped,,drivers/i2c/i2c_sedi.c
+CVE-2026-102953,119688,vulnerable,vulnerable,fixed,not_stopped,,subsys/usb/host/usbh_ch9.c
+CVE-2026-102954,119850,unclear(add 0.1 rem 0.0),vulnerable,fixed,stopped,supported,drivers/smbus/smbus_handlers.c drivers/smbus/smbus_stm32.c include/zephyr/drivers/smbus.h
+CVE-2026-102956,119596,unclear(add 0.4 rem 0.8),unclear(add 0.4 rem 1.0),fixed,not_stopped,,subsys/net/l2/ethernet/arp.c subsys/net/l2/ethernet/ethernet.c
+CVE-2026-102957,119972,vulnerable,vulnerable,fixed,not_stopped,,drivers/pwm/pwm_capture.c include/zephyr/drivers/pwm.h
+CVE-2026-102958,118932,vulnerable,vulnerable,fixed,scenario,,drivers/i3c/i3c_dw.c
+CVE-2026-102959,118782,unclear(add 0.5 rem -),unclear(add 0.5 rem -),fixed,not_stopped,,drivers/sensor/grow_r502a/grow_r502a.c
+CVE-2026-102960,118782,unclear(add 0.5 rem -),unclear(add 0.5 rem -),fixed,stopped,supported,drivers/sensor/grow_r502a/grow_r502a.c
+CVE-2026-102963,120194,unclear(add 0.4 rem 1.0),unclear(add 0.4 rem 1.0),fixed,not_stopped,,include/zephyr/net/dns_resolve.h subsys/net/lib/dns/resolve.c
+CVE-2026-104376,119031,unclear(add 0.0 rem 0.4),unclear(add 0.0 rem 0.4),fixed,not_stopped,,include/zephyr/kernel.h include/zephyr/kernel/obj_core.h include/zephyr/sys/sys_heap.h include/zephyr/tracing/tracing.h
+CVE-2026-104377,117181,vulnerable,vulnerable,fixed,stopped,conditional,include/zephyr/net/tftp.h subsys/net/lib/tftp/tftp_client.c
+CVE-2026-104378,117177,vulnerable,vulnerable,fixed,not_stopped,,drivers/i3c/i3c_dw.c
+CVE-2026-104379,119690,unclear(add 0.2 rem 0.3),unclear(add 0.6 rem 1.0),fixed,not_stopped,,subsys/net/ip/net_if.c
+CVE-2026-104931,110983,unclear(add 0.2 rem 0.0),unclear(add 0.4 rem 0.2),fixed,separate,,subsys/usb/device_next/class/bt_hci.c subsys/usb/device_next/class/loopback.c subsys/usb/device_next/class/usbd_hid.c subsys/usb/device_next/class/usbd_uvc.c
+CVE-2026-105415,115158,unclear(add 0.4 rem 0.8),unclear(add 0.4 rem 1.0),fixed,stopped,conditional,drivers/pwm/pwm_mc_esp32.c
+CVE-2026-105418,120653,vulnerable,vulnerable,fixed,separate,,subsys/net/lib/sockets/sockets_can.c
+CVE-2026-10593,104887,vulnerable,vulnerable,fixed,separate,,include/zephyr/bluetooth/audio/bap.h include/zephyr/bluetooth/audio/cap.h subsys/bluetooth/audio/ascs.c subsys/bluetooth/audio/bap_broadcast_sink.c
+CVE-2026-10634,106992,fixed,fixed,fixed,not_stopped,,subsys/net/ip/tcp.c
+CVE-2026-10635,106923,vulnerable,vulnerable,fixed,not_stopped,,arch/xtensa/core/ptables.c
+CVE-2026-10636,107100,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/ip/icmpv4.c subsys/net/ip/icmpv6.c subsys/net/ip/igmp.c subsys/net/ip/ipv6_mld.c
+CVE-2026-10637,107100,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/ip/icmpv4.c subsys/net/ip/icmpv6.c subsys/net/ip/igmp.c subsys/net/ip/ipv6_mld.c
+CVE-2026-10638,107100,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/ip/icmpv4.c subsys/net/ip/icmpv6.c subsys/net/ip/igmp.c subsys/net/ip/ipv6_mld.c
+CVE-2026-10639,107100,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/ip/icmpv4.c subsys/net/ip/icmpv6.c subsys/net/ip/igmp.c subsys/net/ip/ipv6_mld.c
+CVE-2026-10640,107100,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/ip/icmpv4.c subsys/net/ip/icmpv6.c subsys/net/ip/igmp.c subsys/net/ip/ipv6_mld.c
+CVE-2026-10641,107331,vulnerable,unclear(add 0.5 rem -),fixed,not_stopped,,subsys/bluetooth/host/classic/hfp_hf.c
+CVE-2026-10643,106464,vulnerable,vulnerable,fixed,stopped,conditional,drivers/ethernet/eth_dwmac_stm32h7x.c drivers/ethernet/eth_native_tap.c drivers/ethernet/eth_stm32_hal_common.c drivers/ethernet/eth_stm32_hal_priv.h
+CVE-2026-10644,107400,file-missing,fixed,fixed,not_stopped,,drivers/serial/uart_mchp_sercom_g1.c
+CVE-2026-10645,108226,vulnerable,vulnerable,fixed,stopped,supported,subsys/fs/ext2/ext2_diskops.c subsys/fs/ext2/ext2_diskops.h subsys/fs/ext2/ext2_impl.c
+CVE-2026-10646,107609,vulnerable,vulnerable,fixed,not_stopped,,include/zephyr/net/dns_resolve.h subsys/net/lib/dns/resolve.c subsys/net/lib/sockets/getaddrinfo.c
+CVE-2026-10648,107812,fixed,fixed,fixed,separate,,subsys/mgmt/mcumgr/transport/src/serial_util.c
+CVE-2026-10652,107977,unclear(add 0.5 rem -),unclear(add 0.5 rem -),fixed,not_stopped,,subsys/net/lib/dns/dns_pack.c
+CVE-2026-10653,108065,vulnerable,vulnerable,fixed,not_stopped,,include/zephyr/net_buf.h lib/net_buf/buf.c subsys/net/ip/net_pkt.c
+CVE-2026-10655,108180,vulnerable,vulnerable,fixed,not_stopped,,include/zephyr/net/socket_service.h subsys/net/lib/sntp/sntp.c subsys/net/lib/sockets/sockets_service.c
+CVE-2026-10656,108447,vulnerable,vulnerable,fixed,separate,,drivers/usb/udc/udc_max32.c
+CVE-2026-10657,108372,vulnerable,vulnerable,unclear(add 0.0 rem 0.0),undetermined,,subsys/net/lib/dns/resolve.c
+CVE-2026-10659,108594,file-missing,vulnerable,fixed,separate,,drivers/disk/ftl_dhara.c
+CVE-2026-10660,107563,vulnerable,vulnerable,fixed,stopped,supported,subsys/bluetooth/audio/bap_broadcast_assistant.c
+CVE-2026-10663,108796,vulnerable,vulnerable,fixed,not_stopped,,subsys/usb/host/usbh_core.c subsys/usb/host/usbh_device.c
+CVE-2026-10666,108529,vulnerable,vulnerable,fixed,stopped,supported,subsys/net/ip/utils.c
+CVE-2026-10667,108721,file-missing,file-missing,fixed,not_stopped,,kernel/userspace/userspace.c
+CVE-2026-10669,109000,vulnerable,vulnerable,file-missing,scenario,,arch/xtensa/core/mpu.c
+CVE-2026-10670,109076,vulnerable,vulnerable,fixed,separate,,kernel/thread.c
+CVE-2026-10671,109091,vulnerable,vulnerable,fixed,not_stopped,,kernel/pipe.c
+CVE-2026-10672,108964,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/lib/lwm2m/lwm2m_obj_firmware.c subsys/net/lib/lwm2m/lwm2m_pull_context.c subsys/net/lib/lwm2m/lwm2m_pull_context.h
+CVE-2026-10673,108200,unclear(add 0.3 rem -),unclear(add 0.3 rem -),fixed,stopped,supported,drivers/ethernet/eth_adin2111.c
+CVE-2026-10678,109428,file-missing,vulnerable,fixed,stopped,unresolved,include/zephyr/pmci/mctp/mctp_i2c_gpio_target.h subsys/pmci/mctp/mctp_i2c_gpio_controller.c subsys/pmci/mctp/mctp_i2c_gpio_target.c
+CVE-2026-10680,109308,vulnerable,vulnerable,fixed,not_stopped,,subsys/bluetooth/host/classic/l2cap_br.c
+CVE-2026-10682,109690,vulnerable,vulnerable,fixed,stopped,unresolved,subsys/logging/log_mgmt.c
+CVE-2026-10684,109630,vulnerable,vulnerable,fixed,stopped,supported,subsys/debug/coredump/coredump_shell.c
+CVE-2026-10685,99920,fixed,fixed,fixed,not_stopped,,subsys/bluetooth/audio/mcc.c subsys/bluetooth/host/gatt.c
+CVE-2026-107467,120969,vulnerable,vulnerable,fixed,stopped,conditional,subsys/bluetooth/mesh/dfd_srv.c
+CVE-2026-107470,121045,vulnerable,unclear(add 0.4 rem 1.0),fixed,not_stopped,,drivers/wifi/winc1500/wifi_winc1500.c
+CVE-2026-10773,110135,vulnerable,vulnerable,fixed,stopped,supported,subsys/net/lib/dhcpv4/dhcpv4.c subsys/net/lib/dhcpv6/dhcpv6.c
+CVE-2026-10848,95399,file-missing,vulnerable,fixed,stopped,supported,subsys/net/lib/ocpp/ocpp_j.c subsys/net/lib/ocpp/ocpp_j.h
+CVE-2026-10849,109285,unclear(add 0.4 rem 1.0),unclear(add 0.4 rem 1.0),fixed,stopped,conditional,subsys/mgmt/hawkbit/hawkbit.c
+CVE-2026-108512,121755,file-missing,file-missing,fixed,stopped,conditional,drivers/modem/vendor_standalone/quectel/bg9x/quectel-bg9x.c
+CVE-2026-110173,121460,unclear(add 0.4 rem 1.0),unclear(add 0.4 rem 1.0),fixed,stopped,supported,subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_espi.c subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_usb.c subsys/mgmt/ec_host_cmd/ec_host_cmd_handler.c
+CVE-2026-110174,121695,vulnerable,vulnerable,fixed,not_stopped,,drivers/hwinfo/hwinfo_handlers.c
+CVE-2026-110731,121700,vulnerable,vulnerable,fixed,undetermined,,drivers/i2c/i2c_handlers.c
+CVE-2026-111176,121629,vulnerable,vulnerable,fixed,undetermined,,subsys/net/lib/ptp/msg.c subsys/net/lib/ptp/tlv.c subsys/net/lib/ptp/tlv.h
+CVE-2026-111177,121518,fixed,fixed,fixed,not_stopped,,drivers/usb/udc/udc_renesas_ra.c drivers/usb/udc/udc_rpi_pico.c
+CVE-2026-112925,121629,vulnerable,vulnerable,fixed,undetermined,,subsys/net/lib/ptp/msg.c subsys/net/lib/ptp/tlv.c subsys/net/lib/ptp/tlv.h
+CVE-2026-112926,121266,vulnerable,vulnerable,fixed,not_stopped,,subsys/bluetooth/host/hci_core.c
+CVE-2026-112927,121930,vulnerable,vulnerable,fixed,stopped,conditional,include/zephyr/net/net_ip.h
+CVE-2026-112932,121697,vulnerable,vulnerable,fixed,stopped,conditional,drivers/led/led_handlers.c
+CVE-2026-11368,110416,vulnerable,vulnerable,fixed,not_stopped,,subsys/bluetooth/host/att.c
+CVE-2026-11742,110576,unclear(add 0.4 rem 1.0),unclear(add 0.4 rem 1.0),fixed,not_stopped,,include/zephyr/kernel.h kernel/queue.c
+CVE-2026-11743,107793,file-missing,vulnerable,fixed,not_stopped,,drivers/flash/flash_sf32lb_mpi_qspi_nor.c
+CVE-2026-11809,104704,vulnerable,vulnerable,fixed,stopped,supported,subsys/mgmt/updatehub/updatehub.c
+CVE-2026-11810,104704,vulnerable,vulnerable,fixed,separate,,subsys/mgmt/updatehub/updatehub.c
+CVE-2026-11893,110711,file-missing,fixed,fixed,not_stopped,,drivers/bluetooth/hci/hci_bee.c drivers/bluetooth/hci/hci_bflb.c
+CVE-2026-11894,110711,file-missing,fixed,fixed,not_stopped,,drivers/bluetooth/hci/hci_bee.c drivers/bluetooth/hci/hci_bflb.c
+CVE-2026-12051,110830,vulnerable,vulnerable,fixed,separate,,subsys/usb/device_next/class/usbd_dfu.c
+CVE-2026-12052,110831,vulnerable,vulnerable,unclear(add 0.0 rem 0.0),stopped,conditional,subsys/usb/device_next/class/usbd_cdc_ncm.c
+CVE-2026-12232,110946,unclear(add 0.3 rem 0.4),unclear(add 0.5 rem 1.0),fixed,stopped,supported,drivers/dai/intel/alh/alh.c drivers/dai/intel/alh/alh.h
+CVE-2026-12363,111287,vulnerable,vulnerable,fixed,not_stopped,,subsys/lorawan/services/frag_transport.c
+CVE-2026-12364,110506,vulnerable,vulnerable,fixed,scenario,,subsys/logging/log_msg.c
+CVE-2026-12365,109977,vulnerable,vulnerable,unclear(add 0.7 rem 0.0),not_stopped,,include/zephyr/kernel.h include/zephyr/tracing/tracing.h kernel/condvar.c kernel/events.c
+CVE-2026-12366,109977,vulnerable,vulnerable,unclear(add 0.7 rem 0.0),not_stopped,,include/zephyr/kernel.h include/zephyr/tracing/tracing.h kernel/condvar.c kernel/events.c
+CVE-2026-12519,111243,file-missing,file-missing,file-missing,stopped,supported,drivers/modem/vendor_standalone/hl7800.c drivers/modem/vendor_standalone/wncm14a2a.c
+CVE-2026-12520,111243,file-missing,file-missing,file-missing,stopped,conditional,drivers/modem/vendor_standalone/hl7800.c drivers/modem/vendor_standalone/wncm14a2a.c
+CVE-2026-12521,111239,unclear(add 0.0 rem 0.0),unclear(add 0.0 rem 0.0),unclear(add 0.0 rem 0.0),not_stopped,,subsys/net/lib/http/http_server_core.c
+CVE-2026-12522,111243,file-missing,file-missing,file-missing,stopped,conditional,drivers/modem/vendor_standalone/hl7800.c drivers/modem/vendor_standalone/wncm14a2a.c
+CVE-2026-12630,111272,vulnerable,vulnerable,fixed,stopped,supported,subsys/net/ip/6lo.c
+CVE-2026-12632,111271,unclear(add 0.3 rem -),unclear(add 0.3 rem -),fixed,stopped,supported,subsys/net/lib/ptp/msg.c
+CVE-2026-12633,111275,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),fixed,undetermined,,subsys/net/ip/ipv6_nbr.c
+CVE-2026-12634,111314,vulnerable,vulnerable,fixed,stopped,supported,subsys/settings/src/settings_nvs.c
+CVE-2026-13212,111289,file-missing,vulnerable,fixed,stopped,supported,drivers/virtio/virtio_common.c drivers/virtio/virtio_pci.c
+CVE-2026-13213,111767,fixed,fixed,fixed,separate,,subsys/bluetooth/audio/has.c
+CVE-2026-13214,111242,file-missing,vulnerable,fixed,stopped,supported,subsys/net/lib/ocpp/ocpp.c subsys/net/lib/ocpp/ocpp_j.c
+CVE-2026-13215,111241,vulnerable,vulnerable,fixed,stopped,supported,subsys/fs/ext2/ext2_impl.c
+CVE-2026-13216,111289,file-missing,vulnerable,fixed,stopped,supported,drivers/virtio/virtio_common.c drivers/virtio/virtio_pci.c
+CVE-2026-13217,111242,file-missing,vulnerable,fixed,separate,,subsys/net/lib/ocpp/ocpp.c subsys/net/lib/ocpp/ocpp_j.c
+CVE-2026-13478,111970,unclear(add 0.3 rem -),unclear(add 0.3 rem -),fixed,stopped,supported,subsys/fs/ext2/ext2_impl.c
+CVE-2026-13479,111983,vulnerable,vulnerable,fixed,stopped,unresolved,subsys/lorawan/services/clock_sync.c subsys/lorawan/services/frag_transport.c subsys/lorawan/services/multicast.c
+CVE-2026-13480,111983,vulnerable,vulnerable,fixed,not_stopped,,subsys/lorawan/services/clock_sync.c subsys/lorawan/services/frag_transport.c subsys/lorawan/services/multicast.c
+CVE-2026-13481,111969,unclear(add 0.4 rem 0.5),unclear(add 0.5 rem 1.0),fixed,not_stopped,,subsys/net/lib/dhcpv6/dhcpv6.c subsys/net/lib/dns/llmnr_responder.c subsys/net/lib/ptp/tlv.c
+CVE-2026-14366,112180,vulnerable,vulnerable,vulnerable,not_stopped,,drivers/wifi/siwx91x/siwx91x_wifi.c
+CVE-2026-14368,112021,vulnerable,vulnerable,fixed,stopped,conditional,subsys/net/lib/lwm2m/lwm2m_rw_json.c subsys/net/lib/lwm2m/lwm2m_rw_oma_tlv.c
+CVE-2026-14986,112566,unclear(add 0.6 rem 0.9),unclear(add 0.7 rem 1.0),fixed,not_stopped,,drivers/i2c/i2c_ite_it51xxx.c
+CVE-2026-15461,112937,file-missing,file-missing,fixed,undetermined,,drivers/modem/vendor_standalone/hl78xx/hl78xx.c drivers/modem/vendor_standalone/hl78xx/hl78xx_apis.c drivers/modem/vendor_standalone/hl78xx/hl78xx_cfg.c drivers/modem/vendor_standalone/hl78xx/hl78xx_cfg.h
+CVE-2026-15891,113142,vulnerable,vulnerable,fixed,separate,,include/zephyr/net/mqtt_sn.h subsys/net/lib/mqtt_sn/mqtt_sn.c
+CVE-2026-15894,113217,vulnerable,vulnerable,fixed,stopped,conditional,subsys/bluetooth/mesh/solicitation.c
+CVE-2026-15924,113405,vulnerable,vulnerable,fixed,not_stopped,,include/zephyr/net/socket.h subsys/net/lib/sockets/sockets_tls.c
+CVE-2026-16147,113463,fixed,fixed,fixed,not_stopped,,drivers/usb/udc/udc_it82xx2.c
+CVE-2026-16511,111315,file-missing,vulnerable,vulnerable,scenario,,subsys/rtio/rtio_syscalls.c
+CVE-2026-16512,111986,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/l2/ethernet/gptp/gptp.c subsys/net/l2/ethernet/gptp/gptp_mi.c
+CVE-2026-16513,111315,file-missing,vulnerable,vulnerable,scenario,,subsys/rtio/rtio_syscalls.c
+CVE-2026-16514,111986,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/l2/ethernet/gptp/gptp.c subsys/net/l2/ethernet/gptp/gptp_mi.c
+CVE-2026-1678,99683,vulnerable,fixed,fixed,not_stopped,,subsys/net/lib/dns/dns_pack.c
+CVE-2026-1679,102119,vulnerable,fixed,fixed,not_stopped,,drivers/wifi/eswifi/eswifi_socket_offload.c
+CVE-2026-17050,113838,vulnerable,vulnerable,fixed,not_stopped,,subsys/usb/host/usbh_device.c
+CVE-2026-17051,113548,unclear(add 0.4 rem 1.0),unclear(add 0.4 rem 1.0),fixed,stopped,conditional,drivers/ipm/ipm_sedi.c
+CVE-2026-17052,113276,file-missing,file-missing,fixed,scenario,,drivers/timeaware_gpio/timeaware_gpio_handlers.c
+CVE-2026-17054,113509,file-missing,vulnerable,fixed,stopped,conditional,drivers/wifi/esp_hosted/esp_hosted_hal.c drivers/wifi/esp_hosted/esp_hosted_util.h drivers/wifi/esp_hosted/esp_hosted_wifi.c drivers/wifi/esp_hosted/esp_hosted_wifi.h
+CVE-2026-18413,114530,vulnerable,vulnerable,fixed,undetermined,,drivers/adc/adc_common.c drivers/adc/adc_common.h drivers/adc/adc_max32.c drivers/adc/adc_mcux_lpadc.c
+CVE-2026-18414,114530,vulnerable,vulnerable,fixed,undetermined,,drivers/adc/adc_common.c drivers/adc/adc_common.h drivers/adc/adc_max32.c drivers/adc/adc_mcux_lpadc.c
+CVE-2026-18415,114067,vulnerable,vulnerable,fixed,not_stopped,,include/zephyr/net/net_pkt.h subsys/net/ip/net_pkt.c subsys/net/l2/ieee802154/ieee802154.c
+CVE-2026-18416,114583,vulnerable,vulnerable,fixed,stopped,conditional,subsys/net/lib/coap/coap_link_format.c
+CVE-2026-18417,114694,vulnerable,vulnerable,fixed,undetermined,,include/zephyr/net/net_context.h subsys/net/lib/sockets/sockets_inet.c subsys/net/lib/sockets/sockets_internal.h
+CVE-2026-18418,114421,file-missing,vulnerable,fixed,stopped,unresolved,subsys/zbus/proxy_agent/zbus_proxy_agent_ipc.c
+CVE-2026-18746,114815,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),fixed,separate,,subsys/net/lib/lwm2m/lwm2m_message_handling.c
+CVE-2026-18747,114761,unclear(add 0.5 rem -),unclear(add 0.5 rem -),fixed,not_stopped,,subsys/mgmt/mcumgr/transport/src/serial_util.c
+CVE-2026-18748,114381,unclear(add 0.4 rem 0.9),unclear(add 0.5 rem 1.0),fixed,stopped,conditional,include/zephyr/bluetooth/classic/a2dp.h subsys/bluetooth/host/classic/a2dp.c
+CVE-2026-19184,114360,vulnerable,vulnerable,fixed,undetermined,,drivers/adc/adc_mcux_gau_adc.c
+CVE-2026-19185,110170,vulnerable,vulnerable,fixed,scenario,,drivers/i3c/i3c_handlers.c
+CVE-2026-19186,115136,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/l2/ieee802154/ieee802154_frame.c
+CVE-2026-19569,115015,file-missing,file-missing,fixed,stopped,conditional,kernel/userspace/userspace.c
+CVE-2026-19570,113205,unclear(add 0.3 rem 0.9),unclear(add 0.3 rem 0.9),fixed,stopped,conditional,include/zephyr/bluetooth/audio/bap.h subsys/bluetooth/audio/bap_broadcast_sink.c subsys/bluetooth/audio/bap_scan_delegator.c
+CVE-2026-19575,115016,vulnerable,vulnerable,fixed,undetermined,,kernel/device.c
+CVE-2026-19576,115605,vulnerable,vulnerable,fixed,stopped,supported,drivers/input/input_gt911.c
+CVE-2026-19577,115640,file-missing,file-missing,fixed,stopped,supported,subsys/net/ip/route_ipv6.c
+CVE-2026-19595,115978,file-missing,vulnerable,fixed,scenario,,subsys/rtio/rtio_syscalls.c
+CVE-2026-19669,115762,vulnerable,vulnerable,fixed,stopped,unresolved,drivers/fuel_gauge/fuel_gauge_syscall_handlers.c
+CVE-2026-19673,116124,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/l2/ethernet/ethernet.c subsys/net/pkt_filter/ethernet.c
+CVE-2026-19676,116145,vulnerable,vulnerable,fixed,scenario,,drivers/peci/peci_handlers.c
+CVE-2026-19736,115767,vulnerable,vulnerable,fixed,stopped,conditional,drivers/entropy/entropy_mcux_trng.c
+CVE-2026-19737,115721,vulnerable,unclear(add 0.3 rem -),fixed,separate,,drivers/i2s/i2s_esp32.c
+CVE-2026-19809,116280,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),fixed,not_stopped,,drivers/charger/charger_handlers.c
+CVE-2026-19935,93033,vulnerable,vulnerable,fixed,not_stopped,,include/zephyr/bluetooth/gatt.h subsys/bluetooth/host/adv.c subsys/bluetooth/host/att.c subsys/bluetooth/host/classic/avctp.c
+CVE-2026-19938,115877,vulnerable,vulnerable,fixed,not_stopped,,subsys/bluetooth/host/att.c subsys/bluetooth/host/smp.c
+CVE-2026-19939,115996,fixed,fixed,fixed,not_stopped,,subsys/bluetooth/host/classic/avdtp.c
+CVE-2026-19940,115995,vulnerable,unclear(add 0.5 rem -),fixed,not_stopped,,subsys/bluetooth/host/classic/hfp_ag.c
+CVE-2026-5066,104871,unclear(add 0.0 rem 0.3),fixed,fixed,stopped,supported,subsys/net/lib/sockets/sockets_tls.c
+CVE-2026-5067,104740,vulnerable,fixed,fixed,stopped,supported,subsys/net/lib/http/http_server_http1.c
+CVE-2026-5068,104913,unclear(add 0.3 rem -),fixed,fixed,not_stopped,,include/zephyr/bluetooth/l2cap.h subsys/bluetooth/host/l2cap.c
+CVE-2026-5071,104654,unclear(add 0.5 rem 1.0),fixed,fixed,undetermined,,subsys/net/lib/sockets/sockets_can.c
+CVE-2026-5589,105585,vulnerable,fixed,fixed,not_stopped,,subsys/bluetooth/mesh/solicitation.c
+CVE-2026-5590,102110,unclear(add 0.0 rem 0.0),fixed,fixed,separate,,subsys/net/ip/tcp.c
+CVE-2026-6688,113074,file-missing,file-missing,fixed,stopped,conditional,subsys/portability/posix/options/fs.c
+CVE-2026-75083,115135,vulnerable,vulnerable,fixed,not_stopped,,drivers/ieee802154/ieee802154_cc1200.c drivers/ieee802154/ieee802154_cc13xx_cc26xx.c drivers/ieee802154/ieee802154_cc13xx_cc26xx_subg.c drivers/ieee802154/ieee802154_esp32.c
+CVE-2026-75084,115135,vulnerable,vulnerable,fixed,not_stopped,,drivers/ieee802154/ieee802154_cc1200.c drivers/ieee802154/ieee802154_cc13xx_cc26xx.c drivers/ieee802154/ieee802154_cc13xx_cc26xx_subg.c drivers/ieee802154/ieee802154_esp32.c
+CVE-2026-75085,115135,vulnerable,vulnerable,fixed,stopped,unresolved,drivers/ieee802154/ieee802154_cc1200.c drivers/ieee802154/ieee802154_cc13xx_cc26xx.c drivers/ieee802154/ieee802154_cc13xx_cc26xx_subg.c drivers/ieee802154/ieee802154_esp32.c
+CVE-2026-76787,115133,unclear(add 0.3 rem -),unclear(add 0.3 rem -),fixed,separate,,subsys/mgmt/updatehub/updatehub.c
+CVE-2026-76788,116263,vulnerable,vulnerable,fixed,stopped,conditional,subsys/mgmt/osdp/src/osdp_cp.c
+CVE-2026-77685,115768,unclear(add 0.3 rem 1.0),unclear(add 0.3 rem 1.0),fixed,not_stopped,,subsys/bluetooth/host/classic/rfcomm.c
+CVE-2026-78116,116085,file-missing,vulnerable,fixed,not_stopped,,drivers/sensor/broadcom/afbr_s50/afbr_s50.c drivers/sensor/broadcom/afbr_s50/afbr_s50_decoder.c
+CVE-2026-78119,114933,vulnerable,vulnerable,fixed,stopped,supported,drivers/espi/espi_npcx.c drivers/espi/espi_taf_npcx.c soc/nuvoton/npcx/common/soc_espi_taf.h
+CVE-2026-79976,116105,file-missing,unclear(add 0.5 rem 1.0),fixed,separate,,subsys/pmci/mctp/mctp_i2c_gpio_target.c
+CVE-2026-79978,116003,vulnerable,vulnerable,fixed,undetermined,,drivers/sensor/adi/adxl345/adxl345.c drivers/sensor/adi/adxl345/adxl345_rtio.c drivers/sensor/adi/adxl345/adxl345_stream.c
+CVE-2026-79979,115880,vulnerable,vulnerable,fixed,not_stopped,,arch/arm64/core/mmu.c
+CVE-2026-79982,116173,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 0.0),not_stopped,,subsys/usb/device_next/class/bt_hci.c
+CVE-2026-81038,116997,unclear(add 0.3 rem 1.0),unclear(add 0.3 rem 1.0),fixed,not_stopped,,subsys/bluetooth/services/ots/ots_oacp.c
+CVE-2026-82388,116192,vulnerable,unclear(add 0.3 rem 1.0),fixed,not_stopped,,subsys/bluetooth/host/classic/hfp_ag.c subsys/bluetooth/host/classic/hfp_ag_internal.h subsys/bluetooth/host/classic/hfp_hf.c subsys/bluetooth/host/classic/hfp_hf_internal.h
+CVE-2026-82389,116192,vulnerable,unclear(add 0.3 rem 1.0),fixed,separate,,subsys/bluetooth/host/classic/hfp_ag.c subsys/bluetooth/host/classic/hfp_ag_internal.h subsys/bluetooth/host/classic/hfp_hf.c subsys/bluetooth/host/classic/hfp_hf_internal.h
+CVE-2026-82391,117267,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/lib/http/http_server_http2.c
+CVE-2026-82961,116980,vulnerable,vulnerable,fixed,stopped,conditional,drivers/gpio/gpio_emul.c drivers/gpio/gpio_handlers.c include/zephyr/drivers/gpio.h
+CVE-2026-82962,117462,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/l2/ethernet/ethernet.c
+CVE-2026-85032,117659,file-missing,vulnerable,fixed,not_stopped,,subsys/pmci/mctp/mctp_usb.c
+CVE-2026-85034,117275,vulnerable,vulnerable,fixed,not_stopped,,subsys/bluetooth/host/gatt.c
+CVE-2026-85035,117256,vulnerable,vulnerable,fixed,not_stopped,,drivers/can/can_handlers.c include/zephyr/drivers/can.h include/zephyr/internal/syscall_handler.h
+CVE-2026-86086,118350,unclear(add 0.0 rem 0.0),unclear(add 0.3 rem 1.0),fixed,scenario,,subsys/net/lib/sockets/sockets.c
+CVE-2026-86092,118354,vulnerable,vulnerable,fixed,not_stopped,,drivers/i2s/i2s_handlers.c
+CVE-2026-87039,117942,unclear(add 0.0 rem 0.0),vulnerable,fixed,scenario,,drivers/i2s/i2s_handlers.c
+CVE-2026-87040,115927,unclear(add 0.6 rem 1.0),unclear(add 0.6 rem 1.0),fixed,not_stopped,,subsys/bluetooth/controller/ll_sw/nordic/lll/lll_central_iso.c subsys/bluetooth/controller/ll_sw/nordic/lll/lll_conn.c subsys/bluetooth/controller/ll_sw/nordic/lll/lll_peripheral_iso.c subsys/bluetooth/controller/ll_sw/nordic/lll/lll_scan_aux.c
+CVE-2026-87041,117927,file-missing,vulnerable,unclear(add 0.4 rem 0.0),scenario,,subsys/rtio/rtio_syscalls.c
+CVE-2026-87045,118082,unclear(add 0.7 rem 1.0),unclear(add 0.7 rem 1.0),fixed,separate,,subsys/net/lib/http/http_server_http2.c
+CVE-2026-8718,109244,unclear(add 0.5 rem -),unclear(add 0.5 rem -),fixed,stopped,conditional,subsys/net/lib/sockets/sockets_tls.c
+CVE-2026-90586,118492,vulnerable,vulnerable,fixed,not_stopped,,arch/xtensa/core/thread.c
+CVE-2026-90587,118486,vulnerable,vulnerable,vulnerable,separate,,subsys/usb/host/usbh_device.c
+CVE-2026-90588,118004,vulnerable,vulnerable,fixed,undetermined,,subsys/net/lib/http/http_client.c
+CVE-2026-90591,117399,unclear(add 0.0 rem 0.0),unclear(add 0.0 rem 0.0),fixed,not_stopped,,drivers/ethernet/eth_nxp_enet_qos/eth_nxp_enet_qos.c drivers/ethernet/eth_nxp_enet_qos/nxp_enet_qos_priv.h
+CVE-2026-90832,117589,fixed,fixed,fixed,not_stopped,,subsys/bluetooth/host/scan.c
+CVE-2026-90833,118774,vulnerable,vulnerable,fixed,stopped,supported,drivers/eeprom/eeprom_simulator.c
+CVE-2026-90834,117941,vulnerable,vulnerable,fixed,separate,,drivers/serial/uart_handlers.c
+CVE-2026-91007,117932,vulnerable,vulnerable,fixed,scenario,,drivers/charger/charger_handlers.c
+CVE-2026-9263,109369,unclear(add 0.5 rem -),unclear(add 0.5 rem -),fixed,undetermined,,subsys/bluetooth/controller/ll_sw/isoal.c
+CVE-2026-93466,119525,vulnerable,vulnerable,fixed,not_stopped,,drivers/bbram/bbram_handlers.c
+CVE-2026-93667,118485,unclear(add 0.7 rem -),unclear(add 0.7 rem -),fixed,undetermined,,include/zephyr/net/ethernet.h subsys/net/l2/virtual/virtual.c
+CVE-2026-93669,118512,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),fixed,separate,,subsys/mgmt/ec_host_cmd/backends/ec_host_cmd_backend_shi_ite.c
+CVE-2026-93670,118929,vulnerable,vulnerable,unclear(add 0.6 rem 0.0),stopped,supported,drivers/i3c/i3c_dw.c
+CVE-2026-93671,118007,vulnerable,vulnerable,fixed,undetermined,,subsys/net/lib/websocket/websocket.c subsys/net/lib/websocket/websocket_internal.h
+CVE-2026-93672,118780,unclear(add 0.6 rem 0.7),unclear(add 0.6 rem 0.7),fixed,separate,,subsys/bluetooth/host/att.c subsys/bluetooth/host/gatt.c
+CVE-2026-95821,117987,vulnerable,vulnerable,fixed,not_stopped,,subsys/net/lib/socks/socks.c
+CVE-2026-95822,117987,vulnerable,vulnerable,fixed,stopped,conditional,subsys/net/lib/socks/socks.c
+CVE-2026-95823,118338,unclear(add 0.5 rem 1.0),unclear(add 0.5 rem 1.0),fixed,not_stopped,,subsys/net/ip/tcp.c
+CVE-2026-95826,118994,vulnerable,vulnerable,fixed,stopped,supported,drivers/ethernet/eth_smsc911x.c
+CVE-2026-9771,109962,vulnerable,vulnerable,fixed,scenario,,drivers/flash/flash_util.c

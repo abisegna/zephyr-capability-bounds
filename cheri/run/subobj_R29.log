@@ -1,0 +1,256 @@
+################ app only, -cheri-bounds=conservative ################
+FLAGGED_COMMANDS|conservative|2
+RUN|conservative|1
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80003064|obj=800212e0|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80000930|obj=800206ec|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=800009f0|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000a08|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8001c330|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=800031e4|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef95|mtval2=10004|mepc=80000d9c|obj=8000ef6d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cda0|mtval2=10004|mepc=800031b4|obj=8001cd60|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7a|mtval2=10004|mepc=80000e48|obj=8000ef6d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7c|mtval2=10004|mepc=80000e98|obj=8000ef6d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025b60|mtval2=10004|mepc=80000eec|obj=80025ae0|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025cd0|mtval2=10004|mepc=80000f50|obj=80025ae0|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d38a|mtval2=10004|mepc=80003148|obj=8001cda0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800206dc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800012d8|obj=800206dc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+RUN|conservative|2
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80003064|obj=800212e0|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021360|mtval2=10004|mepc=80000930|obj=800206ec|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=800009f0|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000a08|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=8001c330|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=800031e4|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef95|mtval2=10004|mepc=80000d9c|obj=8000ef6d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cda0|mtval2=10004|mepc=800031b4|obj=8001cd60|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7a|mtval2=10004|mepc=80000e48|obj=8000ef6d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000ef7c|mtval2=10004|mepc=80000e98|obj=8000ef6d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025b60|mtval2=10004|mepc=80000eec|obj=80025ae0|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025cd0|mtval2=10004|mepc=80000f50|obj=80025ae0|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d38a|mtval2=10004|mepc=80003148|obj=8001cda0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800206dc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800012d8|obj=800206dc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=80021300|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021370|mtval2=10004|mepc=80003148|obj=80021300|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021350|mtval2=10004|mepc=800031e4|obj=80021348|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=1|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+################ app only, -cheri-bounds=subobject-safe ################
+FLAGGED_COMMANDS|subobject-safe|2
+RUN|subobject-safe|1
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10004|mepc=80003204|obj=800214e0|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021550|mtval2=10004|mepc=800009d8|obj=800208dc|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021540|mtval2=10000|mepc=80003384|obj=80021538|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=80000aa8|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000ac0|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8001c5ff|mtval2=10004|mepc=800032d8|obj=8001c500|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80003384|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f145|mtval2=10004|mepc=80000eb0|obj=8000f11d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cf70|mtval2=10004|mepc=80003354|obj=8001cf30|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f12a|mtval2=10004|mepc=80000f84|obj=8000f11d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f12c|mtval2=10004|mepc=80000fd8|obj=8000f11d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025d60|mtval2=10004|mepc=80001030|obj=80025ce0|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025ed0|mtval2=10004|mepc=80001098|obj=80025ce0|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d59a|mtval2=10004|mepc=800032e8|obj=8001cfb0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800208cc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021540|mtval2=10004|mepc=80001470|obj=800208cc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021540|mtval2=10000|mepc=80003384|obj=80021538|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=0|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+RUN|subobject-safe|2
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10004|mepc=80003204|obj=800214e0|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021550|mtval2=10004|mepc=800009d8|obj=800208dc|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021540|mtval2=10000|mepc=80003384|obj=80021538|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=80000aa8|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000ac0|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8001c5ff|mtval2=10004|mepc=800032d8|obj=8001c500|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80003384|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f145|mtval2=10004|mepc=80000eb0|obj=8000f11d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cf70|mtval2=10004|mepc=80003354|obj=8001cf30|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f12a|mtval2=10004|mepc=80000f84|obj=8000f11d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f12c|mtval2=10004|mepc=80000fd8|obj=8000f11d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025d60|mtval2=10004|mepc=80001030|obj=80025ce0|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025ed0|mtval2=10004|mepc=80001098|obj=80025ce0|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d59a|mtval2=10004|mepc=800032e8|obj=8001cfb0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800208cc|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021540|mtval2=10004|mepc=80001470|obj=800208cc|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002155c|mtval2=10004|mepc=800032e8|obj=80021500|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021540|mtval2=10000|mepc=80003384|obj=80021538|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=0|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+################ app only, -cheri-bounds=aggressive ################
+FLAGGED_COMMANDS|aggressive|2
+RUN|aggressive|1
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021580|mtval2=10004|mepc=8000320c|obj=80021500|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021570|mtval2=10004|mepc=800009d8|obj=800208fc|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=80000aa8|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000ac0|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8001c60b|mtval2=10004|mepc=800032e0|obj=8001c510|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=8000338c|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f155|mtval2=10004|mepc=80000eb8|obj=8000f12d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cf80|mtval2=10004|mepc=8000335c|obj=8001cf40|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13a|mtval2=10004|mepc=80000f8c|obj=8000f12d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13c|mtval2=10004|mepc=80000fe0|obj=8000f12d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025d80|mtval2=10004|mepc=80001038|obj=80025d00|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025ef0|mtval2=10004|mepc=800010a0|obj=80025d00|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d5aa|mtval2=10004|mepc=800032f0|obj=8001cfc0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800208ec|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10004|mepc=80001478|obj=800208ec|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=0|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+RUN|aggressive|2
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021580|mtval2=10004|mepc=8000320c|obj=80021500|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021570|mtval2=10004|mepc=800009d8|obj=800208fc|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=80000aa8|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000ac0|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8001c60b|mtval2=10004|mepc=800032e0|obj=8001c510|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=8000338c|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f155|mtval2=10004|mepc=80000eb8|obj=8000f12d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cf80|mtval2=10004|mepc=8000335c|obj=8001cf40|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13a|mtval2=10004|mepc=80000f8c|obj=8000f12d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13c|mtval2=10004|mepc=80000fe0|obj=8000f12d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025d80|mtval2=10004|mepc=80001038|obj=80025d00|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025ef0|mtval2=10004|mepc=800010a0|obj=80025d00|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d5aa|mtval2=10004|mepc=800032f0|obj=8001cfc0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800208ec|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10004|mepc=80001478|obj=800208ec|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=0|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+################ app only, -cheri-bounds=very-aggressive ################
+FLAGGED_COMMANDS|very-aggressive|2
+RUN|very-aggressive|1
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021580|mtval2=10004|mepc=8000320c|obj=80021500|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021570|mtval2=10004|mepc=800009d8|obj=800208fc|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=80000aa8|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000ac0|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8001c60b|mtval2=10004|mepc=800032e0|obj=8001c510|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=8000338c|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f155|mtval2=10004|mepc=80000eb8|obj=8000f12d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cf80|mtval2=10004|mepc=8000335c|obj=8001cf40|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13a|mtval2=10004|mepc=80000f8c|obj=8000f12d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13c|mtval2=10004|mepc=80000fe0|obj=8000f12d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025d80|mtval2=10004|mepc=80001038|obj=80025d00|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025ef0|mtval2=10004|mepc=800010a0|obj=80025d00|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d5aa|mtval2=10004|mepc=800032f0|obj=8001cfc0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800208ec|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10004|mepc=80001478|obj=800208ec|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=0|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+RUN|very-aggressive|2
+== cases_R9 on qemu_riscv64cheri_zcheripurecap/qemu_virt_riscv64 ==
+LAYOUT|sizeof_osdp_event=112|offset_keypress_data=28|sizeof_frame=3188|sizeof_name_tab=128|sizeof_ptr=16
+CASE|cases-02|76788 OSDP +6 byte (dentro la union)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-01|76788 OSDP +136 byte|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|cases-03|10848 OCPP strchr oltre uid[128]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021580|mtval2=10004|mepc=8000320c|obj=80021500|size=128
+CASE|cases-04|17054 esp_hosted lettura oltre oggetto stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021570|mtval2=10004|mepc=800009d8|obj=800208fc|size=3188
+CASE|cases-05|19576 GT911 indice oltre array stack|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+CASE|cases-08|18417 intero usato come puntatore|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=93|mtval2=10000|mepc=80000aa8|obj=0|size=0
+CASE|cases-09|10659 NULL deref|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=80000ac0|obj=0|size=0
+CASE|cases-10|10637/10639 use-after-free slab|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-11|12366 use-after-free heap|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-12|10646 use-after-return|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-13|13480 sub-object (membro di struct)|atteso=?|esito=TRAP|reason=0|mcause=1c|mtval=8001c60b|mtval2=10004|mepc=800032e0|obj=8001c510|size=448
+CASE|cases-14|10657 mDNS memcmp|atteso=?|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=0|size=0
+CASE|cases-15|9263 pool controller BT (mem.c reale)|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=0|mtval2=10000|mepc=8000338c|obj=0|size=0
+CASE|cases-06|12630/10773 indice oltre tabella statica|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f155|mtval2=10004|mepc=80000eb8|obj=8000f12d|size=13
+CASE|cases-07|95826 copia oltre buffer statico|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001cf80|mtval2=10004|mepc=8000335c|obj=8001cf40|size=64
+CASE|r9-01|12630 index 13 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13a|mtval2=10004|mepc=80000f8c|obj=8000f12d|size=13
+CASE|r9-02|12630 index 15 of uint8_t[13]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8000f13c|mtval2=10004|mepc=80000fe0|obj=8000f12d|size=13
+CASE|r9-03|10773 entry 8 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025d80|mtval2=10004|mepc=80001038|obj=80025d00|size=128
+CASE|r9-04|10773 entry 31 of a table of 8 pointers|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80025ef0|mtval2=10004|mepc=800010a0|obj=80025d00|size=128
+CASE|r9-05|95826 copy of 1515 bytes into static uint8_t[1514]|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8001d5aa|mtval2=10004|mepc=800032f0|obj=8001cfc0|size=1514
+CASE|r9-06|17054 read of 2000 bytes inside the 3188-byte object|atteso=no|esito=nessun trap|reason=0|mcause=0|mtval=0|mtval2=0|mepc=0|obj=800208ec|size=3188
+CASE|r9-07|17054 read of 3163 bytes, 1 past the object|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10004|mepc=80001478|obj=800208ec|size=3188
+CASE|r9-08|76788 copy of 84 bytes, to the end of the variable|atteso=no|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-09|76788 copy of 85 bytes, 1 past the variable|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=8002157c|mtval2=10004|mepc=800032f0|obj=80021520|size=112
+CASE|r9-10|19576 2 points into a one-point array|atteso=trap|esito=TRAP|reason=0|mcause=1c|mtval=80021560|mtval2=10000|mepc=8000338c|obj=80021558|size=8
+INFO|uaf_slab stale-read+write visti=2|uaf_heap stesso blocco corrotto=1|use-after-return celle colpite+1=1|sub-object chiavi lette=0|pool BT step=4 cap_len=0 vicino letto=0
+DONE
+################ whole image, -cheri-bounds=subobject-safe ################
+FLAGGED_COMMANDS|subobject-safe|96
+RUN|whole-subobject-safe|1
+RUN|whole-subobject-safe|2
+################ whole image, -cheri-bounds=aggressive ################
+FLAGGED_COMMANDS|aggressive|96
+RUN|whole-aggressive|1
+RUN|whole-aggressive|2

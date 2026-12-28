@@ -1,0 +1,27 @@
+id,cve,access,input_a,input_b,expected_default_bounds,expected_subobject_bounds
+so-01,CVE-2026-14986,write of 16 bytes at index 256 of target_in_buffer[256],256,16,no,trap
+so-02,CVE-2026-14986,control: write of 16 bytes at index 240,240,16,no,no
+so-03,CVE-2026-90592,read of 16 bytes at index 256 of target_out_buffer[256],256,0,no,trap
+so-04,CVE-2026-90592,control: read of 16 bytes at index 240,240,0,no,no
+so-05,CVE-2026-13481,"10-byte read and write, TLV at the end of mtu[1500], 4 bytes past it",1440,0,no,?
+so-06,CVE-2026-13481,"10-byte read and write, TLV at the start of the suffix, inside mtu[1500]",0,0,no,no
+so-07,CVE-2026-1679,copy of 1600 bytes at offset 9 of buf[1600],9,1600,no,trap
+so-08,CVE-2026-1679,control: copy of 1500 bytes at offset 9,9,1500,no,no
+so-09,CVE-2026-13480,read of 232 bytes at offset 250 of RxPayload[255],250,232,no,trap
+so-10,CVE-2026-13480,control: read of 232 bytes at offset 3,3,232,no,no
+so-11,CVE-2026-105419,copy of 46 bytes into the 24-byte member remote,46,0,no,trap
+so-12,CVE-2026-105419,control: copy of 24 bytes,24,0,no,no
+so-13,CVE-2026-107470,copy of one entry at index 2 of socket_data[2],2,0,trap,trap
+so-14,CVE-2026-107470,control: copy of one entry at index 1,1,0,no,no
+so-15,CVE-2026-85034,append of 520 bytes to the buffer over att_buf[512],520,0,no,trap
+so-16,CVE-2026-85034,control: append of 512 bytes,512,0,no,no
+so-17,CVE-2026-82391,memmove of 1000 bytes into buffer[256],1000,0,no,trap
+so-18,CVE-2026-82391,control: memmove of 100 bytes,100,0,no,no
+so-19,CVE-2026-104378,17 targets into cmds[16],17,0,no,trap
+so-20,CVE-2026-104378,control: 16 targets,16,0,no,no
+so-21,CVE-2026-12363,store at index -1 of FragNbMissingIndex[],0,0,no,trap
+so-22,CVE-2026-12363,control: store at index 0,1,0,no,no
+so-23,CVE-2026-10672,strlen of uri[128] filled by a 200-character URI,200,0,no,trap
+so-24,CVE-2026-10672,control: URI of 100 characters,100,0,no,no
+so-25,CVE-2026-10641,store at index 20 of ind_table[20],20,0,no,trap
+so-26,CVE-2026-10641,control: store at index 19,19,0,no,?

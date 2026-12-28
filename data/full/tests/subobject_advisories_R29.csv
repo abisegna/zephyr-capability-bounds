@@ -1,0 +1,14 @@
+cve,case_outside,case_control,outside_default,outside_subobject_safe,outside_aggressive,outside_very_aggressive,control_default,control_subobject_safe,control_aggressive,control_very_aggressive
+CVE-2026-14986,so-01,so-02,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-90592,so-03,so-04,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-13481,so-05,so-06,no trap,no trap,no trap,no trap,no trap,no trap,no trap,no trap
+CVE-2026-1679,so-07,so-08,no trap,TRAP,TRAP,TRAP,no trap,no trap,TRAP,TRAP
+CVE-2026-13480,so-09,so-10,no trap,TRAP,TRAP,TRAP,no trap,no trap,TRAP,TRAP
+CVE-2026-105419,so-11,so-12,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-107470,so-13,so-14,TRAP,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-85034,so-15,so-16,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-82391,so-17,so-18,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-104378,so-19,so-20,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-12363,so-21,so-22,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-10672,so-23,so-24,no trap,TRAP,TRAP,TRAP,no trap,no trap,no trap,no trap
+CVE-2026-10641,so-25,so-26,no trap,TRAP,TRAP,TRAP,no trap,TRAP,TRAP,TRAP

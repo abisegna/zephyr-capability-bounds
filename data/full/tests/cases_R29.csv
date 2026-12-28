@@ -1,0 +1,27 @@
+id,cve,access,input_a,input_b,source_zephyr_4.4.0,notes_file
+so-01,CVE-2026-14986,write of 16 bytes at index 256 of target_in_buffer[256],256,16,drivers/i2c/i2c_ite_it51xxx.c,subobject_sites_R29.md
+so-02,CVE-2026-14986,control: write of 16 bytes at index 240,240,16,drivers/i2c/i2c_ite_it51xxx.c,subobject_sites_R29.md
+so-03,CVE-2026-90592,read of 16 bytes at index 256 of target_out_buffer[256],256,0,drivers/i2c/i2c_ite_it51xxx.c,subobject_sites_R29.md
+so-04,CVE-2026-90592,control: read of 16 bytes at index 240,240,0,drivers/i2c/i2c_ite_it51xxx.c,subobject_sites_R29.md
+so-05,CVE-2026-13481,"10-byte read and write, TLV at the end of mtu[1500], 4 bytes past it",1440,0,subsys/net/lib/ptp/tlv.c:244-250; subsys/net/lib/ptp/msg.h:255,subobject_sites_R29.md
+so-06,CVE-2026-13481,"10-byte read and write, TLV at the start of the suffix, inside mtu[1500]",0,0,subsys/net/lib/ptp/tlv.c:244-250; subsys/net/lib/ptp/msg.h:255,subobject_sites_R29.md
+so-07,CVE-2026-1679,copy of 1600 bytes at offset 9 of buf[1600],9,1600,drivers/wifi/eswifi/eswifi_socket_offload.c (copy before the fix); drivers/wifi/eswifi/eswifi.h:61,subobject_sites_R29.md
+so-08,CVE-2026-1679,control: copy of 1500 bytes at offset 9,9,1500,drivers/wifi/eswifi/eswifi_socket_offload.c (copy before the fix); drivers/wifi/eswifi/eswifi.h:61,subobject_sites_R29.md
+so-09,CVE-2026-13480,read of 232 bytes at offset 250 of RxPayload[255],250,232,subsys/lorawan/services/frag_transport.c; geometry from the advisory,subobject_sites_R29.md
+so-10,CVE-2026-13480,control: read of 232 bytes at offset 3,3,232,subsys/lorawan/services/frag_transport.c; geometry from the advisory,subobject_sites_R29.md
+so-11,CVE-2026-105419,copy of 46 bytes into the 24-byte member remote,46,0,subsys/net/lib/ftp/ftp_client.c; include/zephyr/net/ftp_client.h:271,subobject_sites_R29.md
+so-12,CVE-2026-105419,control: copy of 24 bytes,24,0,subsys/net/lib/ftp/ftp_client.c; include/zephyr/net/ftp_client.h:271,subobject_sites_R29.md
+so-13,CVE-2026-107470,copy of one entry at index 2 of socket_data[2],2,0,drivers/wifi/winc1500/wifi_winc1500.c,subobject_sites_R29.md
+so-14,CVE-2026-107470,control: copy of one entry at index 1,1,0,drivers/wifi/winc1500/wifi_winc1500.c,subobject_sites_R29.md
+so-15,CVE-2026-85034,append of 520 bytes to the buffer over att_buf[512],520,0,subsys/bluetooth/audio/bap_unicast_client.c,subobject_sites_R29.md
+so-16,CVE-2026-85034,control: append of 512 bytes,512,0,subsys/bluetooth/audio/bap_unicast_client.c,subobject_sites_R29.md
+so-17,CVE-2026-82391,memmove of 1000 bytes into buffer[256],1000,0,subsys/net/lib/http/http_server_http2.c; include/zephyr/net/http/server.h:414,subobject_sites_R29.md
+so-18,CVE-2026-82391,control: memmove of 100 bytes,100,0,subsys/net/lib/http/http_server_http2.c; include/zephyr/net/http/server.h:414,subobject_sites_R29.md
+so-19,CVE-2026-104378,17 targets into cmds[16],17,0,drivers/i3c/i3c_dw.c,subobject_sites_R29.md
+so-20,CVE-2026-104378,control: 16 targets,16,0,drivers/i3c/i3c_dw.c,subobject_sites_R29.md
+so-21,CVE-2026-12363,store at index -1 of FragNbMissingIndex[],0,0,subsys/lorawan/services/frag_transport.c; geometry from the advisory,subobject_sites_R29.md
+so-22,CVE-2026-12363,control: store at index 0,1,0,subsys/lorawan/services/frag_transport.c; geometry from the advisory,subobject_sites_R29.md
+so-23,CVE-2026-10672,strlen of uri[128] filled by a 200-character URI,200,0,subsys/net/lib/lwm2m/lwm2m_pull_context.c,subobject_sites_R29.md
+so-24,CVE-2026-10672,control: URI of 100 characters,100,0,subsys/net/lib/lwm2m/lwm2m_pull_context.c,subobject_sites_R29.md
+so-25,CVE-2026-10641,store at index 20 of ind_table[20],20,0,"subsys/bluetooth/host/classic/hfp_hf.c:336-349 (model with three one-byte members before the table, five in 4.4.0)",subobject_sites_R29.md
+so-26,CVE-2026-10641,control: store at index 19,19,0,"subsys/bluetooth/host/classic/hfp_hf.c:336-349 (model with three one-byte members before the table, five in 4.4.0)",subobject_sites_R29.md

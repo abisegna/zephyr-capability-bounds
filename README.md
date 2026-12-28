@@ -35,6 +35,7 @@ Each row gives a part of the paper, the files that hold its numbers, and the scr
 | Sec. 4.4; report, Table S11 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
 | Sec. 4.5; report, Tables S13 and S17 | statements run in two builds, and their links to advisories | `full/tests/test_links.csv`, `full/tests/test_variants.csv`, `full/tests/tests_summary.json`, `full/executions.csv`, `full/tests/expectations_R9.csv`, `run/paired_R9.log`, `run/links_R9.log`, `run/samples/cases_R9/` | `run/paired_R9.sh`, `run/links_R9.sh` (*container*); `tests_register.py` |
 | Sec. 4.1, 4.5, 5, Tables 2 and 6, Fig. 5; report, Sections S5 to S8 | experiments of 28 December 2026: allocation interfaces, vulnerable functions called unmodified, repetition of the labels, FreeRTOS | `full/tests/*_R25.*`, `*_R26.*`, `*_R27.*`, `*_R28.*`, `full/relabel/` | section 6 of this file; `r25_tex.py`, `r26_tex.py`, `r27_tex.py`, `r28_tex.py` |
+| Sec. 4.5, 4.6, 5.2; report, Section S9 | runs of 28 December 2026, fifth group: presence of the vulnerable code in the port, sub-object bounds, software hardening of the buffer library, RISC-V without compressed instructions | `presence_all.json`, `presence_all.csv`, `full/tests/*_R29.*` | section 6 of this file; `presence_all.py`, `r29_tables.py`, `r29_tex.py` |
 | Sec. 4.6, Tables 7 and 8 | cost of the defences on Cortex-M3 and RISC-V | `overhead/arm_rows.txt`, `overhead/riscv_rows.txt`, `overhead/app/` | `overhead/run_arm.sh`, `overhead/run_riscv.sh` (*container*); `overhead/table.py` |
 | Sec. 5 | which advisories have a second reading or an execution | `full/evidence_coverage.csv`, `full/subsets.csv` | `coverage.py`, `subsets.py` |
 | report, Section S3, Table S16 | sensitivity grids | `full/scenarios_*.csv`, `full/tipping_points.csv`, `full/excluded30/scenarios_254_summary.json` | `scenarios.py`, `tipping.py`, `scenarios_254.py` |
@@ -117,6 +118,7 @@ Advisory text is data. Some advisories contain imperative sentences; no script e
 | `r26_tables.py`, `r26_tex.py` | tables and Section S6 of the supplement for the second group |
 | `relabel_agreement.py`, `r27_tables.py`, `r27_tex.py` | agreement between the three passes of the labels; tables and Section S7 of the supplement for the third group |
 | `r28_tables.py`, `r28_tex.py` | tables and Section S8 of the supplement for the fourth group |
+| `presence_all.py`, `r29_tables.py`, `r29_tex.py` | comparison of the fix of every advisory with three source trees (`download <new folder>` fetches the diffs; without arguments it reads `data/presence_all.json` and writes `data/presence_all.csv`); tables and Section S9 of the report for the fifth group |
 | `build_artifact.py`, `check_manifest.py` | this archive and its check |
 | `pilot_sample.py`, `presence.py` | without arguments: offline check of the two samples against the frozen list (part of `reproduce.sh`), writing `pilot/candidates_129.csv`, `presence_frame.csv`, `presence_in_corpus.csv`. With `download <new folder>` they repeat the downloads over the network into a new folder; they never overwrite a delivered file, and a missing input ends with exit code 2 |
 | `parse_cves.py`, `origin_age.py`, `stats.py`, `show.py` | first steps of the study; not part of `reproduce.sh` |
@@ -239,6 +241,24 @@ The WebSocket program is `cheri/run/samples/adv_orig_ws_R28/`; its `NOTES.md` sa
 
 The FreeRTOS test is in `cheri/run/freertos_static_R28/` and uses the container prepared for the third group. It compiles an unmodified copy of `BufferAllocation_1.c` of the stack together with the test, because the library of the demo is built with the dynamic scheme. In the first attempt the linker took the functions of the library and the image ran the dynamic scheme; the logs of that attempt are kept. The second attempt gives a suffix to the names of the static scheme, for the two files of the test only.
 
+### Runs of 28 December 2026, fifth group (report, Section S9)
+
+Four questions that the earlier groups left open. What was planned and what was executed, with the attempt that failed: `data/full/tests/experiments_R29.csv`. The expected outcomes of the two test programs were written before their first run (`expectations_R29.csv`, `expectations_hardening_R29.csv`, each with its `.sha256`).
+
+| Run | Script | Log | Table |
+|---|---|---|---|
+| Fix of 201 advisories compared with the port, release 4.4.0 and release 4.5.0 (automatic, textual) | `scripts/presence_all.py` (network for the download; offline afterwards) | `data/presence_all.json` | `data/presence_all.csv` |
+| Sub-object bounds on the 25 statements (application only, four values of `-cheri-bounds`) and on the whole image | `cheri/run/subobj_R29.sh` | `subobj_R29.log` | `subobject_statements_R29.csv` |
+| Sub-object bounds on the 13 advisories whose object is a member of a structure, 26 cases | `cheri/run/subobj13_R29.sh` | `subobj13_R29.log` | `cases_R29.csv`, `subobject_R29.csv`, `subobject_advisories_R29.csv` |
+| `CONFIG_NET_BUF_HARDENING` on Cortex-M3: the 40 fixed-pool accesses and the cost of three phases of legal use | `overhead/run_hardening_R29.sh` | `overhead/hardening_R29.log` | `hardening_R29.csv`, `hardening_advisories_R29.csv`, `hardening_cost_R29.csv` |
+| RISC-V comparison with the standard build without compressed instructions and with a word-sized `memcpy` | `overhead/run_riscv_R29.sh` (flags and sizes: `overhead/diag_R29.sh`) | `overhead/riscv_rows_R29.txt` | `riscv_R29.csv` |
+
+`scripts/r29_tables.py` writes the tables from the logs; `scripts/r29_tex.py` writes Section S9 of the report and stops if a count differs from the one its text states.
+
+The sub-object program is `cheri/run/samples/subobj13_R29/`: it declares each structure with the overflowed member and its neighbours and does not build the vulnerable functions; `data/full/tests/subobject_sites_R29.md` has the notes on the 13 code sites. `cheri/run/samples/cases_subobj_R29/` is the statement program of `cases_R9` with the compiler option added.
+
+The hardening runs need a Zephyr tree that has the option: the main branch at commit `2639447b4c29dc5e2c110dc81abd2003c680041e`, mounted read-only at `/up` in the container of section 8, together with the workspace of release 4.4.0 at `/work` for the two CMSIS modules. The tree is outside the west workspace, so the script calls `cmake` and `ninja`. The programs are in `overhead/hardening_R29/`; `data/full/tests/hardening_reading_R29.md` is the reading of the source that fixes the form of each of the 40 cases.
+
 ## 7. Review of the labels, and material for an independent re-rating
 
 The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; report, Sections S5 to S8). No independent human rating exists, and the paper reports no agreement between raters.
@@ -247,7 +267,7 @@ The material for a blind re-rating by two independent raters is delivered for wh
 
 ## 8. Cost of the other defences
 
-`overhead/` has the workload (`app/`), the scripts for the Arm and RISC-V targets and the raw rows (`arm_rows.txt`, `riscv_rows.txt`, `v1/`) behind the cost tables; `overhead/table.py` formats them. `docker/Dockerfile` builds the container for these runs (Zephyr SDK 1.0.1, Zephyr 4.4.0).
+`overhead/` has the workload (`app/`), the scripts for the Arm and RISC-V targets and the raw rows (`arm_rows.txt`, `riscv_rows.txt`, `riscv_rows_R29.txt`, `v1/`) behind the cost tables; `overhead/table.py` formats them. `docker/Dockerfile` builds the container for these runs (Zephyr SDK 1.0.1, Zephyr 4.4.0).
 
 ## 9. Licences
 
