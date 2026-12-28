@@ -131,6 +131,10 @@ def _pad_tables():
             if b == B64 and o == 'SPEED_OPTIMIZATIONS': assert w['a5'] == 13
             if b == B32 and o == 'SPEED_OPTIMIZATIONS': assert w['a5'] == 20
         if b == B32: ms_rows += '\\midrule\n'
+    MF = rd('memset_fix_R29.csv')
+    assert len(MF) == 16 and all(r['fills_with_wrong_bytes_of_78'] == '0' and r['test_memset_words'] == 'PASS' for r in MF if r['tree'] == 'fixed')
+    assert sorted((r['board'], r['setting']) for r in MF if r['test_memset_words'] == 'FAIL') == sorted((x, 'SPEED_OPTIMIZATIONS') for x in (B64, B32))
+    assert all((r['end_of_suite'] == 'fatal error in test_sqrt') == r['board'].endswith('purecap') for r in MF)
     return pad_rows, mem_rows, ms_rows
 pad_rows, mem_rows, ms_rows = _pad_tables()
 
@@ -280,6 +284,8 @@ Board & Pointer bytes & Routine & \code{0x00} & \code{0xA5} & \code{0xFF} \\
 \end{table}
 
 In a pure-capability build that is not optimised for size, \code{memset} with a value other than zero leaves zeros in half of the bytes of every full word: 32 bytes filled with \code{0xA5} read \code{a5} in bytes 0 to 7 and 16 to 23 and \code{00} in the others on the 64-bit board, and alternate four bytes of each on the 32-bit board. The routine writes word by word and its word type is \code{uintptr\_t}, which in these builds is a capability; the value is replicated by shifts, which fill the address, and the remaining bytes of the stored word are zero. The value zero, the size-optimised byte loop and the builds with integer pointers are correct, and no byte outside the range changes. The two source files are those of the default branch of the repository of the port on 28 December 2026. No result of the earlier sections depends on it: the programs that run in speed or debug builds compare copies of the same buffer or do not read the filled bytes back.
+
+A correction is ready (\code{cheri/patches/memset\_word\_fill\_R29.diff}): in pure-capability builds \code{memset} fills with integers of the size of an address. With it the program finds no wrong byte in the 8 builds, and a test added to the suite of the C library, which fails without the correction on the two pure-capability boards in the speed-optimised build, passes on the four boards and in both settings (\code{memset\_fix\_R29.csv}; two runs each, equal). On the pure-capability boards that suite stops at \code{test\_sqrt} with a processor exception, with and without the correction; the tests before it pass. We sent the correction and the test to the maintainers of the port on 28 December 2026 (\url{https://github.com/CHERI-Alliance/CHERI-zephyr/pull/4}).
 """
 open(os.path.join(R, 'draft', 'sections', 's14-baselines.tex'), 'w').write(TEX)
 print('s14-baselines.tex written;', len(TEX.split()), 'words')

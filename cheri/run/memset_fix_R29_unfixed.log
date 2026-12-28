@@ -1,0 +1,39 @@
+TREE|unfixed|lines_with_memset_word_t=0|suite_has_new_test=1
+PART|B
+BUILD|c_lib/common|unfixed|qemu_riscv64cheri_zcheripurecap|SIZE_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv64cheri_zcheripurecap|SIZE_OPTIMIZATIONS|1|tests_pass=17|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+RUN|c_lib/common|unfixed|qemu_riscv64cheri_zcheripurecap|SIZE_OPTIMIZATIONS|2|tests_pass=17|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+BUILD|c_lib/common|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1|tests_pass=16|tests_fail=1|tests_skip=0|memset_words=FAIL|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+OUT|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1|    Assertion failed at CMAKE_SOURCE_DIR/src/main.c:233: libc_common_test_memset_words: (area[i] not equal to want)
+OUT|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1|memset 0xa5, 31 bytes at offset 16: byte 26 is 0x00
+OUT|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1| FAIL - test_memset_words in 0.011 seconds
+RUN|c_lib/common|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2|tests_pass=16|tests_fail=1|tests_skip=0|memset_words=FAIL|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+OUT|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2|    Assertion failed at CMAKE_SOURCE_DIR/src/main.c:233: libc_common_test_memset_words: (area[i] not equal to want)
+OUT|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2|memset 0xa5, 31 bytes at offset 16: byte 26 is 0x00
+OUT|unfixed|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2| FAIL - test_memset_words in 0.011 seconds
+BUILD|c_lib/common|unfixed|qemu_riscv32cheri_zcheripurecap|SIZE_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv32cheri_zcheripurecap|SIZE_OPTIMIZATIONS|1|tests_pass=17|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+RUN|c_lib/common|unfixed|qemu_riscv32cheri_zcheripurecap|SIZE_OPTIMIZATIONS|2|tests_pass=17|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+BUILD|c_lib/common|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1|tests_pass=16|tests_fail=1|tests_skip=0|memset_words=FAIL|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+OUT|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1|    Assertion failed at CMAKE_SOURCE_DIR/src/main.c:233: libc_common_test_memset_words: (area[i] not equal to want)
+OUT|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1|memset 0xa5, 15 bytes at offset 16: byte 22 is 0x00
+OUT|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|1| FAIL - test_memset_words in 0.010 seconds
+RUN|c_lib/common|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2|tests_pass=16|tests_fail=1|tests_skip=0|memset_words=FAIL|last_started=test_sqrt|Fatal error was unexpected|mcause: 11, Environment call from M
+OUT|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2|    Assertion failed at CMAKE_SOURCE_DIR/src/main.c:233: libc_common_test_memset_words: (area[i] not equal to want)
+OUT|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2|memset 0xa5, 15 bytes at offset 16: byte 22 is 0x00
+OUT|unfixed|qemu_riscv32cheri_zcheripurecap|SPEED_OPTIMIZATIONS|2| FAIL - test_memset_words in 0.010 seconds
+BUILD|c_lib/common|unfixed|qemu_riscv64cheri|SIZE_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv64cheri|SIZE_OPTIMIZATIONS|1|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+RUN|c_lib/common|unfixed|qemu_riscv64cheri|SIZE_OPTIMIZATIONS|2|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+BUILD|c_lib/common|unfixed|qemu_riscv64cheri|SPEED_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv64cheri|SPEED_OPTIMIZATIONS|1|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+RUN|c_lib/common|unfixed|qemu_riscv64cheri|SPEED_OPTIMIZATIONS|2|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+BUILD|c_lib/common|unfixed|qemu_riscv32cheri|SIZE_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv32cheri|SIZE_OPTIMIZATIONS|1|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+RUN|c_lib/common|unfixed|qemu_riscv32cheri|SIZE_OPTIMIZATIONS|2|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+BUILD|c_lib/common|unfixed|qemu_riscv32cheri|SPEED_OPTIMIZATIONS|exit=0|errors=0
+RUN|c_lib/common|unfixed|qemu_riscv32cheri|SPEED_OPTIMIZATIONS|1|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+RUN|c_lib/common|unfixed|qemu_riscv32cheri|SPEED_OPTIMIZATIONS|2|tests_pass=41|tests_fail=0|tests_skip=0|memset_words=PASS|last_started=test_tolower_toupper|PROJECT EXECUTION SUCCESSFUL|mcause: 11, Environment call from M
+END|memset_fix_R29

@@ -1,7 +1,7 @@
 2aa27a2025d727e57ac90c9d01c7d01e054b15e096cf3075b233d16c27d06211        241  .gitignore
 aabb0b614aaab4879a2021b22ab268e8832290479f47d81b59101382753ae70d       1099  LICENSE
 1bb300208376b3ba24134bfb05b548624459ea9d45886af01e3d6fe424b13235        467  LICENSE-DATA.md
-bec9d3f69e76edcbe9ccca944aa0d1d39ed84a69c40cce941e12d0f4737f980f      42064  README.md
+69b3a5765030bc65f259d52b7863c280bd34cc5c0c065b701fb46f4d110f1ff8      42678  README.md
 266280d851572166626e34edbf4126d1d07a81bf509adfbc12083e3fbc442526          4  VERSION.txt
 744007d08cfd888a28d5857f147a10cd2ad649d63cd31216ded00fa18d8290db       3512  audit/COORDINATOR_README.md
 de0cf024b356bcfcab6cc414d4a813d4a9313f594f7c9634fdfcba448ed7cffa       4811  audit/MAPPING.md
@@ -79,6 +79,7 @@ fc0ab224bd5bf27b849632d79cf0b4bbd6b5cf1c2f362921e137eec637dff3be       8668  aud
 ef15dc5e69de84b5f38caf987ff1500f65b0154e9c40bd846c667c42bf7a1e99       9465  audit_packages/raters_reduced/rater_B/sheet3_user_mode_only_rater_B.csv
 c3d48f04a3e2a7c6cb8636954b5be453f7bd1738bf4a9d4a4ab277b8a2b6293b        769  cheri/patches/cheribuild_no_relax_R27.diff
 07811eeaa5343a5e9eb14a735c70b96c66063477c59960cc9d18a8ec2d2f2cdc       2175  cheri/patches/docker_release_arm64.diff
+a04bdcd3916e6cf4b1a13a874cca299ca00555d0fd0dfb7c12677b237b801ad2       3325  cheri/patches/memset_word_fill_R29.diff
 e1dcf2e351b8543d09d515a46037316697eed057bffaf33084e0f76c8c66c1cf        632  cheri/patches/net_buf_fixed_bounds.diff
 a260af2b9f9a1fc146fb1470c9bf423916a78e5cac49aea9727baeb446a85f31       5220  cheri/patches/net_buf_fixed_padded_R29.diff
 d02fa8701b493cf0f205993234cc79373376cbc84d572ca27df5f8cc77f21da2       2457  cheri/patches/object-bounds-ring-pbuf-blocks_R26.patch
@@ -144,6 +145,10 @@ cc97063ac2bbe846157752bd4df422efdfb7e5040391889dd8adef8d8b66cd77       2971  che
 2cb814eed3325ffa8283bdabdccf632ecdb2097476a7d176f7a43fa62a8081dd       4379  cheri/run/heap_slack.log
 bdbe1d39505936c9cdb13392bf3004eb49608de0d60974d4f1ff313a5e488b84      31022  cheri/run/links_R9.log
 e5e298503be367ab7d82fa7364d66b15820bbe5b8c9dfb7a7fb3488c9ab6d38e       1420  cheri/run/links_R9.sh
+2d4d2666137beaa899014effd526e6c228285c924f704af5ea7002320552e7b3       3630  cheri/run/memset_fix_R29.sh
+6699e89de3c4fa3ed0e0b4a3cd66345b089bd17101559671a6c8dab23bd03555     103574  cheri/run/memset_fix_R29_first.log
+11f005421fdeb6c69f6051df33ba147a0ff3a26dbf4b483567d5816442a38414      97552  cheri/run/memset_fix_R29_fixed.log
+239bdea3881b38d6292faf49be495937bb029f84712d2c2c14db9eb0e8bed4d6       5975  cheri/run/memset_fix_R29_unfixed.log
 36d445eccb11fa8e3988cded42e2a30c64ba28e8de300693c8fff7bd98a8f401      92573  cheri/run/memset_probe_R29.log
 97e287c0b0c0023c0f8c21b59ec262677a951a0372156da0b49eaf06dc8a7603        957  cheri/run/memset_probe_R29.sh
 c3de6c44ea34a08a2a16e4b7e68cff606aa34507ec5b6c2257a84cc12d4fcf1b        404  cheri/run/net_pkt_stacks.conf
@@ -568,7 +573,7 @@ b655ba2283a15dca7fcec799208165229adb9bca29160bbcc7d4218e300e1f3d       5419  dat
 74978a61c563ce59e814fe0437ba6613b7bc887154df2317ed890781c0139ef0       2131  data/full/tests/experiments_R26.csv
 de8176bbbdf0edce35db2ca568350bc14e7451357894b44cbfb38f631d553b0c       3028  data/full/tests/experiments_R27.csv
 0d47fe80c16b4519cc2d53d5bd075548e7f4e3956eb36f843ecda5c618e063bf       3581  data/full/tests/experiments_R28.csv
-3fb3741fe276f37b6e95b6acb8ff56cf62281e9632d79bb4582e4f81f7ad44fc       5037  data/full/tests/experiments_R29.csv
+072b380d729fbbd7290e6148e6c6df58b54dc5b9c9c24a43fe52e7d02da0adf5       5806  data/full/tests/experiments_R29.csv
 44fcc2af51127510716fdd73beaa37d152cb77cb00b36524ce14089f0266c980       1124  data/full/tests/fragments_R25.csv
 cc552b559b22d9ead213d8ed6de25647b6d12edf1616cf002184d06e276bf3b5        431  data/full/tests/freertos_R25.csv
 c72801d20525c151f70d48f4f3ab2cb1e4648ca43e4e24512c1cd74dce95c13d       1389  data/full/tests/freertos_R27.csv
@@ -580,6 +585,7 @@ c72801d20525c151f70d48f4f3ab2cb1e4648ca43e4e24512c1cd74dce95c13d       1389  dat
 cb57fc7ce5ee1dc00d343785270fd90fd7e5bc755b6c25d85cc7d9017cb6cf29        242  data/full/tests/hardening_cost_R29.csv
 1e81b12e32aea5f8d1c91a491737d3b164345d9013f2614d949962e8c73e9a49       9210  data/full/tests/hardening_reading_R29.md
 601c3e3dbfada31f671b416a418b6df9f9483d9026cbb8aea51ea17debe1ba20      41014  data/full/tests/memset_R29.csv
+c8cc802b654c1afeba28967de4cba2d7298122c16dcaf00f38f5a2c8512b2512       1481  data/full/tests/memset_fix_R29.csv
 c3de6c44ea34a08a2a16e4b7e68cff606aa34507ec5b6c2257a84cc12d4fcf1b        404  data/full/tests/net_pkt_stacks.conf
 cbf0ade44a86b7d3e031279c740b576020bf5d8701c8fa563eab5053cc59f7c7      10029  data/full/tests/original_functions_R25.csv
 e5d658409eb24f24e6c70d8a92ff46981e80bd856b8c96e43273198685cc0131      38207  data/full/tests/original_functions_R26.csv
@@ -759,8 +765,8 @@ f66e51d1afe9fc33fab5d0ecc1275c944cb2d73d4e8e9e35d596a23bafa1ac39      11437  scr
 b711263eeb9c7b5039faa7972f53e924364bd6a3f83faa73ee22bf32afb155d2      23469  scripts/r28_tables.py
 aeefc8b70b521956ab5342a05a6f6350f3114afe6119928bb3c3e1182603242c      24061  scripts/r28_tex.py
 71dd681e99a5df17567901eba612db0763636e0aa2a85c627e6b9fb6500bf0c4       9149  scripts/r29_tables.py
-1848211d6552b2c0f6b38d52035415d366ff6b2f26c44328cfeed00c40070ff7      31775  scripts/r29_tex.py
-568656727a18f20cda6cd81eda10583cfa7061f13241cf39fe7a700605be4046      12592  scripts/r29b_tables.py
+417991c1535058f51b4803dd1d61f6baf2ac2c5d2bafe4f1c4bf59eca7076051      32993  scripts/r29_tex.py
+7df1c49a525f14ef7e52099657e8a4ee41ace4db81f88f9a75faf25371bb1e29      15011  scripts/r29b_tables.py
 753ed6efd73d687ee4771d83d8e679533821f64af64b1346aac7dc84d9c29fe5       3006  scripts/readings_sensitivity.py
 0065e20c72ed60c3262fbbb7047b8148a04c3545c993ab8dec5e236cb268a776       7385  scripts/reconcile_117.py
 98fcd2c0e67fc41a776d0fce2529154ca2e439b8e9d0a6bd9085d2b620bb5a63       6418  scripts/relabel_agreement.py
@@ -775,5 +781,5 @@ b33d663925cd001941505bf111dff32d127e50bc56a6899885b50269378b8ec4      17709  scr
 988e12a0baa8f7cc2d058a4929bb7aa207608b080dac2d4def86b551d3656ffe      25467  scripts/tests_register.py
 0678a0048d4a4ae8162977ce303c3e6986bd97ec78a812394dde863b54ded944       2032  scripts/tipping.py
 6a707ba4c60d44e022fa400e1115815559ffbc39351be6c9ba5eca0cecea810b       7237  scripts/traffic_register.py
-bda61560b635e4222e9459bbf0e16987c95cd46aff838066da523370af6cc1d5     558035  supplement/extended_report.pdf
+7803dd6784c95378ae863c5b4647ae43fd9efc84d9ba4b59ec063684cedfb8d8     558703  supplement/extended_report.pdf
 5a9b4ec80567886280e6ffe66f585101e52cef8232cb57b40bbad7bbaf1ffc00     292292  supplement/online_resource_1.pdf

@@ -1,0 +1,17 @@
+tree,board,setting,fills_with_wrong_bytes_of_78,tests_passed,tests_failed,test_memset_words,end_of_suite,two_runs_equal
+fixed,qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,0,17,0,PASS,fatal error in test_sqrt,yes
+fixed,qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,0,17,0,PASS,fatal error in test_sqrt,yes
+fixed,qemu_riscv32cheri_zcheripurecap,SIZE_OPTIMIZATIONS,0,17,0,PASS,fatal error in test_sqrt,yes
+fixed,qemu_riscv32cheri_zcheripurecap,SPEED_OPTIMIZATIONS,0,17,0,PASS,fatal error in test_sqrt,yes
+fixed,qemu_riscv64cheri,SIZE_OPTIMIZATIONS,0,41,0,PASS,complete,yes
+fixed,qemu_riscv64cheri,SPEED_OPTIMIZATIONS,0,41,0,PASS,complete,yes
+fixed,qemu_riscv32cheri,SIZE_OPTIMIZATIONS,0,41,0,PASS,complete,yes
+fixed,qemu_riscv32cheri,SPEED_OPTIMIZATIONS,0,41,0,PASS,complete,yes
+unfixed,qemu_riscv64cheri_zcheripurecap,SIZE_OPTIMIZATIONS,,17,0,PASS,fatal error in test_sqrt,yes
+unfixed,qemu_riscv64cheri_zcheripurecap,SPEED_OPTIMIZATIONS,,16,1,FAIL,fatal error in test_sqrt,yes
+unfixed,qemu_riscv32cheri_zcheripurecap,SIZE_OPTIMIZATIONS,,17,0,PASS,fatal error in test_sqrt,yes
+unfixed,qemu_riscv32cheri_zcheripurecap,SPEED_OPTIMIZATIONS,,16,1,FAIL,fatal error in test_sqrt,yes
+unfixed,qemu_riscv64cheri,SIZE_OPTIMIZATIONS,,41,0,PASS,complete,yes
+unfixed,qemu_riscv64cheri,SPEED_OPTIMIZATIONS,,41,0,PASS,complete,yes
+unfixed,qemu_riscv32cheri,SIZE_OPTIMIZATIONS,,41,0,PASS,complete,yes
+unfixed,qemu_riscv32cheri,SPEED_OPTIMIZATIONS,,41,0,PASS,complete,yes

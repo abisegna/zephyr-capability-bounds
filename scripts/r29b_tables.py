@@ -9,6 +9,7 @@ Reads cheri/run/crrl_probe_R29.log, pad_R29.log and memset_probe_R29.log and wri
   padding_cost_R29.csv          size of the allocation routine and cycles of the cost program
   padding_suite_R29.csv         test suite of the buffer library with padded slots
   memset_R29.csv                bytes that memset leaves in the buffer
+  memset_fix_R29.csv            the same check and the C library suite with the corrected memset
 It compares the padded build with expectations_pad_R29.csv, written before the runs, and prints a summary.
 """
 import collections
@@ -245,3 +246,42 @@ out('memset_R29.csv', ['board', 'setting', 'pointer_bytes', 'size_optimised_stri
 print('memset:')
 for m in msum:
     print('  ', m[0][5:], m[1][:5], 'cases with wrong bytes by value', m[2], 'of', m[3], 'shortest', m[4], m[5][:34] if m[5] else '')
+
+# ---- corrected memset (cheri/patches/memset_word_fill_R29.diff)
+rows = []
+for label, name in (('fixed', 'memset_fix_R29_fixed.log'), ('unfixed', 'memset_fix_R29_unfixed.log')):
+    cur = None
+    pr = collections.defaultdict(list)
+    su = collections.defaultdict(list)
+    for l in lines(name):
+        f = l.split('|')
+        if f[0] == 'TREE':
+            d = kv(f[2:])
+            assert (d['lines_with_memset_word_t'] != '0') == (label == 'fixed') and d['suite_has_new_test'] == '1'
+        elif f[0] == 'PROGRAM':
+            cur = (f[3], f[4], f[5])
+        elif f[0] == 'MEMSET' and cur:
+            pr[cur].append(kv(f[1:]))
+        elif f[0] == 'RUN':
+            d = kv(f[6:])
+            su[(f[3], f[4])].append((d['tests_pass'], d['tests_fail'], d['memset_words'], d['last_started'],
+                                     'complete' if 'PROJECT EXECUTION SUCCESSFUL' in l else 'fatal error in ' + d['last_started']))
+    for b in (B64, B32, 'qemu_riscv64cheri', 'qemu_riscv32cheri'):
+        for o in ('SIZE_OPTIMIZATIONS', 'SPEED_OPTIMIZATIONS'):
+            a = su[(b, o)]
+            assert len(a) == 2 and a[0] == a[1], (label, b, o)
+            wrong = ''
+            if label == 'fixed':
+                r1, r2 = pr[(b, o, 'run 1')], pr[(b, o, 'run 2')]
+                assert len(r1) == 78 and r1 == r2
+                wrong = sum(1 for d in r1 if d['wrong_in_range'] != '0' or d['changed_outside'] != '0')
+                assert wrong == 0
+            purecap = b in (B64, B32)
+            expect_fail = label == 'unfixed' and purecap and o == 'SPEED_OPTIMIZATIONS'
+            assert a[0][2] == ('FAIL' if expect_fail else 'PASS'), (label, b, o, a[0])
+            assert a[0][4] == ('fatal error in test_sqrt' if purecap else 'complete')
+            assert (a[0][0], a[0][1]) == (('16', '1') if expect_fail else ('17', '0') if purecap else ('41', '0'))
+            rows.append([label, b, o, wrong, a[0][0], a[0][1], a[0][2], a[0][4], 'yes'])
+out('memset_fix_R29.csv', ['tree', 'board', 'setting', 'fills_with_wrong_bytes_of_78', 'tests_passed', 'tests_failed', 'test_memset_words',
+                           'end_of_suite', 'two_runs_equal'], rows)
+print('corrected memset: fills with wrong bytes 0 in 8 builds; new test fails only without the correction, pure-capability boards, speed setting')
