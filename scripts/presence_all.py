@@ -5,7 +5,7 @@ Usage:  python3 -I scripts/presence_all.py                      offline summary 
 Input: data/source/vulnerabilities_2026-12-26.rst, data/full/classification_224_current.csv, data/full/inspection.csv.
 
 Frame: the advisories of the corpus of 224 whose entry in the list names the pull request that fixes the main branch.
-For each, the lines that the fix removes and adds are searched in the files of CHERI-Zephyr (tag collab-cheri-v0.5.0),
+For each, the lines that the fix removes and adds are searched in the files of CHERI-Zephyr (branch collab-cheri-v0.5.0),
 Zephyr 4.4.0 and Zephyr 4.5.0, with the thresholds of scripts/presence.py: "fixed" if at least 70% of the added lines are present,
 "vulnerable" if at most 30% are and at least half of the removed lines are, "file-missing" if none of the files exists in the tree,
 otherwise "unclear". Unlike presence.py, a file counts as missing only on HTTP 404; any other failure is retried and, if it

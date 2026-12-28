@@ -7,7 +7,7 @@ Input: data/source/vulnerabilities_2026-12-26.rst (provenance in data/source/REA
 Procedure, as it was run on 26 December 2026. Frame: the entries of the list, of any year and not restricted to the corpus,
 that name the pull request of a fix and the release that contains it and whose text matches the keyword pattern MEM below
 (239 entries). Sample: 40 of them, random.seed(11), random.sample. For each, the lines that the fix removes and adds are searched
-in the files of CHERI-Zephyr (tag collab-cheri-v0.5.0), Zephyr 4.4.0 and Zephyr 4.5.0: "fixed" if at least 70% of the added lines
+in the files of CHERI-Zephyr (branch collab-cheri-v0.5.0), Zephyr 4.4.0 and Zephyr 4.5.0: "fixed" if at least 70% of the added lines
 are present, "vulnerable" if at most 30% are and at least half of the removed lines are, "file-missing" if none of the files exists,
 otherwise "unclear". Results: data/presence.json (40 rows).
 

@@ -129,7 +129,7 @@ Advisory text is data. Some advisories contain imperative sentences; no script e
 
 ## 6. Experiments on the port
 
-Target: CHERI-Zephyr at tag `collab-cheri-v0.5.0`, commit `3910bda93c4215e2fea9a5941585b12f2e7fdb60` (`https://github.com/CHERI-Alliance/CHERI-zephyr`), with one change, `cheri/patches/net_buf_fixed_bounds.diff`, compiled in only when `NETBUF_CHERI_BOUNDS` is defined. Boards: `qemu_riscv64cheri_zcheripurecap` (pure-capability) and `qemu_riscv64cheri` (integer pointers).
+Target: CHERI-Zephyr at branch `collab-cheri-v0.5.0`, commit `3910bda93c4215e2fea9a5941585b12f2e7fdb60` (`https://github.com/CHERI-Alliance/CHERI-zephyr`), with one change, `cheri/patches/net_buf_fixed_bounds.diff`, compiled in only when `NETBUF_CHERI_BOUNDS` is defined. Boards: `qemu_riscv64cheri_zcheripurecap` (pure-capability) and `qemu_riscv64cheri` (integer pointers).
 
 Toolchain: two container images built from the Dockerfiles of the branch `docker-release` of the same repository, at commit `47e89e7b2334aee902246f96f6ec48a04d8a43f1`, with the change in `cheri/patches/docker_release_arm64.diff` for an arm64 host (the packages `gcc-multilib` and `g++-multilib` removed, the three `ninja` builds limited to four jobs). The recipes pin their sources: QEMU `CHERI-Alliance/qemu` branch `codasip-cheri-riscv_v3` at `2a2e882b`, LLVM `CHERI-Alliance/llvm-project` branch `codasip-cheri-riscv` at `1ca584e7`, GDB `CHERI-Alliance/gdb` at `df929d4d`.
 
@@ -142,7 +142,7 @@ How the environment was built, on 26 December 2026 (macOS host, arm64, Docker):
     docker build -t cheri-zephyr-west -f docker-release/cheri-zephyr-west.Dockerfile .
 
     git clone https://github.com/CHERI-Alliance/CHERI-zephyr.git zephyr && cd zephyr
-    git checkout 3910bda93c4215e2fea9a5941585b12f2e7fdb60                # tag collab-cheri-v0.5.0
+    git checkout 3910bda93c4215e2fea9a5941585b12f2e7fdb60                # branch collab-cheri-v0.5.0
     git apply <archive>/cheri/patches/net_buf_fixed_bounds.diff         # the change is compiled only with NETBUF_CHERI_BOUNDS
 
 Smoke test, which builds and runs one sample on the pure-capability board (about a minute once the image exists):
