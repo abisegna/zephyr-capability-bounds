@@ -1,0 +1,29 @@
+cve,function,input,object,expected_integer_build,expected_pure_capability_build,basis
+CVE-2026-10666,net_ipaddr_parse,"192.0.2.1: followed by 2 digits",char ipaddr[17] on stack,no trap,no trap,access inside the object
+CVE-2026-10666,net_ipaddr_parse,"192.0.2.1: followed by 16 digits",char ipaddr[17] on stack,no trap,no trap,last byte written at offset 16
+CVE-2026-10666,net_ipaddr_parse,"192.0.2.1: followed by 17 digits",char ipaddr[17] on stack,no trap,trap,terminator written at offset 17
+CVE-2026-10666,net_ipaddr_parse,"192.0.2.1: followed by 30 digits",char ipaddr[17] on stack,no trap,trap,14 bytes past the object
+CVE-2026-10666,net_ipaddr_parse,"192.0.2.1: followed by 60 digits",char ipaddr[17] on stack,not predicted,trap,44 bytes past the object; the integer build may overwrite a return address
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 8,static const table of 8 pointers,no trap,no trap,last element
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 9,static const table of 8 pointers,no trap,trap,element 8 of 8
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 16,static const table of 8 pointers,no trap,trap,element 15 of 8
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 64,static const table of 8 pointers,no trap,trap,element 63 of 8
+CVE-2026-12630,net_6lo_uncompress_hdr_diff,index 12,static const table of 13 bytes,no trap,no trap,last element
+CVE-2026-12630,net_6lo_uncompress_hdr_diff,index 13,static const table of 13 bytes,no trap,trap,1 byte past
+CVE-2026-12630,net_6lo_uncompress_hdr_diff,index 15,static const table of 13 bytes,no trap,trap,3 bytes past
+CVE-2026-114591,k_stack_push,4 pushes on 4 entries,array of 4 entries (K_STACK_DEFINE),no trap,no trap,inside the object
+CVE-2026-114591,k_stack_push,fifth push,array of 4 entries (K_STACK_DEFINE),no trap,trap,one entry past; CONFIG_NO_RUNTIME_CHECKS=y
+CVE-2026-114591,k_stack_push,4 more pushes,array of 4 entries (K_STACK_DEFINE),no trap,trap,pointer already past the object
+CVE-2026-90833,eeprom_read,offset 0,static uint8_t mock_eeprom[4096],no trap,no trap,inside
+CVE-2026-90833,eeprom_read,offset 4080,static uint8_t mock_eeprom[4096],no trap,no trap,last 16 bytes
+CVE-2026-90833,eeprom_read,offset -1,static uint8_t mock_eeprom[4096],no trap,trap,starts 1 byte before the object
+CVE-2026-90833,eeprom_read,offset -16,static uint8_t mock_eeprom[4096],no trap,trap,16 bytes before the object
+CVE-2026-90833,eeprom_write,offset -1,static uint8_t mock_eeprom[4096],no trap,trap,starts 1 byte before the object
+CVE-2026-90833,eeprom_write,offset -16,static uint8_t mock_eeprom[4096],no trap,trap,16 bytes before the object
+CVE-2026-126957,net_ipv4_input,Record Route pointer 4,uint8_t opt_data[40] on stack,no trap,no trap,0 bytes copied
+CVE-2026-126957,net_ipv4_input,Record Route pointer 8,uint8_t opt_data[40] on stack,no trap,no trap,4 bytes copied
+CVE-2026-126957,net_ipv4_input,Record Route pointer 1,uint8_t opt_data[40] on stack,no trap,trap,253 bytes copied from offset 1 of a 40-byte array
+CVE-2026-12632,ptp_msg_post_recv,type 0,static const table of 14 ints,no trap,no trap,valid type
+CVE-2026-12632,ptp_msg_post_recv,type 13,static const table of 14 ints,no trap,no trap,last element
+CVE-2026-12632,ptp_msg_post_recv,type 14,static const table of 14 ints,no trap,trap,element 14 of 14
+CVE-2026-12632,ptp_msg_post_recv,type 15,static const table of 14 ints,no trap,trap,element 15 of 14

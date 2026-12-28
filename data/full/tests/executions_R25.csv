@@ -1,0 +1,227 @@
+case,cve,pool,slot,kind,offset,length,build,runs,expected,observed,agrees,cap_len,neighbour_written,mcause,mtval2
+r25-01-s0,CVE-2026-79982,3x64,0,W_ADD,0,70,as_is,2,no trap,no trap,yes,192,1,0,0
+r25-01-s0,CVE-2026-79982,3x64,0,W_ADD,0,70,per_buffer_bounds,2,trap,trap,yes,64,0,1c,10004
+r25-01-s1,CVE-2026-79982,3x64,1,W_ADD,0,70,as_is,2,no trap,no trap,yes,192,1,0,0
+r25-01-s1,CVE-2026-79982,3x64,1,W_ADD,0,70,per_buffer_bounds,2,trap,trap,yes,64,0,1c,10004
+r25-01-s2,CVE-2026-79982,3x64,2,W_ADD,0,70,as_is,2,trap,trap,yes,192,-1,1c,10004
+r25-01-s2,CVE-2026-79982,3x64,2,W_ADD,0,70,per_buffer_bounds,2,trap,trap,yes,64,-1,1c,10004
+r25-02-s0,CVE-2026-79982,3x64,0,W_ADD,0,255,as_is,2,trap,trap,yes,192,1,1c,10004
+r25-02-s0,CVE-2026-79982,3x64,0,W_ADD,0,255,per_buffer_bounds,2,trap,trap,yes,64,0,1c,10004
+r25-02-s1,CVE-2026-79982,3x64,1,W_ADD,0,255,as_is,2,trap,trap,yes,192,1,1c,10004
+r25-02-s1,CVE-2026-79982,3x64,1,W_ADD,0,255,per_buffer_bounds,2,trap,trap,yes,64,0,1c,10004
+r25-02-s2,CVE-2026-79982,3x64,2,W_ADD,0,255,as_is,2,trap,trap,yes,192,-1,1c,10004
+r25-02-s2,CVE-2026-79982,3x64,2,W_ADD,0,255,per_buffer_bounds,2,trap,trap,yes,64,-1,1c,10004
+r25-03-s0,CVE-2026-115858,3x69,0,W_ADD,65,8,as_is,2,no trap,no trap,yes,207,1,0,0
+r25-03-s0,CVE-2026-115858,3x69,0,W_ADD,65,8,per_buffer_bounds,2,trap,trap,yes,69,0,1c,10004
+r25-03-s1,CVE-2026-115858,3x69,1,W_ADD,65,8,as_is,2,no trap,no trap,yes,207,1,0,0
+r25-03-s1,CVE-2026-115858,3x69,1,W_ADD,65,8,per_buffer_bounds,2,trap,trap,yes,69,0,1c,10004
+r25-03-s2,CVE-2026-115858,3x69,2,W_ADD,65,8,as_is,2,trap,trap,yes,207,-1,1c,10004
+r25-03-s2,CVE-2026-115858,3x69,2,W_ADD,65,8,per_buffer_bounds,2,trap,trap,yes,69,-1,1c,10004
+r25-04-s0,CVE-2026-115858,3x69,0,W_ADD,65,44,as_is,2,no trap,no trap,yes,207,1,0,0
+r25-04-s0,CVE-2026-115858,3x69,0,W_ADD,65,44,per_buffer_bounds,2,trap,trap,yes,69,0,1c,10004
+r25-04-s1,CVE-2026-115858,3x69,1,W_ADD,65,44,as_is,2,no trap,no trap,yes,207,1,0,0
+r25-04-s1,CVE-2026-115858,3x69,1,W_ADD,65,44,per_buffer_bounds,2,trap,trap,yes,69,0,1c,10004
+r25-04-s2,CVE-2026-115858,3x69,2,W_ADD,65,44,as_is,2,trap,trap,yes,207,-1,1c,10004
+r25-04-s2,CVE-2026-115858,3x69,2,W_ADD,65,44,per_buffer_bounds,2,trap,trap,yes,69,-1,1c,10004
+r25-05-s0,CVE-2026-114592,4x56,0,W_ADD,0,57,as_is,2,no trap,no trap,yes,224,1,0,0
+r25-05-s0,CVE-2026-114592,4x56,0,W_ADD,0,57,per_buffer_bounds,2,trap,trap,yes,56,0,1c,10004
+r25-05-s2,CVE-2026-114592,4x56,2,W_ADD,0,57,as_is,2,no trap,no trap,yes,224,1,0,0
+r25-05-s2,CVE-2026-114592,4x56,2,W_ADD,0,57,per_buffer_bounds,2,trap,trap,yes,56,0,1c,10004
+r25-05-s3,CVE-2026-114592,4x56,3,W_ADD,0,57,as_is,2,trap,trap,yes,224,-1,1c,10004
+r25-05-s3,CVE-2026-114592,4x56,3,W_ADD,0,57,per_buffer_bounds,2,trap,trap,yes,56,-1,1c,10004
+r25-06-s0,CVE-2026-114592,4x56,0,W_ADD,0,63,as_is,2,no trap,no trap,yes,224,1,0,0
+r25-06-s0,CVE-2026-114592,4x56,0,W_ADD,0,63,per_buffer_bounds,2,trap,trap,yes,56,0,1c,10004
+r25-06-s2,CVE-2026-114592,4x56,2,W_ADD,0,63,as_is,2,no trap,no trap,yes,224,1,0,0
+r25-06-s2,CVE-2026-114592,4x56,2,W_ADD,0,63,per_buffer_bounds,2,trap,trap,yes,56,0,1c,10004
+r25-06-s3,CVE-2026-114592,4x56,3,W_ADD,0,63,as_is,2,trap,trap,yes,224,-1,1c,10004
+r25-06-s3,CVE-2026-114592,4x56,3,W_ADD,0,63,per_buffer_bounds,2,trap,trap,yes,56,-1,1c,10004
+r25-07-s0,CVE-2026-112926,2x71,0,W_ADD,0,72,as_is,2,no trap,no trap,yes,142,1,0,0
+r25-07-s0,CVE-2026-112926,2x71,0,W_ADD,0,72,per_buffer_bounds,2,trap,trap,yes,71,0,1c,10004
+r25-07-s1,CVE-2026-112926,2x71,1,W_ADD,0,72,as_is,2,trap,trap,yes,142,-1,1c,10004
+r25-07-s1,CVE-2026-112926,2x71,1,W_ADD,0,72,per_buffer_bounds,2,trap,trap,yes,71,-1,1c,10004
+r25-08-s0,CVE-2026-112926,2x71,0,W_ADD,0,252,as_is,2,trap,trap,yes,142,1,1c,10004
+r25-08-s0,CVE-2026-112926,2x71,0,W_ADD,0,252,per_buffer_bounds,2,trap,trap,yes,71,0,1c,10004
+r25-08-s1,CVE-2026-112926,2x71,1,W_ADD,0,252,as_is,2,trap,trap,yes,142,-1,1c,10004
+r25-08-s1,CVE-2026-112926,2x71,1,W_ADD,0,252,per_buffer_bounds,2,trap,trap,yes,71,-1,1c,10004
+r25-09-s0,CVE-2026-1678,2x255,0,W_ADD,200,155,as_is,2,no trap,no trap,yes,510,1,0,0
+r25-09-s0,CVE-2026-1678,2x255,0,W_ADD,200,155,per_buffer_bounds,2,trap,trap,yes,255,0,1c,10004
+r25-09-s1,CVE-2026-1678,2x255,1,W_ADD,200,155,as_is,2,trap,trap,yes,510,-1,1c,10004
+r25-09-s1,CVE-2026-1678,2x255,1,W_ADD,200,155,per_buffer_bounds,2,trap,trap,yes,255,-1,1c,10004
+r25-10-s0,CVE-2026-1678,2x255,0,W_ADD,200,255,as_is,2,no trap,no trap,yes,510,1,0,0
+r25-10-s0,CVE-2026-1678,2x255,0,W_ADD,200,255,per_buffer_bounds,2,trap,trap,yes,255,0,1c,10004
+r25-10-s1,CVE-2026-1678,2x255,1,W_ADD,200,255,as_is,2,trap,trap,yes,510,-1,1c,10004
+r25-10-s1,CVE-2026-1678,2x255,1,W_ADD,200,255,per_buffer_bounds,2,trap,trap,yes,255,-1,1c,10004
+r25-11-s0,CVE-2026-82962,36x128,0,W_PUSH,0,14,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-11-s0,CVE-2026-82962,36x128,0,W_PUSH,0,14,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-11-s18,CVE-2026-82962,36x128,18,W_PUSH,0,14,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-11-s18,CVE-2026-82962,36x128,18,W_PUSH,0,14,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-11-s35,CVE-2026-82962,36x128,35,W_PUSH,0,14,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-11-s35,CVE-2026-82962,36x128,35,W_PUSH,0,14,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-12-s0,CVE-2026-82962,36x128,0,W_PUSH,0,18,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-12-s0,CVE-2026-82962,36x128,0,W_PUSH,0,18,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-12-s18,CVE-2026-82962,36x128,18,W_PUSH,0,18,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-12-s18,CVE-2026-82962,36x128,18,W_PUSH,0,18,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-12-s35,CVE-2026-82962,36x128,35,W_PUSH,0,18,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-12-s35,CVE-2026-82962,36x128,35,W_PUSH,0,18,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-13-s0,CVE-2026-75084,36x128,0,W_STORE,0,129,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-13-s0,CVE-2026-75084,36x128,0,W_STORE,0,129,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-13-s18,CVE-2026-75084,36x128,18,W_STORE,0,129,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-13-s18,CVE-2026-75084,36x128,18,W_STORE,0,129,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-13-s35,CVE-2026-75084,36x128,35,W_STORE,0,129,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-13-s35,CVE-2026-75084,36x128,35,W_STORE,0,129,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-14-s0,CVE-2026-75084,36x128,0,W_STORE,0,255,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-14-s0,CVE-2026-75084,36x128,0,W_STORE,0,255,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-14-s18,CVE-2026-75084,36x128,18,W_STORE,0,255,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-14-s18,CVE-2026-75084,36x128,18,W_STORE,0,255,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-14-s35,CVE-2026-75084,36x128,35,W_STORE,0,255,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-14-s35,CVE-2026-75084,36x128,35,W_STORE,0,255,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-15-s0,CVE-2026-75083,36x128,0,W_STORE,0,129,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-15-s0,CVE-2026-75083,36x128,0,W_STORE,0,129,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-15-s18,CVE-2026-75083,36x128,18,W_STORE,0,129,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-15-s18,CVE-2026-75083,36x128,18,W_STORE,0,129,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-15-s35,CVE-2026-75083,36x128,35,W_STORE,0,129,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-15-s35,CVE-2026-75083,36x128,35,W_STORE,0,129,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-16-s0,CVE-2026-75083,36x128,0,W_STORE,0,255,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-16-s0,CVE-2026-75083,36x128,0,W_STORE,0,255,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-16-s18,CVE-2026-75083,36x128,18,W_STORE,0,255,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-16-s18,CVE-2026-75083,36x128,18,W_STORE,0,255,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-16-s35,CVE-2026-75083,36x128,35,W_STORE,0,255,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-16-s35,CVE-2026-75083,36x128,35,W_STORE,0,255,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-17-s0,CVE-2026-10652,2x512,0,R_FWD,100,6,as_is,2,no trap,no trap,yes,1024,-1,0,0
+r25-17-s0,CVE-2026-10652,2x512,0,R_FWD,100,6,per_buffer_bounds,2,no trap,no trap,yes,512,-1,0,0
+r25-17-s1,CVE-2026-10652,2x512,1,R_FWD,100,6,as_is,2,no trap,no trap,yes,1024,-1,0,0
+r25-17-s1,CVE-2026-10652,2x512,1,R_FWD,100,6,per_buffer_bounds,2,no trap,no trap,yes,512,-1,0,0
+r25-18-s0,CVE-2026-10652,2x512,0,R_FWD,100,64,as_is,2,no trap,no trap,yes,1024,-1,0,0
+r25-18-s0,CVE-2026-10652,2x512,0,R_FWD,100,64,per_buffer_bounds,2,no trap,no trap,yes,512,-1,0,0
+r25-18-s1,CVE-2026-10652,2x512,1,R_FWD,100,64,as_is,2,no trap,no trap,yes,1024,-1,0,0
+r25-18-s1,CVE-2026-10652,2x512,1,R_FWD,100,64,per_buffer_bounds,2,no trap,no trap,yes,512,-1,0,0
+r25-19-s0,CVE-2026-10652,2x512,0,R_FWD,500,64,as_is,2,no trap,no trap,yes,1024,-1,0,0
+r25-19-s0,CVE-2026-10652,2x512,0,R_FWD,500,64,per_buffer_bounds,2,trap,trap,yes,512,-1,1c,10004
+r25-19-s1,CVE-2026-10652,2x512,1,R_FWD,500,64,as_is,2,trap,trap,yes,1024,-1,1c,10004
+r25-19-s1,CVE-2026-10652,2x512,1,R_FWD,500,64,per_buffer_bounds,2,trap,trap,yes,512,-1,1c,10004
+r25-20-s0,CVE-2026-19186,36x128,0,R_FWD,64,300,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-20-s0,CVE-2026-19186,36x128,0,R_FWD,64,300,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-20-s18,CVE-2026-19186,36x128,18,R_FWD,64,300,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-20-s18,CVE-2026-19186,36x128,18,R_FWD,64,300,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-20-s35,CVE-2026-19186,36x128,35,R_FWD,64,300,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-20-s35,CVE-2026-19186,36x128,35,R_FWD,64,300,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-21-s0,CVE-2026-19186,36x128,0,W_STORE,64,240,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-21-s0,CVE-2026-19186,36x128,0,W_STORE,64,240,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-21-s18,CVE-2026-19186,36x128,18,W_STORE,64,240,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-21-s18,CVE-2026-19186,36x128,18,W_STORE,64,240,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-21-s35,CVE-2026-19186,36x128,35,W_STORE,64,240,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-21-s35,CVE-2026-19186,36x128,35,W_STORE,64,240,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-22-s0,CVE-2026-19186,36x128,0,W_STORE,64,255,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-22-s0,CVE-2026-19186,36x128,0,W_STORE,64,255,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-22-s18,CVE-2026-19186,36x128,18,W_STORE,64,255,as_is,2,no trap,no trap,yes,4608,1,0,0
+r25-22-s18,CVE-2026-19186,36x128,18,W_STORE,64,255,per_buffer_bounds,2,trap,trap,yes,128,0,1c,10004
+r25-22-s35,CVE-2026-19186,36x128,35,W_STORE,64,255,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-22-s35,CVE-2026-19186,36x128,35,W_STORE,64,255,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-23-s0,CVE-2026-19673,36x128,0,R_FWD,14,4,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-23-s0,CVE-2026-19673,36x128,0,R_FWD,14,4,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-23-s18,CVE-2026-19673,36x128,18,R_FWD,14,4,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-23-s18,CVE-2026-19673,36x128,18,R_FWD,14,4,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-23-s35,CVE-2026-19673,36x128,35,R_FWD,14,4,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-23-s35,CVE-2026-19673,36x128,35,R_FWD,14,4,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-24-s0,CVE-2026-19673,36x128,0,R_FWD,18,65516,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-24-s0,CVE-2026-19673,36x128,0,R_FWD,18,65516,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-24-s18,CVE-2026-19673,36x128,18,R_FWD,18,65516,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-24-s18,CVE-2026-19673,36x128,18,R_FWD,18,65516,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-24-s35,CVE-2026-19673,36x128,35,R_FWD,18,65516,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-24-s35,CVE-2026-19673,36x128,35,R_FWD,18,65516,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-25-s0,CVE-2026-10680,6x77,0,R_FWD,64,2,as_is,2,no trap,no trap,yes,462,-1,0,0
+r25-25-s0,CVE-2026-10680,6x77,0,R_FWD,64,2,per_buffer_bounds,2,no trap,no trap,yes,77,-1,0,0
+r25-25-s3,CVE-2026-10680,6x77,3,R_FWD,64,2,as_is,2,no trap,no trap,yes,462,-1,0,0
+r25-25-s3,CVE-2026-10680,6x77,3,R_FWD,64,2,per_buffer_bounds,2,no trap,no trap,yes,77,-1,0,0
+r25-25-s5,CVE-2026-10680,6x77,5,R_FWD,64,2,as_is,2,no trap,no trap,yes,462,-1,0,0
+r25-25-s5,CVE-2026-10680,6x77,5,R_FWD,64,2,per_buffer_bounds,2,no trap,no trap,yes,77,-1,0,0
+r25-26-s0,CVE-2026-10680,6x77,0,R_FWD,64,65532,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-26-s0,CVE-2026-10680,6x77,0,R_FWD,64,65532,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-26-s3,CVE-2026-10680,6x77,3,R_FWD,64,65532,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-26-s3,CVE-2026-10680,6x77,3,R_FWD,64,65532,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-26-s5,CVE-2026-10680,6x77,5,R_FWD,64,65532,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-26-s5,CVE-2026-10680,6x77,5,R_FWD,64,65532,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-27-s0,CVE-2026-18747,4x384,0,R_FWD,0,7,as_is,2,no trap,no trap,yes,1536,-1,0,0
+r25-27-s0,CVE-2026-18747,4x384,0,R_FWD,0,7,per_buffer_bounds,2,no trap,no trap,yes,384,-1,0,0
+r25-27-s2,CVE-2026-18747,4x384,2,R_FWD,0,7,as_is,2,no trap,no trap,yes,1536,-1,0,0
+r25-27-s2,CVE-2026-18747,4x384,2,R_FWD,0,7,per_buffer_bounds,2,no trap,no trap,yes,384,-1,0,0
+r25-27-s3,CVE-2026-18747,4x384,3,R_FWD,0,7,as_is,2,no trap,no trap,yes,1536,-1,0,0
+r25-27-s3,CVE-2026-18747,4x384,3,R_FWD,0,7,per_buffer_bounds,2,no trap,no trap,yes,384,-1,0,0
+r25-28-s0,CVE-2026-18747,4x384,0,R_FWD,7,300,as_is,2,no trap,no trap,yes,1536,-1,0,0
+r25-28-s0,CVE-2026-18747,4x384,0,R_FWD,7,300,per_buffer_bounds,2,no trap,no trap,yes,384,-1,0,0
+r25-28-s2,CVE-2026-18747,4x384,2,R_FWD,7,300,as_is,2,no trap,no trap,yes,1536,-1,0,0
+r25-28-s2,CVE-2026-18747,4x384,2,R_FWD,7,300,per_buffer_bounds,2,no trap,no trap,yes,384,-1,0,0
+r25-28-s3,CVE-2026-18747,4x384,3,R_FWD,7,300,as_is,2,no trap,no trap,yes,1536,-1,0,0
+r25-28-s3,CVE-2026-18747,4x384,3,R_FWD,7,300,per_buffer_bounds,2,no trap,no trap,yes,384,-1,0,0
+r25-29-s0,CVE-2026-18747,4x384,0,R_FWD,7,65528,as_is,2,trap,trap,yes,1536,-1,1c,10004
+r25-29-s0,CVE-2026-18747,4x384,0,R_FWD,7,65528,per_buffer_bounds,2,trap,trap,yes,384,-1,1c,10004
+r25-29-s2,CVE-2026-18747,4x384,2,R_FWD,7,65528,as_is,2,trap,trap,yes,1536,-1,1c,10004
+r25-29-s2,CVE-2026-18747,4x384,2,R_FWD,7,65528,per_buffer_bounds,2,trap,trap,yes,384,-1,1c,10004
+r25-29-s3,CVE-2026-18747,4x384,3,R_FWD,7,65528,as_is,2,trap,trap,yes,1536,-1,1c,10004
+r25-29-s3,CVE-2026-18747,4x384,3,R_FWD,7,65528,per_buffer_bounds,2,trap,trap,yes,384,-1,1c,10004
+r25-30-s0,CVE-2026-16514,36x128,0,R_FWD,64,8,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-30-s0,CVE-2026-16514,36x128,0,R_FWD,64,8,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-30-s18,CVE-2026-16514,36x128,18,R_FWD,64,8,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-30-s18,CVE-2026-16514,36x128,18,R_FWD,64,8,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-30-s35,CVE-2026-16514,36x128,35,R_FWD,64,8,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-30-s35,CVE-2026-16514,36x128,35,R_FWD,64,8,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-31-s0,CVE-2026-16514,36x128,0,R_FWD,64,2048,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-31-s0,CVE-2026-16514,36x128,0,R_FWD,64,2048,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-31-s18,CVE-2026-16514,36x128,18,R_FWD,64,2048,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-31-s18,CVE-2026-16514,36x128,18,R_FWD,64,2048,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-31-s35,CVE-2026-16514,36x128,35,R_FWD,64,2048,as_is,2,trap,trap,yes,4608,-1,1c,10004
+r25-31-s35,CVE-2026-16514,36x128,35,R_FWD,64,2048,per_buffer_bounds,2,trap,trap,yes,128,-1,1c,10004
+r25-32-s0,CVE-2026-90832,10x68,0,R_FWD,8,32,as_is,2,no trap,no trap,yes,680,-1,0,0
+r25-32-s0,CVE-2026-90832,10x68,0,R_FWD,8,32,per_buffer_bounds,2,no trap,no trap,yes,68,-1,0,0
+r25-32-s5,CVE-2026-90832,10x68,5,R_FWD,8,32,as_is,2,no trap,no trap,yes,680,-1,0,0
+r25-32-s5,CVE-2026-90832,10x68,5,R_FWD,8,32,per_buffer_bounds,2,no trap,no trap,yes,68,-1,0,0
+r25-32-s9,CVE-2026-90832,10x68,9,R_FWD,8,32,as_is,2,no trap,no trap,yes,680,-1,0,0
+r25-32-s9,CVE-2026-90832,10x68,9,R_FWD,8,32,per_buffer_bounds,2,no trap,no trap,yes,68,-1,0,0
+r25-33-s0,CVE-2026-90832,10x68,0,R_FWD,8,255,as_is,2,no trap,no trap,yes,680,-1,0,0
+r25-33-s0,CVE-2026-90832,10x68,0,R_FWD,8,255,per_buffer_bounds,2,trap,trap,yes,68,-1,1c,10004
+r25-33-s5,CVE-2026-90832,10x68,5,R_FWD,8,255,as_is,2,no trap,no trap,yes,680,-1,0,0
+r25-33-s5,CVE-2026-90832,10x68,5,R_FWD,8,255,per_buffer_bounds,2,trap,trap,yes,68,-1,1c,10004
+r25-33-s9,CVE-2026-90832,10x68,9,R_FWD,8,255,as_is,2,trap,trap,yes,680,-1,1c,10004
+r25-33-s9,CVE-2026-90832,10x68,9,R_FWD,8,255,per_buffer_bounds,2,trap,trap,yes,68,-1,1c,10004
+r25-34-s0,CVE-2026-77685,6x77,0,W_ADD,70,15,as_is,2,no trap,no trap,yes,462,1,0,0
+r25-34-s0,CVE-2026-77685,6x77,0,W_ADD,70,15,per_buffer_bounds,2,trap,trap,yes,77,0,1c,10004
+r25-34-s3,CVE-2026-77685,6x77,3,W_ADD,70,15,as_is,2,no trap,no trap,yes,462,1,0,0
+r25-34-s3,CVE-2026-77685,6x77,3,W_ADD,70,15,per_buffer_bounds,2,trap,trap,yes,77,0,1c,10004
+r25-34-s5,CVE-2026-77685,6x77,5,W_ADD,70,15,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-34-s5,CVE-2026-77685,6x77,5,W_ADD,70,15,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-35-s0,CVE-2026-77685,6x77,0,R_FWD,0,255,as_is,2,no trap,no trap,yes,462,-1,0,0
+r25-35-s0,CVE-2026-77685,6x77,0,R_FWD,0,255,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-35-s3,CVE-2026-77685,6x77,3,R_FWD,0,255,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-35-s3,CVE-2026-77685,6x77,3,R_FWD,0,255,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-35-s5,CVE-2026-77685,6x77,5,R_FWD,0,255,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-35-s5,CVE-2026-77685,6x77,5,R_FWD,0,255,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-36-s0,CVE-2026-87040,6x77,0,W_STORE,0,78,as_is,2,no trap,no trap,yes,462,1,0,0
+r25-36-s0,CVE-2026-87040,6x77,0,W_STORE,0,78,per_buffer_bounds,2,trap,trap,yes,77,0,1c,10004
+r25-36-s3,CVE-2026-87040,6x77,3,W_STORE,0,78,as_is,2,no trap,no trap,yes,462,1,0,0
+r25-36-s3,CVE-2026-87040,6x77,3,W_STORE,0,78,per_buffer_bounds,2,trap,trap,yes,77,0,1c,10004
+r25-36-s5,CVE-2026-87040,6x77,5,W_STORE,0,78,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-36-s5,CVE-2026-87040,6x77,5,W_STORE,0,78,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-37-s0,CVE-2026-87040,6x77,0,W_STORE,0,305,as_is,2,no trap,no trap,yes,462,1,0,0
+r25-37-s0,CVE-2026-87040,6x77,0,W_STORE,0,305,per_buffer_bounds,2,trap,trap,yes,77,0,1c,10004
+r25-37-s3,CVE-2026-87040,6x77,3,W_STORE,0,305,as_is,2,trap,trap,yes,462,1,1c,10004
+r25-37-s3,CVE-2026-87040,6x77,3,W_STORE,0,305,per_buffer_bounds,2,trap,trap,yes,77,0,1c,10004
+r25-37-s5,CVE-2026-87040,6x77,5,W_STORE,0,305,as_is,2,trap,trap,yes,462,-1,1c,10004
+r25-37-s5,CVE-2026-87040,6x77,5,W_STORE,0,305,per_buffer_bounds,2,trap,trap,yes,77,-1,1c,10004
+r25-38-s0,CVE-2026-16512,36x128,0,R_FWD,64,1,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-38-s0,CVE-2026-16512,36x128,0,R_FWD,64,1,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-38-s18,CVE-2026-16512,36x128,18,R_FWD,64,1,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-38-s18,CVE-2026-16512,36x128,18,R_FWD,64,1,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-38-s35,CVE-2026-16512,36x128,35,R_FWD,64,1,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-38-s35,CVE-2026-16512,36x128,35,R_FWD,64,1,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-39-s0,CVE-2026-16512,36x128,0,R_FWD,64,40,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-39-s0,CVE-2026-16512,36x128,0,R_FWD,64,40,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-39-s18,CVE-2026-16512,36x128,18,R_FWD,64,40,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-39-s18,CVE-2026-16512,36x128,18,R_FWD,64,40,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-39-s35,CVE-2026-16512,36x128,35,R_FWD,64,40,as_is,2,no trap,no trap,yes,4608,-1,0,0
+r25-39-s35,CVE-2026-16512,36x128,35,R_FWD,64,40,per_buffer_bounds,2,no trap,no trap,yes,128,-1,0,0
+r25-40-s0,CVE-2026-5068,3x64,0,W_HDR,0,2,as_is,2,no trap,no trap,yes,192,-1,0,0
+r25-40-s0,CVE-2026-5068,3x64,0,W_HDR,0,2,per_buffer_bounds,2,no trap,no trap,yes,64,-1,0,0
+r25-40-s1,CVE-2026-5068,3x64,1,W_HDR,0,2,as_is,2,no trap,no trap,yes,192,-1,0,0
+r25-40-s1,CVE-2026-5068,3x64,1,W_HDR,0,2,per_buffer_bounds,2,no trap,no trap,yes,64,-1,0,0
+r25-40-s2,CVE-2026-5068,3x64,2,W_HDR,0,2,as_is,2,trap,trap,yes,192,-1,1c,10004
+r25-40-s2,CVE-2026-5068,3x64,2,W_HDR,0,2,per_buffer_bounds,2,trap,trap,yes,64,-1,1c,10004

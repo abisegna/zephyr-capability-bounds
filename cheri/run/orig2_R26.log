@@ -1,0 +1,59 @@
+PROGRAM|adv_orig_icmp_R26|qemu_riscv64cheri|run 1
+SETUP|iface=1|addr_added=1
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=4; bytes copied from offset 1=0; reply_seen=1 reply_len=340 other_option_bytes=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=8; bytes copied from offset 1=4; reply_seen=0 reply_len=0 other_option_bytes=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=1; bytes copied from offset 1=253; reply_seen=0 reply_len=0 other_option_bytes=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_icmp
+PROGRAM|adv_orig_icmp_R26|qemu_riscv64cheri|run 2
+SETUP|iface=1|addr_added=1
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=4; bytes copied from offset 1=0; reply_seen=1 reply_len=340 other_option_bytes=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=8; bytes copied from offset 1=4; reply_seen=0 reply_len=0 other_option_bytes=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=1; bytes copied from offset 1=253; reply_seen=0 reply_len=0 other_option_bytes=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_icmp
+PROGRAM|adv_orig_icmp_R26|qemu_riscv64cheri_zcheripurecap|run 1
+SETUP|iface=1|addr_added=1
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=4; bytes copied from offset 1=0; reply_seen=1 reply_len=340 other_option_bytes=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=8; bytes copied from offset 1=4; reply_seen=0 reply_len=0 other_option_bytes=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=1; bytes copied from offset 1=253; reply_seen=0 reply_len=0 other_option_bytes=0|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80026fb0|mtval2=10004|mepc=80002848
+DONE|orig_icmp
+SITE|adv_orig_icmp_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=80002848|function=memcpy|insn=lb a3, 0(ca1)
+PROGRAM|adv_orig_icmp_R26|qemu_riscv64cheri_zcheripurecap|run 2
+SETUP|iface=1|addr_added=1
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=4; bytes copied from offset 1=0; reply_seen=1 reply_len=340 other_option_bytes=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=8; bytes copied from offset 1=4; reply_seen=0 reply_len=0 other_option_bytes=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-126957|net_ipv4_input (ICMPv4 echo, Record Route)|opt_data[40] on stack; Record Route pointer=1; bytes copied from offset 1=253; reply_seen=0 reply_len=0 other_option_bytes=0|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80026fb0|mtval2=10004|mepc=80002848
+DONE|orig_icmp
+SITE|adv_orig_icmp_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=80002848|function=memcpy|insn=lb a3, 0(ca1)
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri|run 1
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=integer|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_ptp
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri|run 2
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=integer|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_ptp
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 1
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80028788|mtval2=10004|mepc=800006f4
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=8002878c|mtval2=10004|mepc=800006f4
+DONE|orig_ptp
+SITE|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=800006f4|function=ptp_msg_post_recv|insn=lw s5, 0(ca3)
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 2
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80028788|mtval2=10004|mepc=800006f4
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=8002878c|mtval2=10004|mepc=800006f4
+DONE|orig_ptp
+SITE|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=800006f4|function=ptp_msg_post_recv|insn=lw s5, 0(ca3)
+BUILD_FAIL|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=1
+BUILD_FAIL|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=1
+BUILD_FAIL|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=2
+BUILD_FAIL|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=2
+BUILD_FAIL|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=3
+BUILD_FAIL|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=3
+END|orig2_R26

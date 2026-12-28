@@ -1,0 +1,29 @@
+{
+ "cases": 113,
+ "rows": 226,
+ "agree": 226,
+ "mismatch": 0,
+ "unstable": 0,
+ "advisories": 19,
+ "by_observed": {
+  "trap at every documented length and position": 11,
+  "trap only at one position": 1,
+  "trap only beyond a length": 6,
+  "no trap": 1
+ },
+ "by_class": {
+  "stopped at every documented length": 8,
+  "unchanged": 2,
+  "stopped only beyond a length": 6,
+  "buffer write stopped, another access not executed or dependent on a size not computed": 3
+ },
+ "predictions_confirmed": 15,
+ "trap_causes": {
+  "1c:10004": 124
+ },
+ "geometry": {
+  "register": 12,
+  "stand_in": 5,
+  "kconfig_default": 2
+ }
+}

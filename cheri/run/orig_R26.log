@@ -1,0 +1,185 @@
+PROGRAM|adv_orig_net_R26|qemu_riscv64cheri|run 1
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=2; last byte written at offset|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=16; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=17; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=30; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=60; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=8; element read=7|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=9; element read=8|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=16; element read=15|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=64; element read=63|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=12|abi=integer|return=15|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=13|abi=integer|return=17|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=15|abi=integer|return=18|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_net
+PROGRAM|adv_orig_net_R26|qemu_riscv64cheri|run 2
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=2; last byte written at offset|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=16; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=17; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=30; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=60; last byte written at offse|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=8; element read=7|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=9; element read=8|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=16; element read=15|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=64; element read=63|abi=integer|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=12|abi=integer|return=15|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=13|abi=integer|return=17|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=15|abi=integer|return=18|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_net
+PROGRAM|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 1
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=2; last byte written at offset|abi=purecap|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=16; last byte written at offse|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=17; last byte written at offse|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80038b30|mtval2=10004|mepc=8000ac7c
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=30; last byte written at offse|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80038b30|mtval2=10004|mepc=80002b88
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=60; last byte written at offse|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80038b30|mtval2=10004|mepc=80002b88
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=8; element read=7|abi=purecap|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=9; element read=8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80047f60|mtval2=10004|mepc=80015060
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=16; element read=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80047fd0|mtval2=10004|mepc=80015060
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=64; element read=63|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800482d0|mtval2=10004|mepc=80015060
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=12|abi=purecap|return=15|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=13|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80024734|mtval2=10004|mepc=8000d958
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80024736|mtval2=10004|mepc=8000d958
+DONE|orig_net
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=80002b88|function=memcpy|insn=sb a3, 0(ca5)
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=8000ac7c|function=parse_ipv4|insn=sb zero, 0(ca0)
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=8000d958|function=get_ihpc_inlined_size|insn=lbu a0, 0(ca0)
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=80015060|function=net_dhcpv4_msg_type_name|insn=lc ca0, 0(ca0)
+PROGRAM|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 2
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=2; last byte written at offset|abi=purecap|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=16; last byte written at offse|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=17; last byte written at offse|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80038b30|mtval2=10004|mepc=8000ac7c
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=30; last byte written at offse|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80038b30|mtval2=10004|mepc=80002b88
+ORIG|CVE-2026-10666|net_ipaddr_parse|ipaddr[17] on stack; port digits=60; last byte written at offse|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80038b30|mtval2=10004|mepc=80002b88
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=8; element read=7|abi=purecap|return=1|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=9; element read=8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80047f60|mtval2=10004|mepc=80015060
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=16; element read=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80047fd0|mtval2=10004|mepc=80015060
+ORIG|CVE-2026-10773|net_dhcpv4_msg_type_name|name[8] pointers; msg_type=64; element read=63|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800482d0|mtval2=10004|mepc=80015060
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=12|abi=purecap|return=15|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=13|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80024734|mtval2=10004|mepc=8000d958
+ORIG|CVE-2026-12630|net_6lo_uncompress_hdr_diff|da_inline_size_table[13]; index=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80024736|mtval2=10004|mepc=8000d958
+DONE|orig_net
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=80002b88|function=memcpy|insn=sb a3, 0(ca5)
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=8000ac7c|function=parse_ipv4|insn=sb zero, 0(ca0)
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=8000d958|function=get_ihpc_inlined_size|insn=lbu a0, 0(ca0)
+SITE|adv_orig_net_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=80015060|function=net_dhcpv4_msg_type_name|insn=lc ca0, 0(ca0)
+PROGRAM|adv_orig_kstack_R26|qemu_riscv64cheri|run 1
+OBJ|k_stack buffer|entries=4|entry_bytes=8|cap_len=0|runtime_checks=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=4|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=5|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+PROGRAM|adv_orig_kstack_R26|qemu_riscv64cheri|run 2
+OBJ|k_stack buffer|entries=4|entry_bytes=8|cap_len=0|runtime_checks=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=4|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=5|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+PROGRAM|adv_orig_kstack_R26|qemu_riscv64cheri_zcheripurecap|run 1
+OBJ|k_stack buffer|entries=4|entry_bytes=16|cap_len=64|runtime_checks=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=4|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=5|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80020a40|mtval2=10004|mepc=80002e2c
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=9|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80020a40|mtval2=10004|mepc=80002e2c
+MARK|after_marker=5a5a
+DONE|orig_kstack
+SITE|adv_orig_kstack_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=80002e2c|function=z_impl_k_stack_push|insn=sc cs0, 0(ca1)
+PROGRAM|adv_orig_kstack_R26|qemu_riscv64cheri_zcheripurecap|run 2
+OBJ|k_stack buffer|entries=4|entry_bytes=16|cap_len=64|runtime_checks=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=4|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=5|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80020a40|mtval2=10004|mepc=80002e2c
+ORIG|CVE-2026-114591|k_stack_push|stack of 4 entries; pushes so far=9|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80020a40|mtval2=10004|mepc=80002e2c
+MARK|after_marker=5a5a
+DONE|orig_kstack
+SITE|adv_orig_kstack_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=80002e2c|function=z_impl_k_stack_push|insn=sc cs0, 0(ca1)
+PROGRAM|adv_orig_eeprom_R26|qemu_riscv64cheri|run 1
+OBJ|mock_eeprom|size=4096|ready=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 4080|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -1|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom
+PROGRAM|adv_orig_eeprom_R26|qemu_riscv64cheri|run 2
+OBJ|mock_eeprom|size=4096|ready=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 4080|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -1|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom
+PROGRAM|adv_orig_eeprom_R26|qemu_riscv64cheri_zcheripurecap|run 1
+OBJ|mock_eeprom|size=4096|ready=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 4080|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -1|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800194ef|mtval2=10004|mepc=80001b80
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom
+SITE|adv_orig_eeprom_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=80001b80|function=memcpy|insn=lb a3, 0(ca1)
+PROGRAM|adv_orig_eeprom_R26|qemu_riscv64cheri_zcheripurecap|run 2
+OBJ|mock_eeprom|size=4096|ready=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 4080|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -1|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800194ef|mtval2=10004|mepc=80001b80
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=purecap|return=-9999|outcome=no return in 5 s|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom
+SITE|adv_orig_eeprom_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=80001b80|function=memcpy|insn=lb a3, 0(ca1)
+BUILD_FAIL|adv_orig_icmp_R26|qemu_riscv64cheri
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I/tmp/b/zephyr/include/generated -I/home/use
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_level'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_level'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_level'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:386:3: error: use of undeclared identifier '__log_level'
+BUILD_FAIL|adv_orig_icmp_R26|qemu_riscv64cheri_zcheripurecap
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I/tmp/b/zephyr/include/generated -I/home/use
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_level'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:365:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_level'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:369:2: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_level'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:380:3: error: use of undeclared identifier '__log_current_const_data'
+/home/user/zephyrproject/zephyr/subsys/net/ip/net_private.h:386:3: error: use of undeclared identifier '__log_level'
+BUILD_FAIL|adv_orig_ptp_R26|qemu_riscv64cheri
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DCONFIG_PTP_LOG_LEVEL=0 -DCONFIG_PTP_MSG_POLL_SIZE=4 -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/lib/ptp -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/inclu
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:80:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:82:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+2 errors generated.
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DCONFIG_PTP_LOG_LEVEL=0 -DCONFIG_PTP_MSG_POLL_SIZE=4 -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/lib/ptp -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/inclu
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:80:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:82:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+2 errors generated.
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DCONFIG_PTP_LOG_LEVEL=0 -DCONFIG_PTP_MSG_POLL_SIZE=4 -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/lib/ptp -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/inclu
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:80:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:82:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+2 errors generated.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b
+BUILD_FAIL|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DCONFIG_PTP_LOG_LEVEL=0 -DCONFIG_PTP_MSG_POLL_SIZE=4 -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/lib/ptp -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/inclu
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:80:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:82:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+2 errors generated.
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DCONFIG_PTP_LOG_LEVEL=0 -DCONFIG_PTP_MSG_POLL_SIZE=4 -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/lib/ptp -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/inclu
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:80:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:82:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+2 errors generated.
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DCONFIG_PTP_LOG_LEVEL=0 -DCONFIG_PTP_MSG_POLL_SIZE=4 -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/subsys/net/lib/ptp -I/home/user/zephyrproject/zephyr/subsys/net/ip -I/tmp/b/zephyr/inclu
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:80:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+/home/user/zephyrproject/zephyr/subsys/net/lib/ptp/port.h:82:33: error: field has incomplete type 'struct net_if_timestamp_cb'
+2 errors generated.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b
+END|orig_R26

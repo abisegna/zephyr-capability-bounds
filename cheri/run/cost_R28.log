@@ -1,0 +1,27 @@
+IMAGE|objcost_R27|qemu_riscv32cheri_zcheripurecap|as_is|text=46900|data=17624|bss=14064
+PROGRAM|objcost_R27|qemu_riscv32cheri_zcheripurecap|as_is|run 1
+COST|n=2000|ring=161629|mpsc=341587|spsc=198493|blocks1=451587|blocks3=391428|sum=3009032|hz=10000000|shift=6
+CHECK|ok=2000,2000,2000,2000,2000|cap_len=256,256,256,64,64
+DONE|objcost_R27
+PROGRAM|objcost_R27|qemu_riscv32cheri_zcheripurecap|as_is|run 2
+COST|n=2000|ring=161629|mpsc=341587|spsc=198493|blocks1=451587|blocks3=391428|sum=3009032|hz=10000000|shift=6
+CHECK|ok=2000,2000,2000,2000,2000|cap_len=256,256,256,64,64
+DONE|objcost_R27
+PROGRAM|objcost_R27|qemu_riscv32cheri_zcheripurecap|as_is|run 3
+COST|n=2000|ring=161629|mpsc=341587|spsc=198493|blocks1=451587|blocks3=391428|sum=3009032|hz=10000000|shift=6
+CHECK|ok=2000,2000,2000,2000,2000|cap_len=256,256,256,64,64
+DONE|objcost_R27
+IMAGE|objcost_R27|qemu_riscv32cheri_zcheripurecap|all_bounds|text=46932|data=17624|bss=14064
+PROGRAM|objcost_R27|qemu_riscv32cheri_zcheripurecap|all_bounds|run 1
+COST|n=2000|ring=164189|mpsc=344147|spsc=199773|blocks1=455427|blocks3=395268|sum=3009032|hz=10000000|shift=6
+CHECK|ok=2000,2000,2000,2000,2000|cap_len=16,16,32,64,192
+DONE|objcost_R27
+PROGRAM|objcost_R27|qemu_riscv32cheri_zcheripurecap|all_bounds|run 2
+COST|n=2000|ring=164189|mpsc=344147|spsc=199773|blocks1=455427|blocks3=395268|sum=3009032|hz=10000000|shift=6
+CHECK|ok=2000,2000,2000,2000,2000|cap_len=16,16,32,64,192
+DONE|objcost_R27
+PROGRAM|objcost_R27|qemu_riscv32cheri_zcheripurecap|all_bounds|run 3
+COST|n=2000|ring=164189|mpsc=344147|spsc=199773|blocks1=455427|blocks3=395268|sum=3009032|hz=10000000|shift=6
+CHECK|ok=2000,2000,2000,2000,2000|cap_len=16,16,32,64,192
+DONE|objcost_R27
+END|cost_R28

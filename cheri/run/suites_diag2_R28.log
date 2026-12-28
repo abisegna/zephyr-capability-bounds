@@ -1,0 +1,37 @@
+RUN|2b|run 1|test=test_stress|fatal=1
+DUMP|2b|run 1|E:  mcause: 28, CHERI exception
+DUMP|2b|run 1|E:  mtval2type: 65540, CHERI instruction fetch fault
+DUMP|2b|run 1|E:  mtval2cause: 65540, CHERI bounds violation
+DUMP|2b|run 1|E:      ca0: 0000000080027e30    ct0: 0000000000000050
+DUMP|2b|run 1|E:      ca1: 0000000000000002    ct1: 000000008000bce4
+DUMP|2b|run 1|E:    mepcc: 00000000800050f0
+DUMP|2b|run 1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+DUMP|2b|run 1|E: Current thread: 0x80028a30 (idle)
+RUN|2b|run 2|test=test_stress|fatal=1
+DUMP|2b|run 2|E:  mcause: 28, CHERI exception
+DUMP|2b|run 2|E:  mtval2type: 65540, CHERI instruction fetch fault
+DUMP|2b|run 2|E:  mtval2cause: 65540, CHERI bounds violation
+DUMP|2b|run 2|E:      ca0: 0000000080027e30    ct0: 0000000000000050
+DUMP|2b|run 2|E:      ca1: 0000000000000002    ct1: 000000008000bce4
+DUMP|2b|run 2|E:    mepcc: 00000000800050f0
+DUMP|2b|run 2|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+DUMP|2b|run 2|E: Current thread: 0x80028a30 (idle)
+SYM|2b|0000000080027e00 0000000000000060 b test_spsc_pbuf_test_stress._ctx_data
+SYM|2b|0000000080027e60 0000000000000060 b test_spsc_pbuf_test_stress._ctx_data.71
+SYM|2b|0000000080027ee0 0000000000000060 b test_spsc_pbuf_test_stress_0cpy._ctx_data
+SYM|2b|0000000080027f40 0000000000000060 b test_spsc_pbuf_test_stress_0cpy._ctx_data.72
+SIZEOF|2b|struct ztress_context_data =  DW_AT_byte_size	(0x30)
+SITE|2b|mepc=00000000800050f0|progress_timeout /home/user/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztress.c:96:22 
+DIS|2b|800050c8:      	lc	ca0, 144(ca0)
+DIS|2b|800050cc:      	auipc	ca3, 17
+DIS|2b|800050d0:      	lc	ca3, -1900(ca3)
+DIS|2b|800050d4:      	auipc	ca4, 17
+DIS|2b|800050d8:      	lc	ca4, -1924(ca4)
+DIS|2b|800050dc:      	li	a5, 48
+DIS|2b|800050e0:      	li	a6, 100
+DIS|2b|800050e4:      	mul	a7, a2, a5
+DIS|2b|800050e8:      	addi	t0, a7, 32
+DIS|2b|800050ec:      	cadd	cs0, ca0, t0
+DIS|2b|800050f0:      	lw	t3, 0(cs0)
+DIS|2b|800050f4:      	slli	t0, a2, 2
+END|suites_diag2_R28

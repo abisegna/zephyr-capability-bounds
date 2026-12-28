@@ -1,0 +1,4 @@
+suite,build,attempt,test,passed_before,mcause,cheri_cause,mepcc,function,instruction
+mpsc,as_is,build 1,test_benchmark_item_put_ext,3,"6, Store/AMO address misaligned","0, CHERI tag violation",00000000800070cc,mpsc_pbuf_put_word_ext lib/os/mpsc_pbuf.c:465:7,"sc cs3, 0(ca0)"
+mpsc,as_is,build 2,test_utilization,20,"6, Store/AMO address misaligned","0, CHERI tag violation",00000000800070cc,mpsc_pbuf_put_word_ext lib/os/mpsc_pbuf.c:465:7,"sc cs3, 0(ca0)"
+spsc,as_is,build 1,test_stress,8,"28, CHERI exception","65540, CHERI bounds violation",00000000800050f0,progress_timeout subsys/testsuite/ztest/src/ztress.c:96:22,"lw t3, 0(cs0)"

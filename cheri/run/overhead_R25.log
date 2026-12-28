@@ -1,0 +1,194 @@
+IMAGE|adv_fixed_R25|SIZE_OPTIMIZATIONS|as_is|flag=-Os|text=82844|data=46472|bss=65040|routine_bytes=108|routine_instructions=27|set_bounds_instructions=0
+DIS|SIZE_OPTIMIZATIONS|as_is|lbu	a2, 34(ca0)
+DIS|SIZE_OPTIMIZATIONS|as_is|auipc	ca3, 11
+DIS|SIZE_OPTIMIZATIONS|as_is|lc	ca3, 1464(ca3)
+DIS|SIZE_OPTIMIZATIONS|as_is|slli	a2, a2, 7
+DIS|SIZE_OPTIMIZATIONS|as_is|addi	a2, a2, 96
+DIS|SIZE_OPTIMIZATIONS|as_is|cadd	ca2, ca3, a2
+DIS|SIZE_OPTIMIZATIONS|as_is|lc	ca2, 0(ca2)
+DIS|SIZE_OPTIMIZATIONS|as_is|ld	a4, 32(ca2)
+DIS|SIZE_OPTIMIZATIONS|as_is|lc	ca2, 16(ca2)
+DIS|SIZE_OPTIMIZATIONS|as_is|sd	a4, 0(ca1)
+DIS|SIZE_OPTIMIZATIONS|as_is|lbu	a1, 34(ca0)
+DIS|SIZE_OPTIMIZATIONS|as_is|slli	a1, a1, 7
+DIS|SIZE_OPTIMIZATIONS|as_is|addi	a5, a1, 68
+DIS|SIZE_OPTIMIZATIONS|as_is|cadd	ca5, ca3, a5
+DIS|SIZE_OPTIMIZATIONS|as_is|lbu	a5, 0(ca5)
+DIS|SIZE_OPTIMIZATIONS|as_is|addi	a1, a1, 112
+DIS|SIZE_OPTIMIZATIONS|as_is|cadd	ca1, ca3, a1
+DIS|SIZE_OPTIMIZATIONS|as_is|lc	ca1, 0(ca1)
+DIS|SIZE_OPTIMIZATIONS|as_is|lc	ca2, 0(ca2)
+DIS|SIZE_OPTIMIZATIONS|as_is|addi	a3, a5, 111
+DIS|SIZE_OPTIMIZATIONS|as_is|andi	a3, a3, 496
+DIS|SIZE_OPTIMIZATIONS|as_is|sub	a0, a0, a1
+DIS|SIZE_OPTIMIZATIONS|as_is|divu	a0, a0, a3
+DIS|SIZE_OPTIMIZATIONS|as_is|sext.w	a0, a0
+DIS|SIZE_OPTIMIZATIONS|as_is|mul	a0, a0, a4
+DIS|SIZE_OPTIMIZATIONS|as_is|cadd	ca0, ca2, a0
+DIS|SIZE_OPTIMIZATIONS|as_is|ret
+IMAGE|adv_fixed_R25|SIZE_OPTIMIZATIONS|per_buffer_bounds|flag=-Os|text=82860|data=46472|bss=65040|routine_bytes=112|routine_instructions=28|set_bounds_instructions=1
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lbu	a2, 34(ca0)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|auipc	ca3, 11
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lc	ca3, 1368(ca3)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|slli	a2, a2, 7
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|addi	a2, a2, 96
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|cadd	ca2, ca3, a2
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 0(ca2)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|ld	a4, 32(ca2)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 16(ca2)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|sd	a4, 0(ca1)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lbu	a1, 34(ca0)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|slli	a1, a1, 7
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|addi	a5, a1, 68
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|cadd	ca5, ca3, a5
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lbu	a5, 0(ca5)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|addi	a1, a1, 112
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|cadd	ca1, ca3, a1
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lc	ca1, 0(ca1)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 0(ca2)
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|addi	a3, a5, 111
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|andi	a3, a3, 496
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|sub	a0, a0, a1
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|divu	a0, a0, a3
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|sext.w	a0, a0
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|mul	a0, a0, a4
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|cadd	ca0, ca2, a0
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|scbndsr	ca0, ca0, a4
+DIS|SIZE_OPTIMIZATIONS|per_buffer_bounds|ret
+IMAGE|adv_fixed_R25|SPEED_OPTIMIZATIONS|as_is|flag=-O2|text=84816|data=46512|bss=65040|routine_bytes=108|routine_instructions=27|set_bounds_instructions=0
+DIS|SPEED_OPTIMIZATIONS|as_is|lbu	a2, 34(ca0)
+DIS|SPEED_OPTIMIZATIONS|as_is|auipc	ca3, 11
+DIS|SPEED_OPTIMIZATIONS|as_is|lc	ca3, 1628(ca3)
+DIS|SPEED_OPTIMIZATIONS|as_is|slli	a2, a2, 7
+DIS|SPEED_OPTIMIZATIONS|as_is|addi	a2, a2, 96
+DIS|SPEED_OPTIMIZATIONS|as_is|cadd	ca2, ca3, a2
+DIS|SPEED_OPTIMIZATIONS|as_is|lc	ca2, 0(ca2)
+DIS|SPEED_OPTIMIZATIONS|as_is|ld	a4, 32(ca2)
+DIS|SPEED_OPTIMIZATIONS|as_is|lc	ca2, 16(ca2)
+DIS|SPEED_OPTIMIZATIONS|as_is|sd	a4, 0(ca1)
+DIS|SPEED_OPTIMIZATIONS|as_is|lbu	a1, 34(ca0)
+DIS|SPEED_OPTIMIZATIONS|as_is|slli	a1, a1, 7
+DIS|SPEED_OPTIMIZATIONS|as_is|addi	a5, a1, 68
+DIS|SPEED_OPTIMIZATIONS|as_is|cadd	ca5, ca3, a5
+DIS|SPEED_OPTIMIZATIONS|as_is|lbu	a5, 0(ca5)
+DIS|SPEED_OPTIMIZATIONS|as_is|addi	a1, a1, 112
+DIS|SPEED_OPTIMIZATIONS|as_is|cadd	ca1, ca3, a1
+DIS|SPEED_OPTIMIZATIONS|as_is|lc	ca1, 0(ca1)
+DIS|SPEED_OPTIMIZATIONS|as_is|lc	ca2, 0(ca2)
+DIS|SPEED_OPTIMIZATIONS|as_is|addi	a3, a5, 111
+DIS|SPEED_OPTIMIZATIONS|as_is|andi	a3, a3, 496
+DIS|SPEED_OPTIMIZATIONS|as_is|sub	a0, a0, a1
+DIS|SPEED_OPTIMIZATIONS|as_is|divu	a0, a0, a3
+DIS|SPEED_OPTIMIZATIONS|as_is|sext.w	a0, a0
+DIS|SPEED_OPTIMIZATIONS|as_is|mul	a0, a0, a4
+DIS|SPEED_OPTIMIZATIONS|as_is|cadd	ca0, ca2, a0
+DIS|SPEED_OPTIMIZATIONS|as_is|ret
+IMAGE|adv_fixed_R25|SPEED_OPTIMIZATIONS|per_buffer_bounds|flag=-O2|text=84832|data=46512|bss=65040|routine_bytes=112|routine_instructions=28|set_bounds_instructions=1
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lbu	a2, 34(ca0)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|auipc	ca3, 11
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lc	ca3, 1228(ca3)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|slli	a2, a2, 7
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|addi	a2, a2, 96
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|cadd	ca2, ca3, a2
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 0(ca2)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|ld	a4, 32(ca2)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 16(ca2)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|sd	a4, 0(ca1)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lbu	a1, 34(ca0)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|slli	a1, a1, 7
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|addi	a5, a1, 68
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|cadd	ca5, ca3, a5
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lbu	a5, 0(ca5)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|addi	a1, a1, 112
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|cadd	ca1, ca3, a1
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lc	ca1, 0(ca1)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 0(ca2)
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|addi	a3, a5, 111
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|andi	a3, a3, 496
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|sub	a0, a0, a1
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|divu	a0, a0, a3
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|sext.w	a0, a0
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|mul	a0, a0, a4
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|cadd	ca0, ca2, a0
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|scbndsr	ca0, ca0, a4
+DIS|SPEED_OPTIMIZATIONS|per_buffer_bounds|ret
+IMAGE|adv_fixed_R25|DEBUG_OPTIMIZATIONS|as_is|flag=-Og|text=85556|data=46512|bss=65040|routine_bytes=108|routine_instructions=27|set_bounds_instructions=0
+DIS|DEBUG_OPTIMIZATIONS|as_is|lbu	a2, 34(ca0)
+DIS|DEBUG_OPTIMIZATIONS|as_is|auipc	ca3, 11
+DIS|DEBUG_OPTIMIZATIONS|as_is|lc	ca3, 1988(ca3)
+DIS|DEBUG_OPTIMIZATIONS|as_is|slli	a2, a2, 7
+DIS|DEBUG_OPTIMIZATIONS|as_is|addi	a2, a2, 96
+DIS|DEBUG_OPTIMIZATIONS|as_is|cadd	ca2, ca3, a2
+DIS|DEBUG_OPTIMIZATIONS|as_is|lc	ca2, 0(ca2)
+DIS|DEBUG_OPTIMIZATIONS|as_is|ld	a4, 32(ca2)
+DIS|DEBUG_OPTIMIZATIONS|as_is|lc	ca2, 16(ca2)
+DIS|DEBUG_OPTIMIZATIONS|as_is|sd	a4, 0(ca1)
+DIS|DEBUG_OPTIMIZATIONS|as_is|lbu	a1, 34(ca0)
+DIS|DEBUG_OPTIMIZATIONS|as_is|slli	a1, a1, 7
+DIS|DEBUG_OPTIMIZATIONS|as_is|addi	a5, a1, 68
+DIS|DEBUG_OPTIMIZATIONS|as_is|cadd	ca5, ca3, a5
+DIS|DEBUG_OPTIMIZATIONS|as_is|lbu	a5, 0(ca5)
+DIS|DEBUG_OPTIMIZATIONS|as_is|addi	a1, a1, 112
+DIS|DEBUG_OPTIMIZATIONS|as_is|cadd	ca1, ca3, a1
+DIS|DEBUG_OPTIMIZATIONS|as_is|lc	ca1, 0(ca1)
+DIS|DEBUG_OPTIMIZATIONS|as_is|lc	ca2, 0(ca2)
+DIS|DEBUG_OPTIMIZATIONS|as_is|addi	a3, a5, 111
+DIS|DEBUG_OPTIMIZATIONS|as_is|andi	a3, a3, 496
+DIS|DEBUG_OPTIMIZATIONS|as_is|sub	a0, a0, a1
+DIS|DEBUG_OPTIMIZATIONS|as_is|divu	a0, a0, a3
+DIS|DEBUG_OPTIMIZATIONS|as_is|sext.w	a0, a0
+DIS|DEBUG_OPTIMIZATIONS|as_is|mul	a0, a0, a4
+DIS|DEBUG_OPTIMIZATIONS|as_is|cadd	ca0, ca2, a0
+DIS|DEBUG_OPTIMIZATIONS|as_is|ret
+IMAGE|adv_fixed_R25|DEBUG_OPTIMIZATIONS|per_buffer_bounds|flag=-Og|text=85572|data=46512|bss=65040|routine_bytes=112|routine_instructions=28|set_bounds_instructions=1
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lbu	a2, 34(ca0)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|auipc	ca3, 12
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lc	ca3, -1580(ca3)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|slli	a2, a2, 7
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|addi	a2, a2, 96
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|cadd	ca2, ca3, a2
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 0(ca2)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|ld	a4, 32(ca2)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 16(ca2)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|sd	a4, 0(ca1)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lbu	a1, 34(ca0)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|slli	a1, a1, 7
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|addi	a5, a1, 68
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|cadd	ca5, ca3, a5
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lbu	a5, 0(ca5)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|addi	a1, a1, 112
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|cadd	ca1, ca3, a1
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lc	ca1, 0(ca1)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|lc	ca2, 0(ca2)
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|addi	a3, a5, 111
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|andi	a3, a3, 496
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|sub	a0, a0, a1
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|divu	a0, a0, a3
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|sext.w	a0, a0
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|mul	a0, a0, a4
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|cadd	ca0, ca2, a0
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|scbndsr	ca0, ca0, a4
+DIS|DEBUG_OPTIMIZATIONS|per_buffer_bounds|ret
+BUILD_FAIL|adv_fixed_R25|NO_OPTIMIZATIONS|as_is
+[42/129] Generating ../../../include/generated/libc/minimal/strerror_table.h
+[48/129] Building C object zephyr/arch/arch/riscv/core/CMakeFiles/arch__riscv__core.dir/fatal.c.obj
+[61/129] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strerror.c.obj
+[100/129] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=8192 -D__ZEPHYR__=1 -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I/tmp/b/zephyr/include/generated -I/home/user/zephyrproject/zephyr/soc/qemu/virt_riscv -I
+/tmp/b/zephyr/isr_tables.c:18:40: error: use of undeclared identifier '$x'
+      |                                                  ^
+2 errors generated.
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b
+BUILD_FAIL|adv_fixed_R25|NO_OPTIMIZATIONS|per_buffer_bounds
+[42/129] Generating ../../../include/generated/libc/minimal/strerror_table.h
+[49/129] Building C object zephyr/arch/arch/riscv/core/CMakeFiles/arch__riscv__core.dir/fatal.c.obj
+[62/129] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strerror.c.obj
+[101/129] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=8192 -D__ZEPHYR__=1 -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I/tmp/b/zephyr/include/generated -I/home/user/zephyrproject/zephyr/soc/qemu/virt_riscv -I
+/tmp/b/zephyr/isr_tables.c:18:40: error: use of undeclared identifier '$x'
+      |                                                  ^
+2 errors generated.
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b
+DONE|overhead

@@ -1,0 +1,33 @@
+cve,inspection_outcome,rule_4,test_in_R25,reason
+CVE-2026-82961,conditional,not eligible,none,interrupt controller driver; needs the device
+CVE-2026-18748,conditional,not eligible,none,Bluetooth Classic host with an application stream object; needs a controller
+CVE-2026-14368,conditional,not eligible,none,LwM2M engine and a server; not reachable through one public function without network services
+CVE-2026-114484,conditional,not eligible,none,ext2 on a disk; needs a disk driver and a crafted file system image
+CVE-2026-107467,conditional,not eligible,none,Bluetooth Mesh model; needs a controller
+CVE-2026-112927,conditional,not eligible,none,copy made by the system-call handler; the port has no user mode on this board
+CVE-2026-104377,conditional,not eligible,none,TFTP client; needs a server and the network path
+CVE-2026-12522,conditional,not eligible,none,modem driver; needs the device
+CVE-2026-15894,conditional,not eligible,none,Bluetooth Mesh; needs a controller
+CVE-2026-19569,conditional,not eligible,none,kernel object allocation from user mode; the port has no user mode on this board
+CVE-2026-17051,conditional,not eligible,none,inter-processor driver; needs the device
+CVE-2026-76788,conditional,not eligible,none (executed in R9: cases-01 and cases-02),OSDP over a serial device; statement pair already executed
+CVE-2026-18416,conditional,eligible,class A: adv_coap_R25,CoAP library function reachable with a crafted request
+CVE-2026-108512,conditional,not eligible,none,modem driver; needs the device
+CVE-2026-12052,conditional,not eligible,none,USB device controller driver; needs the device
+CVE-2026-17054,conditional,not eligible,none (executed in R9: cases-04),Wi-Fi driver; statement pair already executed
+CVE-2026-10849,conditional,not eligible,none (heap rounding measured in R9),hawkBit client; needs a server
+CVE-2026-6688,conditional,not eligible,none,POSIX directory read; needs a mounted file system with a long name
+CVE-2026-19570,conditional,not eligible,none,Bluetooth audio; needs a controller
+CVE-2026-12520,conditional,not eligible,none,modem driver; needs the device
+CVE-2026-10643,conditional,not eligible,none,copy made by the system-call handler; the port has no user mode on this board
+CVE-2026-105415,conditional,not eligible,none,PWM driver; needs the device
+CVE-2026-95822,conditional,not eligible,none,the in-scope variant is the system-call path; the port has no user mode on this board
+CVE-2026-19736,conditional,not eligible,none,entropy driver of one SoC family; needs the device
+CVE-2026-112932,conditional,not eligible,none,LED driver; needs the device
+CVE-2026-8718,conditional,not eligible,none,copy made by the system-call handler; the port has no user mode on this board
+CVE-2026-75085,unresolved,not eligible,none,the buffer belongs to a vendor library that is not in the tree
+CVE-2026-10682,unresolved,eligible,class A: adv_misc_R25,logging function reachable with a negative source identifier
+CVE-2026-19669,unresolved,not eligible,class C: adv_misc_R25,system-call handler (no user mode on this board); the stack array is exercised as a mechanism test
+CVE-2026-10678,unresolved,not eligible,none,the buffer belongs to a library that is not in the tree
+CVE-2026-13479,unresolved,not eligible,none,the buffer belongs to an external module
+CVE-2026-18418,unresolved,not eligible,none,the in-scope variant needs a shared-memory backend

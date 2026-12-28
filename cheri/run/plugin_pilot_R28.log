@@ -1,0 +1,9 @@
+BUILD|exit=0
+CMD|/opt/cheri/qemu-codasip/build/qemu-system-riscv64cheri -nographic -machine virt -bios none -m 256 -cpu codasip-a730,Xcheri_purecap=on,cheri_v090=on -net none -pidfile qemu.pid -chardev stdio,id=con,mux=on -serial chardev:con -mon chardev=con,mode=readline -icount shift=6,align=off,sleep=off -rtc clock=vm -kernel /tmp/b/zephyr/zephyr.elf
+PILOT|arg=,inline=on|delay=1|hello=1|plugin_log=insns: 229883 |stderr=
+PILOT|arg=,inline=on|delay=3|hello=1|plugin_log=insns: 229883 |stderr=
+PILOT|arg=,arg=inline|delay=1|hello=1|plugin_log=insns: 229883 |stderr=qemu-system-riscv64cheri: -plugin /opt/cheri/qemu-codasip/build/tests/plugin/libinsn.so,arg=inline: warning: using 'arg=inline' is deprecated 
+PILOT|arg=,arg=inline|delay=3|hello=1|plugin_log=insns: 229883 |stderr=qemu-system-riscv64cheri: -plugin /opt/cheri/qemu-codasip/build/tests/plugin/libinsn.so,arg=inline: warning: using 'arg=inline' is deprecated 
+PILOT|arg=|delay=1|hello=1|plugin_log=insns: 229883 |stderr=
+PILOT|arg=|delay=3|hello=1|plugin_log=insns: 229883 |stderr=
+END|plugin_pilot_R28

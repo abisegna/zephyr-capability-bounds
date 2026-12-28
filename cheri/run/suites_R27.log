@@ -1,0 +1,272 @@
+HALT|mpsc|as_is|build 1|test=test_benchmark_item_put_ext|pass=3|fail=0|skip=0|ended=0|result=|mcause=6, Store/AMO address misaligned|mtval2cause=0, CHERI tag violation|mepcc=00000000800070cc|function=mpsc_pbuf_put_word_ext /home/user/zephyrproject/zephyr/lib/os/mpsc_pbuf.c:465:7 |insn=sc cs3, 0(ca0)
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E: 
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:  mcause: 6, Store/AMO address misaligned
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:  mtval2type: 0, CHERI instruction fetch fault
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:  mtval2cause: 0, CHERI tag violation
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca0: 0000000080032284    ct0: 00000000800316a0
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca1: 000000008003226c    ct1: 000000008000f7a4
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca2: 0000000000000000    ct2: 0000000000000000
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca3: 00000000000001ff    ct3: 0000000000000000
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca4: 0000000000000001    ct4: 000000008001a3e0
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca5: 0000000000000005    ct5: 0000000000000000
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca6: 0000000000000000    ct6: 00000000800316a0
+HALTOUT|mpsc|as_is|test_benchmark_item_put_ext|E:      ca7: 0000000000000001
+HALT|mpsc|as_is|build 2|test=test_utilization|pass=20|fail=0|skip=1|ended=0|result=|mcause=6, Store/AMO address misaligned|mtval2cause=0, CHERI tag violation|mepcc=00000000800070cc|function=mpsc_pbuf_put_word_ext /home/user/zephyrproject/zephyr/lib/os/mpsc_pbuf.c:465:7 |insn=sc cs3, 0(ca0)
+HALTOUT|mpsc|as_is|test_utilization|E: 
+HALTOUT|mpsc|as_is|test_utilization|E:  mcause: 6, Store/AMO address misaligned
+HALTOUT|mpsc|as_is|test_utilization|E:  mtval2type: 0, CHERI instruction fetch fault
+HALTOUT|mpsc|as_is|test_utilization|E:  mtval2cause: 0, CHERI tag violation
+HALTOUT|mpsc|as_is|test_utilization|E:      ca0: 0000000080032274    ct0: 00000000800316a0
+HALTOUT|mpsc|as_is|test_utilization|E:      ca1: 000000008003226c    ct1: 000000008000f7a4
+HALTOUT|mpsc|as_is|test_utilization|E:      ca2: 0000000000000000    ct2: 0000000000000000
+HALTOUT|mpsc|as_is|test_utilization|E:      ca3: 00000000000004a5    ct3: 0000000000000000
+HALTOUT|mpsc|as_is|test_utilization|E:      ca4: 000000008001d245    ct4: 000000008001a980
+HALTOUT|mpsc|as_is|test_utilization|E:      ca5: 000000008001cc3a    ct5: 0000000000000000
+HALTOUT|mpsc|as_is|test_utilization|E:      ca6: 0000000000000004    ct6: 00000000800316a0
+HALTOUT|mpsc|as_is|test_utilization|E:      ca7: 0000000000000001
+SKIPLIST|mpsc|as_is|test_benchmark_item_put_ext,test_utilization
+RUN|mpsc|as_is|run 1|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL
+OUT|mpsc|as_is|run 1| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|mpsc|as_is|run 1| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|mpsc|as_is|run 1| SKIP - test_benchmark_item_put_ext in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_alloc_commit in 0.098 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_alloc_commit_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_alloc_preemption in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_max_alloc in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_put_ext_no_overwrite in 0.002 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_put_ext_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_put_no_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_put_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_put_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_item_put_word_ext_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_overwrite in 0.002 seconds
+OUT|mpsc|as_is|run 1| PASS - test_overwrite_consistency in 2.857 seconds
+OUT|mpsc|as_is|run 1| PASS - test_overwrite_while_claimed2 in 0.004 seconds
+OUT|mpsc|as_is|run 1| PASS - test_overwrite_while_claimed in 0.002 seconds
+OUT|mpsc|as_is|run 1| PASS - test_pending_alloc in 0.055 seconds
+OUT|mpsc|as_is|run 1| PASS - test_put_data_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 1| PASS - test_put_while_claim in 0.001 seconds
+OUT|mpsc|as_is|run 1| SKIP - test_utilization in 0.001 seconds
+OUT|mpsc|as_is|run 1| SKIP - test_stress_preemptions_high_consumer in 0.001 seconds
+OUT|mpsc|as_is|run 1| SKIP - test_stress_preemptions_low_consumer in 0.001 seconds
+OUT|mpsc|as_is|run 1| SKIP - test_stress_preemptions_mid_consumer in 0.001 seconds
+RUN|mpsc|as_is|run 2|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL
+OUT|mpsc|as_is|run 2| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|mpsc|as_is|run 2| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|mpsc|as_is|run 2| SKIP - test_benchmark_item_put_ext in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_alloc_commit in 0.098 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_alloc_commit_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_alloc_preemption in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_max_alloc in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_put_ext_no_overwrite in 0.002 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_put_ext_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_put_no_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_put_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_put_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_item_put_word_ext_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_overwrite in 0.002 seconds
+OUT|mpsc|as_is|run 2| PASS - test_overwrite_consistency in 2.857 seconds
+OUT|mpsc|as_is|run 2| PASS - test_overwrite_while_claimed2 in 0.004 seconds
+OUT|mpsc|as_is|run 2| PASS - test_overwrite_while_claimed in 0.002 seconds
+OUT|mpsc|as_is|run 2| PASS - test_pending_alloc in 0.055 seconds
+OUT|mpsc|as_is|run 2| PASS - test_put_data_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 2| PASS - test_put_while_claim in 0.001 seconds
+OUT|mpsc|as_is|run 2| SKIP - test_utilization in 0.001 seconds
+OUT|mpsc|as_is|run 2| SKIP - test_stress_preemptions_high_consumer in 0.001 seconds
+OUT|mpsc|as_is|run 2| SKIP - test_stress_preemptions_low_consumer in 0.001 seconds
+OUT|mpsc|as_is|run 2| SKIP - test_stress_preemptions_mid_consumer in 0.001 seconds
+RUN|mpsc|as_is|run 3|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL
+OUT|mpsc|as_is|run 3| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|mpsc|as_is|run 3| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|mpsc|as_is|run 3| SKIP - test_benchmark_item_put_ext in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_alloc_commit in 0.098 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_alloc_commit_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_alloc_preemption in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_max_alloc in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_put_ext_no_overwrite in 0.002 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_put_ext_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_put_no_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_put_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_put_saturate in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_item_put_word_ext_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_overwrite in 0.002 seconds
+OUT|mpsc|as_is|run 3| PASS - test_overwrite_consistency in 2.857 seconds
+OUT|mpsc|as_is|run 3| PASS - test_overwrite_while_claimed2 in 0.004 seconds
+OUT|mpsc|as_is|run 3| PASS - test_overwrite_while_claimed in 0.002 seconds
+OUT|mpsc|as_is|run 3| PASS - test_pending_alloc in 0.055 seconds
+OUT|mpsc|as_is|run 3| PASS - test_put_data_overwrite in 0.001 seconds
+OUT|mpsc|as_is|run 3| PASS - test_put_while_claim in 0.001 seconds
+OUT|mpsc|as_is|run 3| SKIP - test_utilization in 0.001 seconds
+OUT|mpsc|as_is|run 3| SKIP - test_stress_preemptions_high_consumer in 0.001 seconds
+OUT|mpsc|as_is|run 3| SKIP - test_stress_preemptions_low_consumer in 0.001 seconds
+OUT|mpsc|as_is|run 3| SKIP - test_stress_preemptions_mid_consumer in 0.001 seconds
+SKIPLIST|mpsc|all_bounds|test_benchmark_item_put_ext,test_utilization
+RUN|mpsc|all_bounds|run 1|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL
+OUT|mpsc|all_bounds|run 1| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|mpsc|all_bounds|run 1| SKIP - test_benchmark_item_put_ext in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_alloc_commit in 0.098 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_alloc_commit_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_alloc_preemption in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_max_alloc in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_put_ext_no_overwrite in 0.002 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_put_ext_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_put_no_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_put_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_put_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_item_put_word_ext_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_overwrite in 0.002 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_overwrite_consistency in 2.862 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_overwrite_while_claimed2 in 0.004 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_overwrite_while_claimed in 0.002 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_pending_alloc in 0.060 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_put_data_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| PASS - test_put_while_claim in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| SKIP - test_utilization in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| SKIP - test_stress_preemptions_high_consumer in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| SKIP - test_stress_preemptions_low_consumer in 0.001 seconds
+OUT|mpsc|all_bounds|run 1| SKIP - test_stress_preemptions_mid_consumer in 0.001 seconds
+RUN|mpsc|all_bounds|run 2|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL
+OUT|mpsc|all_bounds|run 2| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|mpsc|all_bounds|run 2| SKIP - test_benchmark_item_put_ext in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_alloc_commit in 0.098 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_alloc_commit_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_alloc_preemption in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_max_alloc in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_put_ext_no_overwrite in 0.002 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_put_ext_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_put_no_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_put_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_put_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_item_put_word_ext_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_overwrite in 0.002 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_overwrite_consistency in 2.862 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_overwrite_while_claimed2 in 0.004 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_overwrite_while_claimed in 0.002 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_pending_alloc in 0.060 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_put_data_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| PASS - test_put_while_claim in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| SKIP - test_utilization in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| SKIP - test_stress_preemptions_high_consumer in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| SKIP - test_stress_preemptions_low_consumer in 0.001 seconds
+OUT|mpsc|all_bounds|run 2| SKIP - test_stress_preemptions_mid_consumer in 0.001 seconds
+RUN|mpsc|all_bounds|run 3|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL
+OUT|mpsc|all_bounds|run 3| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|mpsc|all_bounds|run 3| SKIP - test_benchmark_item_put_ext in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_alloc_commit in 0.098 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_alloc_commit_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_alloc_preemption in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_max_alloc in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_put_ext_no_overwrite in 0.002 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_put_ext_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_put_no_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_put_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_put_saturate in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_item_put_word_ext_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_overwrite in 0.002 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_overwrite_consistency in 2.862 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_overwrite_while_claimed2 in 0.004 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_overwrite_while_claimed in 0.002 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_pending_alloc in 0.060 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_put_data_overwrite in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| PASS - test_put_while_claim in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| SKIP - test_utilization in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| SKIP - test_stress_preemptions_high_consumer in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| SKIP - test_stress_preemptions_low_consumer in 0.001 seconds
+OUT|mpsc|all_bounds|run 3| SKIP - test_stress_preemptions_mid_consumer in 0.001 seconds
+HALT|spsc|as_is|build 1|test=test_stress|pass=8|fail=0|skip=0|ended=0|result=|mcause=28, CHERI exception|mtval2cause=65540, CHERI bounds violation|mepcc=00000000800050f0|function=progress_timeout /home/user/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztress.c:96:22 |insn=lw t3, 0(cs0)
+HALTOUT|spsc|as_is|test_stress|E: 
+HALTOUT|spsc|as_is|test_stress|E:  mcause: 28, CHERI exception
+HALTOUT|spsc|as_is|test_stress|E:  mtval2type: 65540, CHERI instruction fetch fault
+HALTOUT|spsc|as_is|test_stress|E:  mtval2cause: 65540, CHERI bounds violation
+HALTOUT|spsc|as_is|test_stress|E:      ca0: 0000000080027e30    ct0: 0000000000000050
+HALTOUT|spsc|as_is|test_stress|E:      ca1: 0000000000000002    ct1: 000000008000bce4
+HALTOUT|spsc|as_is|test_stress|E:      ca2: 0000000000000001    ct2: 0000000000000001
+HALTOUT|spsc|as_is|test_stress|E:      ca3: 0000000080029408    ct3: 000000008002d660
+HALTOUT|spsc|as_is|test_stress|E:      ca4: 0000000080029414    ct4: 0000000000000000
+HALTOUT|spsc|as_is|test_stress|E:      ca5: 0000000000000030    ct5: 0000000000000000
+HALTOUT|spsc|as_is|test_stress|E:      ca6: 0000000000000064    ct6: 0000000000000000
+HALTOUT|spsc|as_is|test_stress|E:      ca7: 0000000000000030
+SKIPLIST|spsc|as_is|test_stress
+RUN|spsc|as_is|run 1|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL
+OUT|spsc|as_is|run 1| PASS - test_0cpy in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_0cpy_discard in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_largest_alloc in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|spsc|as_is|run 1| SKIP - test_stress in 0.001 seconds
+OUT|spsc|as_is|run 1| PASS - test_stress_0cpy in 2.183 seconds
+OUT|spsc|as_is|run 1| PASS - test_utilization in 0.001 seconds
+RUN|spsc|as_is|run 2|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL
+OUT|spsc|as_is|run 2| PASS - test_0cpy in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_0cpy_discard in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_largest_alloc in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|spsc|as_is|run 2| SKIP - test_stress in 0.001 seconds
+OUT|spsc|as_is|run 2| PASS - test_stress_0cpy in 2.183 seconds
+OUT|spsc|as_is|run 2| PASS - test_utilization in 0.001 seconds
+RUN|spsc|as_is|run 3|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL
+OUT|spsc|as_is|run 3| PASS - test_0cpy in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_0cpy_discard in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_largest_alloc in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|spsc|as_is|run 3| SKIP - test_stress in 0.001 seconds
+OUT|spsc|as_is|run 3| PASS - test_stress_0cpy in 2.183 seconds
+OUT|spsc|as_is|run 3| PASS - test_utilization in 0.001 seconds
+SKIPLIST|spsc|all_bounds|test_stress
+RUN|spsc|all_bounds|run 1|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL
+OUT|spsc|all_bounds|run 1| PASS - test_0cpy in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_0cpy_discard in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_largest_alloc in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|spsc|all_bounds|run 1| SKIP - test_stress in 0.001 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_stress_0cpy in 2.183 seconds
+OUT|spsc|all_bounds|run 1| PASS - test_utilization in 0.001 seconds
+RUN|spsc|all_bounds|run 2|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL
+OUT|spsc|all_bounds|run 2| PASS - test_0cpy in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_0cpy_discard in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_largest_alloc in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|spsc|all_bounds|run 2| SKIP - test_stress in 0.001 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_stress_0cpy in 2.183 seconds
+OUT|spsc|all_bounds|run 2| PASS - test_utilization in 0.001 seconds
+RUN|spsc|all_bounds|run 3|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL
+OUT|spsc|all_bounds|run 3| PASS - test_0cpy in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_0cpy_discard in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_largest_alloc in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|spsc|all_bounds|run 3| SKIP - test_stress in 0.001 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_stress_0cpy in 2.183 seconds
+OUT|spsc|all_bounds|run 3| PASS - test_utilization in 0.001 seconds
+END|suites_R27

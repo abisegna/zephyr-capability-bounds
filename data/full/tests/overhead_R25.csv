@@ -1,0 +1,17 @@
+optimisation,build,flag,text,data,bss,fixed_data_alloc_bytes,fixed_data_alloc_bounds_instructions,image,note,routine_bytes,routine_instructions,set_bounds_instructions
+SIZE_OPTIMIZATIONS,as_is,-Os,82480,42184,619952,000000000000006c,0,sens_R25,,,,
+SIZE_OPTIMIZATIONS,per_buffer_bounds,-Os,82496,42184,619952,0000000000000070,1,sens_R25,,,,
+SPEED_OPTIMIZATIONS,as_is,-O2,85088,42224,619952,000000000000006c,0,sens_R25,,,,
+SPEED_OPTIMIZATIONS,per_buffer_bounds,-O2,85104,42224,619952,0000000000000070,1,sens_R25,,,,
+DEBUG_OPTIMIZATIONS,as_is,-Og,85340,42224,619952,000000000000006c,0,sens_R25,,,,
+DEBUG_OPTIMIZATIONS,per_buffer_bounds,-Og,85356,42224,619952,0000000000000070,1,sens_R25,,,,
+NO_OPTIMIZATIONS,as_is,,,,,,,sens_R25,build failed,,,
+NO_OPTIMIZATIONS,per_buffer_bounds,,,,,,,sens_R25,build failed,,,
+SIZE_OPTIMIZATIONS,as_is,-Os,82844,46472,65040,,,adv_fixed_R25,,108,27,0
+SIZE_OPTIMIZATIONS,per_buffer_bounds,-Os,82860,46472,65040,,,adv_fixed_R25,,112,28,1
+SPEED_OPTIMIZATIONS,as_is,-O2,84816,46512,65040,,,adv_fixed_R25,,108,27,0
+SPEED_OPTIMIZATIONS,per_buffer_bounds,-O2,84832,46512,65040,,,adv_fixed_R25,,112,28,1
+DEBUG_OPTIMIZATIONS,as_is,-Og,85556,46512,65040,,,adv_fixed_R25,,108,27,0
+DEBUG_OPTIMIZATIONS,per_buffer_bounds,-Og,85572,46512,65040,,,adv_fixed_R25,,112,28,1
+NO_OPTIMIZATIONS,as_is,,,,,,,adv_fixed_R25,build failed,,,
+NO_OPTIMIZATIONS,per_buffer_bounds,,,,,,,adv_fixed_R25,build failed,,,

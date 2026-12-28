@@ -1,0 +1,568 @@
+PROGRAM|sens_R25|qemu_riscv64cheri_zcheripurecap|SIZE_OPTIMIZATIONS|as_is
+OPTFLAG|SIZE_OPTIMIZATIONS|as_is| -Os
+SIZE|SIZE_OPTIMIZATIONS|as_is|text=82480|data=42184|bss=619952
+FUNC|SIZE_OPTIMIZATIONS|as_is|fixed_data_alloc|bytes=000000000000006c|instructions=0|bounds_instructions=0
+MODE|as_is
+SENS|count=3|size=1|slot=0|cap_len=3|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=1|cap_len=3|data_off_in_cap=1|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1|slot=2|cap_len=3|data_off_in_cap=2|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=0|cap_len=21|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=1|cap_len=21|data_off_in_cap=7|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=7|slot=2|cap_len=21|data_off_in_cap=14|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=0|cap_len=24|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=1|cap_len=24|data_off_in_cap=8|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=8|slot=2|cap_len=24|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=0|cap_len=27|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=1|cap_len=27|data_off_in_cap=9|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=9|slot=2|cap_len=27|data_off_in_cap=18|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=0|cap_len=48|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=1|cap_len=48|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16|slot=2|cap_len=48|data_off_in_cap=32|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=0|cap_len=189|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=1|cap_len=189|data_off_in_cap=63|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=63|slot=2|cap_len=189|data_off_in_cap=126|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=0|cap_len=192|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=1|cap_len=192|data_off_in_cap=64|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=64|slot=2|cap_len=192|data_off_in_cap=128|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=0|cap_len=195|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=1|cap_len=195|data_off_in_cap=65|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=65|slot=2|cap_len=195|data_off_in_cap=130|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=0|cap_len=381|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=1|cap_len=381|data_off_in_cap=127|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=127|slot=2|cap_len=381|data_off_in_cap=254|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=0|cap_len=384|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=1|cap_len=384|data_off_in_cap=128|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=128|slot=2|cap_len=384|data_off_in_cap=256|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=0|cap_len=765|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=1|cap_len=765|data_off_in_cap=255|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=255|slot=2|cap_len=765|data_off_in_cap=510|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=0|cap_len=768|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=1|cap_len=768|data_off_in_cap=256|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=256|slot=2|cap_len=768|data_off_in_cap=512|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=0|cap_len=3000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=1|cap_len=3000|data_off_in_cap=1000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1000|slot=2|cap_len=3000|data_off_in_cap=2000|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=0|cap_len=4504|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=1|cap_len=4504|data_off_in_cap=1500|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1500|slot=2|cap_len=4504|data_off_in_cap=3000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2047|slot=0|cap_len=6144|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=1|cap_len=6144|data_off_in_cap=2047|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2047|slot=2|cap_len=6144|data_off_in_cap=4094|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2048|slot=0|cap_len=6144|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=1|cap_len=6144|data_off_in_cap=2048|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2048|slot=2|cap_len=6144|data_off_in_cap=4096|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=0|cap_len=12288|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=1|cap_len=12288|data_off_in_cap=4095|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4095|slot=2|cap_len=12288|data_off_in_cap=8190|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4096|slot=0|cap_len=12288|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=1|cap_len=12288|data_off_in_cap=4096|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4096|slot=2|cap_len=12288|data_off_in_cap=8192|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=0|cap_len=12304|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=1|cap_len=12304|data_off_in_cap=4097|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4097|slot=2|cap_len=12304|data_off_in_cap=8194|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=0|cap_len=15008|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=1|cap_len=15008|data_off_in_cap=5000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=2|cap_len=15008|data_off_in_cap=10000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=0|cap_len=49216|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=1|cap_len=49216|data_off_in_cap=16401|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=2|cap_len=49216|data_off_in_cap=32786|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=0|cap_len=300544|data_off_in_cap=208|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=1|cap_len=300544|data_off_in_cap=100208|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=2|cap_len=300544|data_off_in_cap=200208|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=1|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=1|cap_len=128|data_off_in_cap=64|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=0|cap_len=1024|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=8|cap_len=1024|data_off_in_cap=512|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=16|size=64|slot=15|cap_len=1024|data_off_in_cap=960|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=0|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=32|cap_len=4096|data_off_in_cap=2048|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=64|size=64|slot=63|cap_len=4096|data_off_in_cap=4032|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=1|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=0|cap_len=4608|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=18|cap_len=4608|data_off_in_cap=2304|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=36|size=128|slot=35|cap_len=4608|data_off_in_cap=4480|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+FRAG|pool=8x128|append 300 bytes over a chain, linearize, compare|ok
+FRAG|pool=8x128|append one byte past the tailroom of the last fragment|FAIL
+PATH|net_buf_alloc|size=100|cap_len=300|data_off_in_cap=0
+PATH|net_buf_reserve 20|size=100|cap_len=300|data_off_in_cap=20
+PATH|net_buf_clone|size=100|cap_len=300|data_off_in_cap=120|same_bytes=1
+PATH|net_buf_alloc_len 10|size=100|cap_len=300|data_off_in_cap=0|buf_size=100
+PATH|net_buf_alloc_with_data, external array of 512|size=64|cap_len=512|data_off_in_cap=0
+DONE|sens
+PROGRAM|sens_R25|qemu_riscv64cheri_zcheripurecap|SIZE_OPTIMIZATIONS|per_buffer_bounds
+OPTFLAG|SIZE_OPTIMIZATIONS|per_buffer_bounds| -Os
+SIZE|SIZE_OPTIMIZATIONS|per_buffer_bounds|text=82496|data=42184|bss=619952
+FUNC|SIZE_OPTIMIZATIONS|per_buffer_bounds|fixed_data_alloc|bytes=0000000000000070|instructions=0|bounds_instructions=1
+MODE|per_buffer_bounds
+SENS|count=3|size=1|slot=0|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=1|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=2|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=0|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=1|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=2|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=0|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=1|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=2|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=0|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=1|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=2|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=0|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=1|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=2|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=0|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=1|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=2|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=1|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=2|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=0|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=1|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=2|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=0|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=1|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=2|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=1|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=2|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=0|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=1|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=2|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=0|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=1|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=2|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=0|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=1|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=2|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=0|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=1|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=2|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=0|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=1|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=2|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=0|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=1|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=2|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=0|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=1|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=2|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=0|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=1|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=2|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=0|cap_len=4104|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=1|cap_len=4104|data_off_in_cap=1|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4097|slot=2|cap_len=4104|data_off_in_cap=2|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=0|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=1|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=2|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16385|slot=0|cap_len=16416|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=1|cap_len=16416|data_off_in_cap=17|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=2|cap_len=16416|data_off_in_cap=18|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=0|cap_len=100096|data_off_in_cap=80|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=1|cap_len=100224|data_off_in_cap=112|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=2|cap_len=100096|data_off_in_cap=16|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=1|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=1|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=8|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=15|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=32|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=63|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=1|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=18|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=35|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+FRAG|pool=8x128|append 300 bytes over a chain, linearize, compare|ok
+FRAG|pool=8x128|append one byte past the tailroom of the last fragment|trap
+PATH|net_buf_alloc|size=100|cap_len=100|data_off_in_cap=0
+PATH|net_buf_reserve 20|size=100|cap_len=100|data_off_in_cap=20
+PATH|net_buf_clone|size=100|cap_len=100|data_off_in_cap=20|same_bytes=1
+PATH|net_buf_alloc_len 10|size=100|cap_len=100|data_off_in_cap=0|buf_size=100
+PATH|net_buf_alloc_with_data, external array of 512|size=64|cap_len=512|data_off_in_cap=0
+DONE|sens
+PROGRAM|sens_R25|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|as_is
+OPTFLAG|SPEED_OPTIMIZATIONS|as_is| -O2
+SIZE|SPEED_OPTIMIZATIONS|as_is|text=85088|data=42224|bss=619952
+FUNC|SPEED_OPTIMIZATIONS|as_is|fixed_data_alloc|bytes=000000000000006c|instructions=0|bounds_instructions=0
+MODE|as_is
+SENS|count=3|size=1|slot=0|cap_len=3|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=1|cap_len=3|data_off_in_cap=1|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1|slot=2|cap_len=3|data_off_in_cap=2|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=0|cap_len=21|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=1|cap_len=21|data_off_in_cap=7|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=7|slot=2|cap_len=21|data_off_in_cap=14|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=0|cap_len=24|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=1|cap_len=24|data_off_in_cap=8|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=8|slot=2|cap_len=24|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=0|cap_len=27|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=1|cap_len=27|data_off_in_cap=9|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=9|slot=2|cap_len=27|data_off_in_cap=18|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=0|cap_len=48|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=1|cap_len=48|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16|slot=2|cap_len=48|data_off_in_cap=32|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=0|cap_len=189|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=1|cap_len=189|data_off_in_cap=63|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=63|slot=2|cap_len=189|data_off_in_cap=126|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=0|cap_len=192|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=1|cap_len=192|data_off_in_cap=64|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=64|slot=2|cap_len=192|data_off_in_cap=128|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=0|cap_len=195|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=1|cap_len=195|data_off_in_cap=65|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=65|slot=2|cap_len=195|data_off_in_cap=130|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=0|cap_len=381|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=1|cap_len=381|data_off_in_cap=127|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=127|slot=2|cap_len=381|data_off_in_cap=254|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=0|cap_len=384|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=1|cap_len=384|data_off_in_cap=128|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=128|slot=2|cap_len=384|data_off_in_cap=256|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=0|cap_len=765|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=1|cap_len=765|data_off_in_cap=255|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=255|slot=2|cap_len=765|data_off_in_cap=510|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=0|cap_len=768|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=1|cap_len=768|data_off_in_cap=256|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=256|slot=2|cap_len=768|data_off_in_cap=512|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=0|cap_len=3000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=1|cap_len=3000|data_off_in_cap=1000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1000|slot=2|cap_len=3000|data_off_in_cap=2000|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=0|cap_len=4504|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=1|cap_len=4504|data_off_in_cap=1500|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1500|slot=2|cap_len=4504|data_off_in_cap=3000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2047|slot=0|cap_len=6144|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=1|cap_len=6144|data_off_in_cap=2047|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2047|slot=2|cap_len=6144|data_off_in_cap=4094|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2048|slot=0|cap_len=6144|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=1|cap_len=6144|data_off_in_cap=2048|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2048|slot=2|cap_len=6144|data_off_in_cap=4096|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=0|cap_len=12288|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=1|cap_len=12288|data_off_in_cap=4095|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4095|slot=2|cap_len=12288|data_off_in_cap=8190|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4096|slot=0|cap_len=12288|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=1|cap_len=12288|data_off_in_cap=4096|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4096|slot=2|cap_len=12288|data_off_in_cap=8192|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=0|cap_len=12304|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=1|cap_len=12304|data_off_in_cap=4097|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4097|slot=2|cap_len=12304|data_off_in_cap=8194|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=0|cap_len=15008|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=1|cap_len=15008|data_off_in_cap=5000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=2|cap_len=15008|data_off_in_cap=10000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=0|cap_len=49216|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=1|cap_len=49216|data_off_in_cap=16401|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=2|cap_len=49216|data_off_in_cap=32786|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=0|cap_len=300544|data_off_in_cap=208|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=1|cap_len=300544|data_off_in_cap=100208|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=2|cap_len=300544|data_off_in_cap=200208|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=1|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=1|cap_len=128|data_off_in_cap=64|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=0|cap_len=1024|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=8|cap_len=1024|data_off_in_cap=512|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=16|size=64|slot=15|cap_len=1024|data_off_in_cap=960|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=0|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=32|cap_len=4096|data_off_in_cap=2048|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=64|size=64|slot=63|cap_len=4096|data_off_in_cap=4032|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=1|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=0|cap_len=4608|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=18|cap_len=4608|data_off_in_cap=2304|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=36|size=128|slot=35|cap_len=4608|data_off_in_cap=4480|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+FRAG|pool=8x128|append 300 bytes over a chain, linearize, compare|ok
+FRAG|pool=8x128|append one byte past the tailroom of the last fragment|FAIL
+PATH|net_buf_alloc|size=100|cap_len=300|data_off_in_cap=0
+PATH|net_buf_reserve 20|size=100|cap_len=300|data_off_in_cap=20
+PATH|net_buf_clone|size=100|cap_len=300|data_off_in_cap=120|same_bytes=1
+PATH|net_buf_alloc_len 10|size=100|cap_len=300|data_off_in_cap=0|buf_size=100
+PATH|net_buf_alloc_with_data, external array of 512|size=64|cap_len=512|data_off_in_cap=0
+DONE|sens
+PROGRAM|sens_R25|qemu_riscv64cheri_zcheripurecap|SPEED_OPTIMIZATIONS|per_buffer_bounds
+OPTFLAG|SPEED_OPTIMIZATIONS|per_buffer_bounds| -O2
+SIZE|SPEED_OPTIMIZATIONS|per_buffer_bounds|text=85104|data=42224|bss=619952
+FUNC|SPEED_OPTIMIZATIONS|per_buffer_bounds|fixed_data_alloc|bytes=0000000000000070|instructions=0|bounds_instructions=1
+MODE|per_buffer_bounds
+SENS|count=3|size=1|slot=0|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=1|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=2|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=0|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=1|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=2|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=0|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=1|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=2|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=0|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=1|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=2|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=0|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=1|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=2|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=0|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=1|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=2|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=1|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=2|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=0|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=1|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=2|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=0|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=1|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=2|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=1|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=2|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=0|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=1|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=2|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=0|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=1|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=2|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=0|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=1|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=2|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=0|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=1|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=2|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=0|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=1|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=2|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=0|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=1|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=2|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=0|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=1|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=2|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=0|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=1|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=2|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=0|cap_len=4104|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=1|cap_len=4104|data_off_in_cap=1|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4097|slot=2|cap_len=4104|data_off_in_cap=2|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=0|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=1|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=2|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16385|slot=0|cap_len=16416|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=1|cap_len=16416|data_off_in_cap=17|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=2|cap_len=16416|data_off_in_cap=18|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=0|cap_len=100096|data_off_in_cap=80|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=1|cap_len=100224|data_off_in_cap=112|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=2|cap_len=100096|data_off_in_cap=16|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=1|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=1|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=8|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=15|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=32|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=63|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=1|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=18|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=35|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+FRAG|pool=8x128|append 300 bytes over a chain, linearize, compare|ok
+FRAG|pool=8x128|append one byte past the tailroom of the last fragment|trap
+PATH|net_buf_alloc|size=100|cap_len=100|data_off_in_cap=0
+PATH|net_buf_reserve 20|size=100|cap_len=100|data_off_in_cap=20
+PATH|net_buf_clone|size=100|cap_len=100|data_off_in_cap=20|same_bytes=1
+PATH|net_buf_alloc_len 10|size=100|cap_len=100|data_off_in_cap=0|buf_size=100
+PATH|net_buf_alloc_with_data, external array of 512|size=64|cap_len=512|data_off_in_cap=0
+DONE|sens
+PROGRAM|sens_R25|qemu_riscv64cheri_zcheripurecap|DEBUG_OPTIMIZATIONS|as_is
+OPTFLAG|DEBUG_OPTIMIZATIONS|as_is| -Og
+SIZE|DEBUG_OPTIMIZATIONS|as_is|text=85340|data=42224|bss=619952
+FUNC|DEBUG_OPTIMIZATIONS|as_is|fixed_data_alloc|bytes=000000000000006c|instructions=0|bounds_instructions=0
+MODE|as_is
+SENS|count=3|size=1|slot=0|cap_len=3|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=1|cap_len=3|data_off_in_cap=1|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1|slot=2|cap_len=3|data_off_in_cap=2|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=0|cap_len=21|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=1|cap_len=21|data_off_in_cap=7|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=7|slot=2|cap_len=21|data_off_in_cap=14|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=0|cap_len=24|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=1|cap_len=24|data_off_in_cap=8|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=8|slot=2|cap_len=24|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=0|cap_len=27|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=1|cap_len=27|data_off_in_cap=9|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=9|slot=2|cap_len=27|data_off_in_cap=18|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=0|cap_len=48|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=1|cap_len=48|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16|slot=2|cap_len=48|data_off_in_cap=32|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=0|cap_len=189|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=1|cap_len=189|data_off_in_cap=63|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=63|slot=2|cap_len=189|data_off_in_cap=126|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=0|cap_len=192|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=1|cap_len=192|data_off_in_cap=64|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=64|slot=2|cap_len=192|data_off_in_cap=128|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=0|cap_len=195|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=1|cap_len=195|data_off_in_cap=65|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=65|slot=2|cap_len=195|data_off_in_cap=130|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=0|cap_len=381|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=1|cap_len=381|data_off_in_cap=127|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=127|slot=2|cap_len=381|data_off_in_cap=254|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=0|cap_len=384|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=1|cap_len=384|data_off_in_cap=128|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=128|slot=2|cap_len=384|data_off_in_cap=256|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=0|cap_len=765|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=1|cap_len=765|data_off_in_cap=255|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=255|slot=2|cap_len=765|data_off_in_cap=510|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=0|cap_len=768|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=1|cap_len=768|data_off_in_cap=256|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=256|slot=2|cap_len=768|data_off_in_cap=512|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=0|cap_len=3000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=1|cap_len=3000|data_off_in_cap=1000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1000|slot=2|cap_len=3000|data_off_in_cap=2000|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=0|cap_len=4504|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=1|cap_len=4504|data_off_in_cap=1500|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=1500|slot=2|cap_len=4504|data_off_in_cap=3000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2047|slot=0|cap_len=6144|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=1|cap_len=6144|data_off_in_cap=2047|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2047|slot=2|cap_len=6144|data_off_in_cap=4094|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2048|slot=0|cap_len=6144|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=1|cap_len=6144|data_off_in_cap=2048|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=2048|slot=2|cap_len=6144|data_off_in_cap=4096|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=0|cap_len=12288|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=1|cap_len=12288|data_off_in_cap=4095|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4095|slot=2|cap_len=12288|data_off_in_cap=8190|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4096|slot=0|cap_len=12288|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=1|cap_len=12288|data_off_in_cap=4096|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4096|slot=2|cap_len=12288|data_off_in_cap=8192|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=0|cap_len=12304|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=1|cap_len=12304|data_off_in_cap=4097|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4097|slot=2|cap_len=12304|data_off_in_cap=8194|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=0|cap_len=15008|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=1|cap_len=15008|data_off_in_cap=5000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=2|cap_len=15008|data_off_in_cap=10000|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=0|cap_len=49216|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=1|cap_len=49216|data_off_in_cap=16401|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=2|cap_len=49216|data_off_in_cap=32786|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=0|cap_len=300544|data_off_in_cap=464|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=1|cap_len=300544|data_off_in_cap=100464|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=2|cap_len=300544|data_off_in_cap=200464|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=1|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=1|cap_len=128|data_off_in_cap=64|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=0|cap_len=1024|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=8|cap_len=1024|data_off_in_cap=512|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=16|size=64|slot=15|cap_len=1024|data_off_in_cap=960|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=0|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=32|cap_len=4096|data_off_in_cap=2048|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=64|size=64|slot=63|cap_len=4096|data_off_in_cap=4032|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=1|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=0|cap_len=4608|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=18|cap_len=4608|data_off_in_cap=2304|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=36|size=128|slot=35|cap_len=4608|data_off_in_cap=4480|L1=ok|L2=ok|L3=ok|V1=trap|V2=no trap|V3=trap|reuse_exact=0 of 3|cause=1c:10004
+FRAG|pool=8x128|append 300 bytes over a chain, linearize, compare|ok
+FRAG|pool=8x128|append one byte past the tailroom of the last fragment|FAIL
+PATH|net_buf_alloc|size=100|cap_len=300|data_off_in_cap=0
+PATH|net_buf_reserve 20|size=100|cap_len=300|data_off_in_cap=20
+PATH|net_buf_clone|size=100|cap_len=300|data_off_in_cap=120|same_bytes=1
+PATH|net_buf_alloc_len 10|size=100|cap_len=300|data_off_in_cap=0|buf_size=100
+PATH|net_buf_alloc_with_data, external array of 512|size=64|cap_len=512|data_off_in_cap=0
+DONE|sens
+PROGRAM|sens_R25|qemu_riscv64cheri_zcheripurecap|DEBUG_OPTIMIZATIONS|per_buffer_bounds
+OPTFLAG|DEBUG_OPTIMIZATIONS|per_buffer_bounds| -Og
+SIZE|DEBUG_OPTIMIZATIONS|per_buffer_bounds|text=85356|data=42224|bss=619952
+FUNC|DEBUG_OPTIMIZATIONS|per_buffer_bounds|fixed_data_alloc|bytes=0000000000000070|instructions=0|bounds_instructions=1
+MODE|per_buffer_bounds
+SENS|count=3|size=1|slot=0|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=1|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1|slot=2|cap_len=1|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=0|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=1|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=7|slot=2|cap_len=7|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=0|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=1|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=8|slot=2|cap_len=8|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=0|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=1|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=9|slot=2|cap_len=9|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=0|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=1|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16|slot=2|cap_len=16|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=0|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=1|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=63|slot=2|cap_len=63|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=1|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=64|slot=2|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=0|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=1|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=65|slot=2|cap_len=65|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=0|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=1|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=127|slot=2|cap_len=127|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=1|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=128|slot=2|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=0|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=1|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=255|slot=2|cap_len=255|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=0|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=1|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=256|slot=2|cap_len=256|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=0|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=1|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1000|slot=2|cap_len=1000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=0|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=1|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=1500|slot=2|cap_len=1500|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=0|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=1|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2047|slot=2|cap_len=2047|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=0|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=1|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=2048|slot=2|cap_len=2048|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=0|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=1|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4095|slot=2|cap_len=4095|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=0|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=1|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4096|slot=2|cap_len=4096|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=0|cap_len=4104|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=no trap|V2=trap|V3=no trap|reuse_exact=0 of 3|cause=1c:10004
+SENS|count=3|size=4097|slot=1|cap_len=4104|data_off_in_cap=1|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=4097|slot=2|cap_len=4104|data_off_in_cap=2|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=5000|slot=0|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=1|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=5000|slot=2|cap_len=5000|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=3|size=16385|slot=0|cap_len=16416|data_off_in_cap=16|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=1|cap_len=16416|data_off_in_cap=17|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=16385|slot=2|cap_len=16416|data_off_in_cap=18|L1=ok|L2=ok|L3=ok|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=0|cap_len=100096|data_off_in_cap=80|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=1|cap_len=100224|data_off_in_cap=112|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=3|size=100000|slot=2|cap_len=100096|data_off_in_cap=16|L1=FAIL|L2=FAIL|L3=FAIL|V1=no trap|V2=no trap|V3=no trap|reuse_exact=0 of 3|cause=0:0
+SENS|count=1|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=2|size=64|slot=1|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=8|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=16|size=64|slot=15|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=0|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=32|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=64|size=64|slot=63|cap_len=64|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=1|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=0|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=18|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+SENS|count=36|size=128|slot=35|cap_len=128|data_off_in_cap=0|L1=ok|L2=ok|L3=ok|V1=trap|V2=trap|V3=trap|reuse_exact=3 of 3|cause=1c:10004
+FRAG|pool=8x128|append 300 bytes over a chain, linearize, compare|ok
+FRAG|pool=8x128|append one byte past the tailroom of the last fragment|trap
+PATH|net_buf_alloc|size=100|cap_len=100|data_off_in_cap=0
+PATH|net_buf_reserve 20|size=100|cap_len=100|data_off_in_cap=20
+PATH|net_buf_clone|size=100|cap_len=100|data_off_in_cap=20|same_bytes=1
+PATH|net_buf_alloc_len 10|size=100|cap_len=100|data_off_in_cap=0|buf_size=100
+PATH|net_buf_alloc_with_data, external array of 512|size=64|cap_len=512|data_off_in_cap=0
+DONE|sens
+BUILD_FAIL|sens_R25|NO_OPTIMIZATIONS|as_is
+[42/129] Generating ../../../include/generated/libc/minimal/strerror_table.h
+[63/129] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strerror.c.obj
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=8192 -D__ZEPHYR__=1 -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I/tmp/b/zephyr/include/generated -I/home/user/zephyrproject/zephyr/soc/qemu/virt_riscv -I
+/tmp/b/zephyr/isr_tables.c:18:40: error: use of undeclared identifier '$x'
+/tmp/b/zephyr/isr_tables.c:18:43: error: use of undeclared identifier 'capmode'
+2 errors generated.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b
+BUILD_FAIL|sens_R25|NO_OPTIMIZATIONS|per_buffer_bounds
+[42/129] Generating ../../../include/generated/libc/minimal/strerror_table.h
+[65/129] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strerror.c.obj
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=8192 -D__ZEPHYR__=1 -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I/tmp/b/zephyr/include/generated -I/home/user/zephyrproject/zephyr/soc/qemu/virt_riscv -I
+/tmp/b/zephyr/isr_tables.c:18:40: error: use of undeclared identifier '$x'
+/tmp/b/zephyr/isr_tables.c:18:43: error: use of undeclared identifier 'capmode'
+2 errors generated.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b

@@ -1,0 +1,14 @@
+interface,requested,capability_length,bytes_before_object,bytes_after_object,inside,past_requested,past_capability,before,neighbour,neighbour_byte_changed,stale_read_after_free,reuse_same_address,stale_write_after_reuse,new_object_changed,trap_cause,bounds_cover,runs_identical,with_per_buffer_bounds
+k_malloc,100,128,16,12,no trap,no trap,trap,no trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same
+k_heap_alloc,100,112,0,12,no trap,no trap,trap,trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same
+k_heap_aligned_alloc,100,112,0,12,no trap,no trap,trap,trap,trap,0,n.a.,n.a.,n.a.,n.a.,1c:10004,object,yes,same
+sys_heap_alloc,100,112,0,12,no trap,no trap,trap,trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same
+k_mem_slab_alloc,128,128,0,0,no trap,trap,trap,trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same
+sys_mem_blocks_alloc,64,64,0,0,no trap,trap,trap,trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same
+net_buf fixed pool,64,256,0,192,no trap,no trap,trap,trap,no trap,1,no trap,1,no trap,1,1c:10004,whole area,yes,capability_length=64 past_requested=trap neighbour=trap before=trap
+net_buf variable pool,64,80,16,0,no trap,trap,trap,no trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same
+net_buf heap pool,64,96,32,0,no trap,trap,trap,no trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same
+ring_buf_put_claim,16,256,0,240,no trap,no trap,trap,trap,no trap,1,n.a.,n.a.,n.a.,n.a.,1c:10004,whole area,yes,same
+mpsc_pbuf_alloc,16,256,0,240,no trap,no trap,trap,trap,no trap,1,n.a.,n.a.,n.a.,n.a.,1c:10004,whole area,yes,same
+spsc_pbuf_alloc,32,256,20,204,no trap,no trap,trap,no trap,no trap,1,n.a.,n.a.,n.a.,n.a.,1c:10004,whole area,yes,same
+k_thread_stack_alloc,2048,2048,0,0,no trap,trap,trap,trap,trap,0,no trap,1,no trap,1,1c:10004,object,yes,same

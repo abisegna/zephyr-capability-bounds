@@ -1,0 +1,17 @@
+IMAGE|alloc_protect_R25|as_is|text=82536|data=37496|bss=742944
+ROUTINE|as_is|ring_buf_area_claim|bytes=96|instructions=24|set_bounds_instructions=0
+ROUTINE|as_is|mpsc_pbuf_alloc|bytes=576|instructions=144|set_bounds_instructions=2
+ROUTINE|as_is|spsc_pbuf_alloc|bytes=248|instructions=62|set_bounds_instructions=0
+ROUTINE|as_is|sys_mem_blocks_alloc_contiguous|bytes=0|instructions=0|set_bounds_instructions=0
+ROUTINE|as_is|sys_mem_blocks_alloc|bytes=164|instructions=41|set_bounds_instructions=0
+ROUTINE|as_is|alloc_blocks|bytes=96|instructions=24|set_bounds_instructions=2
+ROUTINE|as_is|fixed_data_alloc|bytes=108|instructions=27|set_bounds_instructions=0
+IMAGE|alloc_protect_R25|all_bounds|text=82584|data=37496|bss=742944
+ROUTINE|all_bounds|ring_buf_area_claim|bytes=100|instructions=25|set_bounds_instructions=1
+ROUTINE|all_bounds|mpsc_pbuf_alloc|bytes=588|instructions=147|set_bounds_instructions=3
+ROUTINE|all_bounds|spsc_pbuf_alloc|bytes=252|instructions=63|set_bounds_instructions=1
+ROUTINE|all_bounds|sys_mem_blocks_alloc_contiguous|bytes=0|instructions=0|set_bounds_instructions=0
+ROUTINE|all_bounds|sys_mem_blocks_alloc|bytes=164|instructions=41|set_bounds_instructions=0
+ROUTINE|all_bounds|alloc_blocks|bytes=108|instructions=27|set_bounds_instructions=2
+ROUTINE|all_bounds|fixed_data_alloc|bytes=112|instructions=28|set_bounds_instructions=1
+DONE|cost_R26

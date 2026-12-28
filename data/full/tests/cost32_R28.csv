@@ -1,0 +1,7 @@
+board,build,run,ring,mpsc,spsc,blocks1,blocks3
+qemu_riscv32cheri_zcheripurecap,as_is,1,161629,341587,198493,451587,391428
+qemu_riscv32cheri_zcheripurecap,as_is,2,161629,341587,198493,451587,391428
+qemu_riscv32cheri_zcheripurecap,as_is,3,161629,341587,198493,451587,391428
+qemu_riscv32cheri_zcheripurecap,all_bounds,1,164189,344147,199773,455427,395268
+qemu_riscv32cheri_zcheripurecap,all_bounds,2,164189,344147,199773,455427,395268
+qemu_riscv32cheri_zcheripurecap,all_bounds,3,164189,344147,199773,455427,395268

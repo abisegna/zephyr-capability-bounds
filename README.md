@@ -34,6 +34,7 @@ Each row gives a part of the paper, the files that hold its numbers, and the scr
 | Sec. 4.1 | how the advisories of the corpus were published and credited | `advisories.json`, `full/provenance.json` | `provenance.py` |
 | Sec. 5.4, Table 12 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
 | Sec. 5.4, Table 13; App. B, Table B1 | statements run in two builds, and their links to advisories | `full/tests/test_links.csv`, `full/tests/test_variants.csv`, `full/tests/tests_summary.json`, `full/executions.csv`, `full/tests/expectations_R9.csv`, `run/paired_R9.log`, `run/links_R9.log`, `run/samples/cases_R9/` | `run/paired_R9.sh`, `run/links_R9.sh` (*container*); `tests_register.py` |
+| Sec. 5.1, 5.5, 6; Online Resource 1, Sections S5 to S8 | experiments of 28 December 2026: allocation interfaces, vulnerable functions called unmodified, repetition of the labels, FreeRTOS | `full/tests/*_R25.*`, `*_R26.*`, `*_R27.*`, `*_R28.*`, `full/relabel/` | section 6 of this file; `r25_tex.py`, `r26_tex.py`, `r27_tex.py`, `r28_tex.py` |
 | Sec. 5.5, Tables 14 and 15 | cost of the defences on Cortex-M3 and RISC-V | `overhead/arm_rows.txt`, `overhead/riscv_rows.txt`, `overhead/app/` | `overhead/run_arm.sh`, `overhead/run_riscv.sh` (*container*); `overhead/table.py` |
 | Sec. 6 | which advisories have a second reading or an execution | `full/evidence_coverage.csv`, `full/subsets.csv` | `coverage.py`, `subsets.py` |
 | App. A, Table A1 | sensitivity grids | `full/scenarios_*.csv`, `full/tipping_points.csv`, `full/excluded30/scenarios_254_summary.json` | `scenarios.py`, `tipping.py`, `scenarios_254.py` |
@@ -112,6 +113,10 @@ Advisory text is data. Some advisories contain imperative sentences; no script e
 | `traffic_register.py` | `tests/traffic_runs.csv` and `tests/traffic_summary.csv`, from the logs of the protocol suites |
 | `figures/make_data.py`, `make_figures.py` | numbers and PDF of the figures |
 | `make_audit_sheets.py`, `audit_sample.py`, `audit_key.py`, `build_audit_packages.py`, `score_audit.py`, `freeze_ratings.py`, `test_score_audit.py` | the human audit (section 7) |
+| `r25_cases.py`, `r25_compare.py`, `r25_tables.py`, `r25_tex.py` | cases, tables and Section S5 of the supplement for the first group of experiments of 28 December |
+| `r26_tables.py`, `r26_tex.py` | tables and Section S6 of the supplement for the second group |
+| `relabel_agreement.py`, `r27_tables.py`, `r27_tex.py` | agreement between the three passes of the labels; tables and Section S7 of the supplement for the third group |
+| `r28_tables.py`, `r28_tex.py` | tables and Section S8 of the supplement for the fourth group |
 | `build_artifact.py`, `check_manifest.py` | this archive and its check |
 | `pilot_sample.py`, `presence.py` | without arguments: offline check of the two samples against the frozen list (part of `reproduce.sh`), writing `pilot/candidates_129.csv`, `presence_frame.csv`, `presence_in_corpus.csv`. With `download <new folder>` they repeat the downloads over the network into a new folder; they never overwrite a delivered file, and a missing input ends with exit code 2 |
 | `parse_cves.py`, `origin_age.py`, `stats.py`, `show.py` | first steps of the study; not part of `reproduce.sh` |
@@ -164,9 +169,79 @@ Each script in `cheri/run/` runs inside the container with the port mounted:
 
 Everything was observed on one emulated board. No hardware was used.
 
+### Experiments of 28 December 2026, first group (Online Resource 1, Section S5)
+
+The matrix of what was planned and what was executed, with failed and inconclusive runs, is `data/full/tests/experiments_R25.csv`. The selection criteria and the expectations were written before the runs: `data/full/tests/selection_R25.md`, `cases_R25.csv`, `expectations_R25.csv` (written by `scripts/r25_cases.py`).
+
+| Experiment | Runner in `cheri/run/` | Log in `cheri/run/` | Table in `data/full/tests/` |
+|---|---|---|---|
+| Bounds of 16 hand-out interfaces of the port | `census_R25.sh` | `census_R25.log` | `census_R25.csv` |
+| Protection of 13 interfaces by executed accesses, also after a free | `alloc_protect_R25.sh` | `alloc_protect_R25.log`; first attempt, stopped by a corrupted heap reference: `alloc_protect_R25_first.log` | `allocators_R25.csv`, `representability_R25.csv` |
+| Access reproduction for the 19 conditional fixed-pool advisories, 113 executions per build; the DNS function of the port (CVE-2026-1678) | `advisories_R25.sh` | `advisories_R25.log` | `executions_R25.csv`, `advisories_R25.csv`, `summary_R25.json` (`scripts/r25_compare.py`) |
+| The logging function of the port (CVE-2026-10682), a stack array (CVE-2026-19669), the CoAP function of the port (CVE-2026-18416) | `advisories2_R25.sh` | `advisories2_R25.log` (the CoAP image did not build), `advisories2b_R25.log` (second attempt) | `original_functions_R25.csv`, `screen_R25.csv` |
+| Per-buffer bounds over 27 pool geometries, 3 optimisation settings | `sens_R25.sh` | `sens_R25.log` | `sensitivity_R25.csv`, `fragments_R25.csv`, `alloc_paths_R25.csv` |
+| Size of the image and of the modified routine | `overhead_R25.sh` | `overhead_R25.log` | `overhead_R25.csv` |
+| Network buffers of FreeRTOS-Plus-TCP: dynamic and static scheme | `freertos_R25.sh` | `freertos_R25.log` | `freertos_R25.csv` |
+
+`scripts/r25_tables.py` writes the tables other than those of `r25_compare.py`. All runners use the pure-capability board in the emulator; `r25_lib.sh` holds the common steps. With the per-buffer bounds the programs are built with `-DNETBUF_CHERI_BOUNDS=1`.
+
+Three kinds of test are kept apart. Class A calls the vulnerable function of the source tree of the port, unmodified, with a crafted input (3 advisories). Class B repeats the access that the register documents, with the library operation, the pool geometry and the lengths of the register, on a pool defined in the test program (19 advisories; in 5 of them part of the geometry is a value chosen here, flagged `stand_in`). Class C exercises the mechanism only (1 advisory). A class B or C result is not a reproduction of the vulnerability.
+
+The FreeRTOS run compiles `portable/MemMang/heap_4.c` of `github.com/CTSRD-CHERI/FreeRTOS-Kernel`, branch `hmka2`, commit `4f7fde3`, unmodified (its SHA-256 is in the log), with three header files written for the purpose (`samples/freertos_netbuf_R25/src/shim/`), on the same emulated board; the static scheme repeats the buffer assignment of one driver of FreeRTOS-Plus-TCP. The FreeRTOS kernel and network stack are not built or run: mount a clone of that repository at `/freertos/FreeRTOS-Kernel` to repeat the run. The third group, below, builds and runs that system in full.
+
+### Experiments of 28 December 2026, second group (Online Resource 1, Section S6)
+
+Bounds for the three other interfaces without per-object bounds, the second pure-capability board of the port, and vulnerable functions of the port called unmodified in the integer and in the pure-capability build. What was planned and what was executed, with the attempts that failed: `data/full/tests/experiments_R26.csv`. The expected outcome of each input of the function tests was written before the runs: `expectations_R26.csv` (hash and time in `expectations_R26.sha256`). The screening of the 33 supported advisories that chose the functions: `screen_supported_R26.csv`.
+
+| Experiment | Runner in `cheri/run/` | Log in `cheri/run/` | Table in `data/full/tests/` |
+|---|---|---|---|
+| 13 interfaces, port as it is and with all the changes, 64-bit board; Zephyr suites of the changed libraries | `objbounds_R26.sh` | `objbounds_R26.log` (stopped by us during the second library suite), `objbounds_R26b.log` (the remaining suites) | `allocators_R26.csv`, `contiguous_R26.csv`, `suites_R26.csv` |
+| Size of the changed routines | `cost_R26.sh` | `cost_R26.log` | `cost_R26.csv` |
+| The same programs and suites on the 32-bit board, and the 27 pool geometries | `rv32_R26.sh` | `rv32_R26.log` | `allocators_R26.csv`, `suites_R26.csv`, `sensitivity_rv32_R26.csv`, `representability_rv32_R26.csv` |
+| Vulnerable functions of 7 advisories, 28 inputs, two builds | `orig_R26.sh`, `orig2_R26.sh`, `orig3_R26.sh` | `orig_R26.log`, `orig2_R26.log`, `orig3_R26.log` (every attempt is kept) | `original_functions_R26.csv` (all rows, with `valid_attempt`), `original_results_R26.csv` (one row per input, against the expectation), `original_sites_R26.csv` |
+
+`chain_R26_host.sh` starts the runners one after the other. `scripts/r26_tables.py` writes the tables and `r26_summary.json`; `scripts/r26_tex.py` writes Section S6 of the supplement and stops if a number of its text differs from the tables. The changes to the port are `cheri/patches/object-bounds-ring-pbuf-blocks_R26.patch` (ring buffer, the two packet buffers, the contiguous request of the block allocator), active with `-DOBJ_CHERI_BOUNDS=1`; they are not part of the pull request for the fixed pool. The test programs are `cheri/run/samples/adv_orig_*_R26`.
+
+### Experiments of 28 December 2026, third group (Online Resource 1, Section S7)
+
+Five checks of what the first two groups left open. What was planned and what was executed, with the attempts that failed or were not run: `data/full/tests/experiments_R27.csv`. The expectations were written before the runs: `data/full/tests/expectations_R27.md` and `expectations_R27.csv`, with the SHA-256 in `expectations_R27.sha256`.
+
+| Experiment | Runner | Log | Table |
+|---|---|---|---|
+| The labels of the 224 advisories produced two more times, by Claude Sonnet 5.6 and Claude Opus 5.6, from the same input and codebook and without the labels of the corpus | none (model passes; inputs and outputs in `data/full/relabel/`) | `data/full/relabel/sonnet/`, `data/full/relabel/opus/` | `data/full/relabel/agreement.csv`, `counts.csv`, `disagreements.csv`, `summary.json` (`scripts/relabel_agreement.py`) |
+| Executed cost of the changes of the second group, 2,000 repetitions, two boards | `cheri/run/cost_R27.sh` | `cost_R27.log` | `data/full/tests/cost_exec_R27.csv` |
+| The two packet-buffer suites that halt on the port as it is: halting tests, cause, and the remaining tests | `cheri/run/suites_R27.sh` | `suites_R27.log` | `suites_halts_R27.csv`, `suites_R27.csv` |
+| Vulnerable functions of 5 more advisories, 21 inputs, two builds (a sixth program, for CVE-2026-5067, was written and not run: `samples/adv_orig_ws_R27/NOTES.md`) | `cheri/run/orig_R27.sh` | `orig_R27.log`, `orig_tls_R27.log`, and for the first attempt of the TLS program `orig_tls_R27_attempt1.log`, `orig_tls_debug_R27.log`, `orig_tls_debug2_R27.log` | `original_results_R27.csv`, `original_functions_R27.csv`, `original_sites_R27.csv` |
+| FreeRTOS with CHERI built in full, network buffers of FreeRTOS-Plus-TCP | `cheri/run/freertos_build_R27.sh`, `freertos_R27.sh` | `freertos_R27.log`, `freertos_logs_R27/` (every build attempt) | `freertos_R27.csv`, `freertos_env_R27.csv` |
+
+`scripts/r27_tables.py` writes the tables and `r27_summary.json`; `scripts/r27_tex.py` writes Section S7 of the supplement and stops if a number of its text differs from the tables. The repetition of the labels is a repetition by models of the same family as the first pass: it measures how stable the labelling is, and it is not a human rating.
+
+The function tests use the programs `cheri/run/samples/adv_orig_*_R27/`, each with a `NOTES.md` on the function, the inputs and the settings that are ours. The TLS program needs the mbedTLS module of Zephyr at the revision of the manifest of the port (`5f889934`), mounted at `modules/crypto/mbedtls`; the module is not in the archive.
+
+The FreeRTOS run uses the image `ctsrd/cheri-sdk` (linux/amd64; digest, compiler and emulator versions and the commit of each source repository are in `freertos_R27.log`) and the sources of `github.com/CTSRD-CHERI` (cheribuild, FreeRTOS with its submodules, newlib, llvm-project for compiler-rt), which are not in the archive. The preparation done by hand is listed at the top of `freertos_build_R27.sh`. The test task and its build file are in `cheri/run/freertos_netbuf_R27/`; the only change to a third-party file is `cheri/patches/cheribuild_no_relax_R27.diff`, to the build tool. No source file of FreeRTOS is changed.
+
+### Experiments of 28 December 2026, fourth group (Online Resource 1, Section S8)
+
+Two runs that the third group left open, the cause of the three halting tests, and three more measurements. What was planned and what was executed, with the attempts that failed: `data/full/tests/experiments_R28.csv`. The expectations were written before the runs: `data/full/tests/expectations_R28.md`, with the SHA-256 in `expectations_R28.sha256`.
+
+| Experiment | Runner | Log | Table |
+|---|---|---|---|
+| Executed cost on the 32-bit board, three runs per build | `cheri/run/cost_R28.sh` | `cost_R28.log` | `data/full/tests/cost32_R28.csv` |
+| WebSocket upgrade of the HTTP server (CVE-2026-5067) called unmodified, with the stale stack bytes set by the test | `cheri/run/orig_R27.sh` with `PROGS=adv_orig_ws_R28:0,1 TAG=orig_ws_R28` | `orig_ws_R28.log` | `original_results_R28.csv` |
+| Cause of the three tests that halt on the port; the single-producer suite with a corrected copy of the stress framework | `cheri/run/suites_diag_R28.sh`, `suites_diag2_R28.sh` | `suites_diag_R28.log` (includes a build that failed), `suites_diag2_R28.log` | `suites_diag_R28.csv` |
+| Instructions executed by the five protocol suites in three builds, three runs each | `cheri/run/traffic_cost_R28.sh` (pilot of the counter: `plugin_pilot_R28.sh`) | `traffic_cost_R28.log`, `plugin_pilot_R28.log` | `traffic_cost_R28.csv`, `traffic_cost_summary_R28.csv` |
+| Random sequences of operations and random accesses on network buffers, three builds | `cheri/run/fuzz_R28.sh` | `fuzz_R28.log` | `fuzz_R28.csv` |
+| Static buffer scheme of FreeRTOS-Plus-TCP on CHERI FreeRTOS, as assigned and with one bounds call | `cheri/run/freertos_build_R28.sh`, `freertos_static_R28.sh` | `freertos_static_R28.log`, `freertos_logs_R28/`, and for the first attempt `freertos_static_R28_attempt1.log` | `freertos_static_R28.csv` |
+
+`scripts/r28_tables.py` writes the tables and `r28_summary.json`; `scripts/r28_tex.py` writes Section S8 of the supplement and stops if a number of its text differs from the tables.
+
+The WebSocket program is `cheri/run/samples/adv_orig_ws_R28/`; its `NOTES.md` says which precondition the test sets. The random-sequence program is `cheri/run/samples/netbuf_fuzz_R28/`, with a fixed seed. The corrected copy of the stress framework is made by `suites_diag2_R28.sh` inside the container and its difference from the file of the tree is printed in the log; the tree is not changed. The instruction counts come from the instruction-count plugin of the emulator and vary between runs of one image: the summary table gives the range next to each difference.
+
+The FreeRTOS test is in `cheri/run/freertos_static_R28/` and uses the container prepared for the third group. It compiles an unmodified copy of `BufferAllocation_1.c` of the stack together with the test, because the library of the demo is built with the dynamic scheme. In the first attempt the linker took the functions of the library and the image ran the dynamic scheme; the logs of that attempt are kept. The second attempt gives a suffix to the names of the static scheme, for the two files of the test only.
+
 ## 7. Review of the labels, and material for an independent re-rating
 
-The authors reviewed by hand the labels and the outcome of every advisory, without blinding (paper, Sections 4.2 and 6). No independent human rating exists, and the paper reports no agreement between raters.
+The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 4.2 and 6; Online Resource 1, Sections S5 to S8). No independent human rating exists, and the paper reports no agreement between raters.
 
 The material for a blind re-rating by two independent raters is delivered for whoever wants to repeat that step: `audit/PROTOCOL.md` (version 4; `PROTOCOL_HISTORY.md` keeps the earlier text) is the protocol, `audit/RATER_INSTRUCTIONS.md` what a rater receives, `audit_packages/coordinator/README.md` the procedure of the coordinator. The unit tests of the scoring use identifiers that start with `FAKE-` in a temporary folder; nothing fictitious is stored with the data.
 

@@ -1,0 +1,103 @@
+PROGRAM|adv_stack_R25|qemu_riscv64cheri_zcheripurecap|as_is|last array 4096 bytes|run 1
+PRE|array_bytes=128|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=2048|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=3072|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=3072|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=4096|stack_cap_len=4096|free_below_sp=4016|tag=1
+EXCLOG|bytes=2000000|lines=21380|synchronous=6889|interrupts=0
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x000000008000061c, tval:0x000000008001d0a8, desc=cheri_fault|function=vla
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bf90, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001be60, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bd30, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bc00, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bad0, desc=cheri_fault|function=_isr_wrapper
+EXCCOUNT|6888 cause:000000000000001c, epc:0x0000000080000068
+EXCCOUNT|1 cause:000000000000001c, epc:0x000000008000061c
+PROGRAM|adv_stack_R25|qemu_riscv64cheri_zcheripurecap|as_is|last array 4096 bytes|run 2
+PRE|array_bytes=128|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=2048|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=3072|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=3072|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=4096|stack_cap_len=4096|free_below_sp=4016|tag=1
+EXCLOG|bytes=2000000|lines=21380|synchronous=6889|interrupts=0
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x000000008000061c, tval:0x000000008001d0a8, desc=cheri_fault|function=vla
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bf90, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001be60, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bd30, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bc00, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001bad0, desc=cheri_fault|function=_isr_wrapper
+EXCCOUNT|6888 cause:000000000000001c, epc:0x0000000080000068
+EXCCOUNT|1 cause:000000000000001c, epc:0x000000008000061c
+PROGRAM|adv_stack_R25|qemu_riscv64cheri_zcheripurecap|as_is|last array 8192 bytes|run 1
+PRE|array_bytes=128|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=2048|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=3072|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=3072|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=8192|stack_cap_len=4096|free_below_sp=4016|tag=1
+EXCLOG|bytes=2000000|lines=21380|synchronous=6894|interrupts=0
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x000000008000061c, tval:0x000000008001d0a8, desc=cheri_fault|function=vla
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001af90, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001ae60, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001ad30, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001ac00, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001aad0, desc=cheri_fault|function=_isr_wrapper
+EXCCOUNT|6893 cause:000000000000001c, epc:0x0000000080000068
+EXCCOUNT|1 cause:000000000000001c, epc:0x000000008000061c
+PROGRAM|adv_stack_R25|qemu_riscv64cheri_zcheripurecap|as_is|last array 8192 bytes|run 2
+PRE|array_bytes=128|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=2048|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=3072|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=3072|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=8192|stack_cap_len=4096|free_below_sp=4016|tag=1
+EXCLOG|bytes=2000000|lines=21380|synchronous=6894|interrupts=0
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x000000008000061c, tval:0x000000008001d0a8, desc=cheri_fault|function=vla
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001af90, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001ae60, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001ad30, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001ac00, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008001aad0, desc=cheri_fault|function=_isr_wrapper
+EXCCOUNT|6893 cause:000000000000001c, epc:0x0000000080000068
+EXCCOUNT|1 cause:000000000000001c, epc:0x000000008000061c
+PROGRAM|adv_stack_R25|qemu_riscv64cheri_zcheripurecap|as_is|last array 65536 bytes|run 1
+PRE|array_bytes=128|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=2048|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=3072|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=3072|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=65536|stack_cap_len=4096|free_below_sp=4016|tag=1
+EXCLOG|bytes=2000000|lines=21380|synchronous=6894|interrupts=0
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x000000008000061c, tval:0x000000008001d078, desc=cheri_fault|function=vla
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000cf60, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000ce30, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000cd00, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000cbd0, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000caa0, desc=cheri_fault|function=_isr_wrapper
+EXCCOUNT|6893 cause:000000000000001c, epc:0x0000000080000068
+EXCCOUNT|1 cause:000000000000001c, epc:0x000000008000061c
+PROGRAM|adv_stack_R25|qemu_riscv64cheri_zcheripurecap|as_is|last array 65536 bytes|run 2
+PRE|array_bytes=128|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=2048|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=3072|stack_cap_len=4096|free_below_sp=4016|tag=1
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=3072|outcome=no trap|result=3|mcause=0|mtval2=0
+PRE|array_bytes=65536|stack_cap_len=4096|free_below_sp=4016|tag=1
+EXCLOG|bytes=2000000|lines=21380|synchronous=6894|interrupts=0
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x000000008000061c, tval:0x000000008001d078, desc=cheri_fault|function=vla
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000cf60, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000ce30, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000cd00, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000cbd0, desc=cheri_fault|function=_isr_wrapper
+EXC|riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x000000008000caa0, desc=cheri_fault|function=_isr_wrapper
+EXCCOUNT|6893 cause:000000000000001c, epc:0x0000000080000068
+EXCCOUNT|1 cause:000000000000001c, epc:0x000000008000061c
+DONE|stack_runner

@@ -1,0 +1,29 @@
+PROGRAM|adv_misc_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+SECTION|log_dynamic|sources=7|element=8|cap_base_off=0|cap_len=104|bytes_before_address=0
+LOG|CVE-2026-10682|log_filter_set|source_id=0|byte_offset=0|return=3|outcome=no trap|mcause=0|mtval=0|mtval2=0
+LOG|CVE-2026-10682|log_filter_set|source_id=-1|byte_offset=-8|return=-9999|outcome=trap|mcause=1c|mtval=880026b18|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-2|byte_offset=-16|return=-9999|outcome=trap|mcause=1c|mtval=880026b10|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-16|byte_offset=-128|return=-9999|outcome=trap|mcause=1c|mtval=880026aa0|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-256|byte_offset=-2048|return=-9999|outcome=trap|mcause=1c|mtval=880026320|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-4096|byte_offset=-32768|return=-9999|outcome=trap|mcause=1c|mtval=88001eb20|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-32768|byte_offset=-262144|return=-9999|outcome=trap|mcause=1c|mtval=87ffe6b20|mtval2=10000
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|mcause=0|mtval2=0
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|mcause=0|mtval2=0
+PROGRAM|adv_misc_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+SECTION|log_dynamic|sources=7|element=8|cap_base_off=0|cap_len=104|bytes_before_address=0
+LOG|CVE-2026-10682|log_filter_set|source_id=0|byte_offset=0|return=3|outcome=no trap|mcause=0|mtval=0|mtval2=0
+LOG|CVE-2026-10682|log_filter_set|source_id=-1|byte_offset=-8|return=-9999|outcome=trap|mcause=1c|mtval=880026b18|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-2|byte_offset=-16|return=-9999|outcome=trap|mcause=1c|mtval=880026b10|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-16|byte_offset=-128|return=-9999|outcome=trap|mcause=1c|mtval=880026aa0|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-256|byte_offset=-2048|return=-9999|outcome=trap|mcause=1c|mtval=880026320|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-4096|byte_offset=-32768|return=-9999|outcome=trap|mcause=1c|mtval=88001eb20|mtval2=10000
+LOG|CVE-2026-10682|log_filter_set|source_id=-32768|byte_offset=-262144|return=-9999|outcome=trap|mcause=1c|mtval=87ffe6b20|mtval2=10000
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=128|outcome=no trap|mcause=0|mtval2=0
+VLA|CVE-2026-19669|stack of 4096 bytes|array_bytes=2048|outcome=no trap|mcause=0|mtval2=0
+BUILD_FAIL|adv_coap_R25
+[45/160] Generating ../../../include/generated/libc/minimal/strerror_table.h
+[66/160] Building C object zephyr/lib/libc/minimal/CMakeFiles/lib__libc__minimal.dir/source/string/strerror.c.obj
+/opt/cheri/llvm-cheri-codasip/build/bin/clang --target=riscv64-unknown-elf -DKERNEL -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR_SUPERVISOR__ -D__ZEPHYR__=1 -I/tmp/b/zephyr/include/generated/zephyr -I/home/user/zephyrproject/zephyr/include -I/tmp/b/zephyr/include/generated -I/home/user/zephyrproject/zephyr/s
+/home/user/zephyrproject/zephyr/drivers/serial/uart_pipe.c:25:2: error: use of undeclared identifier '__device_dts_ord_DT_CHOSEN_zephyr_uart_pipe_ORD'
+1 error generated.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b

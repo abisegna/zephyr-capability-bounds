@@ -1,0 +1,10 @@
+PROGRAM|adv_coap_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+LAYOUT|struct coap_option|size=16|value_offset=3|value_size=12|bytes_after_value=1
+COAP|CVE-2026-18416|coap_well_known_core_get|query_bytes=11|bytes_read_past_value=0|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0
+COAP|CVE-2026-18416|coap_well_known_core_get|query_bytes=12|bytes_read_past_value=1|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0
+DONE|coap
+PROGRAM|adv_coap_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+LAYOUT|struct coap_option|size=16|value_offset=3|value_size=12|bytes_after_value=1
+COAP|CVE-2026-18416|coap_well_known_core_get|query_bytes=11|bytes_read_past_value=0|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0
+COAP|CVE-2026-18416|coap_well_known_core_get|query_bytes=12|bytes_read_past_value=1|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0
+DONE|coap

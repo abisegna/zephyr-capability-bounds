@@ -1,0 +1,13 @@
+cve,function,case,kind,board,run,input,abi,return,outcome,mcause,mtval,mtval2,mepc,key_len,sha1_input_len
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B1,benign,qemu_riscv64cheri,run 1,"key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside",integer,-9,no trap,0,0,0,0,24,60
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B2,benign,qemu_riscv64cheri,run 1,"key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside",integer,-9,no trap,0,0,0,0,31,67
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B1,benign,qemu_riscv64cheri,run 2,"key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside",integer,-9,no trap,0,0,0,0,24,60
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B2,benign,qemu_riscv64cheri,run 2,"key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside",integer,-9,no trap,0,0,0,0,31,67
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B1,benign,qemu_riscv64cheri_zcheripurecap,run 1,"key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside",purecap,-9,no trap,0,0,0,0,24,60
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B2,benign,qemu_riscv64cheri_zcheripurecap,run 1,"key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside",purecap,-9,no trap,0,0,0,0,31,67
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B1,benign,qemu_riscv64cheri_zcheripurecap,run 2,"key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside",purecap,-9,no trap,0,0,0,0,24,60
+CVE-2026-5067,handle_http1_to_websocket_upgrade,B2,benign,qemu_riscv64cheri_zcheripurecap,run 2,"key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside",purecap,-9,no trap,0,0,0,0,31,67
+CVE-2026-5067,handle_http1_to_websocket_upgrade,C1,crafted,qemu_riscv64cheri,run 1,"key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68",integer,-9999,trap,2,ffffffff,0,31314234,32,105
+CVE-2026-5067,handle_http1_to_websocket_upgrade,C1,crafted,qemu_riscv64cheri,run 2,"key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68",integer,-9999,trap,2,ffffffff,0,31314234,32,105
+CVE-2026-5067,handle_http1_to_websocket_upgrade,C1,crafted,qemu_riscv64cheri_zcheripurecap,run 1,"key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68",purecap,-9999,trap,1c,8003d720,10004,80002aa8,32,-1
+CVE-2026-5067,handle_http1_to_websocket_upgrade,C1,crafted,qemu_riscv64cheri_zcheripurecap,run 2,"key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68",purecap,-9999,trap,1c,8003d720,10004,80002aa8,32,-1

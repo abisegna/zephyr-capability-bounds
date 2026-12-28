@@ -1,0 +1,13 @@
+optimisation,build,test,outcome
+SIZE_OPTIMIZATIONS,as_is,"append 300 bytes over a chain, linearize, compare",ok
+SIZE_OPTIMIZATIONS,as_is,append one byte past the tailroom of the last fragment,no trap
+SIZE_OPTIMIZATIONS,per_buffer_bounds,"append 300 bytes over a chain, linearize, compare",ok
+SIZE_OPTIMIZATIONS,per_buffer_bounds,append one byte past the tailroom of the last fragment,trap
+SPEED_OPTIMIZATIONS,as_is,"append 300 bytes over a chain, linearize, compare",ok
+SPEED_OPTIMIZATIONS,as_is,append one byte past the tailroom of the last fragment,no trap
+SPEED_OPTIMIZATIONS,per_buffer_bounds,"append 300 bytes over a chain, linearize, compare",ok
+SPEED_OPTIMIZATIONS,per_buffer_bounds,append one byte past the tailroom of the last fragment,trap
+DEBUG_OPTIMIZATIONS,as_is,"append 300 bytes over a chain, linearize, compare",ok
+DEBUG_OPTIMIZATIONS,as_is,append one byte past the tailroom of the last fragment,no trap
+DEBUG_OPTIMIZATIONS,per_buffer_bounds,"append 300 bytes over a chain, linearize, compare",ok
+DEBUG_OPTIMIZATIONS,per_buffer_bounds,append one byte past the tailroom of the last fragment,trap

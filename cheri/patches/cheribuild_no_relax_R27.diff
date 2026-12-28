@@ -1,0 +1,13 @@
+diff --git a/pycheribuild/config/compilation_targets.py b/pycheribuild/config/compilation_targets.py
+index b623f4e..903f729 100644
+--- a/pycheribuild/config/compilation_targets.py
++++ b/pycheribuild/config/compilation_targets.py
+@@ -275,7 +275,7 @@ class _ClangBasedTargetInfo(TargetInfo, ABC):
+             # Use the insane RISC-V arch string to enable CHERI
+             result.append("-march=" + cls.get_riscv_arch_string(xtarget, softfloat=softfloat))
+             result.append("-mabi=" + cls.get_riscv_abi(xtarget, softfloat=softfloat))
+-            result.append("-mrelax" if _linker_supports_riscv_relaxations(instance.linker, config) else "-mno-relax")
++            result.append("-mno-relax")
+ 
+             softfloat = not config.riscv_baremetal_hardfloat
+ 

@@ -1,0 +1,22 @@
+cve,function,program,boot,case,kind,input,object,expected_purecap,expected_integer,basis
+CVE-2026-10684,print_coredump_hdr,adv_orig_coredump_R27,every,B1,benign,tgt_code=4,coredump_target_code2str[7] pointers,no trap,no trap,index inside the table
+CVE-2026-10684,print_coredump_hdr,adv_orig_coredump_R27,every,B2,benign,tgt_code=6,coredump_target_code2str[7] pointers,no trap,no trap,last element
+CVE-2026-10684,print_coredump_hdr,adv_orig_coredump_R27,CRAFT=1,C1,crafted,tgt_code=7,coredump_target_code2str[7] pointers,trap,no prediction,one pointer past; the value read is then printed as a string
+CVE-2026-10684,print_coredump_hdr,adv_orig_coredump_R27,CRAFT=2,C2,crafted,tgt_code=64,coredump_target_code2str[7] pointers,trap,no prediction,as C1
+CVE-2026-10684,print_coredump_hdr,adv_orig_coredump_R27,CRAFT=3,C3,crafted,tgt_code=65535,coredump_target_code2str[7] pointers,trap,no prediction,as C1
+CVE-2026-12634,settings_nvs_load,adv_orig_settings_R27,every,B1,benign,stored name of 3 bytes,char name[74] on the stack,no trap,no trap,NUL written at name[3]
+CVE-2026-12634,settings_nvs_load,adv_orig_settings_R27,every,B2,benign,stored name of 73 bytes,char name[74] on the stack,no trap,no trap,NUL written at the last byte
+CVE-2026-12634,settings_nvs_load,adv_orig_settings_R27,CRAFT=1,C1,crafted,stored name of 74 bytes,char name[74] on the stack,trap,no trap,NUL written one byte past
+CVE-2026-12634,settings_nvs_load,adv_orig_settings_R27,CRAFT=2,C2,crafted,stored name of 100 bytes,char name[74] on the stack,trap,no prediction,NUL written at offset 100; may hit a saved register
+CVE-2026-19577,net_route_packet,adv_orig_route_R27,every,B1,benign,"next hop with link-layer address, index 0","net_neighbor_lladdr[8], 72 bytes",no trap,no trap,element inside the table
+CVE-2026-19577,net_route_packet,adv_orig_route_R27,every,B2,benign,"next hop with link-layer address, index 1","net_neighbor_lladdr[8], 72 bytes",no trap,no trap,element inside the table
+CVE-2026-19577,net_route_packet,adv_orig_route_R27,every,C1,crafted,"next hop without link-layer address, index 255","net_neighbor_lladdr[8], 72 bytes",trap,no trap,"element 255, read 2,224 bytes past the end"
+CVE-2026-110173,ec_host_cmd_log_request,adv_orig_echc_R27,every,B1,benign,"data_len=8, 16 bytes received",hc_rx_buffer[256],no trap,no trap,dump inside the buffer
+CVE-2026-110173,ec_host_cmd_log_request,adv_orig_echc_R27,every,B2,benign,"data_len=248, 256 bytes received",hc_rx_buffer[256],no trap,no trap,dump ends at the last byte
+CVE-2026-110173,ec_host_cmd_log_request,adv_orig_echc_R27,CRAFT=1,C1,crafted,"data_len=249, 8 bytes received",hc_rx_buffer[256],trap,no trap,1 byte read past the end
+CVE-2026-110173,ec_host_cmd_log_request,adv_orig_echc_R27,CRAFT=2,C2,crafted,"data_len=512, 8 bytes received",hc_rx_buffer[256],trap,no trap,264 bytes read past the end
+CVE-2026-110173,ec_host_cmd_log_request,adv_orig_echc_R27,CRAFT=3,C3,crafted,"data_len=0xFFF8, 8 bytes received",hc_rx_buffer[256],trap,no trap,"3,840 bytes read past the end (length field of the log truncated to 12 bits)"
+CVE-2026-5066,tls_session_restore,adv_orig_tls_R27,every,B1,benign,connect with addrlen=8,"struct sockaddr peer_addr on the stack, 8 bytes",no trap,no trap,copy inside the object
+CVE-2026-5066,tls_session_restore,adv_orig_tls_R27,CRAFT=1,C1,crafted,connect with addrlen=9,"struct sockaddr peer_addr on the stack, 8 bytes",trap,no trap,1 byte written past the end
+CVE-2026-5066,tls_session_restore,adv_orig_tls_R27,CRAFT=2,C2,crafted,connect with addrlen=16,"struct sockaddr peer_addr on the stack, 8 bytes",trap,no prediction,8 bytes written past the end
+CVE-2026-5066,tls_session_restore,adv_orig_tls_R27,CRAFT=3,C3,crafted,connect with addrlen=64,"struct sockaddr peer_addr on the stack, 8 bytes",trap,no prediction,56 bytes written past the end

@@ -1,0 +1,41 @@
+id,cve,pool,count,size,geometry,kind,offset,length,documented_as,note
+r25-01,CVE-2026-79982,p3x64,3,64,register,W_ADD,0,70,min,70-byte event into a 64-byte buffer
+r25-02,CVE-2026-79982,p3x64,3,64,register,W_ADD,0,255,max,largest event; the buffer size of the source is configuration dependent
+r25-03,CVE-2026-115858,p_att,3,69,stand_in,W_ADD,65,8,min,4 bytes past the end (two values); buffer size chosen here
+r25-04,CVE-2026-115858,p_att,3,69,stand_in,W_ADD,65,44,max,40 bytes past the end; number of values chosen here
+r25-05,CVE-2026-114592,p_isotp,4,56,kconfig_default,W_ADD,0,57,min,1 byte past a 56-byte fragment
+r25-06,CVE-2026-114592,p_isotp,4,56,kconfig_default,W_ADD,0,63,max,63-byte frame into a 56-byte fragment
+r25-07,CVE-2026-112926,p_cmd,2,71,stand_in,W_ADD,0,72,min,1 byte past a 71-byte buffer; buffer count chosen here
+r25-08,CVE-2026-112926,p_cmd,2,71,stand_in,W_ADD,0,252,max,252 bytes into a 71-byte buffer
+r25-09,CVE-2026-1678,p_qname,2,255,register,W_ADD,200,155,min,100 bytes past a 255-byte buffer
+r25-10,CVE-2026-1678,p_qname,2,255,register,W_ADD,200,255,max,200 bytes past a 255-byte buffer
+r25-11,CVE-2026-82962,p_rx,36,128,register,W_PUSH,0,14,min,14 bytes before the data
+r25-12,CVE-2026-82962,p_rx,36,128,register,W_PUSH,0,18,max,18 bytes before the data
+r25-13,CVE-2026-75084,p_rx,36,128,register,W_STORE,0,129,min,1 byte past a 128-byte fragment
+r25-14,CVE-2026-75084,p_rx,36,128,register,W_STORE,0,255,max,127 bytes past a 128-byte fragment
+r25-15,CVE-2026-75083,p_rx,36,128,register,W_STORE,0,129,min,1 byte past a 128-byte fragment; the register read is not executed
+r25-16,CVE-2026-75083,p_rx,36,128,register,W_STORE,0,255,max,127 bytes past a 128-byte fragment; the register read is not executed
+r25-17,CVE-2026-10652,p_msg,2,512,register,R_FWD,100,6,min,6 bytes past a 100-byte message
+r25-18,CVE-2026-10652,p_msg,2,512,register,R_FWD,100,64,max,64 bytes past a 100-byte message
+r25-19,CVE-2026-10652,p_msg,2,512,register,R_FWD,500,64,max,64 bytes past a 500-byte message
+r25-20,CVE-2026-19186,p_rx,36,128,register,R_FWD,64,300,max,read of 300 bytes past the received data
+r25-21,CVE-2026-19186,p_rx,36,128,register,W_STORE,64,240,min,write of 240 bytes in place past the received data
+r25-22,CVE-2026-19186,p_rx,36,128,register,W_STORE,64,255,max,write of 255 bytes in place past the received data
+r25-23,CVE-2026-19673,p_rx,36,128,register,R_FWD,14,4,min,bytes 14 to 17 of a shorter frame
+r25-24,CVE-2026-19673,p_rx,36,128,register,R_FWD,18,65516,max,window of about 64 KB after the length underflow
+r25-25,CVE-2026-10680,p_acl,6,77,stand_in,R_FWD,64,2,min,one option header past the received data; pool geometry chosen here
+r25-26,CVE-2026-10680,p_acl,6,77,stand_in,R_FWD,64,65532,max,walk of the underflowed length
+r25-27,CVE-2026-18747,p_smp,4,384,register,R_FWD,0,7,min,the 7-byte trigger
+r25-28,CVE-2026-18747,p_smp,4,384,register,R_FWD,7,300,mid,staged length inside the buffer
+r25-29,CVE-2026-18747,p_smp,4,384,register,R_FWD,7,65528,max,window of about 65 KB
+r25-30,CVE-2026-16514,p_rx,36,128,register,R_FWD,64,8,min,one 8-byte path entry past the received data
+r25-31,CVE-2026-16514,p_rx,36,128,register,R_FWD,64,2048,max,about 2 KB past the received data
+r25-32,CVE-2026-90832,p_evt,10,68,kconfig_default,R_FWD,8,32,min,declared length inside the buffer; per-buffer overhead of the source not added
+r25-33,CVE-2026-90832,p_evt,10,68,kconfig_default,R_FWD,8,255,max,declared length of 255 bytes
+r25-34,CVE-2026-77685,p_acl,6,77,stand_in,W_ADD,70,15,max,8 bytes past the tailroom; pool geometry chosen here
+r25-35,CVE-2026-77685,p_acl,6,77,stand_in,R_FWD,0,255,max,read of 255 bytes from the receive buffer; pool geometry chosen here
+r25-36,CVE-2026-87040,p_acl,6,77,stand_in,W_STORE,0,78,min,1 byte past the buffer; the source read is not executed; pool geometry chosen here
+r25-37,CVE-2026-87040,p_acl,6,77,stand_in,W_STORE,0,305,max,228 bytes past the buffer; the source read is not executed
+r25-38,CVE-2026-16512,p_rx,36,128,register,R_FWD,64,1,min,1 byte past the received data
+r25-39,CVE-2026-16512,p_rx,36,128,register,R_FWD,64,40,max,40 bytes past the received data
+r25-40,CVE-2026-5068,p3x64,3,64,register,W_HDR,0,2,max,2 bytes past user data of size 0 in the buffer header

@@ -1,0 +1,336 @@
+{
+ "cost32": {
+  "difference_cycles": {
+   "blocks1": 3840,
+   "blocks3": 3840,
+   "mpsc": 2560,
+   "ring": 2560,
+   "spsc": 1280
+  },
+  "equal_to_R27": true,
+  "identical": true,
+  "instructions": {
+   "blocks1": 3,
+   "blocks3": 3,
+   "mpsc": 2,
+   "ring": 2,
+   "spsc": 1
+  },
+  "runs_per_build": 3
+ },
+ "diag": {
+  "array": "test_spsc_pbuf_test_stress._ctx_data",
+  "array_bytes": 96,
+  "element_bytes": 48,
+  "elements": 2,
+  "extra_info_build": "failed (arch/riscv/core/isr.S does not assemble with CONFIG_EXTRA_EXCEPTION_INFO)",
+  "fixed_pass": 11,
+  "fixed_runs": 3,
+  "integer_pass": 3,
+  "mpsc_address_low_bits": "0x80032284 and 0x80032274: multiples of 4, not of 16 (suites_R27.log)",
+  "read_in_symbol": "test_spsc_pbuf_test_stress._ctx_data.71",
+  "read_offset_past_end": 32
+ },
+ "freertos": {
+  "as_assigned": {
+   "accesses": [
+    [
+     "last byte of the slice",
+     1513,
+     "completes",
+     ""
+    ],
+    [
+     "first byte past the slice",
+     1514,
+     "completes",
+     ""
+    ],
+    [
+     "first byte of the next buffer",
+     1536,
+     "completes",
+     ""
+    ],
+    [
+     "one byte before the slice",
+     -23,
+     "completes",
+     ""
+    ],
+    [
+     "last byte of the array",
+     90601,
+     "completes",
+     ""
+    ],
+    [
+     "first byte past the array",
+     90602,
+     "trap",
+     "bounds"
+    ]
+   ],
+   "after_pointer": 90602,
+   "base_is_array_start": true,
+   "base_is_slice_start": false,
+   "before_pointer": 1558,
+   "cycles": 3,
+   "length": 92160,
+   "slice_index": 1,
+   "taken_per_cycle": 60,
+   "traps": 1,
+   "traps_bounds": 1,
+   "traps_tag": 0,
+   "writes_per_cycle": 120
+  },
+  "bounds": {
+   "accesses": [
+    [
+     "last byte of the slice",
+     1513,
+     "completes",
+     ""
+    ],
+    [
+     "first byte past the slice",
+     1514,
+     "trap",
+     "bounds"
+    ],
+    [
+     "first byte of the next buffer",
+     1536,
+     "trap",
+     "bounds"
+    ],
+    [
+     "one byte before the slice",
+     -23,
+     "trap",
+     "bounds"
+    ],
+    [
+     "last byte of the array",
+     90601,
+     "trap",
+     "tag"
+    ],
+    [
+     "first byte past the array",
+     90602,
+     "trap",
+     "tag"
+    ]
+   ],
+   "after_pointer": 1514,
+   "base_is_array_start": false,
+   "base_is_slice_start": true,
+   "before_pointer": 22,
+   "cycles": 3,
+   "length": 1536,
+   "slice_index": 1,
+   "taken_per_cycle": 60,
+   "traps": 5,
+   "traps_bounds": 3,
+   "traps_tag": 2,
+   "writes_per_cycle": 120
+  },
+  "first_attempt": "image linked the dynamic scheme of the library; no result",
+  "identical": true,
+  "image_bytes": {
+   "as_assigned": 681488,
+   "bounds": 681528
+  },
+  "runs_per_build": 2
+ },
+ "fuzz": {
+  "accesses": 10000,
+  "allocations_refused": 163,
+  "cap_as_is": 1024,
+  "cap_bounds": 128,
+  "drawn": 20000,
+  "executed": 9321,
+  "hash": "ea780be4",
+  "inside": 858,
+  "not_applicable": 10679,
+  "ops": {
+   "add_le32": 834,
+   "add_mem": 871,
+   "alloc_fixed": 534,
+   "alloc_var": 559,
+   "clone": 311,
+   "frag_add": 352,
+   "linearize": 905,
+   "pull": 869,
+   "push_be16": 309,
+   "push_mem": 898,
+   "ref_unref": 924,
+   "remove_mem": 848,
+   "reserve": 226,
+   "unref": 881
+  },
+  "other_buffer": 4186,
+  "outside_pool": 4956,
+  "pool": "8 buffers of 128 bytes",
+  "runs": 3
+ },
+ "totals": {
+  "advisories": 13,
+  "advisories_27": 12,
+  "advisories_with_test": 50,
+  "crafted": 30,
+  "crafted_bounds": 29,
+  "crafted_tag": 1,
+  "crafted_trap_purecap": 30,
+  "functions": 16,
+  "inputs": 52,
+  "inside": 22,
+  "integer_complete": 26,
+  "integer_fault_after": 3,
+  "integer_silent": 1,
+  "of_supported": 33
+ },
+ "traffic": {
+  "delay_check": {
+   "integer as_is": {
+    "delay_1": [
+     797166,
+     798788,
+     798812
+    ],
+    "delay_4": [
+     798788,
+     798812
+    ]
+   },
+   "purecap all_bounds": {
+    "delay_1": [
+     839833,
+     841212,
+     841224
+    ],
+    "delay_4": [
+     840355,
+     841236
+    ]
+   },
+   "purecap as_is": {
+    "delay_1": [
+     839777,
+     840299,
+     841162
+    ],
+    "delay_4": [
+     839789,
+     840311
+    ]
+   }
+  },
+  "pilot": "insns: 229883",
+  "runs_per_build": 3,
+  "suites": {
+   "tests/net/ipv6": {
+    "as_is_max": 4855509,
+    "as_is_median": 4853265,
+    "as_is_min": 4848655,
+    "bounds_max": 4860645,
+    "bounds_median": 4856146,
+    "bounds_min": 4855521,
+    "calls_of_changed_routine": 468,
+    "calls_percent": "0.010",
+    "difference_of_medians": 2881,
+    "difference_percent": "0.059",
+    "integer_median": 4362926,
+    "largest_range_of_one_build": 6854,
+    "passed": 46,
+    "range_percent": "0.141",
+    "text_bytes_added": 4
+   },
+   "tests/net/socket/tcp": {
+    "as_is_max": 100045691,
+    "as_is_median": 98962862,
+    "as_is_min": 98954989,
+    "bounds_max": 99780098,
+    "bounds_median": 99042309,
+    "bounds_min": 99022614,
+    "calls_of_changed_routine": 15431,
+    "calls_percent": "0.016",
+    "difference_of_medians": 79447,
+    "difference_percent": "0.080",
+    "integer_median": 105619333,
+    "largest_range_of_one_build": 1090702,
+    "passed": 44,
+    "range_percent": "1.102",
+    "text_bytes_added": 4
+   },
+   "tests/net/socket/udp": {
+    "as_is_max": 3692616,
+    "as_is_median": 3692592,
+    "as_is_min": 3691418,
+    "bounds_max": 3692780,
+    "bounds_median": 3691592,
+    "bounds_min": 3691582,
+    "calls_of_changed_routine": 164,
+    "calls_percent": "0.004",
+    "difference_of_medians": -1000,
+    "difference_percent": "-0.027",
+    "integer_median": 4170462,
+    "largest_range_of_one_build": 1198,
+    "passed": 32,
+    "range_percent": "0.032",
+    "text_bytes_added": 4
+   },
+   "tests/net/tcp": {
+    "as_is_max": 3916226,
+    "as_is_median": 3914832,
+    "as_is_min": 3912817,
+    "bounds_max": 3916907,
+    "bounds_median": 3914174,
+    "bounds_min": 3913064,
+    "calls_of_changed_routine": 233,
+    "calls_percent": "0.006",
+    "difference_of_medians": -658,
+    "difference_percent": "-0.017",
+    "integer_median": 3465215,
+    "largest_range_of_one_build": 3843,
+    "passed": 19,
+    "range_percent": "0.098",
+    "text_bytes_added": 4
+   },
+   "tests/net/udp": {
+    "as_is_max": 841162,
+    "as_is_median": 840299,
+    "as_is_min": 839777,
+    "bounds_max": 841224,
+    "bounds_median": 841212,
+    "bounds_min": 839833,
+    "calls_of_changed_routine": 68,
+    "calls_percent": "0.008",
+    "difference_of_medians": 913,
+    "difference_percent": "0.109",
+    "integer_median": 798788,
+    "largest_range_of_one_build": 1391,
+    "passed": 1,
+    "range_percent": "0.166",
+    "text_bytes_added": 4
+   }
+  }
+ },
+ "ws": {
+  "benign": 2,
+  "crafted": 1,
+  "cve": "CVE-2026-5067",
+  "integer_mcause": "illegal instruction",
+  "integer_mepc": "31314234",
+  "integer_mepc_chars": "4B11",
+  "integer_sha1_len": 105,
+  "integer_strlen": 69,
+  "purecap_mtval": "8003d720",
+  "purecap_site": [
+   "strlen",
+   "lbu a2, 1(ca0)"
+  ],
+  "runs_per_case_and_build": 2
+ }
+}

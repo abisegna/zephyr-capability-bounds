@@ -1,0 +1,36 @@
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+MODE|as_is
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+MODE|as_is
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|per_buffer_bounds|run 1
+MODE|per_buffer_bounds
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|per_buffer_bounds|run 2
+MODE|per_buffer_bounds
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0

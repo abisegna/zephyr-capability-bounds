@@ -1,0 +1,38 @@
+ENV|host=x86_64|clang=clang version 17.0.0 (https://github.com/CTSRD-CHERI/llvm-project.git 7e122876ee01a7a82585f7674c94f12fc1cc7689)
+ENV|qemu=QEMU emulator version 7.0.0
+SRC|cheribuild|4474b905d58ee835b31db63c1038801d2782f6d5|changed= M pycheribuild/config/compilation_targets.py 
+SRC|freertos|aa91d57597a877def9f61162d6da2608099dca4f|changed= M FreeRTOS/Demo/RISC-V-Generic 
+SRC|freertos/FreeRTOS/Source|4f7fde3df4fcd47ac9b1491acb1377183333ac09|changed=
+SRC|freertos/FreeRTOS/Demo/RISC-V-Generic|f117edbb3c4cd40b300dd3f260fcef666154f933|changed=
+SRC|freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP|9e81e3c50c22d00e2de11034d8d6eb12abc708b5|changed=
+IMAGE|as_assigned|681432 bytes|a442a4785df46d2dbc361dacea1c40dfa07388b037227d07d3b8a1c9993a35b9|scheme1_symbols=2
+RUN|as_assigned|1
+START|netbufstatic_R28|as_assigned|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+FAIL|as_assigned|no buffer
+CYCLE|as_assigned|cycle=1|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|as_assigned|cycle=2|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|as_assigned|cycle=3|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+DONE|netbufstatic_R28|as_assigned|traps=3
+RUN|as_assigned|2
+START|netbufstatic_R28|as_assigned|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+FAIL|as_assigned|no buffer
+CYCLE|as_assigned|cycle=1|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|as_assigned|cycle=2|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|as_assigned|cycle=3|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+DONE|netbufstatic_R28|as_assigned|traps=3
+IMAGE|bounds|681472 bytes|a3c0bd7c02154beedaee6e55106377fdfe4bde1ca4d31b024bbf0599914d72a5|scheme1_symbols=2
+RUN|bounds|1
+START|netbufstatic_R28|bounds|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+FAIL|bounds|no buffer
+CYCLE|bounds|cycle=1|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|bounds|cycle=2|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|bounds|cycle=3|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+DONE|netbufstatic_R28|bounds|traps=3
+RUN|bounds|2
+START|netbufstatic_R28|bounds|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+FAIL|bounds|no buffer
+CYCLE|bounds|cycle=1|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|bounds|cycle=2|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+CYCLE|bounds|cycle=3|taken=1|free_after_take=59|free_after_release=60|writes_inside=0|exceptions=1
+DONE|netbufstatic_R28|bounds|traps=3
+END|freertos_static_R28

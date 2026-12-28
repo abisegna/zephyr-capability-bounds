@@ -1,0 +1,84 @@
+Configuring in ./etc
+Configuring in riscv64-unknown-elf/newlib
+configure: creating cache ./config.cache
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... mawk
+checking whether gmake sets $(MAKE)... yes
+checking whether gmake supports nested variables... configure: creating cache ./config.cache
+yes
+checking build system type... checking whether gmake supports nested variables... (cached) yes
+x86_64-pc-linux-gnu
+checking host system type... configure: updating cache ./config.cache
+riscv64-unknown-elf
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking that generated files are newer than configure... checking for riscv64-unknown-elf-strip... /opt/cheri/output/sdk/bin/llvm-strip
+checking for a thread-safe mkdir -p... /usr/bin/mkdir -p
+checking for gawk... mawk
+checking whether gmake sets $(MAKE)... yes
+checking whether gmake supports nested variables... yes
+checking for style of include used by gmake... GNU
+checking for riscv64-unknown-elf-gcc... /opt/cheri/output/sdk/bin/clang -B/work/build/newlib-baremetal-newlib-riscv64-purecap-build/riscv64-unknown-elf/newlib/ -isystem /work/build/newlib-baremetal-newlib-riscv64-purecap-build/riscv64-unknown-elf/newlib/targ-include -isystem /work/newlib/newlib/libc/include   
+done
+configure: creating ./config.status
+config.status: creating Makefile
+checking whether we are cross compiling... yes
+checking for suffix of object files... configure: error: in `/work/build/newlib-baremetal-newlib-riscv64-purecap-build/riscv64-unknown-elf/newlib':
+configure: error: cannot compute suffix of object files: cannot compile
+See `config.log' for more details
+gmake[1]: *** [Makefile:8450: configure-target-newlib] Error 1
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: Entering directory '/work/build/newlib-baremetal-newlib-riscv64-purecap-build/etc'
+gmake[2]: Nothing to be done for 'all'.
+gmake[2]: Leaving directory '/work/build/newlib-baremetal-newlib-riscv64-purecap-build/etc'
+gmake[1]: Leaving directory '/work/build/newlib-baremetal-newlib-riscv64-purecap-build'
+gmake: *** [Makefile:881: all] Error 2
+[1;35mWarning: 'nice gmake -j8 all' FD flags for <stdout> changed from 0x1 to 0x401 - resetting them.[0m
+[1;31mFatal error [1;33m(in target newlib-baremetal-riscv64-purecap)[0m[1;31m: Command `nice gmake -j8 all` failed with non-zero exit code 2[0m
+ls: cannot access '/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a': No such file or directory
+END|freertos_build_R27|newlib
+[1;33m/opt/cheri/output/sdk/bin/ld.lld --version[0m
+[1;36mConfiguring compiler-rt-builtins-baremetal-newlib-riscv64-purecap (-baremetal-newlib-riscv64-purecap) ... [0m
+[1;33mcd /work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build &&[0m [1;33m/usr/bin/cmake -GNinja -S /work/llvm-project/compiler-rt/lib/builtins -B /work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build -DCMAKE_BUILD_TYPE=RelWithDebInfo --toolchain=/work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build/CrossToolchain.cmake -DCMAKE_INSTALL_PREFIX=/riscv64-unknown-elf -D_CMAKE_TOOLCHAIN_LOCATION=/opt/cheri/output/sdk/bin -DCMAKE_LINKER=/opt/cheri/output/sdk/bin/ld.lld -DCMAKE_BUILD_RPATH_USE_ORIGIN=TRUE -DCMAKE_INSTALL_RPATH_USE_LINK_PATH=TRUE '-DCMAKE_INSTALL_RPATH=$ORIGIN/../lib' -DCMAKE_BUILD_WITH_INSTALL_RPATH=FALSE -DCMAKE_TRY_COMPILE_TARGET_TYPE=STATIC_LIBRARY -DLLVM_CONFIG_PATH=NOTFOUND -DCMAKE_DISABLE_FIND_PACKAGE_LLVM=TRUE -DCOMPILER_RT_EXCLUDE_ATOMIC_BUILTIN=FALSE -DCOMPILER_RT_BAREMETAL_BUILD=TRUE -DCOMPILER_RT_DEFAULT_TARGET_ONLY=TRUE -DTARGET_TRIPLE=riscv64-unknown-elf -DCOMPILER_RT_OS_DIR=baremetal -DCOMPILER_RT_DEBUG=TRUE -DCMAKE_C_COMPILER=/opt/cheri/output/sdk/bin/clang -DCMAKE_CXX_COMPILER=/opt/cheri/output/sdk/bin/clang++ -DCMAKE_ASM_COMPILER=/opt/cheri/output/sdk/bin/clang[0m
+-- The C compiler identification is Clang 17.0.0
+-- The ASM compiler identification is Clang with GNU-like command-line
+-- Found assembler: /opt/cheri/output/sdk/bin/clang
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /opt/cheri/output/sdk/bin/clang
+-- Check for working C compiler: /opt/cheri/output/sdk/bin/clang - broken
+CMake Error at /usr/share/cmake-3.22/Modules/CMakeTestCCompiler.cmake:69 (message):
+  The C compiler
+
+    "/opt/cheri/output/sdk/bin/clang"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: /work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build/CMakeFiles/CMakeTmp
+    
+    Run Build Command(s):/usr/bin/ninja cmTC_49fe6 && [1/2] Building C object CMakeFiles/cmTC_49fe6.dir/testCCompiler.c.obj
+    FAILED: CMakeFiles/cmTC_49fe6.dir/testCCompiler.c.obj 
+    /opt/cheri/output/sdk/bin/clang --target=riscv64-unknown-elf   -target riscv64-unknown-elf -B/opt/cheri/output/sdk/bin -march=rv64imacxcheri -mabi=l64pc128 -mrelax -mcmodel=medium -ggdb -gz -Wno-error=unused-command-line-argument -ffreestanding -Werror=implicit-function-declaration -Werror=format -Werror=incompatible-pointer-types -Werror=cheri-capability-misuse -Werror=cheri-bitwise-operations -Werror=cheri-prototypes -Werror=pass-failed -Werror=undefined-internal -MD -MT CMakeFiles/cmTC_49fe6.dir/testCCompiler.c.obj -MF CMakeFiles/cmTC_49fe6.dir/testCCompiler.c.obj.d -o CMakeFiles/cmTC_49fe6.dir/testCCompiler.c.obj -c /work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build/CMakeFiles/CMakeTmp/testCCompiler.c
+    clang: error: CHERI is unsupported with RISC-V linker relaxation (-mrelax)
+    ninja: build stopped: subcommand failed.
+    
+    
+
+  
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:9 (project)
+
+
+-- Configuring incomplete, errors occurred!
+See also "/work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build/CMakeFiles/CMakeOutput.log".
+See also "/work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build/CMakeFiles/CMakeError.log".
+[1;31mFatal error [1;33m(in target compiler-rt-builtins-baremetal-newlib-riscv64-purecap)[0m[1;31m: Command `/usr/bin/cmake -GNinja -S /work/llvm-project/compiler-rt/lib/builtins -B /work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build -DCMAKE_BUILD_TYPE=RelWithDebInfo --toolchain=/work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build/CrossToolchain.cmake -DCMAKE_INSTALL_PREFIX=/riscv64-unknown-elf -D_CMAKE_TOOLCHAIN_LOCATION=/opt/cheri/output/sdk/bin -DCMAKE_LINKER=/opt/cheri/output/sdk/bin/ld.lld -DCMAKE_BUILD_RPATH_USE_ORIGIN=TRUE -DCMAKE_INSTALL_RPATH_USE_LINK_PATH=TRUE '-DCMAKE_INSTALL_RPATH=$ORIGIN/../lib' -DCMAKE_BUILD_WITH_INSTALL_RPATH=FALSE -DCMAKE_TRY_COMPILE_TARGET_TYPE=STATIC_LIBRARY -DLLVM_CONFIG_PATH=NOTFOUND -DCMAKE_DISABLE_FIND_PACKAGE_LLVM=TRUE -DCOMPILER_RT_EXCLUDE_ATOMIC_BUILTIN=FALSE -DCOMPILER_RT_BAREMETAL_BUILD=TRUE -DCOMPILER_RT_DEFAULT_TARGET_ONLY=TRUE -DTARGET_TRIPLE=riscv64-unknown-elf -DCOMPILER_RT_OS_DIR=baremetal -DCOMPILER_RT_DEBUG=TRUE -DCMAKE_C_COMPILER=/opt/cheri/output/sdk/bin/clang -DCMAKE_CXX_COMPILER=/opt/cheri/output/sdk/bin/clang++ -DCMAKE_ASM_COMPILER=/opt/cheri/output/sdk/bin/clang` failed with non-zero exit code 1[0m
+ls: cannot access '/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libclang_rt.builtins-riscv64.a': No such file or directory
+END|freertos_build_R27|rt

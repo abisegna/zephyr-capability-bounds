@@ -1,0 +1,74 @@
+'distclean' finished successfully (0.141s)
+Setting top to                           : /work/freertos/FreeRTOS/Demo/RISC-V-Generic 
+Setting out to                           : /work/build/freertos-netbuf-build 
+FreeRTOS IP Configs ->  10.0.2.15 / 255.255.255.0
+Checking for 'gcc' (C compiler)          : not found 
+Checking for 'clang' (C compiler)        : clang 
+Checking for program 'gas, gcc'          : clang 
+Checking for program 'ar'                : /opt/cheri/output/sdk/bin/llvm-ar 
+'configure' finished successfully (0.570s)
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:86:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+   86 |         return (cheri_incoffset(dst,
+      |                ^~~~~~~~~~~~~~~~~~~~~
+   87 |             (const char* __capability)src - (const char* __capability)dst));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+
+[19/43] Linking ../../../../build/freertos-netbuf-build/RISC-V-Generic_main_netbuf.elf
+[20/43] Compiling bsp/sifive_test.c
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_0' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-dtoa.o)
+>>> referenced by dtoa.c
+>>>               libc_a-dtoa.o:(_dtoa_r) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_1' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-dtoa.o)
+>>> referenced by dtoa.c
+>>>               libc_a-dtoa.o:(_dtoa_r) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_2' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-dtoa.o)
+>>> referenced by dtoa.c
+>>>               libc_a-dtoa.o:(_dtoa_r) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_0' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-memchr.o)
+>>> referenced by memchr.c
+>>>               libc_a-memchr.o:(memchr) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol 'xISRStackTop' not in a PCC section
+>>> defined in ./libfreertos_core.a(port.c.2.o)
+>>> referenced by boot.S:110 (/work/build/freertos-netbuf-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/boot.S:110)
+>>>               boot.S.4.o:(boot) in archive ./libfreertos_bsp.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI11_0' not in a PCC section
+>>> defined in ./libfreertos_bsp.a(syscalls.c.4.o)
+>>> referenced by syscalls.c:273 (/work/build/freertos-netbuf-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/syscalls.c:273)
+>>>               syscalls.c.4.o:(_gettimeofday) in archive ./libfreertos_bsp.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol 'pvAlmightyDataCap' not in a PCC section
+>>> defined in ./libfreertos_core.a(port.c.2.o)
+>>> referenced by boot.S:111 (/work/build/freertos-netbuf-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/boot.S:111)
+>>>               boot.S.4.o:(boot) in archive ./libfreertos_bsp.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol 'pvAlmightyCodeCap' not in a PCC section
+>>> defined in ./libfreertos_core.a(port.c.2.o)
+>>> referenced by boot.S:111 (/work/build/freertos-netbuf-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/boot.S:111)
+>>>               boot.S.4.o:(boot) in archive ./libfreertos_bsp.a
+
+ld.lld: error: undefined symbol: vPortSetExceptionHandler
+>>> referenced by main_netbuf.c:55 (/work/build/freertos-netbuf-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/demo/netbuf_R27/main_netbuf.c:55)
+>>>               main_netbuf.c.1.o:(main_netbuf) in archive demo/netbuf_R27/libmain_netbuf.a
+clang: error: ld.lld command failed with exit code 1 (use -v to see invocation)
+
+Waf: Leaving directory `/work/build/freertos-netbuf-build'
+Build failed
+ -> task in 'RISC-V-Generic_main_netbuf.elf' failed with exit status 1 (run with -v to display more information)
+total 652
+drwxr-xr-x 2 cheri cheri   4096 Dec 28 08:58 .
+drwxr-xr-x 3 cheri cheri   4096 Dec 28 08:58 ..
+-rwxr-xr-x 1 cheri cheri 655600 Dec 28 08:58 RISC-V-Generic_main_blinky.elf
+END|freertos_build_R27|netbuf

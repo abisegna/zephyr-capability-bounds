@@ -1,0 +1,74 @@
+'distclean' finished successfully (0.176s)
+Setting top to                           : /work/freertos/FreeRTOS/Demo/RISC-V-Generic 
+Setting out to                           : /work/build/freertos-netbuf-build 
+FreeRTOS IP Configs ->  10.0.2.15 / 255.255.255.0
+Checking for 'gcc' (C compiler)          : not found 
+Checking for 'clang' (C compiler)        : clang 
+Checking for program 'gas, gcc'          : clang 
+Checking for program 'ar'                : /opt/cheri/output/sdk/bin/llvm-ar 
+'configure' finished successfully (0.564s)
+3 warnings generated.
+
+[ 1/43] Compiling demo/netbuf_R27/main_netbuf.c
+[ 2/43] Compiling main.c
+[ 3/43] Compiling ../../Source/event_groups.c
+[ 4/43] Compiling ../../Source/list.c
+[ 5/43] Compiling ../../Source/timers.c
+[ 6/43] Compiling ../../Source/portable/GCC/RISC-V/chip_specific_extensions/CHERI/portASM.S
+[ 7/43] Compiling ../../Source/tasks.c
+[ 8/43] Compiling ../../Source/croutine.c
+[ 9/43] Compiling ../../Source/portable/GCC/RISC-V/port.c
+[10/43] Compiling ../../Source/portable/MemMang/heap_4.c
+In file included from ../../freertos/FreeRTOS/Source/portable/GCC/RISC-V/port.c:33:
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:86:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+   86 |         return (cheri_incoffset(dst,
+      |                ^~~~~~~~~~~~~~~~~~~~~
+   87 |             (const char* __capability)src - (const char* __capability)dst));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../freertos/FreeRTOS/Source/portable/GCC/RISC-V/port.c:46:3: warning: The configCLINT_BASE_ADDRESS constant has been deprecated.  configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS are currently being derived from the (possibly 0) configCLINT_BASE_ADDRESS setting.  Please update to define configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS dirctly in place of configCLINT_BASE_ADDRESS.  See https://www.FreeRTOS.org/Using-FreeRTOS-on-RISC-V.html [-W#warnings]
+   46 |         #warning The configCLINT_BASE_ADDRESS constant has been deprecated.  configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS are currently being derived from the (possibly 0) configCLINT_BASE_ADDRESS setting.  Please update to define configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS dirctly in place of configCLINT_BASE_ADDRESS.  See https://www.FreeRTOS.org/Using-FreeRTOS-on-RISC-V.html
+      |          ^
+../../freertos/FreeRTOS/Source/portable/GCC/RISC-V/port.c:99:49: error: incompatible pointer to integer conversion initializing 'uintptr_t' (aka 'unsigned __intcap') with an expression of type 'void * __attribute__((cheri_no_provenance))' [-Wint-conversion]
+   99 |         static uintptr_t riscv_exceptions_table[64] = {NULL};
+      |                                                        ^~~~
+/opt/cheri/output/sdk/lib/clang/17/include/stddef.h:108:16: note: expanded from macro 'NULL'
+  108 | #  define NULL ((void*)0)
+      |                ^~~~~~~~~~
+../../freertos/FreeRTOS/Source/portable/GCC/RISC-V/port.c:104:46: error: incompatible pointer to integer conversion assigning to 'uintptr_t' (aka 'unsigned __intcap') from 'uint32_t (*)(uintptr_t *)' (aka 'unsigned int (*)(unsigned __intcap *)') [-Wint-conversion]
+  104 |                 riscv_exceptions_table[ulExceptiontNumber] = pvHandler;
+      |                                                            ^ ~~~~~~~~~
+3 warnings and 2 errors generated.
+
+In file included from ../../freertos/FreeRTOS/Source/tasks.c:32:
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:86:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+   86 |         return (cheri_incoffset(dst,
+      |                ^~~~~~~~~~~~~~~~~~~~~
+   87 |             (const char* __capability)src - (const char* __capability)dst));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+
+In file included from ../../freertos/FreeRTOS/Source/portable/MemMang/heap_4.c:38:
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:86:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+   86 |         return (cheri_incoffset(dst,
+      |                ^~~~~~~~~~~~~~~~~~~~~
+   87 |             (const char* __capability)src - (const char* __capability)dst));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+
+Waf: Leaving directory `/work/build/freertos-netbuf-build'
+Build failed
+ -> task in 'freertos_core' failed with exit status 1 (run with -v to display more information)
+total 652
+drwxr-xr-x 2 cheri cheri   4096 Dec 28 08:58 .
+drwxr-xr-x 3 cheri cheri   4096 Dec 28 08:58 ..
+-rwxr-xr-x 1 cheri cheri 655600 Dec 28 08:58 RISC-V-Generic_main_blinky.elf
+END|freertos_build_R27|netbuf

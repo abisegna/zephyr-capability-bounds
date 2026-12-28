@@ -1,0 +1,10 @@
+board,build,run,operations_drawn,operations_executed,exceptions_part_A,hash,model_mismatch,allocations_refused,inside_completes,inside_exception,other_buffer_completes,other_buffer_exception,outside_pool_completes,outside_pool_exception
+qemu_riscv64cheri,as_is,run 1,20000,9321,0,ea780be4,0,163,858,0,4186,0,4956,0
+qemu_riscv64cheri,as_is,run 2,20000,9321,0,ea780be4,0,163,858,0,4186,0,4956,0
+qemu_riscv64cheri,as_is,run 3,20000,9321,0,ea780be4,0,163,858,0,4186,0,4956,0
+qemu_riscv64cheri_zcheripurecap,as_is,run 1,20000,9321,0,ea780be4,0,163,858,0,4186,0,0,4956
+qemu_riscv64cheri_zcheripurecap,as_is,run 2,20000,9321,0,ea780be4,0,163,858,0,4186,0,0,4956
+qemu_riscv64cheri_zcheripurecap,as_is,run 3,20000,9321,0,ea780be4,0,163,858,0,4186,0,0,4956
+qemu_riscv64cheri_zcheripurecap,all_bounds,run 1,20000,9321,0,ea780be4,0,163,858,0,0,4186,0,4956
+qemu_riscv64cheri_zcheripurecap,all_bounds,run 2,20000,9321,0,ea780be4,0,163,858,0,0,4186,0,4956
+qemu_riscv64cheri_zcheripurecap,all_bounds,run 3,20000,9321,0,ea780be4,0,163,858,0,0,4186,0,4956

@@ -1,0 +1,181 @@
+{
+ "n": 224,
+ "fields": {
+  "classe": {
+   "field": "classe",
+   "values_used": 6,
+   "agree_corpus_sonnet": 224,
+   "kappa_corpus_sonnet": "1.000",
+   "agree_corpus_opus": 224,
+   "kappa_corpus_opus": "1.000",
+   "agree_sonnet_opus": 224,
+   "kappa_sonnet_opus": "1.000",
+   "same_in_all_three": 224,
+   "fleiss_kappa": "1.000"
+  },
+  "solo_userspace": {
+   "field": "solo_userspace",
+   "values_used": 2,
+   "agree_corpus_sonnet": 224,
+   "kappa_corpus_sonnet": "1.000",
+   "agree_corpus_opus": 224,
+   "kappa_corpus_opus": "1.000",
+   "agree_sonnet_opus": 224,
+   "kappa_sonnet_opus": "1.000",
+   "same_in_all_three": 224,
+   "fleiss_kappa": "1.000"
+  },
+  "contesto": {
+   "field": "contesto",
+   "values_used": 3,
+   "agree_corpus_sonnet": 222,
+   "kappa_corpus_sonnet": "0.963",
+   "agree_corpus_opus": 218,
+   "kappa_corpus_opus": "0.884",
+   "agree_sonnet_opus": 220,
+   "kappa_sonnet_opus": "0.922",
+   "same_in_all_three": 218,
+   "fleiss_kappa": "0.924"
+  },
+  "oggetto": {
+   "field": "oggetto",
+   "values_used": 10,
+   "agree_corpus_sonnet": 216,
+   "kappa_corpus_sonnet": "0.951",
+   "agree_corpus_opus": 215,
+   "kappa_corpus_opus": "0.945",
+   "agree_sonnet_opus": 215,
+   "kappa_sonnet_opus": "0.945",
+   "same_in_all_three": 211,
+   "fleiss_kappa": "0.947"
+  },
+  "vettore": {
+   "field": "vettore",
+   "values_used": 5,
+   "agree_corpus_sonnet": 218,
+   "kappa_corpus_sonnet": "0.965",
+   "agree_corpus_opus": 218,
+   "kappa_corpus_opus": "0.965",
+   "agree_sonnet_opus": 216,
+   "kappa_sonnet_opus": "0.954",
+   "same_in_all_three": 214,
+   "fleiss_kappa": "0.961"
+  },
+  "esito": {
+   "field": "esito",
+   "values_used": 6,
+   "agree_corpus_sonnet": 216,
+   "kappa_corpus_sonnet": "0.954",
+   "agree_corpus_opus": 215,
+   "kappa_corpus_opus": "0.948",
+   "agree_sonnet_opus": 215,
+   "kappa_sonnet_opus": "0.948",
+   "same_in_all_three": 211,
+   "fleiss_kappa": "0.950"
+  }
+ },
+ "all_five_fields_same_in_all_three": 195,
+ "all_five_fields_same": {
+  "corpus_sonnet": 208,
+  "corpus_opus": 203,
+  "sonnet_opus": 203
+ },
+ "counts": [
+  {
+   "pass": "corpus",
+   "spatial": 117,
+   "rule_stopped": 65,
+   "rule_not_stopped_pool": 27,
+   "rule_not_stopped": 101,
+   "rule_undetermined": 16,
+   "user_mode_only": 37,
+   "containable_by_user_mode": 6,
+   "on_links": 109,
+   "netbuf": 24
+  },
+  {
+   "pass": "sonnet",
+   "spatial": 117,
+   "rule_stopped": 63,
+   "rule_not_stopped_pool": 26,
+   "rule_not_stopped": 97,
+   "rule_undetermined": 22,
+   "user_mode_only": 37,
+   "containable_by_user_mode": 5,
+   "on_links": 108,
+   "netbuf": 23
+  },
+  {
+   "pass": "opus",
+   "spatial": 117,
+   "rule_stopped": 58,
+   "rule_not_stopped_pool": 27,
+   "rule_not_stopped": 103,
+   "rule_undetermined": 21,
+   "user_mode_only": 37,
+   "containable_by_user_mode": 4,
+   "on_links": 108,
+   "netbuf": 24
+  }
+ ],
+ "disagreement_rows": 29,
+ "advisories_with_a_disagreement": 29,
+ "stopped_in_all_three": 57,
+ "stopped_in_at_least_one": 68,
+ "stopped_not_unanimous": [
+  "CVE-2026-104377",
+  "CVE-2026-10645",
+  "CVE-2026-108512",
+  "CVE-2026-110173",
+  "CVE-2026-12633",
+  "CVE-2026-17051",
+  "CVE-2026-19736",
+  "CVE-2026-75085"
+ ],
+ "stopped_not_unanimous_labels": {
+  "CVE-2026-12633": [
+   "globale",
+   "globale",
+   "indefinito"
+  ],
+  "CVE-2026-17051": [
+   "globale",
+   "globale",
+   "subobject"
+  ],
+  "CVE-2026-19736": [
+   "stack",
+   "stack",
+   "indefinito"
+  ],
+  "CVE-2026-104377": [
+   "globale",
+   "indefinito",
+   "indefinito"
+  ],
+  "CVE-2026-10645": [
+   "slab",
+   "indefinito",
+   "indefinito"
+  ],
+  "CVE-2026-110173": [
+   "globale",
+   "indefinito",
+   "indefinito"
+  ],
+  "CVE-2026-108512": [
+   "globale",
+   "globale",
+   "subobject"
+  ],
+  "CVE-2026-75085": [
+   "globale",
+   "indefinito",
+   "indefinito"
+  ]
+ },
+ "identical_notes": {
+  "corpus_sonnet": 12,
+  "corpus_opus": 1
+ }
+}

@@ -1,0 +1,631 @@
+PART|A
+PART|B
+BUILD|tests/lib/mpsc_pbuf|as_is|exit=0|errors=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/mpsc_pbuf|as_is|1|seconds=2|pass=3|fail=0|skip=0|fatal=1|cheri_faults=0|
+OUT|tests/lib/mpsc_pbuf|as_is|1| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|1| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|1| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:  mcause: 6, Store/AMO address misaligned
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:    mepcc: 0000000080007020
+OUT|tests/lib/mpsc_pbuf|as_is|1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+RUN|tests/lib/mpsc_pbuf|as_is|2|seconds=2|pass=3|fail=0|skip=0|fatal=1|cheri_faults=0|
+OUT|tests/lib/mpsc_pbuf|as_is|2| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|2| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|2| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|2|E:  mcause: 6, Store/AMO address misaligned
+OUT|tests/lib/mpsc_pbuf|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mpsc_pbuf|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mpsc_pbuf|as_is|2|E:    mepcc: 0000000080007020
+OUT|tests/lib/mpsc_pbuf|as_is|2|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+BUILD|tests/lib/mpsc_pbuf|all_bounds|exit=0|errors=0
+FLAG|tests/lib/mpsc_pbuf|all_bounds|lib/utils/ring_buffer.c|obj=1|netbuf=1
+FLAG|tests/lib/mpsc_pbuf|all_bounds|lib/os/mpsc_pbuf.c|obj=1|netbuf=1
+FLAG|tests/lib/mpsc_pbuf|all_bounds|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|all_bounds|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|all_bounds|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/mpsc_pbuf|all_bounds|1|seconds=2|pass=3|fail=0|skip=0|fatal=1|cheri_faults=0|
+OUT|tests/lib/mpsc_pbuf|all_bounds|1| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|tests/lib/mpsc_pbuf|all_bounds|1| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|tests/lib/mpsc_pbuf|all_bounds|1| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|tests/lib/mpsc_pbuf|all_bounds|1|E:  mcause: 6, Store/AMO address misaligned
+OUT|tests/lib/mpsc_pbuf|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mpsc_pbuf|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mpsc_pbuf|all_bounds|1|E:    mepcc: 000000008000702c
+OUT|tests/lib/mpsc_pbuf|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+RUN|tests/lib/mpsc_pbuf|all_bounds|2|seconds=2|pass=3|fail=0|skip=0|fatal=1|cheri_faults=0|
+OUT|tests/lib/mpsc_pbuf|all_bounds|2| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|tests/lib/mpsc_pbuf|all_bounds|2| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|tests/lib/mpsc_pbuf|all_bounds|2| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|tests/lib/mpsc_pbuf|all_bounds|2|E:  mcause: 6, Store/AMO address misaligned
+OUT|tests/lib/mpsc_pbuf|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mpsc_pbuf|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mpsc_pbuf|all_bounds|2|E:    mepcc: 000000008000702c
+OUT|tests/lib/mpsc_pbuf|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+BUILD|tests/lib/spsc_pbuf|as_is|exit=0|errors=0
+FLAG|tests/lib/spsc_pbuf|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|tests/lib/spsc_pbuf|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/spsc_pbuf|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/spsc_pbuf|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/spsc_pbuf|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/spsc_pbuf|as_is|1|seconds=2|pass=8|fail=0|skip=0|fatal=1|cheri_faults=1|
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_0cpy in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_0cpy_discard in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_largest_alloc in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|1|E:  mcause: 28, CHERI exception
+OUT|tests/lib/spsc_pbuf|as_is|1|E:  mtval2type: 65540, CHERI instruction fetch fault
+OUT|tests/lib/spsc_pbuf|as_is|1|E:  mtval2cause: 65540, CHERI bounds violation
+OUT|tests/lib/spsc_pbuf|as_is|1|E:    mepcc: 0000000080004f68
+OUT|tests/lib/spsc_pbuf|as_is|1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+RUN|tests/lib/spsc_pbuf|as_is|2|seconds=2|pass=8|fail=0|skip=0|fatal=1|cheri_faults=1|
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_0cpy in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_0cpy_discard in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_largest_alloc in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|as_is|2|E:  mcause: 28, CHERI exception
+OUT|tests/lib/spsc_pbuf|as_is|2|E:  mtval2type: 65540, CHERI instruction fetch fault
+OUT|tests/lib/spsc_pbuf|as_is|2|E:  mtval2cause: 65540, CHERI bounds violation
+OUT|tests/lib/spsc_pbuf|as_is|2|E:    mepcc: 0000000080004f68
+OUT|tests/lib/spsc_pbuf|as_is|2|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+BUILD|tests/lib/spsc_pbuf|all_bounds|exit=0|errors=0
+FLAG|tests/lib/spsc_pbuf|all_bounds|lib/utils/ring_buffer.c|obj=1|netbuf=1
+FLAG|tests/lib/spsc_pbuf|all_bounds|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/spsc_pbuf|all_bounds|lib/os/spsc_pbuf.c|obj=1|netbuf=1
+FLAG|tests/lib/spsc_pbuf|all_bounds|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/spsc_pbuf|all_bounds|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/spsc_pbuf|all_bounds|1|seconds=2|pass=8|fail=0|skip=0|fatal=1|cheri_faults=1|
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_0cpy in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_0cpy_discard in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_largest_alloc in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|1|E:  mcause: 28, CHERI exception
+OUT|tests/lib/spsc_pbuf|all_bounds|1|E:  mtval2type: 65540, CHERI instruction fetch fault
+OUT|tests/lib/spsc_pbuf|all_bounds|1|E:  mtval2cause: 65540, CHERI bounds violation
+OUT|tests/lib/spsc_pbuf|all_bounds|1|E:    mepcc: 0000000080004f6c
+OUT|tests/lib/spsc_pbuf|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+RUN|tests/lib/spsc_pbuf|all_bounds|2|seconds=2|pass=8|fail=0|skip=0|fatal=1|cheri_faults=1|
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_0cpy in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_0cpy_discard in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_largest_alloc in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|tests/lib/spsc_pbuf|all_bounds|2|E:  mcause: 28, CHERI exception
+OUT|tests/lib/spsc_pbuf|all_bounds|2|E:  mtval2type: 65540, CHERI instruction fetch fault
+OUT|tests/lib/spsc_pbuf|all_bounds|2|E:  mtval2cause: 65540, CHERI bounds violation
+OUT|tests/lib/spsc_pbuf|all_bounds|2|E:    mepcc: 0000000080004f6c
+OUT|tests/lib/spsc_pbuf|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+BUILD|tests/lib/mem_blocks|as_is|exit=0|errors=0
+FLAG|tests/lib/mem_blocks|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|tests/lib/mem_blocks|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mem_blocks|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mem_blocks|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/mem_blocks|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/mem_blocks|as_is|1|seconds=2|pass=35|fail=0|skip=0|fatal=8|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_alloc_free_alt_buf in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_alloc_free_contiguous in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_get in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:154
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:155
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:280
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:281
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_multi_alloc_free in 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_mem_block_multi_alloc_free_alt_buf in 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_multi_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_multi_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:375
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_multi_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:376
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_multi_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:413
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_multi_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:414
+OUT|tests/lib/mem_blocks|as_is|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|1|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|1| PASS - test_multi_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1|SUITE PASS - 100.00% [lib_mem_block]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.119 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_alloc_free_alt_buf] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_alloc_free_contiguous] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_get] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free_alt_buf] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_multi_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+RUN|tests/lib/mem_blocks|as_is|2|seconds=2|pass=35|fail=0|skip=0|fatal=8|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_alloc_free_alt_buf in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_alloc_free_contiguous in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_get in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:154
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:155
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:280
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:281
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_multi_alloc_free in 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_mem_block_multi_alloc_free_alt_buf in 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_multi_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_multi_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:375
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_multi_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:376
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_multi_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:413
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_multi_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:414
+OUT|tests/lib/mem_blocks|as_is|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|as_is|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|as_is|2|E:    mepcc: 000000008000465c
+OUT|tests/lib/mem_blocks|as_is|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|as_is|2| PASS - test_multi_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2|SUITE PASS - 100.00% [lib_mem_block]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.119 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_alloc_free_alt_buf] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_alloc_free_contiguous] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_get] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free_alt_buf] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_multi_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|as_is|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+BUILD|tests/lib/mem_blocks|all_bounds|exit=0|errors=0
+FLAG|tests/lib/mem_blocks|all_bounds|lib/utils/ring_buffer.c|obj=1|netbuf=1
+FLAG|tests/lib/mem_blocks|all_bounds|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mem_blocks|all_bounds|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mem_blocks|all_bounds|lib/mem_blocks/mem_blocks.c|obj=1|netbuf=1
+FLAG|tests/lib/mem_blocks|all_bounds|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/mem_blocks|all_bounds|1|seconds=2|pass=35|fail=0|skip=0|fatal=8|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_alloc_free_alt_buf in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_alloc_free_contiguous in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_get in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:154
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:155
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:280
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:281
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_multi_alloc_free in 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_mem_block_multi_alloc_free_alt_buf in 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_multi_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_multi_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:375
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_multi_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:376
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_multi_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:413
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_multi_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:414
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|1|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|1|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|1| PASS - test_multi_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1|SUITE PASS - 100.00% [lib_mem_block]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.119 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_alloc_free_alt_buf] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_alloc_free_contiguous] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_get] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free_alt_buf] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_multi_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|1| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+RUN|tests/lib/mem_blocks|all_bounds|2|seconds=2|pass=35|fail=0|skip=0|fatal=8|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_alloc_free_alt_buf in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_alloc_free_contiguous in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_get in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:154
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:155
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [mem_block != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:280
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:281
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_multi_alloc_free in 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_mem_block_multi_alloc_free_alt_buf in 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_multi_mem_block_alloc_free in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_multi_mem_block_invalid_params in 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:375
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_multi_mem_block_invalid_params_panic_1 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [out_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:376
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_multi_mem_block_invalid_params_panic_2 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [group != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:413
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_multi_mem_block_invalid_params_panic_3 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|ASSERTION FAIL [in_blocks != ((void*)0)] @ ZEPHYR_BASE/lib/mem_blocks/mem_blocks.c:414
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mcause: 11, Environment call from M-mode
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mem_blocks|all_bounds|2|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mem_blocks|all_bounds|2|E:    mepcc: 0000000080004668
+OUT|tests/lib/mem_blocks|all_bounds|2|E: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+OUT|tests/lib/mem_blocks|all_bounds|2| PASS - test_multi_mem_block_invalid_params_panic_4 in 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2|SUITE PASS - 100.00% [lib_mem_block]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.119 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_alloc_free_alt_buf] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_alloc_free_contiguous] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_get] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_mem_block_multi_alloc_free_alt_buf] duration = 0.008 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_multi_mem_block_alloc_free] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params] duration = 0.001 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_1] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_2] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_3] duration = 0.012 seconds
+OUT|tests/lib/mem_blocks|all_bounds|2| - PASS - [lib_mem_block.test_multi_mem_block_invalid_params_panic_4] duration = 0.012 seconds
+BUILD|tests/lib/net_buf/buf|as_is|exit=0|errors=0
+FLAG|tests/lib/net_buf/buf|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|tests/lib/net_buf/buf|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/net_buf/buf|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/net_buf/buf|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/net_buf/buf|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/net_buf/buf|as_is|1|seconds=2|pass=35|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_1 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_2 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_3 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_4 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_big_buf in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_byte_order in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_clone_no_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_clone_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_clone_reference_counted_zero_sized_buffer in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_clone_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_comparison in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_fixed_append in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_fixed_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_multi_frags in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_user_data_copy in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| PASS - test_net_buf_var_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1|SUITE PASS - 100.00% [net_buf_tests]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.022 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_1] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_2] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_3] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_4] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_big_buf] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_byte_order] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_clone_no_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_clone_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_clone_reference_counted_zero_sized_buffer] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_clone_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_comparison] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_fixed_append] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_fixed_pool] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_multi_frags] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_user_data_copy] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|1| - PASS - [net_buf_tests.test_net_buf_var_pool] duration = 0.001 seconds
+RUN|tests/lib/net_buf/buf|as_is|2|seconds=2|pass=35|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_1 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_2 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_3 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_4 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_big_buf in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_byte_order in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_clone_no_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_clone_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_clone_reference_counted_zero_sized_buffer in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_clone_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_comparison in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_fixed_append in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_fixed_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_multi_frags in 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_user_data_copy in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| PASS - test_net_buf_var_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2|SUITE PASS - 100.00% [net_buf_tests]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.022 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_1] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_2] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_3] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_4] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_big_buf] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_byte_order] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_clone_no_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_clone_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_clone_reference_counted_zero_sized_buffer] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_clone_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_comparison] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_fixed_append] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_fixed_pool] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_multi_frags] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_user_data_copy] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|as_is|2| - PASS - [net_buf_tests.test_net_buf_var_pool] duration = 0.001 seconds
+BUILD|tests/lib/net_buf/buf|all_bounds|exit=0|errors=0
+FLAG|tests/lib/net_buf/buf|all_bounds|lib/utils/ring_buffer.c|obj=1|netbuf=1
+FLAG|tests/lib/net_buf/buf|all_bounds|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/net_buf/buf|all_bounds|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/net_buf/buf|all_bounds|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/net_buf/buf|all_bounds|lib/net_buf/buf.c|obj=1|netbuf=1
+RUN|tests/lib/net_buf/buf|all_bounds|1|seconds=2|pass=35|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_1 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_2 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_3 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_4 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_big_buf in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_byte_order in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_clone_no_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_clone_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_clone_reference_counted_zero_sized_buffer in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_clone_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_comparison in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_fixed_append in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_fixed_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_multi_frags in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_user_data_copy in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| PASS - test_net_buf_var_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1|SUITE PASS - 100.00% [net_buf_tests]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.022 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_1] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_2] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_3] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_4] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_big_buf] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_byte_order] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_clone_no_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_clone_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_clone_reference_counted_zero_sized_buffer] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_clone_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_comparison] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_fixed_append] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_fixed_pool] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_multi_frags] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_user_data_copy] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|1| - PASS - [net_buf_tests.test_net_buf_var_pool] duration = 0.001 seconds
+RUN|tests/lib/net_buf/buf|all_bounds|2|seconds=2|pass=35|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_1 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_2 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_3 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_4 in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_big_buf in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_byte_order in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_clone_no_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_clone_ref_count in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_clone_reference_counted_zero_sized_buffer in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_clone_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_comparison in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_fixed_append in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_fixed_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_multi_frags in 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_user_data in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_user_data_copy in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| PASS - test_net_buf_var_pool in 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2|SUITE PASS - 100.00% [net_buf_tests]: pass = 17, fail = 0, skip = 0, total = 17 duration = 0.022 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_1] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_2] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_3] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_4] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_big_buf] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_byte_order] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_clone_no_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_clone_ref_count] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_clone_reference_counted_zero_sized_buffer] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_clone_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_comparison] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_fixed_append] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_fixed_pool] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_multi_frags] duration = 0.002 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_user_data] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_user_data_copy] duration = 0.001 seconds
+OUT|tests/lib/net_buf/buf|all_bounds|2| - PASS - [net_buf_tests.test_net_buf_var_pool] duration = 0.001 seconds
+BUILD|tests/subsys/logging/log_api|as_is|exit=0|errors=0
+FLAG|tests/subsys/logging/log_api|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|tests/subsys/logging/log_api|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/subsys/logging/log_api|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/subsys/logging/log_api|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/subsys/logging/log_api|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/subsys/logging/log_api|as_is|1|seconds=235|pass=1|fail=0|skip=0|fatal=0|cheri_faults=726102|
+OUT|tests/subsys/logging/log_api|as_is|1| PASS - test_log_arg_evaluation in 0.001 seconds
+NOTE|run stopped by us during the second run of tests/subsys/logging/log_api (as is): with the port as it is the first run did not end in 235 s and recorded 726102 capability exceptions; the build with the bounds was not run for this suite

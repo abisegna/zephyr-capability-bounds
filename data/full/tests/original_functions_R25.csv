@@ -1,0 +1,60 @@
+build,run,test,cve,detail
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=510|return=256|buf_len_after=256|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=510|return=320|buf_len_after=320|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=510|return=448|buf_len_after=448|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+as_is,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=510|return=256|buf_len_after=256|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=510|return=320|buf_len_after=320|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=510|return=448|buf_len_after=448|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+as_is,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+per_buffer_bounds,run 1,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+per_buffer_bounds,run 2,DNS,CVE-2026-1678,dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+as_is,run 1,SECTION,log_dynamic,sources=7|element=8|cap_base_off=0|cap_len=104|bytes_before_address=0
+as_is,run 1,LOG,CVE-2026-10682,log_filter_set|source_id=0|byte_offset=0|return=3|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 1,LOG,CVE-2026-10682,log_filter_set|source_id=-1|byte_offset=-8|return=-9999|outcome=trap|mcause=1c|mtval=880026b18|mtval2=10000
+as_is,run 1,LOG,CVE-2026-10682,log_filter_set|source_id=-2|byte_offset=-16|return=-9999|outcome=trap|mcause=1c|mtval=880026b10|mtval2=10000
+as_is,run 1,LOG,CVE-2026-10682,log_filter_set|source_id=-16|byte_offset=-128|return=-9999|outcome=trap|mcause=1c|mtval=880026aa0|mtval2=10000
+as_is,run 1,LOG,CVE-2026-10682,log_filter_set|source_id=-256|byte_offset=-2048|return=-9999|outcome=trap|mcause=1c|mtval=880026320|mtval2=10000
+as_is,run 1,LOG,CVE-2026-10682,log_filter_set|source_id=-4096|byte_offset=-32768|return=-9999|outcome=trap|mcause=1c|mtval=88001eb20|mtval2=10000
+as_is,run 1,LOG,CVE-2026-10682,log_filter_set|source_id=-32768|byte_offset=-262144|return=-9999|outcome=trap|mcause=1c|mtval=87ffe6b20|mtval2=10000
+as_is,run 1,VLA,CVE-2026-19669,stack of 4096 bytes|array_bytes=128|outcome=no trap|mcause=0|mtval2=0
+as_is,run 1,VLA,CVE-2026-19669,stack of 4096 bytes|array_bytes=2048|outcome=no trap|mcause=0|mtval2=0
+as_is,run 2,SECTION,log_dynamic,sources=7|element=8|cap_base_off=0|cap_len=104|bytes_before_address=0
+as_is,run 2,LOG,CVE-2026-10682,log_filter_set|source_id=0|byte_offset=0|return=3|outcome=no trap|mcause=0|mtval=0|mtval2=0
+as_is,run 2,LOG,CVE-2026-10682,log_filter_set|source_id=-1|byte_offset=-8|return=-9999|outcome=trap|mcause=1c|mtval=880026b18|mtval2=10000
+as_is,run 2,LOG,CVE-2026-10682,log_filter_set|source_id=-2|byte_offset=-16|return=-9999|outcome=trap|mcause=1c|mtval=880026b10|mtval2=10000
+as_is,run 2,LOG,CVE-2026-10682,log_filter_set|source_id=-16|byte_offset=-128|return=-9999|outcome=trap|mcause=1c|mtval=880026aa0|mtval2=10000
+as_is,run 2,LOG,CVE-2026-10682,log_filter_set|source_id=-256|byte_offset=-2048|return=-9999|outcome=trap|mcause=1c|mtval=880026320|mtval2=10000
+as_is,run 2,LOG,CVE-2026-10682,log_filter_set|source_id=-4096|byte_offset=-32768|return=-9999|outcome=trap|mcause=1c|mtval=88001eb20|mtval2=10000
+as_is,run 2,LOG,CVE-2026-10682,log_filter_set|source_id=-32768|byte_offset=-262144|return=-9999|outcome=trap|mcause=1c|mtval=87ffe6b20|mtval2=10000
+as_is,run 2,VLA,CVE-2026-19669,stack of 4096 bytes|array_bytes=128|outcome=no trap|mcause=0|mtval2=0
+as_is,run 2,VLA,CVE-2026-19669,stack of 4096 bytes|array_bytes=2048|outcome=no trap|mcause=0|mtval2=0
+,,BUILD_FAIL,,adv_coap_R25
+as_is,run 1,LAYOUT,struct coap_option,size=16|value_offset=3|value_size=12|bytes_after_value=1
+as_is,run 1,COAP,CVE-2026-18416,coap_well_known_core_get|query_bytes=11|bytes_read_past_value=0|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0
+as_is,run 1,COAP,CVE-2026-18416,coap_well_known_core_get|query_bytes=12|bytes_read_past_value=1|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0
+as_is,run 2,LAYOUT,struct coap_option,size=16|value_offset=3|value_size=12|bytes_after_value=1
+as_is,run 2,COAP,CVE-2026-18416,coap_well_known_core_get|query_bytes=11|bytes_read_past_value=0|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0
+as_is,run 2,COAP,CVE-2026-18416,coap_well_known_core_get|query_bytes=12|bytes_read_past_value=1|build_request=0|return=0|outcome=no trap|mcause=0|mtval2=0

@@ -1,0 +1,945 @@
+PART|A
+FLAG|alloc_protect_R25|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|alloc_protect_R25|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|alloc_protect_R25|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|alloc_protect_R25|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|alloc_protect_R25|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+FUNC|alloc_protect_R25|as_is|ring_buf_area_claim|bytes=96|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|as_is|mpsc_pbuf_alloc|bytes=576|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|as_is|spsc_pbuf_alloc|bytes=248|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|as_is|sys_mem_blocks_alloc_contiguous|bytes=0|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|as_is|sys_mem_blocks_alloc|bytes=164|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|as_is|fixed_data_alloc|bytes=108|instructions=0|bounds_instructions=0
+SIZE|alloc_protect_R25|as_is|text=82536|data=37496|bss=742944
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+MODE|as_is
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0
+PROBE|k_malloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|same_address=1|stale_tag=1
+PROBE|k_malloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|byte_of_new_object_changed=1
+ALLOC|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|same_address=1|stale_tag=1
+PROBE|k_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_heap_aligned_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_aligned_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_aligned_alloc|distance=128|byte_of_other_changed=0
+ALLOC|sys_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|sys_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|sys_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|same_address=1|stale_tag=1
+PROBE|sys_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_mem_slab_alloc|requested=128|cap_len=128|head=0|slack_after=0|tag=1
+PROBE|k_mem_slab_alloc|inside|offset=127|write|no trap|mcause=0|mtval2=0
+PROBE|k_mem_slab_alloc|past_req|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|past_cap|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_mem_slab_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_mem_slab_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|same_address=1|stale_tag=1
+PROBE|k_mem_slab_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|byte_of_new_object_changed=1
+ALLOC|sys_mem_blocks_alloc|requested=64|cap_len=64|head=0|slack_after=0|tag=1
+PROBE|sys_mem_blocks_alloc|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|sys_mem_blocks_alloc|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|other|offset=64|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_mem_blocks_alloc|distance=64|byte_of_other_changed=0
+PROBE|sys_mem_blocks_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|same_address=1|stale_tag=1
+PROBE|sys_mem_blocks_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|byte_of_new_object_changed=1
+ALLOC|net_buf fixed pool|requested=64|cap_len=256|head=0|slack_after=192|tag=1
+PROBE|net_buf fixed pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf fixed pool|past_req|offset=64|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf fixed pool|past_cap|offset=256|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|other|offset=64|write|no trap|mcause=0|mtval2=0
+OTHER|net_buf fixed pool|distance=64|byte_of_other_changed=1
+PROBE|net_buf fixed pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|same_address=1|stale_tag=1
+PROBE|net_buf fixed pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|byte_of_new_object_changed=1
+ALLOC|net_buf variable pool|requested=64|cap_len=80|head=16|slack_after=0|tag=1
+PROBE|net_buf variable pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|other|offset=96|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf variable pool|distance=96|byte_of_other_changed=0
+PROBE|net_buf variable pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|same_address=1|stale_tag=1
+PROBE|net_buf variable pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|byte_of_new_object_changed=1
+ALLOC|net_buf heap pool|requested=64|cap_len=96|head=32|slack_after=0|tag=1
+PROBE|net_buf heap pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|other|offset=112|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf heap pool|distance=112|byte_of_other_changed=0
+PROBE|net_buf heap pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|same_address=1|stale_tag=1
+PROBE|net_buf heap pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|byte_of_new_object_changed=1
+ALLOC|ring_buf_put_claim|requested=16|cap_len=256|head=0|slack_after=240|tag=1
+PROBE|ring_buf_put_claim|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|ring_buf_put_claim|past_req|offset=16|write|no trap|mcause=0|mtval2=0
+PROBE|ring_buf_put_claim|past_cap|offset=256|write|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|other|offset=16|write|no trap|mcause=0|mtval2=0
+OTHER|ring_buf_put_claim|distance=16|byte_of_other_changed=1
+ALLOC|mpsc_pbuf_alloc|requested=16|cap_len=256|head=0|slack_after=240|tag=1
+PROBE|mpsc_pbuf_alloc|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|mpsc_pbuf_alloc|past_req|offset=16|write|no trap|mcause=0|mtval2=0
+PROBE|mpsc_pbuf_alloc|past_cap|offset=256|write|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|other|offset=16|write|no trap|mcause=0|mtval2=0
+OTHER|mpsc_pbuf_alloc|distance=16|byte_of_other_changed=1
+ALLOC|spsc_pbuf_alloc|requested=32|cap_len=256|head=20|slack_after=204|tag=1
+PROBE|spsc_pbuf_alloc|inside|offset=31|write|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|past_req|offset=32|write|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|past_cap|offset=236|write|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|other|offset=36|write|no trap|mcause=0|mtval2=0
+OTHER|spsc_pbuf_alloc|distance=36|byte_of_other_changed=1
+ALLOC|k_thread_stack_alloc|requested=2048|cap_len=2048|head=0|slack_after=0|tag=1
+PROBE|k_thread_stack_alloc|inside|offset=2047|write|no trap|mcause=0|mtval2=0
+PROBE|k_thread_stack_alloc|past_req|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|past_cap|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|other|offset=2048|write|trap|mcause=1c|mtval2=10004
+OTHER|k_thread_stack_alloc|distance=2048|byte_of_other_changed=0
+PROBE|k_thread_stack_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|same_address=1|stale_tag=1
+PROBE|k_thread_stack_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|byte_of_new_object_changed=1
+REPR|k_heap_alloc|requested=1|cap_len=16|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=4097|cap_len=4112|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=20000|cap_len=20000|head=0|slack_after=0|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100001|cap_len=100096|head=0|slack_after=95|base_mod_16=0|overlaps_next=0
+REPR|k_mem_slab_alloc|requested=5000|cap_len=5008|head=0|slack_after=8|overlaps_next=0
+REPR|sys_mem_blocks_alloc|requested=8192|cap_len=8192|head=0|slack_after=0|overlaps_next=0
+DONE|alloc_protect
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+MODE|as_is
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0
+PROBE|k_malloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|same_address=1|stale_tag=1
+PROBE|k_malloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|byte_of_new_object_changed=1
+ALLOC|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|same_address=1|stale_tag=1
+PROBE|k_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_heap_aligned_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_aligned_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_aligned_alloc|distance=128|byte_of_other_changed=0
+ALLOC|sys_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|sys_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|sys_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|same_address=1|stale_tag=1
+PROBE|sys_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_mem_slab_alloc|requested=128|cap_len=128|head=0|slack_after=0|tag=1
+PROBE|k_mem_slab_alloc|inside|offset=127|write|no trap|mcause=0|mtval2=0
+PROBE|k_mem_slab_alloc|past_req|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|past_cap|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_mem_slab_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_mem_slab_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|same_address=1|stale_tag=1
+PROBE|k_mem_slab_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|byte_of_new_object_changed=1
+ALLOC|sys_mem_blocks_alloc|requested=64|cap_len=64|head=0|slack_after=0|tag=1
+PROBE|sys_mem_blocks_alloc|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|sys_mem_blocks_alloc|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|other|offset=64|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_mem_blocks_alloc|distance=64|byte_of_other_changed=0
+PROBE|sys_mem_blocks_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|same_address=1|stale_tag=1
+PROBE|sys_mem_blocks_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|byte_of_new_object_changed=1
+ALLOC|net_buf fixed pool|requested=64|cap_len=256|head=0|slack_after=192|tag=1
+PROBE|net_buf fixed pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf fixed pool|past_req|offset=64|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf fixed pool|past_cap|offset=256|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|other|offset=64|write|no trap|mcause=0|mtval2=0
+OTHER|net_buf fixed pool|distance=64|byte_of_other_changed=1
+PROBE|net_buf fixed pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|same_address=1|stale_tag=1
+PROBE|net_buf fixed pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|byte_of_new_object_changed=1
+ALLOC|net_buf variable pool|requested=64|cap_len=80|head=16|slack_after=0|tag=1
+PROBE|net_buf variable pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|other|offset=96|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf variable pool|distance=96|byte_of_other_changed=0
+PROBE|net_buf variable pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|same_address=1|stale_tag=1
+PROBE|net_buf variable pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|byte_of_new_object_changed=1
+ALLOC|net_buf heap pool|requested=64|cap_len=96|head=32|slack_after=0|tag=1
+PROBE|net_buf heap pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|other|offset=112|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf heap pool|distance=112|byte_of_other_changed=0
+PROBE|net_buf heap pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|same_address=1|stale_tag=1
+PROBE|net_buf heap pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|byte_of_new_object_changed=1
+ALLOC|ring_buf_put_claim|requested=16|cap_len=256|head=0|slack_after=240|tag=1
+PROBE|ring_buf_put_claim|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|ring_buf_put_claim|past_req|offset=16|write|no trap|mcause=0|mtval2=0
+PROBE|ring_buf_put_claim|past_cap|offset=256|write|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|other|offset=16|write|no trap|mcause=0|mtval2=0
+OTHER|ring_buf_put_claim|distance=16|byte_of_other_changed=1
+ALLOC|mpsc_pbuf_alloc|requested=16|cap_len=256|head=0|slack_after=240|tag=1
+PROBE|mpsc_pbuf_alloc|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|mpsc_pbuf_alloc|past_req|offset=16|write|no trap|mcause=0|mtval2=0
+PROBE|mpsc_pbuf_alloc|past_cap|offset=256|write|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|other|offset=16|write|no trap|mcause=0|mtval2=0
+OTHER|mpsc_pbuf_alloc|distance=16|byte_of_other_changed=1
+ALLOC|spsc_pbuf_alloc|requested=32|cap_len=256|head=20|slack_after=204|tag=1
+PROBE|spsc_pbuf_alloc|inside|offset=31|write|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|past_req|offset=32|write|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|past_cap|offset=236|write|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|other|offset=36|write|no trap|mcause=0|mtval2=0
+OTHER|spsc_pbuf_alloc|distance=36|byte_of_other_changed=1
+ALLOC|k_thread_stack_alloc|requested=2048|cap_len=2048|head=0|slack_after=0|tag=1
+PROBE|k_thread_stack_alloc|inside|offset=2047|write|no trap|mcause=0|mtval2=0
+PROBE|k_thread_stack_alloc|past_req|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|past_cap|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|other|offset=2048|write|trap|mcause=1c|mtval2=10004
+OTHER|k_thread_stack_alloc|distance=2048|byte_of_other_changed=0
+PROBE|k_thread_stack_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|same_address=1|stale_tag=1
+PROBE|k_thread_stack_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|byte_of_new_object_changed=1
+REPR|k_heap_alloc|requested=1|cap_len=16|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=4097|cap_len=4112|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=20000|cap_len=20000|head=0|slack_after=0|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100001|cap_len=100096|head=0|slack_after=95|base_mod_16=0|overlaps_next=0
+REPR|k_mem_slab_alloc|requested=5000|cap_len=5008|head=0|slack_after=8|overlaps_next=0
+REPR|sys_mem_blocks_alloc|requested=8192|cap_len=8192|head=0|slack_after=0|overlaps_next=0
+DONE|alloc_protect
+FLAG|alloc_protect_R25|all_bounds|lib/utils/ring_buffer.c|obj=1|netbuf=1
+FLAG|alloc_protect_R25|all_bounds|lib/os/mpsc_pbuf.c|obj=1|netbuf=1
+FLAG|alloc_protect_R25|all_bounds|lib/os/spsc_pbuf.c|obj=1|netbuf=1
+FLAG|alloc_protect_R25|all_bounds|lib/mem_blocks/mem_blocks.c|obj=1|netbuf=1
+FLAG|alloc_protect_R25|all_bounds|lib/net_buf/buf.c|obj=1|netbuf=1
+FUNC|alloc_protect_R25|all_bounds|ring_buf_area_claim|bytes=100|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|all_bounds|mpsc_pbuf_alloc|bytes=588|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|all_bounds|spsc_pbuf_alloc|bytes=252|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|all_bounds|sys_mem_blocks_alloc_contiguous|bytes=0|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|all_bounds|sys_mem_blocks_alloc|bytes=164|instructions=0|bounds_instructions=0
+FUNC|alloc_protect_R25|all_bounds|fixed_data_alloc|bytes=112|instructions=0|bounds_instructions=0
+SIZE|alloc_protect_R25|all_bounds|text=82584|data=37496|bss=742944
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|all_bounds|run 1
+MODE|per_buffer_bounds
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0
+PROBE|k_malloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|same_address=1|stale_tag=1
+PROBE|k_malloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|byte_of_new_object_changed=1
+ALLOC|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|same_address=1|stale_tag=1
+PROBE|k_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_heap_aligned_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_aligned_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_aligned_alloc|distance=128|byte_of_other_changed=0
+ALLOC|sys_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|sys_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|sys_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|same_address=1|stale_tag=1
+PROBE|sys_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_mem_slab_alloc|requested=128|cap_len=128|head=0|slack_after=0|tag=1
+PROBE|k_mem_slab_alloc|inside|offset=127|write|no trap|mcause=0|mtval2=0
+PROBE|k_mem_slab_alloc|past_req|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|past_cap|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_mem_slab_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_mem_slab_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|same_address=1|stale_tag=1
+PROBE|k_mem_slab_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|byte_of_new_object_changed=1
+ALLOC|sys_mem_blocks_alloc|requested=64|cap_len=64|head=0|slack_after=0|tag=1
+PROBE|sys_mem_blocks_alloc|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|sys_mem_blocks_alloc|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|other|offset=64|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_mem_blocks_alloc|distance=64|byte_of_other_changed=0
+PROBE|sys_mem_blocks_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|same_address=1|stale_tag=1
+PROBE|sys_mem_blocks_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|byte_of_new_object_changed=1
+ALLOC|net_buf fixed pool|requested=64|cap_len=64|head=0|slack_after=0|tag=1
+PROBE|net_buf fixed pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf fixed pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|other|offset=64|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf fixed pool|distance=64|byte_of_other_changed=0
+PROBE|net_buf fixed pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|same_address=1|stale_tag=1
+PROBE|net_buf fixed pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|byte_of_new_object_changed=1
+ALLOC|net_buf variable pool|requested=64|cap_len=80|head=16|slack_after=0|tag=1
+PROBE|net_buf variable pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|other|offset=96|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf variable pool|distance=96|byte_of_other_changed=0
+PROBE|net_buf variable pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|same_address=1|stale_tag=1
+PROBE|net_buf variable pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|byte_of_new_object_changed=1
+ALLOC|net_buf heap pool|requested=64|cap_len=96|head=32|slack_after=0|tag=1
+PROBE|net_buf heap pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|other|offset=112|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf heap pool|distance=112|byte_of_other_changed=0
+PROBE|net_buf heap pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|same_address=1|stale_tag=1
+PROBE|net_buf heap pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|byte_of_new_object_changed=1
+ALLOC|ring_buf_put_claim|requested=16|cap_len=16|head=0|slack_after=0|tag=1
+PROBE|ring_buf_put_claim|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|ring_buf_put_claim|past_req|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|past_cap|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|other|offset=16|write|trap|mcause=1c|mtval2=10004
+OTHER|ring_buf_put_claim|distance=16|byte_of_other_changed=0
+ALLOC|mpsc_pbuf_alloc|requested=16|cap_len=16|head=0|slack_after=0|tag=1
+PROBE|mpsc_pbuf_alloc|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|mpsc_pbuf_alloc|past_req|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|past_cap|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|other|offset=16|write|trap|mcause=1c|mtval2=10004
+OTHER|mpsc_pbuf_alloc|distance=16|byte_of_other_changed=0
+ALLOC|spsc_pbuf_alloc|requested=32|cap_len=32|head=0|slack_after=0|tag=1
+PROBE|spsc_pbuf_alloc|inside|offset=31|write|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|past_req|offset=32|write|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|past_cap|offset=32|write|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|other|offset=36|write|trap|mcause=1c|mtval2=10004
+OTHER|spsc_pbuf_alloc|distance=36|byte_of_other_changed=0
+ALLOC|k_thread_stack_alloc|requested=2048|cap_len=2048|head=0|slack_after=0|tag=1
+PROBE|k_thread_stack_alloc|inside|offset=2047|write|no trap|mcause=0|mtval2=0
+PROBE|k_thread_stack_alloc|past_req|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|past_cap|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|other|offset=2048|write|trap|mcause=1c|mtval2=10004
+OTHER|k_thread_stack_alloc|distance=2048|byte_of_other_changed=0
+PROBE|k_thread_stack_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|same_address=1|stale_tag=1
+PROBE|k_thread_stack_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|byte_of_new_object_changed=1
+REPR|k_heap_alloc|requested=1|cap_len=16|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=4097|cap_len=4112|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=20000|cap_len=20000|head=0|slack_after=0|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100001|cap_len=100096|head=0|slack_after=95|base_mod_16=0|overlaps_next=0
+REPR|k_mem_slab_alloc|requested=5000|cap_len=5008|head=0|slack_after=8|overlaps_next=0
+REPR|sys_mem_blocks_alloc|requested=8192|cap_len=8192|head=0|slack_after=0|overlaps_next=0
+DONE|alloc_protect
+PROGRAM|alloc_protect_R25|qemu_riscv64cheri_zcheripurecap|all_bounds|run 2
+MODE|per_buffer_bounds
+ALLOC|k_malloc|requested=100|cap_len=128|head=16|slack_after=12|tag=1
+PROBE|k_malloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_malloc|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|k_malloc|other|offset=144|write|trap|mcause=1c|mtval2=10004
+OTHER|k_malloc|distance=144|byte_of_other_changed=0
+PROBE|k_malloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|same_address=1|stale_tag=1
+PROBE|k_malloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_malloc|byte_of_new_object_changed=1
+ALLOC|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|same_address=1|stale_tag=1
+PROBE|k_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_heap_aligned_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|k_heap_aligned_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|k_heap_aligned_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_heap_aligned_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_heap_aligned_alloc|distance=128|byte_of_other_changed=0
+ALLOC|sys_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|tag=1
+PROBE|sys_heap_alloc|inside|offset=99|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_req|offset=100|write|no trap|mcause=0|mtval2=0
+PROBE|sys_heap_alloc|past_cap|offset=112|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_heap_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_heap_alloc|distance=128|byte_of_other_changed=0
+PROBE|sys_heap_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|same_address=1|stale_tag=1
+PROBE|sys_heap_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_heap_alloc|byte_of_new_object_changed=1
+ALLOC|k_mem_slab_alloc|requested=128|cap_len=128|head=0|slack_after=0|tag=1
+PROBE|k_mem_slab_alloc|inside|offset=127|write|no trap|mcause=0|mtval2=0
+PROBE|k_mem_slab_alloc|past_req|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|past_cap|offset=128|write|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_mem_slab_alloc|other|offset=128|write|trap|mcause=1c|mtval2=10004
+OTHER|k_mem_slab_alloc|distance=128|byte_of_other_changed=0
+PROBE|k_mem_slab_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|same_address=1|stale_tag=1
+PROBE|k_mem_slab_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_mem_slab_alloc|byte_of_new_object_changed=1
+ALLOC|sys_mem_blocks_alloc|requested=64|cap_len=64|head=0|slack_after=0|tag=1
+PROBE|sys_mem_blocks_alloc|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|sys_mem_blocks_alloc|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|sys_mem_blocks_alloc|other|offset=64|write|trap|mcause=1c|mtval2=10004
+OTHER|sys_mem_blocks_alloc|distance=64|byte_of_other_changed=0
+PROBE|sys_mem_blocks_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|same_address=1|stale_tag=1
+PROBE|sys_mem_blocks_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|sys_mem_blocks_alloc|byte_of_new_object_changed=1
+ALLOC|net_buf fixed pool|requested=64|cap_len=64|head=0|slack_after=0|tag=1
+PROBE|net_buf fixed pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf fixed pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|net_buf fixed pool|other|offset=64|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf fixed pool|distance=64|byte_of_other_changed=0
+PROBE|net_buf fixed pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|same_address=1|stale_tag=1
+PROBE|net_buf fixed pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf fixed pool|byte_of_new_object_changed=1
+ALLOC|net_buf variable pool|requested=64|cap_len=80|head=16|slack_after=0|tag=1
+PROBE|net_buf variable pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf variable pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf variable pool|other|offset=96|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf variable pool|distance=96|byte_of_other_changed=0
+PROBE|net_buf variable pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|same_address=1|stale_tag=1
+PROBE|net_buf variable pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf variable pool|byte_of_new_object_changed=1
+ALLOC|net_buf heap pool|requested=64|cap_len=96|head=32|slack_after=0|tag=1
+PROBE|net_buf heap pool|inside|offset=63|write|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|past_req|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|past_cap|offset=64|write|trap|mcause=1c|mtval2=10004
+PROBE|net_buf heap pool|before|offset=-1|read|no trap|mcause=0|mtval2=0
+PROBE|net_buf heap pool|other|offset=112|write|trap|mcause=1c|mtval2=10004
+OTHER|net_buf heap pool|distance=112|byte_of_other_changed=0
+PROBE|net_buf heap pool|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|same_address=1|stale_tag=1
+PROBE|net_buf heap pool|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|net_buf heap pool|byte_of_new_object_changed=1
+ALLOC|ring_buf_put_claim|requested=16|cap_len=16|head=0|slack_after=0|tag=1
+PROBE|ring_buf_put_claim|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|ring_buf_put_claim|past_req|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|past_cap|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|ring_buf_put_claim|other|offset=16|write|trap|mcause=1c|mtval2=10004
+OTHER|ring_buf_put_claim|distance=16|byte_of_other_changed=0
+ALLOC|mpsc_pbuf_alloc|requested=16|cap_len=16|head=0|slack_after=0|tag=1
+PROBE|mpsc_pbuf_alloc|inside|offset=15|write|no trap|mcause=0|mtval2=0
+PROBE|mpsc_pbuf_alloc|past_req|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|past_cap|offset=16|write|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|mpsc_pbuf_alloc|other|offset=16|write|trap|mcause=1c|mtval2=10004
+OTHER|mpsc_pbuf_alloc|distance=16|byte_of_other_changed=0
+ALLOC|spsc_pbuf_alloc|requested=32|cap_len=32|head=0|slack_after=0|tag=1
+PROBE|spsc_pbuf_alloc|inside|offset=31|write|no trap|mcause=0|mtval2=0
+PROBE|spsc_pbuf_alloc|past_req|offset=32|write|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|past_cap|offset=32|write|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|spsc_pbuf_alloc|other|offset=36|write|trap|mcause=1c|mtval2=10004
+OTHER|spsc_pbuf_alloc|distance=36|byte_of_other_changed=0
+ALLOC|k_thread_stack_alloc|requested=2048|cap_len=2048|head=0|slack_after=0|tag=1
+PROBE|k_thread_stack_alloc|inside|offset=2047|write|no trap|mcause=0|mtval2=0
+PROBE|k_thread_stack_alloc|past_req|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|past_cap|offset=2048|write|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|before|offset=-1|read|trap|mcause=1c|mtval2=10004
+PROBE|k_thread_stack_alloc|other|offset=2048|write|trap|mcause=1c|mtval2=10004
+OTHER|k_thread_stack_alloc|distance=2048|byte_of_other_changed=0
+PROBE|k_thread_stack_alloc|stale_read|offset=50|read|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|same_address=1|stale_tag=1
+PROBE|k_thread_stack_alloc|stale_new|offset=0|write|no trap|mcause=0|mtval2=0
+REUSE|k_thread_stack_alloc|byte_of_new_object_changed=1
+REPR|k_heap_alloc|requested=1|cap_len=16|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100|cap_len=112|head=0|slack_after=12|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=4097|cap_len=4112|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=20000|cap_len=20000|head=0|slack_after=0|base_mod_16=0|overlaps_next=0
+REPR|k_heap_alloc|requested=100001|cap_len=100096|head=0|slack_after=95|base_mod_16=0|overlaps_next=0
+REPR|k_mem_slab_alloc|requested=5000|cap_len=5008|head=0|slack_after=8|overlaps_next=0
+REPR|sys_mem_blocks_alloc|requested=8192|cap_len=8192|head=0|slack_after=0|overlaps_next=0
+DONE|alloc_protect
+FLAG|alloc_census_R25|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|alloc_census_R25|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|alloc_census_R25|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|alloc_census_R25|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|alloc_census_R25|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+FUNC|alloc_census_R25|as_is|ring_buf_area_claim|bytes=96|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|as_is|mpsc_pbuf_alloc|bytes=576|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|as_is|spsc_pbuf_alloc|bytes=248|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|as_is|sys_mem_blocks_alloc_contiguous|bytes=88|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|as_is|sys_mem_blocks_alloc|bytes=164|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|as_is|fixed_data_alloc|bytes=108|instructions=0|bounds_instructions=0
+SIZE|alloc_census_R25|as_is|text=78932|data=36888|bss=77920
+PROGRAM|alloc_census_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+BUILD|per_buffer_bounds=0
+CENSUS|k_malloc, kernel heap|area=16384|requested=100|cap_len=128|head=16|after_address=112|tag=1|second_same_base=0|second_len=128
+CENSUS|k_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_heap_aligned_alloc, alignment 64|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|sys_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_mem_slab_alloc|area=1024|requested=128|cap_len=128|head=0|after_address=128|tag=1|second_same_base=0|second_len=128
+CENSUS|sys_mem_blocks_alloc|area=1024|requested=64|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|sys_mem_blocks_alloc_contiguous, 3 blocks|area=1024|requested=192|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|net_buf, fixed pool, data|area=256|requested=64|cap_len=256|head=0|after_address=256|tag=1|second_same_base=1|second_len=256
+PAST|net_buf, fixed pool, data|write of 1 byte at offset 64, just past the object|completed
+CENSUS|net_buf, fixed pool, buffer header|area=400|requested=100|cap_len=448|head=0|after_address=448|tag=1|second_same_base=1|second_len=448
+PAST|net_buf, fixed pool, buffer header|write of 1 byte at offset 100, just past the object|completed
+CENSUS|net_buf, variable pool, data|area=1024|requested=64|cap_len=80|head=16|after_address=64|tag=1|second_same_base=0|second_len=80
+CENSUS|net_buf, heap pool, data|area=16384|requested=64|cap_len=96|head=32|after_address=64|tag=1|second_same_base=0|second_len=96
+CENSUS|ring_buf_put_claim|area=256|requested=16|cap_len=256|head=0|after_address=256|tag=1|second_same_base=1|second_len=256
+PAST|ring_buf_put_claim|write of 1 byte at offset 16, just past the object|completed
+CENSUS|ring_buf_get_claim|area=256|requested=16|cap_len=256|head=0|after_address=256|tag=1|second_same_base=-1|second_len=0
+PAST|ring_buf_get_claim|write of 1 byte at offset 16, just past the object|completed
+CENSUS|mpsc_pbuf_alloc, 4 words|area=256|requested=16|cap_len=256|head=0|after_address=256|tag=1|second_same_base=1|second_len=256
+PAST|mpsc_pbuf_alloc, 4 words|write of 1 byte at offset 16, just past the object|completed
+CENSUS|spsc_pbuf_alloc|area=256|requested=32|cap_len=256|head=20|after_address=236|tag=1|second_same_base=1|second_len=256
+PAST|spsc_pbuf_alloc|write of 1 byte at offset 32, just past the object|completed
+CENSUS|k_thread_stack_alloc, pool of 2 stacks|area=0|requested=2048|cap_len=2048|head=0|after_address=2048|tag=1|second_same_base=0|second_len=2048
+CENSUS|stack pointer of a thread on one stack of an array of 2|area=4096|requested=2048|cap_len=2048|head=1968|after_address=80|tag=1|second_same_base=-1|second_len=0
+END|census complete
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|cap_len=64|write at offset 64, inside the allocation|start
+FATAL|exception, reason=0
+PROGRAM|alloc_census_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+BUILD|per_buffer_bounds=0
+CENSUS|k_malloc, kernel heap|area=16384|requested=100|cap_len=128|head=16|after_address=112|tag=1|second_same_base=0|second_len=128
+CENSUS|k_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_heap_aligned_alloc, alignment 64|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|sys_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_mem_slab_alloc|area=1024|requested=128|cap_len=128|head=0|after_address=128|tag=1|second_same_base=0|second_len=128
+CENSUS|sys_mem_blocks_alloc|area=1024|requested=64|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|sys_mem_blocks_alloc_contiguous, 3 blocks|area=1024|requested=192|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|net_buf, fixed pool, data|area=256|requested=64|cap_len=256|head=0|after_address=256|tag=1|second_same_base=1|second_len=256
+PAST|net_buf, fixed pool, data|write of 1 byte at offset 64, just past the object|completed
+CENSUS|net_buf, fixed pool, buffer header|area=400|requested=100|cap_len=448|head=0|after_address=448|tag=1|second_same_base=1|second_len=448
+PAST|net_buf, fixed pool, buffer header|write of 1 byte at offset 100, just past the object|completed
+CENSUS|net_buf, variable pool, data|area=1024|requested=64|cap_len=80|head=16|after_address=64|tag=1|second_same_base=0|second_len=80
+CENSUS|net_buf, heap pool, data|area=16384|requested=64|cap_len=96|head=32|after_address=64|tag=1|second_same_base=0|second_len=96
+CENSUS|ring_buf_put_claim|area=256|requested=16|cap_len=256|head=0|after_address=256|tag=1|second_same_base=1|second_len=256
+PAST|ring_buf_put_claim|write of 1 byte at offset 16, just past the object|completed
+CENSUS|ring_buf_get_claim|area=256|requested=16|cap_len=256|head=0|after_address=256|tag=1|second_same_base=-1|second_len=0
+PAST|ring_buf_get_claim|write of 1 byte at offset 16, just past the object|completed
+CENSUS|mpsc_pbuf_alloc, 4 words|area=256|requested=16|cap_len=256|head=0|after_address=256|tag=1|second_same_base=1|second_len=256
+PAST|mpsc_pbuf_alloc, 4 words|write of 1 byte at offset 16, just past the object|completed
+CENSUS|spsc_pbuf_alloc|area=256|requested=32|cap_len=256|head=20|after_address=236|tag=1|second_same_base=1|second_len=256
+PAST|spsc_pbuf_alloc|write of 1 byte at offset 32, just past the object|completed
+CENSUS|k_thread_stack_alloc, pool of 2 stacks|area=0|requested=2048|cap_len=2048|head=0|after_address=2048|tag=1|second_same_base=0|second_len=2048
+CENSUS|stack pointer of a thread on one stack of an array of 2|area=4096|requested=2048|cap_len=2048|head=1968|after_address=80|tag=1|second_same_base=-1|second_len=0
+END|census complete
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|cap_len=64|write at offset 64, inside the allocation|start
+FATAL|exception, reason=0
+FLAG|alloc_census_R25|all_bounds|lib/utils/ring_buffer.c|obj=1|netbuf=1
+FLAG|alloc_census_R25|all_bounds|lib/os/mpsc_pbuf.c|obj=1|netbuf=1
+FLAG|alloc_census_R25|all_bounds|lib/os/spsc_pbuf.c|obj=1|netbuf=1
+FLAG|alloc_census_R25|all_bounds|lib/mem_blocks/mem_blocks.c|obj=1|netbuf=1
+FLAG|alloc_census_R25|all_bounds|lib/net_buf/buf.c|obj=1|netbuf=1
+FUNC|alloc_census_R25|all_bounds|ring_buf_area_claim|bytes=100|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|all_bounds|mpsc_pbuf_alloc|bytes=588|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|all_bounds|spsc_pbuf_alloc|bytes=252|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|all_bounds|sys_mem_blocks_alloc_contiguous|bytes=88|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|all_bounds|sys_mem_blocks_alloc|bytes=164|instructions=0|bounds_instructions=0
+FUNC|alloc_census_R25|all_bounds|fixed_data_alloc|bytes=112|instructions=0|bounds_instructions=0
+SIZE|alloc_census_R25|all_bounds|text=78976|data=36888|bss=77920
+PROGRAM|alloc_census_R25|qemu_riscv64cheri_zcheripurecap|all_bounds|run 1
+BUILD|per_buffer_bounds=1
+CENSUS|k_malloc, kernel heap|area=16384|requested=100|cap_len=128|head=16|after_address=112|tag=1|second_same_base=0|second_len=128
+CENSUS|k_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_heap_aligned_alloc, alignment 64|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|sys_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_mem_slab_alloc|area=1024|requested=128|cap_len=128|head=0|after_address=128|tag=1|second_same_base=0|second_len=128
+CENSUS|sys_mem_blocks_alloc|area=1024|requested=64|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|sys_mem_blocks_alloc_contiguous, 3 blocks|area=1024|requested=192|cap_len=192|head=0|after_address=192|tag=1|second_same_base=0|second_len=192
+CENSUS|net_buf, fixed pool, data|area=256|requested=64|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|net_buf, fixed pool, buffer header|area=400|requested=100|cap_len=448|head=0|after_address=448|tag=1|second_same_base=1|second_len=448
+PAST|net_buf, fixed pool, buffer header|write of 1 byte at offset 100, just past the object|completed
+CENSUS|net_buf, variable pool, data|area=1024|requested=64|cap_len=80|head=16|after_address=64|tag=1|second_same_base=0|second_len=80
+CENSUS|net_buf, heap pool, data|area=16384|requested=64|cap_len=96|head=32|after_address=64|tag=1|second_same_base=0|second_len=96
+CENSUS|ring_buf_put_claim|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=0|second_len=16
+CENSUS|ring_buf_get_claim|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=-1|second_len=0
+CENSUS|mpsc_pbuf_alloc, 4 words|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=0|second_len=16
+CENSUS|spsc_pbuf_alloc|area=256|requested=32|cap_len=32|head=0|after_address=32|tag=1|second_same_base=0|second_len=32
+CENSUS|k_thread_stack_alloc, pool of 2 stacks|area=0|requested=2048|cap_len=2048|head=0|after_address=2048|tag=1|second_same_base=0|second_len=2048
+CENSUS|stack pointer of a thread on one stack of an array of 2|area=4096|requested=2048|cap_len=2048|head=1968|after_address=80|tag=1|second_same_base=-1|second_len=0
+END|census complete
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|cap_len=192|write at offset 64, inside the allocation|start
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|completed
+PROGRAM|alloc_census_R25|qemu_riscv64cheri_zcheripurecap|all_bounds|run 2
+BUILD|per_buffer_bounds=1
+CENSUS|k_malloc, kernel heap|area=16384|requested=100|cap_len=128|head=16|after_address=112|tag=1|second_same_base=0|second_len=128
+CENSUS|k_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_heap_aligned_alloc, alignment 64|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|sys_heap_alloc|area=4096|requested=100|cap_len=112|head=0|after_address=112|tag=1|second_same_base=0|second_len=112
+CENSUS|k_mem_slab_alloc|area=1024|requested=128|cap_len=128|head=0|after_address=128|tag=1|second_same_base=0|second_len=128
+CENSUS|sys_mem_blocks_alloc|area=1024|requested=64|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|sys_mem_blocks_alloc_contiguous, 3 blocks|area=1024|requested=192|cap_len=192|head=0|after_address=192|tag=1|second_same_base=0|second_len=192
+CENSUS|net_buf, fixed pool, data|area=256|requested=64|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|net_buf, fixed pool, buffer header|area=400|requested=100|cap_len=448|head=0|after_address=448|tag=1|second_same_base=1|second_len=448
+PAST|net_buf, fixed pool, buffer header|write of 1 byte at offset 100, just past the object|completed
+CENSUS|net_buf, variable pool, data|area=1024|requested=64|cap_len=80|head=16|after_address=64|tag=1|second_same_base=0|second_len=80
+CENSUS|net_buf, heap pool, data|area=16384|requested=64|cap_len=96|head=32|after_address=64|tag=1|second_same_base=0|second_len=96
+CENSUS|ring_buf_put_claim|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=0|second_len=16
+CENSUS|ring_buf_get_claim|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=-1|second_len=0
+CENSUS|mpsc_pbuf_alloc, 4 words|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=0|second_len=16
+CENSUS|spsc_pbuf_alloc|area=256|requested=32|cap_len=32|head=0|after_address=32|tag=1|second_same_base=0|second_len=32
+CENSUS|k_thread_stack_alloc, pool of 2 stacks|area=0|requested=2048|cap_len=2048|head=0|after_address=2048|tag=1|second_same_base=0|second_len=2048
+CENSUS|stack pointer of a thread on one stack of an array of 2|area=4096|requested=2048|cap_len=2048|head=1968|after_address=80|tag=1|second_same_base=-1|second_len=0
+END|census complete
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|cap_len=192|write at offset 64, inside the allocation|start
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|completed
+PART|B
+BUILD|tests/lib/ringbuffer|as_is|exit=0|errors=0
+FLAG|tests/lib/ringbuffer|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|tests/lib/ringbuffer|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/ringbuffer|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/ringbuffer|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/ringbuffer|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/ringbuffer|as_is|1|seconds=2|pass=53|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_byte_put_free in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_capacity in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_peek in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_reset in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ring_buffer_main in 0.003 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_alloc_put in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_array_perf in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_concurrent in 1.065 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_cpy_stress in 2.169 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_declare_pow2 in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_declare_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_equal_bufs in 0.002 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_init in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_item_stress in 2.202 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_partial_getting in 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_partial_putting in 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_performance in 0.063 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_pow2_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_put_get_discard in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_put_get_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_put_get_thread in 0.118 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_raw in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_size_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_ringbuffer_zerocpy_stress in 2.173 seconds
+OUT|tests/lib/ringbuffer|as_is|1| PASS - test_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1|SUITE PASS - 100.00% [ringbuffer_api]: pass = 26, fail = 0, skip = 0, total = 26 duration = 7.821 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_byte_put_free] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_capacity] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_peek] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_reset] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ring_buffer_main] duration = 0.003 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_alloc_put] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_array_perf] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_concurrent] duration = 1.065 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_cpy_stress] duration = 2.169 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_declare_pow2] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_declare_size] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_equal_bufs] duration = 0.002 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_init] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_item_stress] duration = 2.202 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_partial_getting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_partial_putting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_performance] duration = 0.063 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_pow2_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_discard] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread] duration = 0.118 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_raw] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_size_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_ringbuffer_zerocpy_stress] duration = 2.173 seconds
+OUT|tests/lib/ringbuffer|as_is|1| - PASS - [ringbuffer_api.test_size] duration = 0.001 seconds
+RUN|tests/lib/ringbuffer|as_is|2|seconds=2|pass=53|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_byte_put_free in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_capacity in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_peek in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_reset in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ring_buffer_main in 0.003 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_alloc_put in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_array_perf in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_concurrent in 1.065 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_cpy_stress in 2.169 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_declare_pow2 in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_declare_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_equal_bufs in 0.002 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_init in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_item_stress in 2.202 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_partial_getting in 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_partial_putting in 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_performance in 0.063 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_pow2_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_put_get_discard in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_put_get_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_put_get_thread in 0.118 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_raw in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_size_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_ringbuffer_zerocpy_stress in 2.173 seconds
+OUT|tests/lib/ringbuffer|as_is|2| PASS - test_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2|SUITE PASS - 100.00% [ringbuffer_api]: pass = 26, fail = 0, skip = 0, total = 26 duration = 7.821 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_byte_put_free] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_capacity] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_peek] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_reset] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ring_buffer_main] duration = 0.003 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_alloc_put] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_array_perf] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_concurrent] duration = 1.065 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_cpy_stress] duration = 2.169 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_declare_pow2] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_declare_size] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_equal_bufs] duration = 0.002 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_init] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_item_stress] duration = 2.202 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_partial_getting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_partial_putting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_performance] duration = 0.063 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_pow2_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_discard] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread] duration = 0.118 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_raw] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_size_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_ringbuffer_zerocpy_stress] duration = 2.173 seconds
+OUT|tests/lib/ringbuffer|as_is|2| - PASS - [ringbuffer_api.test_size] duration = 0.001 seconds
+BUILD|tests/lib/ringbuffer|all_bounds|exit=0|errors=0
+FLAG|tests/lib/ringbuffer|all_bounds|lib/utils/ring_buffer.c|obj=1|netbuf=1
+FLAG|tests/lib/ringbuffer|all_bounds|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/ringbuffer|all_bounds|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/ringbuffer|all_bounds|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/ringbuffer|all_bounds|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/ringbuffer|all_bounds|1|seconds=2|pass=53|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_byte_put_free in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_capacity in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_peek in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_reset in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ring_buffer_main in 0.003 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_alloc_put in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_array_perf in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_concurrent in 1.075 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_cpy_stress in 2.169 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_declare_pow2 in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_declare_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_equal_bufs in 0.002 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_init in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_item_stress in 2.182 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_partial_getting in 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_partial_putting in 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_performance in 0.063 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_pow2_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_put_get_discard in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_put_get_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_put_get_thread in 0.119 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_raw in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_size_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_ringbuffer_zerocpy_stress in 2.184 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| PASS - test_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1|SUITE PASS - 100.00% [ringbuffer_api]: pass = 26, fail = 0, skip = 0, total = 26 duration = 7.823 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_byte_put_free] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_capacity] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_peek] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_reset] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ring_buffer_main] duration = 0.003 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_alloc_put] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_array_perf] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_concurrent] duration = 1.075 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_cpy_stress] duration = 2.169 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_declare_pow2] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_declare_size] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_equal_bufs] duration = 0.002 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_init] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_item_stress] duration = 2.182 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_partial_getting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_partial_putting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_performance] duration = 0.063 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_pow2_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_discard] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread] duration = 0.119 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_raw] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_size_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_ringbuffer_zerocpy_stress] duration = 2.184 seconds
+OUT|tests/lib/ringbuffer|all_bounds|1| - PASS - [ringbuffer_api.test_size] duration = 0.001 seconds
+RUN|tests/lib/ringbuffer|all_bounds|2|seconds=2|pass=53|fail=0|skip=0|fatal=0|cheri_faults=0|PROJECT EXECUTION SUCCESSFUL
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_byte_put_free in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_capacity in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_peek in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_reset in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ring_buffer_main in 0.003 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_alloc_put in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_array_perf in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_concurrent in 1.075 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_cpy_stress in 2.169 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_declare_pow2 in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_declare_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_equal_bufs in 0.002 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_init in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_item_stress in 2.182 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_partial_getting in 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_partial_putting in 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_performance in 0.063 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_pow2_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_put_get_discard in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_put_get_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_put_get_thread in 0.119 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_raw in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_size_put_get_thread_isr in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_ringbuffer_zerocpy_stress in 2.184 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| PASS - test_size in 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2|SUITE PASS - 100.00% [ringbuffer_api]: pass = 26, fail = 0, skip = 0, total = 26 duration = 7.823 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_byte_put_free] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_capacity] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_peek] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_reset] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ring_buffer_main] duration = 0.003 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_alloc_put] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_array_perf] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_concurrent] duration = 1.075 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_cpy_stress] duration = 2.169 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_declare_pow2] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_declare_size] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_equal_bufs] duration = 0.002 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_init] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_item_stress] duration = 2.182 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_partial_getting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_partial_putting] duration = 0.005 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_performance] duration = 0.063 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_pow2_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_discard] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread] duration = 0.119 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_raw] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_size_put_get_thread_isr] duration = 0.001 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_ringbuffer_zerocpy_stress] duration = 2.184 seconds
+OUT|tests/lib/ringbuffer|all_bounds|2| - PASS - [ringbuffer_api.test_size] duration = 0.001 seconds
+BUILD|tests/lib/mpsc_pbuf|as_is|exit=0|errors=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/utils/ring_buffer.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/os/mpsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/os/spsc_pbuf.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/mem_blocks/mem_blocks.c|obj=0|netbuf=0
+FLAG|tests/lib/mpsc_pbuf|as_is|lib/net_buf/buf.c|obj=0|netbuf=0
+RUN|tests/lib/mpsc_pbuf|as_is|1|seconds=235|pass=3|fail=0|skip=0|fatal=1|cheri_faults=0|
+OUT|tests/lib/mpsc_pbuf|as_is|1| PASS - test_alloc_in_spinlock in 0.001 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|1| PASS - test_benchmark_item_put in 0.033 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|1| PASS - test_benchmark_item_put_data in 0.010 seconds
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:  mcause: 6, Store/AMO address misaligned
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:  mtval2type: 0, CHERI instruction fetch fault
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:  mtval2cause: 0, CHERI tag violation
+OUT|tests/lib/mpsc_pbuf|as_is|1|E:    mepcc: 0000000080007020
+OUT|tests/lib/mpsc_pbuf|as_is|1|E: >>> ZEPHYR FATAL ERROR 0: CPU exception on CPU 0
+exit 137
+NOTE|run stopped by us during the second run of tests/lib/mpsc_pbuf (as is): the suite halts after a fatal error and the runner waited 235 s per run; restarted from this suite with a runner that also ends a run at 'Halting system' (objbounds_R26b.log)

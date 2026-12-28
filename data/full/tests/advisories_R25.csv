@@ -1,0 +1,20 @@
+cve,cases,executions,geometry,predicted_R24,observed_as_is,observed_per_buffer_bounds,class_R25,prediction_confirmed
+CVE-2026-1678,2,16,register,leaves_slot,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,yes
+CVE-2026-5068,1,12,register,unchanged,trap at some positions or lengths,trap only at one position,unchanged,yes
+CVE-2026-10652,3,24,register,conditional_on_length,trap at some positions or lengths,trap only beyond a length,stopped only beyond a length,yes
+CVE-2026-10680,2,24,stand_in,conditional_on_length,trap at some positions or lengths,trap only beyond a length,stopped only beyond a length,yes
+CVE-2026-16512,2,24,register,unchanged,no trap,no trap,unchanged,yes
+CVE-2026-16514,2,24,register,conditional_on_length,trap at some positions or lengths,trap only beyond a length,stopped only beyond a length,yes
+CVE-2026-18747,3,36,register,conditional_on_length,trap at some positions or lengths,trap only beyond a length,stopped only beyond a length,yes
+CVE-2026-19186,3,36,register,conditional_on_length,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,no
+CVE-2026-19673,2,24,register,conditional_on_length,trap at some positions or lengths,trap only beyond a length,stopped only beyond a length,yes
+CVE-2026-75083,2,24,register,conditional_on_length,trap at some positions or lengths,trap at every documented length and position,"buffer write stopped, another access not executed or dependent on a size not computed",no
+CVE-2026-75084,2,24,register,leaves_slot,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,yes
+CVE-2026-77685,2,24,stand_in,conditional_on_length,trap at some positions or lengths,trap at every documented length and position,"buffer write stopped, another access not executed or dependent on a size not computed",no
+CVE-2026-79982,2,24,register,leaves_slot,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,yes
+CVE-2026-82962,2,24,register,leaves_slot,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,yes
+CVE-2026-87040,2,24,stand_in,conditional_on_length,trap at some positions or lengths,trap at every documented length and position,"buffer write stopped, another access not executed or dependent on a size not computed",no
+CVE-2026-90832,2,24,kconfig_default,conditional_on_length,trap at some positions or lengths,trap only beyond a length,stopped only beyond a length,yes
+CVE-2026-112926,2,16,stand_in,leaves_slot,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,yes
+CVE-2026-114592,2,24,kconfig_default,leaves_slot,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,yes
+CVE-2026-115858,2,24,stand_in,leaves_slot,trap at some positions or lengths,trap at every documented length and position,stopped at every documented length,yes

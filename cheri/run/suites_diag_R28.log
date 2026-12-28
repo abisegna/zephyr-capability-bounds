@@ -1,0 +1,119 @@
+################ Part 1: integer pointers, no test skipped
+RUN|1|mpsc|integer|as_is|run 1|pass=45|fail=0|skip=7|ended=1|result=SUCCESSFUL|fatal=0
+OUT|1|mpsc|integer|run 1| PASS - test_benchmark_item_put_ext in 0.012 seconds
+OUT|1|mpsc|integer|run 1| PASS - test_utilization in 0.005 seconds
+RUN|1|mpsc|integer|as_is|run 2|pass=45|fail=0|skip=7|ended=1|result=SUCCESSFUL|fatal=0
+OUT|1|mpsc|integer|run 2| PASS - test_benchmark_item_put_ext in 0.012 seconds
+OUT|1|mpsc|integer|run 2| PASS - test_utilization in 0.005 seconds
+RUN|1|spsc|integer|as_is|run 1|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|1|spsc|integer|run 1| PASS - test_stress in 2.176 seconds
+OUT|1|spsc|integer|run 1| PASS - test_utilization in 0.001 seconds
+RUN|1|spsc|integer|as_is|run 2|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|1|spsc|integer|run 2| PASS - test_stress in 2.176 seconds
+OUT|1|spsc|integer|run 2| PASS - test_utilization in 0.001 seconds
+################ Part 2: spsc_pbuf, pure-capability as is, exception dump with callee-saved registers
+BUILD_FAIL|2
+[47/141] Generating ../../../include/generated/libc/minimal/strerror_table.h
+/home/user/zephyrproject/zephyr/arch/riscv/core/isr.S:700:10: error: unexpected token
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /tmp/b
+################ Part 3: stress framework compiled into the test program
+ZTRESS|tree file sha256=874b6f65307bd0c97b6704d0ae540f39a862a40b6d65a5d24651e5b1269002f5
+PATCH|3|96c96
+PATCH|3|< 		if (thread_data[i].exec_cnt == 0 && thread_data[i].preempt_cnt == 0) {
+PATCH|3|---
+PATCH|3|> 		if (thread_data[i - thread_data_start_index].exec_cnt == 0 && thread_data[i - thread_data_start_index].preempt_cnt == 0) {
+PATCH|3|100,103c100,103
+PATCH|3|< 		uint32_t exec_progress = (thread_data[i].exec_cnt) ?
+PATCH|3|< 				(100 * exec_cnt[i]) / thread_data[i].exec_cnt : 100;
+PATCH|3|< 		uint32_t preempt_progress = (thread_data[i].preempt_cnt) ?
+PATCH|3|< 				(100 * preempt_cnt[i]) / thread_data[i].preempt_cnt : 100;
+PATCH|3|---
+PATCH|3|> 		uint32_t exec_progress = (thread_data[i - thread_data_start_index].exec_cnt) ?
+PATCH|3|> 				(100 * exec_cnt[i]) / thread_data[i - thread_data_start_index].exec_cnt : 100;
+PATCH|3|> 		uint32_t preempt_progress = (thread_data[i - thread_data_start_index].preempt_cnt) ?
+PATCH|3|> 				(100 * preempt_cnt[i]) / thread_data[i - thread_data_start_index].preempt_cnt : 100;
+RUN|3|spsc|purecap|as_is|ztress=tree|run 1|test=test_stress|pass=8|fail=0|skip=0|ended=0|result=|fatal=1
+SITE|3|tree|as_is|mepc=0000000080001fd8|progress_timeout /home/user/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztress.c:96:22 |insn=lw t3, 0(cs0)
+DUMP|3|tree|as_is|E:  mcause: 28, CHERI exception
+DUMP|3|tree|as_is|E:  mtval2cause: 65540, CHERI bounds violation
+OUT|3|tree|as_is|run 1| PASS - test_0cpy in 0.001 seconds
+OUT|3|tree|as_is|run 1| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|3|tree|as_is|run 1| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|3|tree|as_is|run 1| PASS - test_0cpy_discard in 0.001 seconds
+OUT|3|tree|as_is|run 1| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|3|tree|as_is|run 1| PASS - test_largest_alloc in 0.001 seconds
+OUT|3|tree|as_is|run 1| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|3|tree|as_is|run 1| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+RUN|3|spsc|purecap|as_is|ztress=fixed|run 1|test=test_utilization|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|3|fixed|as_is|run 1| PASS - test_0cpy in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_0cpy_discard in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_largest_alloc in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_stress in 2.175 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_stress_0cpy in 2.179 seconds
+OUT|3|fixed|as_is|run 1| PASS - test_utilization in 0.001 seconds
+RUN|3|spsc|purecap|as_is|ztress=fixed|run 2|test=test_utilization|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|3|fixed|as_is|run 2| PASS - test_0cpy in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_0cpy_discard in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_largest_alloc in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_stress in 2.175 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_stress_0cpy in 2.179 seconds
+OUT|3|fixed|as_is|run 2| PASS - test_utilization in 0.001 seconds
+RUN|3|spsc|purecap|as_is|ztress=fixed|run 3|test=test_utilization|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|3|fixed|as_is|run 3| PASS - test_0cpy in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_0cpy_discard in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_largest_alloc in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_stress in 2.175 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_stress_0cpy in 2.179 seconds
+OUT|3|fixed|as_is|run 3| PASS - test_utilization in 0.001 seconds
+RUN|3|spsc|purecap|all_bounds|ztress=fixed|run 1|test=test_utilization|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|3|fixed|all_bounds|run 1| PASS - test_0cpy in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_0cpy_discard in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_largest_alloc in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_stress in 2.175 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_stress_0cpy in 2.179 seconds
+OUT|3|fixed|all_bounds|run 1| PASS - test_utilization in 0.001 seconds
+RUN|3|spsc|purecap|all_bounds|ztress=fixed|run 2|test=test_utilization|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|3|fixed|all_bounds|run 2| PASS - test_0cpy in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_0cpy_discard in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_largest_alloc in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_stress in 2.175 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_stress_0cpy in 2.179 seconds
+OUT|3|fixed|all_bounds|run 2| PASS - test_utilization in 0.001 seconds
+RUN|3|spsc|purecap|all_bounds|ztress=fixed|run 3|test=test_utilization|pass=23|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|3|fixed|all_bounds|run 3| PASS - test_0cpy in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_0cpy_corner1 in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_0cpy_corner2 in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_0cpy_discard in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_0cpy_smaller in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_largest_alloc in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_spsc_pbuf_ut in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_spsc_pbuf_ut_cache in 0.001 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_stress in 2.175 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_stress_0cpy in 2.179 seconds
+OUT|3|fixed|all_bounds|run 3| PASS - test_utilization in 0.001 seconds
+END|suites_diag_R28

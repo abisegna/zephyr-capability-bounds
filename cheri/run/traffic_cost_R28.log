@@ -1,0 +1,135 @@
+ENV|clang|clang version 17.0.0 (https://github.com/CHERI-Alliance/llvm-project.git 1ca584e7265029ea60a6358fff4e0cd3ca3590a1)
+ENV|qemu|QEMU emulator version 6.2.0 (v6.2.0-cheri-codasip-3-dirty)
+ENV|plugin|/opt/cheri/qemu-codasip/build/tests/plugin/libinsn.so,inline=on
+BUILD|tests/net/udp|integer|as_is|exit=0|errors=0|flags=0|text=114436|data=19737|bss=91558
+RUN|tests/net/udp|integer|as_is|1|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=798812|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|integer|as_is|2|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=797166|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|integer|as_is|3|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=798788|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|integer|as_is|4|delay=4|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=798788|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|integer|as_is|5|delay=4|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=798812|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/udp|purecap|as_is|exit=0|errors=0|flags=0|text=226076|data=51593|bss=92758
+RUN|tests/net/udp|purecap|as_is|1|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=841162|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|as_is|2|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=839777|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|as_is|3|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=840299|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|as_is|4|delay=4|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=840311|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|as_is|5|delay=4|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=839789|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/udp|purecap|all_bounds|exit=0|errors=0|flags=129|text=226080|data=51593|bss=92758
+RUN|tests/net/udp|purecap|all_bounds|1|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=841224|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|all_bounds|2|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=839833|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|all_bounds|3|delay=1|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=841212|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|all_bounds|4|delay=4|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=841236|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/udp|purecap|all_bounds|5|delay=4|secs=3|passed=1|failed=0|skipped=0|fatal=0|insns=840355|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/socket/udp|integer|as_is|exit=0|errors=0|flags=0|text=506120|data=27688|bss=184395
+RUN|tests/net/socket/udp|integer|as_is|1|delay=1|secs=2|passed=33|failed=0|skipped=7|fatal=0|insns=4170462|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/udp|integer|as_is|2|delay=1|secs=2|passed=33|failed=0|skipped=7|fatal=0|insns=4170462|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/udp|integer|as_is|3|delay=1|secs=2|passed=33|failed=0|skipped=7|fatal=0|insns=4170462|PROJECT EXECUTION SUCCESSFUL
+NOTPASS|tests/net/socket/udp|integer|as_is| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|integer|as_is| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+BUILD|tests/net/socket/udp|purecap|as_is|exit=0|errors=0|flags=0|text=347808|data=60348|bss=109177
+RUN|tests/net/socket/udp|purecap|as_is|1|delay=1|secs=2|passed=32|failed=0|skipped=8|fatal=0|insns=3691418|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/udp|purecap|as_is|2|delay=1|secs=2|passed=32|failed=0|skipped=8|fatal=0|insns=3692592|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/udp|purecap|as_is|3|delay=1|secs=2|passed=32|failed=0|skipped=8|fatal=0|insns=3692616|PROJECT EXECUTION SUCCESSFUL
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_26_recvmsg_invalid in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_26_recvmsg_invalid] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|as_is| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+BUILD|tests/net/socket/udp|purecap|all_bounds|exit=0|errors=0|flags=137|text=347812|data=60348|bss=109177
+RUN|tests/net/socket/udp|purecap|all_bounds|1|delay=1|secs=2|passed=32|failed=0|skipped=8|fatal=0|insns=3691592|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/udp|purecap|all_bounds|2|delay=1|secs=2|passed=32|failed=0|skipped=8|fatal=0|insns=3692780|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/udp|purecap|all_bounds|3|delay=1|secs=2|passed=32|failed=0|skipped=8|fatal=0|insns=3691582|PROJECT EXECUTION SUCCESSFUL
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_26_recvmsg_invalid in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_28_recvmsg_ancillary_ipv4_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_29_recvmsg_ancillary_ipv6_pktinfo_data_user in 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_31_v4_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_32_v4_mcast_ttl in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_33_v6_mcast_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_34_v6_hops in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| SKIP - test_40_clamp_udp_tcp_port_range in 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_26_recvmsg_invalid] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_28_recvmsg_ancillary_ipv4_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_29_recvmsg_ancillary_ipv6_pktinfo_data_user] duration = 0.002 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_31_v4_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_32_v4_mcast_ttl] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_33_v6_mcast_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_34_v6_hops] duration = 0.001 seconds
+NOTPASS|tests/net/socket/udp|purecap|all_bounds| - SKIP - [net_socket_udp.test_40_clamp_udp_tcp_port_range] duration = 0.001 seconds
+BUILD|tests/net/tcp|integer|as_is|exit=0|errors=0|flags=0|text=142392|data=19034|bss=126342
+RUN|tests/net/tcp|integer|as_is|1|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3464793|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/tcp|integer|as_is|2|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3467231|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/tcp|integer|as_is|3|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3465215|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/tcp|purecap|as_is|exit=0|errors=0|flags=0|text=266192|data=52298|bss=140094
+RUN|tests/net/tcp|purecap|as_is|1|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3916226|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/tcp|purecap|as_is|2|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3912817|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/tcp|purecap|as_is|3|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3914832|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/tcp|purecap|all_bounds|exit=0|errors=0|flags=129|text=266196|data=52298|bss=140094
+RUN|tests/net/tcp|purecap|all_bounds|1|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3916907|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/tcp|purecap|all_bounds|2|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3913064|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/tcp|purecap|all_bounds|3|delay=1|secs=8|passed=19|failed=0|skipped=0|fatal=0|insns=3914174|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/ipv6|integer|as_is|exit=0|errors=0|flags=0|text=170024|data=22204|bss=103286
+RUN|tests/net/ipv6|integer|as_is|1|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4362926|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/ipv6|integer|as_is|2|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4360886|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/ipv6|integer|as_is|3|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4363286|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/ipv6|purecap|as_is|exit=0|errors=0|flags=0|text=325256|data=64012|bss=106568
+RUN|tests/net/ipv6|purecap|as_is|1|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4848655|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/ipv6|purecap|as_is|2|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4855509|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/ipv6|purecap|as_is|3|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4853265|PROJECT EXECUTION SUCCESSFUL
+BUILD|tests/net/ipv6|purecap|all_bounds|exit=0|errors=0|flags=149|text=325260|data=64012|bss=106568
+RUN|tests/net/ipv6|purecap|all_bounds|1|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4855521|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/ipv6|purecap|all_bounds|2|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4860645|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/ipv6|purecap|all_bounds|3|delay=1|secs=4|passed=46|failed=0|skipped=0|fatal=0|insns=4856146|PROJECT EXECUTION SUCCESSFUL
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/root_p/tcp/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|integer|as_is|exit=0|errors=0|flags=0|text=505880|data=25926|bss=218966
+RUN|tests/net/socket/tcp|integer|as_is|1|delay=1|secs=129|passed=45|failed=0|skipped=0|fatal=0|insns=105090007|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/tcp|integer|as_is|2|delay=1|secs=129|passed=45|failed=0|skipped=0|fatal=0|insns=105756553|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/tcp|integer|as_is|3|delay=1|secs=129|passed=45|failed=0|skipped=0|fatal=0|insns=105619333|PROJECT EXECUTION SUCCESSFUL
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/root_p/tcp/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|as_is|exit=0|errors=0|flags=0|text=363124|data=59706|bss=146588
+RUN|tests/net/socket/tcp|purecap|as_is|1|delay=1|secs=125|passed=44|failed=0|skipped=1|fatal=0|insns=100045691|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/tcp|purecap|as_is|2|delay=1|secs=120|passed=44|failed=0|skipped=1|fatal=0|insns=98954989|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/tcp|purecap|as_is|3|delay=1|secs=120|passed=44|failed=0|skipped=1|fatal=0|insns=98962862|PROJECT EXECUTION SUCCESSFUL
+NOTPASS|tests/net/socket/tcp|purecap|as_is| SKIP - test_socket_permission in 0.001 seconds
+NOTPASS|tests/net/socket/tcp|purecap|as_is| - SKIP - [net_socket_tcp.test_socket_permission] duration = 0.001 seconds
+PATCH|tests/net/socket/tcp|diff -r zephyr/tests/net/socket/tcp/src/main.c /tmp/root_p/tcp/src/main.c
+PATCH|tests/net/socket/tcp|304c304
+PATCH|tests/net/socket/tcp|< #define TCP_SERVER_STACK_SIZE 2048
+PATCH|tests/net/socket/tcp|---
+PATCH|tests/net/socket/tcp|> #define TCP_SERVER_STACK_SIZE 8192
+BUILD|tests/net/socket/tcp|purecap|all_bounds|exit=0|errors=0|flags=138|text=363128|data=59706|bss=146588
+RUN|tests/net/socket/tcp|purecap|all_bounds|1|delay=1|secs=119|passed=44|failed=0|skipped=1|fatal=0|insns=99022614|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/tcp|purecap|all_bounds|2|delay=1|secs=123|passed=44|failed=0|skipped=1|fatal=0|insns=99780098|PROJECT EXECUTION SUCCESSFUL
+RUN|tests/net/socket/tcp|purecap|all_bounds|3|delay=1|secs=120|passed=44|failed=0|skipped=1|fatal=0|insns=99042309|PROJECT EXECUTION SUCCESSFUL
+NOTPASS|tests/net/socket/tcp|purecap|all_bounds| SKIP - test_socket_permission in 0.001 seconds
+NOTPASS|tests/net/socket/tcp|purecap|all_bounds| - SKIP - [net_socket_tcp.test_socket_permission] duration = 0.001 seconds
+END|traffic_cost_R28

@@ -1,0 +1,32 @@
+# R28 test program for the CHERI FreeRTOS demo (RISC-V-Generic): static buffer scheme of FreeRTOS-Plus-TCP.
+# Copied to demo/netbufstatic_R28 of the demo tree with BufferAllocation_1.c of the stack (unmodified copy made by the build
+# script); no file of FreeRTOS is changed. R28_BOUNDS=1 in the environment builds the variant with one bounds-setting call.
+import os
+
+def configure(ctx):
+    ctx.env.append_value('DEFINES', ['configPROG_ENTRY = main_netbufstatic'])
+    ctx.define('mainCONFIG_USE_DYNAMIC_LOADER', 0)
+    ctx.env.append_value('DEFINES', 'mainCONFIG_USE_DYNAMIC_LOADER = 0')
+    ctx.env.append_value('LIB_DEPS', ['freertos_tcpip', 'virtio'])
+    ctx.env.LIBDL_PROG_START_FILE = "main_netbufstatic.c"
+    ctx.define('configPORT_ALLOW_APP_EXCEPTION_HANDLERS', 1)
+    ctx.env.append_value('CFLAGS', ['-Wno-error=incompatible-function-pointer-types', '-Wno-error=int-conversion'])
+    if os.environ.get('R28_BOUNDS') == '1':
+        ctx.env.append_value('DEFINES', ['R28_BOUNDS=1'])
+
+
+# The library of the demo contains scheme 2 (BufferAllocation_2.c) with the same function names. In the first attempt
+# (logs *_attempt1) the linker resolved them from the library and the image ran scheme 2. With R28_RENAME=1 the names of
+# scheme 1 get a suffix, for the two files of this program only, so the test calls the code of BufferAllocation_1.c.
+RENAMED = ['xNetworkBuffersInitialise', 'pxGetNetworkBufferWithDescriptor', 'pxNetworkBufferGetFromISR',
+           'vNetworkBufferReleaseFromISR', 'vReleaseNetworkBufferAndDescriptor', 'uxGetMinimumFreeNetworkBuffers',
+           'uxGetNumberOfFreeNetworkBuffers', 'pxResizeNetworkBufferWithDescriptor', 'xNetworkBufferSemaphore',
+           'vNetworkInterfaceAllocateRAMToBuffers']
+
+
+def build(bld):
+    d = ['%s=%s_scheme1' % (n, n) for n in RENAMED] if os.environ.get('R28_RENAME') == '1' else []
+    bld.stlib(features=['c'], cflags=bld.env.CFLAGS, defines=d, source=['main_netbufstatic.c', 'BufferAllocation_1.c'],
+              use=["freertos_core_headers", "freertos_bsp_headers", "freertos_tcpip_headers", "virtio_headers",
+                   "cheri_headers"],
+              target="main_netbufstatic")

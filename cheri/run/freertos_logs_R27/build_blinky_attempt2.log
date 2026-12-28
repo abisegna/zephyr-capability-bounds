@@ -1,0 +1,62 @@
+In file included from ../../freertos/FreeRTOS/Source/tasks.c:32:
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:86:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+   86 |         return (cheri_incoffset(dst,
+      |                ^~~~~~~~~~~~~~~~~~~~~
+   87 |             (const char* __capability)src - (const char* __capability)dst));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+
+In file included from ../../freertos/FreeRTOS/Source/portable/MemMang/heap_4.c:38:
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:86:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+   86 |         return (cheri_incoffset(dst,
+      |                ^~~~~~~~~~~~~~~~~~~~~
+   87 |             (const char* __capability)src - (const char* __capability)dst));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+
+In file included from ../../freertos/FreeRTOS/Source/portable/GCC/RISC-V/port.c:33:
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:86:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+   86 |         return (cheri_incoffset(dst,
+      |                ^~~~~~~~~~~~~~~~~~~~~
+   87 |             (const char* __capability)src - (const char* __capability)dst));
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../freertos/FreeRTOS/Source/portable/GCC/RISC-V/port.c:46:3: warning: The configCLINT_BASE_ADDRESS constant has been deprecated.  configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS are currently being derived from the (possibly 0) configCLINT_BASE_ADDRESS setting.  Please update to define configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS dirctly in place of configCLINT_BASE_ADDRESS.  See https://www.FreeRTOS.org/Using-FreeRTOS-on-RISC-V.html [-W#warnings]
+   46 |         #warning The configCLINT_BASE_ADDRESS constant has been deprecated.  configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS are currently being derived from the (possibly 0) configCLINT_BASE_ADDRESS setting.  Please update to define configMTIME_BASE_ADDRESS and configMTIMECMP_BASE_ADDRESS dirctly in place of configCLINT_BASE_ADDRESS.  See https://www.FreeRTOS.org/Using-FreeRTOS-on-RISC-V.html
+      |          ^
+3 warnings generated.
+
+../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/bsp.c:28:14: fatal error: 'cheri/cheri-utility.h' file not found
+   28 |     #include <cheri/cheri-utility.h>
+      |              ^~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+
+../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/plic_driver.c:9:14: fatal error: 'cheri/cheri-utility.h' file not found
+    9 |     #include <cheri/cheri-utility.h>
+      |              ^~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+
+../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/uart16550.c:8:10: fatal error: 'cheri/cheri-utility.h' file not found
+    8 | #include <cheri/cheri-utility.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+
+../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/sifive_test.c:45:14: fatal error: 'cheri/cheri-utility.h' file not found
+   45 |     #include <cheri/cheri-utility.h>
+      |              ^~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+
+/opt/cheri/output/sdk/bin/llvm-ar: error: bsp/bsp.c.4.o: No such file or directory
+
+source not found: '../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri/cheri/cheri-riscv.c' in bld(source=['../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri/cheri/cheri-riscv.c'], target='cheri', meths=['process_rule', 'process_source', 'apply_link', 'process_use', 'propagate_uselib_vars', 'apply_incpaths', 'set_macosx_deployment_target'], features=['c', 'c', 'cstlib'], path=/work/freertos/FreeRTOS/Demo/RISC-V-Generic, idx=6, tg_idx_count=6, asflags=['-target', 'riscv64-unknown-elf', '-mno-relax', '-mcmodel=medium', '-target', 'riscv64-unknown-elf', '-B/opt/cheri/output/sdk/bin', '-march=rv64imacxcheri', '-mabi=l64pc128', '-mno-relax', '-mcmodel=medium', '-Werror=cheri-prototypes', '-march=rv64imacxcheri', '-mabi=l64pc128', '-O2', '-g', '-DconfigMPU_COMPARTMENTALIZATION=0', '-Wa,-Ilegacy', '-DportasmHANDLE_INTERRUPT=external_interrupt_handler'], cflags=['-target', 'riscv64-unknown-elf', '-mno-relax', '-mcmodel=medium', '-target', 'riscv64-unknown-elf', '-B/opt/cheri/output/sdk/bin', '-march=rv64imacxcheri', '-mabi=l64pc128', '-mno-relax', '-mcmodel=medium', '-Werror=cheri-prototypes', '-march=rv64imacxcheri', '-mabi=l64pc128', '-O2', '-g'], includes=['/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include', '/work/freertos/FreeRTOS/Demo/RISC-V-Generic/../../Source//include', '/work/freertos/FreeRTOS/Demo/RISC-V-Generic/../../Source//portable/GCC/RISC-V', '/work/freertos/FreeRTOS/Demo/RISC-V-Generic/../../Source/portable/GCC/RISC-V/chip_specific_extensions/RV32I_CLINT_no_extensions', '../../Source//include', '../../Source//portable/GCC/RISC-V', '../../Source/portable/GCC/RISC-V/chip_specific_extensions/RV32I_CLINT_no_extensions', '.', './bsp/', '../../../FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP', '../../../FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP/include', '../../../FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP/portable/Compiler/GCC', '../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libdl//include', '../../../FreeRTOS-Plus/Source/FreeRTOS-Plus-CLI/', '../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-Plus-FAT//include', '../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-Plus-FAT/portable/common', '../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri/include', '../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/', '../../../FreeRTOS-Plus/Source/aws-ota/source/include', '../../../FreeRTOS-Plus/Source/aws-ota/source/portable/os/', '../../../FreeRTOS-Plus/ThirdParty/tinycbor/src/', '../../../FreeRTOS-Plus/Source/coreJSON/source/include', '../../../FreeRTOS-Plus/Source/Application-Protocols/coreMQTT/source/include', '../../../FreeRTOS-Plus/Source/Application-Protocols/coreMQTT/source/interface', '../../../FreeRTOS-Plus/Source/Utilities/mbedtls_freertos/', '../../../FreeRTOS-Plus/ThirdParty/mbedtls/include/', '../../../FreeRTOS-Plus/Source/Application-Protocols/network_transport/freertos_plus_tcp/using_mbedtls/', '../../../FreeRTOS-Plus/Source/Application-Protocols/network_transport/freertos_plus_tcp/using_plaintext/', '../../../FreeRTOS-Plus/Source/Application-Protocols/network_transport/freertos_plus_tcp/', '../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri/include'], export_includes=['../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri/include'], typ='stlib', _name='cheri', posted=True) in /work/freertos/FreeRTOS/Demo/RISC-V-Generic
+[1;31mFatal error [1;33m(in target freertos-baremetal-newlib-riscv64-purecap)[0m[1;31m: Command `./waf -t /work/freertos/FreeRTOS/Demo/RISC-V-Generic -o /work/build/freertos-baremetal-newlib-riscv64-purecap-build install -j8` failed with non-zero exit code 1. Working directory was /work/freertos/FreeRTOS/Demo/RISC-V-Generic[0m
+ls: cannot access '/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/FreeRTOS/Demo/bin/': No such file or directory
+END|freertos_build_R27|blinky

@@ -1,0 +1,75 @@
+'distclean' finished successfully (0.182s)
+Setting top to                           : /work/freertos/FreeRTOS/Demo/RISC-V-Generic 
+Setting out to                           : /work/build/freertos-netbuf-build 
+FreeRTOS IP Configs ->  10.0.2.15 / 255.255.255.0
+Checking for 'gcc' (C compiler)          : not found 
+Checking for 'clang' (C compiler)        : clang 
+Checking for program 'gas, gcc'          : clang 
+Checking for program 'ar'                : /opt/cheri/output/sdk/bin/llvm-ar 
+'configure' finished successfully (0.554s)
+
+../../freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP/FreeRTOS_ARP.c:985:36: warning: format specifies type 'unsigned long' but the argument has type 'uint32_t' (aka 'unsigned int') [-Wformat]
+  982 |                 FreeRTOS_printf( ( "Arp %2ld: %3u - %16lxip : %02x:%02x:%02x : %02x:%02x:%02x\n",
+      |                                                     ~~~~~
+      |                                                     %16x
+  983 |                                    x,
+  984 |                                    xARPCache[ x ].ucAge,
+  985 |                                    xARPCache[ x ].ulIPAddress,
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~
+../../freertos/FreeRTOS/Demo/RISC-V-Generic/FreeRTOSIPConfig.h:67:44: note: expanded from macro 'FreeRTOS_printf'
+   67 |     #define FreeRTOS_printf( X )    printf X
+      |                                            ^
+1 warning generated.
+
+../../freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP/FreeRTOS_IP.c:2558:47: warning: taking address of packed member 'usChecksum' of class or structure 'xUDP_HEADER' may result in an unaligned pointer value [-Waddress-of-packed-member]
+ 2558 |             pusChecksum = ( uint16_t * ) ( &( pxProtPack->xUDPPacket.xUDPHeader.usChecksum ) );
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP/FreeRTOS_IP.c:2574:47: warning: taking address of packed member 'usChecksum' of class or structure 'xTCP_HEADER' may result in an unaligned pointer value [-Waddress-of-packed-member]
+ 2574 |             pusChecksum = ( uint16_t * ) ( &( pxProtPack->xTCPPacket.xTCPHeader.usChecksum ) );
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP/FreeRTOS_IP.c:2591:47: warning: taking address of packed member 'usChecksum' of class or structure 'xICMP_HEADER' may result in an unaligned pointer value [-Waddress-of-packed-member]
+ 2591 |             pusChecksum = ( uint16_t * ) ( &( pxProtPack->xICMPPacket.xICMPHeader.usChecksum ) );
+      |                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.
+
+[42/43] Linking ../../../../build/freertos-netbuf-build/libfreertos_tcpip.a
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio-net.c:295:8: warning: initializing 'void *' with an expression of type 'const struct virtio_net_hdr *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  295 |         void *nethdr = &nethdr_legacy;
+      |               ^        ~~~~~~~~~~~~~~
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio-net.c:307:10: warning: assigning to 'void *' from 'const struct virtio_net_hdr_v1 *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  307 |                 nethdr = &nethdr_v1;
+      |                        ^ ~~~~~~~~~~
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio-net.c:404:17: warning: cast from provenance-free integer type to pointer type will give pointer that can not be dereferenced [-Wcheri-capability-misuse]
+  404 |         dev_buf_addr = (void *) virtio_desc_addr(vdev, VQ_RX, id);
+      |                        ^
+3 warnings generated.
+
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio.c:378:16: warning: cast from provenance-free integer type to pointer type will give pointer that can not be dereferenced [-Wcheri-capability-misuse]
+  378 |                         void *gpa = (void *) addr;
+      |                                     ^
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio.c:565:14: warning: cast from provenance-free integer type to pointer type will give pointer that can not be dereferenced [-Wcheri-capability-misuse]
+  565 |         vq->avail = (void *) ((size_t) vq->desc + vq->size * sizeof(struct vring_desc));
+      |                     ^
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio.c:576:13: warning: cast from provenance-free integer type to pointer type will give pointer that can not be dereferenced [-Wcheri-capability-misuse]
+  576 |         vq->used = (void *) ((size_t) VQ_ALIGN((size_t) vq->avail +
+      |                    ^
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio.c:769:64: warning: format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+  769 |                 fprintf(stderr, "Device does not support virtio 1.0 %llx\n", host_features);
+      |                                                                     ~~~~     ^~~~~~~~~~~~~
+      |                                                                     %lx
+../../freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio/virtio.c:779:44: warning: format specifies type 'unsigned long long' but the argument has type 'uint64_t' (aka 'unsigned long') [-Wformat]
+  779 |                 fprintf(stderr, "Features error %llx\n", features);
+      |                                                 ~~~~     ^~~~~~~~
+      |                                                 %lx
+5 warnings generated.
+
+[43/43] Linking ../../../../build/freertos-netbuf-build/libvirtio.a
+Waf: Leaving directory `/work/build/freertos-netbuf-build'
+After the build is complete
+'install' finished successfully (1m4.820s)
+total 1312
+drwxr-xr-x 2 cheri cheri   4096 Dec 28 09:07 .
+drwxr-xr-x 3 cheri cheri   4096 Dec 28 08:58 ..
+-rwxr-xr-x 1 cheri cheri 655600 Dec 28 08:58 RISC-V-Generic_main_blinky.elf
+-rwxr-xr-x 1 cheri cheri 674824 Dec 28 09:07 RISC-V-Generic_main_netbuf.elf
+END|freertos_build_R27|netbuf

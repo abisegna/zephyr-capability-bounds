@@ -1,0 +1,37 @@
+suite,test,as_is,all_bounds,note
+mpsc,test_alloc_in_spinlock,PASS,PASS,
+mpsc,test_benchmark_item_put,PASS,PASS,
+mpsc,test_benchmark_item_put_data,PASS,PASS,
+mpsc,test_benchmark_item_put_ext,SKIP,SKIP,excluded: halts the suite
+mpsc,test_item_alloc_commit,PASS,PASS,
+mpsc,test_item_alloc_commit_saturate,PASS,PASS,
+mpsc,test_item_alloc_preemption,PASS,PASS,
+mpsc,test_item_max_alloc,PASS,PASS,
+mpsc,test_item_put_ext_no_overwrite,PASS,PASS,
+mpsc,test_item_put_ext_saturate,PASS,PASS,
+mpsc,test_item_put_no_overwrite,PASS,PASS,
+mpsc,test_item_put_overwrite,PASS,PASS,
+mpsc,test_item_put_saturate,PASS,PASS,
+mpsc,test_item_put_word_ext_overwrite,PASS,PASS,
+mpsc,test_overwrite,PASS,PASS,
+mpsc,test_overwrite_consistency,PASS,PASS,
+mpsc,test_overwrite_while_claimed,PASS,PASS,
+mpsc,test_overwrite_while_claimed2,PASS,PASS,
+mpsc,test_pending_alloc,PASS,PASS,
+mpsc,test_put_data_overwrite,PASS,PASS,
+mpsc,test_put_while_claim,PASS,PASS,
+mpsc,test_stress_preemptions_high_consumer,SKIP,SKIP,skipped by the suite itself
+mpsc,test_stress_preemptions_low_consumer,SKIP,SKIP,skipped by the suite itself
+mpsc,test_stress_preemptions_mid_consumer,SKIP,SKIP,skipped by the suite itself
+mpsc,test_utilization,SKIP,SKIP,excluded: halts the suite
+spsc,test_0cpy,PASS,PASS,
+spsc,test_0cpy_corner1,PASS,PASS,
+spsc,test_0cpy_corner2,PASS,PASS,
+spsc,test_0cpy_discard,PASS,PASS,
+spsc,test_0cpy_smaller,PASS,PASS,
+spsc,test_largest_alloc,PASS,PASS,
+spsc,test_spsc_pbuf_ut,PASS,PASS,
+spsc,test_spsc_pbuf_ut_cache,PASS,PASS,
+spsc,test_stress,SKIP,SKIP,excluded: halts the suite
+spsc,test_stress_0cpy,PASS,PASS,
+spsc,test_utilization,PASS,PASS,

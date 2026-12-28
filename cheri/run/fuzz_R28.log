@@ -1,0 +1,136 @@
+IMAGE|netbuf_fuzz_R28|qemu_riscv64cheri|as_is|flags=0|00000000800103e0 0000000000000180 b _net_buf_fpool 0000000080010ee0 0000000000000400 b net_buf_data_fpool 
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri|as_is|run 1
+START|netbuf_fuzz_R28|abi=integer|variant=as_is|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=integer|variant=as_is|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=integer|variant=as_is|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=integer|variant=as_is|buffer=0|id=0|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=1|id=1|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=2|id=4|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=3|id=6|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=4|id=3|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=5|id=5|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=6|id=2|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=7|id=7|size=128|cap_len=0|cap_before_pointer=0
+B|abi=integer|variant=as_is|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=4186,exception=0|outside_pool:completes=4956,exception=0
+DONE|netbuf_fuzz_R28
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri|as_is|run 2
+START|netbuf_fuzz_R28|abi=integer|variant=as_is|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=integer|variant=as_is|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=integer|variant=as_is|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=integer|variant=as_is|buffer=0|id=0|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=1|id=1|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=2|id=4|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=3|id=6|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=4|id=3|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=5|id=5|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=6|id=2|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=7|id=7|size=128|cap_len=0|cap_before_pointer=0
+B|abi=integer|variant=as_is|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=4186,exception=0|outside_pool:completes=4956,exception=0
+DONE|netbuf_fuzz_R28
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri|as_is|run 3
+START|netbuf_fuzz_R28|abi=integer|variant=as_is|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=integer|variant=as_is|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=integer|variant=as_is|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=integer|variant=as_is|buffer=0|id=0|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=1|id=1|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=2|id=4|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=3|id=6|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=4|id=3|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=5|id=5|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=6|id=2|size=128|cap_len=0|cap_before_pointer=0
+BUFCAP|abi=integer|variant=as_is|buffer=7|id=7|size=128|cap_len=0|cap_before_pointer=0
+B|abi=integer|variant=as_is|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=4186,exception=0|outside_pool:completes=4956,exception=0
+DONE|netbuf_fuzz_R28
+IMAGE|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|as_is|flags=0|000000008001fde0 0000000000000300 b _net_buf_fpool 00000000800203e0 0000000000000400 b net_buf_data_fpool 
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+START|netbuf_fuzz_R28|abi=purecap|variant=as_is|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=purecap|variant=as_is|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=purecap|variant=as_is|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=purecap|variant=as_is|buffer=0|id=0|size=128|cap_len=1024|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=as_is|buffer=1|id=1|size=128|cap_len=1024|cap_before_pointer=128
+BUFCAP|abi=purecap|variant=as_is|buffer=2|id=4|size=128|cap_len=1024|cap_before_pointer=512
+BUFCAP|abi=purecap|variant=as_is|buffer=3|id=6|size=128|cap_len=1024|cap_before_pointer=768
+BUFCAP|abi=purecap|variant=as_is|buffer=4|id=3|size=128|cap_len=1024|cap_before_pointer=384
+BUFCAP|abi=purecap|variant=as_is|buffer=5|id=5|size=128|cap_len=1024|cap_before_pointer=640
+BUFCAP|abi=purecap|variant=as_is|buffer=6|id=2|size=128|cap_len=1024|cap_before_pointer=256
+BUFCAP|abi=purecap|variant=as_is|buffer=7|id=7|size=128|cap_len=1024|cap_before_pointer=896
+B|abi=purecap|variant=as_is|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=4186,exception=0|outside_pool:completes=0,exception=4956
+BCAUSE|abi=purecap|variant=as_is|mcause=1c|mtval2=10004|count=4956
+DONE|netbuf_fuzz_R28
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+START|netbuf_fuzz_R28|abi=purecap|variant=as_is|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=purecap|variant=as_is|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=purecap|variant=as_is|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=purecap|variant=as_is|buffer=0|id=0|size=128|cap_len=1024|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=as_is|buffer=1|id=1|size=128|cap_len=1024|cap_before_pointer=128
+BUFCAP|abi=purecap|variant=as_is|buffer=2|id=4|size=128|cap_len=1024|cap_before_pointer=512
+BUFCAP|abi=purecap|variant=as_is|buffer=3|id=6|size=128|cap_len=1024|cap_before_pointer=768
+BUFCAP|abi=purecap|variant=as_is|buffer=4|id=3|size=128|cap_len=1024|cap_before_pointer=384
+BUFCAP|abi=purecap|variant=as_is|buffer=5|id=5|size=128|cap_len=1024|cap_before_pointer=640
+BUFCAP|abi=purecap|variant=as_is|buffer=6|id=2|size=128|cap_len=1024|cap_before_pointer=256
+BUFCAP|abi=purecap|variant=as_is|buffer=7|id=7|size=128|cap_len=1024|cap_before_pointer=896
+B|abi=purecap|variant=as_is|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=4186,exception=0|outside_pool:completes=0,exception=4956
+BCAUSE|abi=purecap|variant=as_is|mcause=1c|mtval2=10004|count=4956
+DONE|netbuf_fuzz_R28
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|as_is|run 3
+START|netbuf_fuzz_R28|abi=purecap|variant=as_is|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=purecap|variant=as_is|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=purecap|variant=as_is|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=purecap|variant=as_is|buffer=0|id=0|size=128|cap_len=1024|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=as_is|buffer=1|id=1|size=128|cap_len=1024|cap_before_pointer=128
+BUFCAP|abi=purecap|variant=as_is|buffer=2|id=4|size=128|cap_len=1024|cap_before_pointer=512
+BUFCAP|abi=purecap|variant=as_is|buffer=3|id=6|size=128|cap_len=1024|cap_before_pointer=768
+BUFCAP|abi=purecap|variant=as_is|buffer=4|id=3|size=128|cap_len=1024|cap_before_pointer=384
+BUFCAP|abi=purecap|variant=as_is|buffer=5|id=5|size=128|cap_len=1024|cap_before_pointer=640
+BUFCAP|abi=purecap|variant=as_is|buffer=6|id=2|size=128|cap_len=1024|cap_before_pointer=256
+BUFCAP|abi=purecap|variant=as_is|buffer=7|id=7|size=128|cap_len=1024|cap_before_pointer=896
+B|abi=purecap|variant=as_is|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=4186,exception=0|outside_pool:completes=0,exception=4956
+BCAUSE|abi=purecap|variant=as_is|mcause=1c|mtval2=10004|count=4956
+DONE|netbuf_fuzz_R28
+IMAGE|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|all_bounds|flags=97|000000008001fe00 0000000000000300 b _net_buf_fpool 0000000080020400 0000000000000400 b net_buf_data_fpool 
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|all_bounds|run 1
+START|netbuf_fuzz_R28|abi=purecap|variant=all_bounds|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=purecap|variant=all_bounds|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=purecap|variant=all_bounds|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=purecap|variant=all_bounds|buffer=0|id=0|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=1|id=1|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=2|id=4|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=3|id=6|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=4|id=3|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=5|id=5|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=6|id=2|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=7|id=7|size=128|cap_len=128|cap_before_pointer=0
+B|abi=purecap|variant=all_bounds|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=0,exception=4186|outside_pool:completes=0,exception=4956
+BCAUSE|abi=purecap|variant=all_bounds|mcause=1c|mtval2=10004|count=9142
+DONE|netbuf_fuzz_R28
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|all_bounds|run 2
+START|netbuf_fuzz_R28|abi=purecap|variant=all_bounds|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=purecap|variant=all_bounds|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=purecap|variant=all_bounds|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=purecap|variant=all_bounds|buffer=0|id=0|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=1|id=1|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=2|id=4|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=3|id=6|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=4|id=3|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=5|id=5|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=6|id=2|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=7|id=7|size=128|cap_len=128|cap_before_pointer=0
+B|abi=purecap|variant=all_bounds|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=0,exception=4186|outside_pool:completes=0,exception=4956
+BCAUSE|abi=purecap|variant=all_bounds|mcause=1c|mtval2=10004|count=9142
+DONE|netbuf_fuzz_R28
+PROGRAM|netbuf_fuzz_R28|qemu_riscv64cheri_zcheripurecap|all_bounds|run 3
+START|netbuf_fuzz_R28|abi=purecap|variant=all_bounds|seed=20261228|NA=20000|NB=10000|pool=8x128
+A|abi=purecap|variant=all_bounds|operations_drawn=20000|executed=9321|not_applicable=10679|exception=0|mcause=0|mtval2=0|mepc=0|hash=ea780be4|model_mismatch=0|alloc_null=163
+AOPS|abi=purecap|variant=all_bounds|alloc_fixed=534|alloc_var=559|reserve=226|add_mem=871|push_mem=898|pull=869|remove_mem=848|add_le32=834|push_be16=309|frag_add=352|linearize=905|clone=311|ref_unref=924|unref=881
+BUFCAP|abi=purecap|variant=all_bounds|buffer=0|id=0|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=1|id=1|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=2|id=4|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=3|id=6|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=4|id=3|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=5|id=5|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=6|id=2|size=128|cap_len=128|cap_before_pointer=0
+BUFCAP|abi=purecap|variant=all_bounds|buffer=7|id=7|size=128|cap_len=128|cap_before_pointer=0
+B|abi=purecap|variant=all_bounds|accesses=10000|inside_buffer:completes=858,exception=0|other_buffer_of_pool:completes=0,exception=4186|outside_pool:completes=0,exception=4956
+BCAUSE|abi=purecap|variant=all_bounds|mcause=1c|mtval2=10004|count=9142
+DONE|netbuf_fuzz_R28
+END|fuzz_R28

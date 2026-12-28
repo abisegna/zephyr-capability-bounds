@@ -1,0 +1,50 @@
+build,interface,area,requested,cap_len,head,after_address,tag,second_same_base,second_len,note
+as_is,"k_malloc, kernel heap",16384,100,128,16,112,1,0,128,
+as_is,k_heap_alloc,4096,100,112,0,112,1,0,112,
+as_is,"k_heap_aligned_alloc, alignment 64",4096,100,112,0,112,1,0,112,
+as_is,sys_heap_alloc,4096,100,112,0,112,1,0,112,
+as_is,k_mem_slab_alloc,1024,128,128,0,128,1,0,128,
+as_is,sys_mem_blocks_alloc,1024,64,64,0,64,1,0,64,
+as_is,"sys_mem_blocks_alloc_contiguous, 3 blocks",1024,192,64,0,64,1,0,64,
+as_is,"net_buf, fixed pool, data",256,64,256,0,256,1,1,256,
+as_is,"net_buf, fixed pool, data",,,,,,,,,"PAST|net_buf, fixed pool, data|write of 1 byte at offset 64, just past the object|completed"
+as_is,"net_buf, fixed pool, buffer header",400,100,448,0,448,1,1,448,
+as_is,"net_buf, fixed pool, buffer header",,,,,,,,,"PAST|net_buf, fixed pool, buffer header|write of 1 byte at offset 100, just past the object|completed"
+as_is,"net_buf, variable pool, data",1024,64,80,16,64,1,0,80,
+as_is,"net_buf, heap pool, data",16384,64,96,32,64,1,0,96,
+as_is,ring_buf_put_claim,256,16,256,0,256,1,1,256,
+as_is,ring_buf_put_claim,,,,,,,,,"PAST|ring_buf_put_claim|write of 1 byte at offset 16, just past the object|completed"
+as_is,ring_buf_get_claim,256,16,256,0,256,1,-1,0,
+as_is,ring_buf_get_claim,,,,,,,,,"PAST|ring_buf_get_claim|write of 1 byte at offset 16, just past the object|completed"
+as_is,"mpsc_pbuf_alloc, 4 words",256,16,256,0,256,1,1,256,
+as_is,"mpsc_pbuf_alloc, 4 words",,,,,,,,,"PAST|mpsc_pbuf_alloc, 4 words|write of 1 byte at offset 16, just past the object|completed"
+as_is,spsc_pbuf_alloc,256,32,256,20,236,1,1,256,
+as_is,spsc_pbuf_alloc,,,,,,,,,"PAST|spsc_pbuf_alloc|write of 1 byte at offset 32, just past the object|completed"
+as_is,"k_thread_stack_alloc, pool of 2 stacks",0,2048,2048,0,2048,1,0,2048,
+as_is,stack pointer of a thread on one stack of an array of 2,4096,2048,2048,1968,80,1,-1,0,
+as_is,"sys_mem_blocks_alloc_contiguous, 3 blocks",,,,,,,,,"LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|cap_len=64|write at offset 64, inside the allocation|start"
+as_is,"exception, reason=0",,,,,,,,,"FATAL|exception, reason=0"
+per_buffer_bounds,"k_malloc, kernel heap",16384,100,128,16,112,1,0,128,
+per_buffer_bounds,k_heap_alloc,4096,100,112,0,112,1,0,112,
+per_buffer_bounds,"k_heap_aligned_alloc, alignment 64",4096,100,112,0,112,1,0,112,
+per_buffer_bounds,sys_heap_alloc,4096,100,112,0,112,1,0,112,
+per_buffer_bounds,k_mem_slab_alloc,1024,128,128,0,128,1,0,128,
+per_buffer_bounds,sys_mem_blocks_alloc,1024,64,64,0,64,1,0,64,
+per_buffer_bounds,"sys_mem_blocks_alloc_contiguous, 3 blocks",1024,192,64,0,64,1,0,64,
+per_buffer_bounds,"net_buf, fixed pool, data",256,64,64,0,64,1,0,64,
+per_buffer_bounds,"net_buf, fixed pool, buffer header",400,100,448,0,448,1,1,448,
+per_buffer_bounds,"net_buf, fixed pool, buffer header",,,,,,,,,"PAST|net_buf, fixed pool, buffer header|write of 1 byte at offset 100, just past the object|completed"
+per_buffer_bounds,"net_buf, variable pool, data",1024,64,80,16,64,1,0,80,
+per_buffer_bounds,"net_buf, heap pool, data",16384,64,96,32,64,1,0,96,
+per_buffer_bounds,ring_buf_put_claim,256,16,256,0,256,1,1,256,
+per_buffer_bounds,ring_buf_put_claim,,,,,,,,,"PAST|ring_buf_put_claim|write of 1 byte at offset 16, just past the object|completed"
+per_buffer_bounds,ring_buf_get_claim,256,16,256,0,256,1,-1,0,
+per_buffer_bounds,ring_buf_get_claim,,,,,,,,,"PAST|ring_buf_get_claim|write of 1 byte at offset 16, just past the object|completed"
+per_buffer_bounds,"mpsc_pbuf_alloc, 4 words",256,16,256,0,256,1,1,256,
+per_buffer_bounds,"mpsc_pbuf_alloc, 4 words",,,,,,,,,"PAST|mpsc_pbuf_alloc, 4 words|write of 1 byte at offset 16, just past the object|completed"
+per_buffer_bounds,spsc_pbuf_alloc,256,32,256,20,236,1,1,256,
+per_buffer_bounds,spsc_pbuf_alloc,,,,,,,,,"PAST|spsc_pbuf_alloc|write of 1 byte at offset 32, just past the object|completed"
+per_buffer_bounds,"k_thread_stack_alloc, pool of 2 stacks",0,2048,2048,0,2048,1,0,2048,
+per_buffer_bounds,stack pointer of a thread on one stack of an array of 2,4096,2048,2048,1968,80,1,-1,0,
+per_buffer_bounds,"sys_mem_blocks_alloc_contiguous, 3 blocks",,,,,,,,,"LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|cap_len=64|write at offset 64, inside the allocation|start"
+per_buffer_bounds,"exception, reason=0",,,,,,,,,"FATAL|exception, reason=0"

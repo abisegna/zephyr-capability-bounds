@@ -1,0 +1,7 @@
+field,values_used,agree_corpus_sonnet,kappa_corpus_sonnet,agree_corpus_opus,kappa_corpus_opus,agree_sonnet_opus,kappa_sonnet_opus,same_in_all_three,fleiss_kappa
+classe,6,224,1.000,224,1.000,224,1.000,224,1.000
+solo_userspace,2,224,1.000,224,1.000,224,1.000,224,1.000
+contesto,3,222,0.963,218,0.884,220,0.922,218,0.924
+oggetto,10,216,0.951,215,0.945,215,0.945,211,0.947
+vettore,5,218,0.965,218,0.965,216,0.954,214,0.961
+esito,6,216,0.954,215,0.948,215,0.948,211,0.950

@@ -1,0 +1,19 @@
+requested,capability_length,bytes_before_pointer,bytes_after_pointer,next_buffer_at,access,offset,outcome,mcause,cheri_cause,mepc
+64,94,22,72,128,last requested byte,63,completes,0,0,0
+64,94,22,72,128,first byte past the request,64,completes,0,0,0
+64,94,22,72,128,last byte of the capability,71,completes,0,0,0
+64,94,22,72,128,first byte past the capability,72,trap,1c,1,800066f4
+64,94,22,72,128,first byte of the next buffer,128,trap,1c,1,80006756
+64,94,22,72,128,one byte before the capability,-23,trap,1c,1,800067b2
+256,286,22,264,320,last requested byte,255,completes,0,0,0
+256,286,22,264,320,first byte past the request,256,completes,0,0,0
+256,286,22,264,320,last byte of the capability,263,completes,0,0,0
+256,286,22,264,320,first byte past the capability,264,trap,1c,1,800066f4
+256,286,22,264,320,first byte of the next buffer,320,trap,1c,1,80006756
+256,286,22,264,320,one byte before the capability,-23,trap,1c,1,800067b2
+1500,1526,22,1504,1568,last requested byte,1499,completes,0,0,0
+1500,1526,22,1504,1568,first byte past the request,1500,completes,0,0,0
+1500,1526,22,1504,1568,last byte of the capability,1503,completes,0,0,0
+1500,1526,22,1504,1568,first byte past the capability,1504,trap,1c,1,800066f4
+1500,1526,22,1504,1568,first byte of the next buffer,1568,trap,1c,1,80006756
+1500,1526,22,1504,1568,one byte before the capability,-23,trap,1c,1,800067b2

@@ -1,0 +1,68 @@
+ENV|host=x86_64|clang=clang version 17.0.0 (https://github.com/CTSRD-CHERI/llvm-project.git 7e122876ee01a7a82585f7674c94f12fc1cc7689)
+ENV|qemu=QEMU emulator version 7.0.0
+SRC|cheribuild|4474b905d58ee835b31db63c1038801d2782f6d5|changed= M pycheribuild/config/compilation_targets.py 
+SRC|freertos|aa91d57597a877def9f61162d6da2608099dca4f|changed= M FreeRTOS/Demo/RISC-V-Generic 
+SRC|freertos/FreeRTOS/Source|4f7fde3df4fcd47ac9b1491acb1377183333ac09|changed=
+SRC|freertos/FreeRTOS/Demo/RISC-V-Generic|f117edbb3c4cd40b300dd3f260fcef666154f933|changed=
+SRC|freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP|9e81e3c50c22d00e2de11034d8d6eb12abc708b5|changed=
+IMAGE|as_assigned|681488 bytes|f3af395a5066baa7563f58b2ead39b1f2a28c4c5e4e871eeb8e9b15cda57d216|scheme1_array=1|scheme1_functions=10|scheme2_array=0
+RUN|as_assigned|1
+START|netbufstatic_R28|as_assigned|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+BUF|as_assigned|tag=1|slice_index=1|length=92160|before_pointer=1558|after_pointer=90602|base_is_array_start=1|base_is_slice_start=0
+ACCESS|as_assigned|last byte of the slice|offset=1513|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|first byte past the slice|offset=1514|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|first byte of the next buffer|offset=1536|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|one byte before the slice|offset=-23|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|last byte of the array|offset=90601|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|first byte past the array|offset=90602|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=8000685c
+CYCLE|as_assigned|cycle=1|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|as_assigned|cycle=2|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|as_assigned|cycle=3|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+DONE|netbufstatic_R28|as_assigned|traps=1
+RUN|as_assigned|2
+START|netbufstatic_R28|as_assigned|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+BUF|as_assigned|tag=1|slice_index=1|length=92160|before_pointer=1558|after_pointer=90602|base_is_array_start=1|base_is_slice_start=0
+ACCESS|as_assigned|last byte of the slice|offset=1513|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|first byte past the slice|offset=1514|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|first byte of the next buffer|offset=1536|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|one byte before the slice|offset=-23|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|last byte of the array|offset=90601|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|as_assigned|first byte past the array|offset=90602|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=8000685c
+CYCLE|as_assigned|cycle=1|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|as_assigned|cycle=2|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|as_assigned|cycle=3|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+DONE|netbufstatic_R28|as_assigned|traps=1
+SITE|as_assigned|8000685c|main_netbufstatic|sb s1, 0(ca1)
+IMAGE|bounds|681528 bytes|de31ecc3af806c81841a54e5af4fb41a4cf158c5fa874d508d990682e3b39d6b|scheme1_array=1|scheme1_functions=10|scheme2_array=0
+RUN|bounds|1
+START|netbufstatic_R28|bounds|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+BUF|bounds|tag=1|slice_index=1|length=1536|before_pointer=22|after_pointer=1514|base_is_array_start=0|base_is_slice_start=1
+ACCESS|bounds|last byte of the slice|offset=1513|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|bounds|first byte past the slice|offset=1514|outcome=trap|mcause=1c|mtval=2e1|cheri_cause=1|mepc=800066e0
+ACCESS|bounds|first byte of the next buffer|offset=1536|outcome=trap|mcause=1c|mtval=2e1|cheri_cause=1|mepc=80006748
+ACCESS|bounds|one byte before the slice|offset=-23|outcome=trap|mcause=1c|mtval=2e1|cheri_cause=1|mepc=800067a8
+ACCESS|bounds|last byte of the array|offset=90601|outcome=trap|mcause=1c|mtval=162|cheri_cause=2|mepc=80006808
+ACCESS|bounds|first byte past the array|offset=90602|outcome=trap|mcause=1c|mtval=162|cheri_cause=2|mepc=80006862
+CYCLE|bounds|cycle=1|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|bounds|cycle=2|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|bounds|cycle=3|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+DONE|netbufstatic_R28|bounds|traps=5
+RUN|bounds|2
+START|netbufstatic_R28|bounds|ipBUFFER_PADDING=22|descriptors=60|slice=1536|array_bytes=92160|array_cap_length=92160|init=1|free=60
+BUF|bounds|tag=1|slice_index=1|length=1536|before_pointer=22|after_pointer=1514|base_is_array_start=0|base_is_slice_start=1
+ACCESS|bounds|last byte of the slice|offset=1513|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|bounds|first byte past the slice|offset=1514|outcome=trap|mcause=1c|mtval=2e1|cheri_cause=1|mepc=800066e0
+ACCESS|bounds|first byte of the next buffer|offset=1536|outcome=trap|mcause=1c|mtval=2e1|cheri_cause=1|mepc=80006748
+ACCESS|bounds|one byte before the slice|offset=-23|outcome=trap|mcause=1c|mtval=2e1|cheri_cause=1|mepc=800067a8
+ACCESS|bounds|last byte of the array|offset=90601|outcome=trap|mcause=1c|mtval=162|cheri_cause=2|mepc=80006808
+ACCESS|bounds|first byte past the array|offset=90602|outcome=trap|mcause=1c|mtval=162|cheri_cause=2|mepc=80006862
+CYCLE|bounds|cycle=1|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|bounds|cycle=2|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+CYCLE|bounds|cycle=3|taken=60|free_after_take=0|free_after_release=60|writes_inside=120|exceptions=0
+DONE|netbufstatic_R28|bounds|traps=5
+SITE|bounds|800066e0|main_netbufstatic|sb s1, 1514(cs7)
+SITE|bounds|80006748|main_netbufstatic|sb a0, 1536(cs7)
+SITE|bounds|800067a8|main_netbufstatic|sb s1, -23(cs7)
+SITE|bounds|80006808|main_netbufstatic|sb s1, 0(ca1)
+SITE|bounds|80006862|main_netbufstatic|sb s1, 0(ca1)
+END|freertos_static_R28

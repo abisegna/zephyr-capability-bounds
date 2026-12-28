@@ -1,0 +1,68 @@
+ENV|host=x86_64|clang=clang version 17.0.0 (https://github.com/CTSRD-CHERI/llvm-project.git 7e122876ee01a7a82585f7674c94f12fc1cc7689)
+ENV|qemu=QEMU emulator version 7.0.0
+SRC|cheribuild|4474b905d58ee835b31db63c1038801d2782f6d5|https://github.com/CTSRD-CHERI/cheribuild|changed= M pycheribuild/config/compilation_targets.py 
+SRC|freertos|aa91d57597a877def9f61162d6da2608099dca4f|https://github.com/CTSRD-CHERI/FreeRTOS|changed= M FreeRTOS/Demo/RISC-V-Generic 
+SRC|freertos/FreeRTOS/Source|4f7fde3df4fcd47ac9b1491acb1377183333ac09|https://github.com/CTSRD-CHERI/FreeRTOS-Kernel.git|changed=
+SRC|freertos/FreeRTOS/Demo/RISC-V-Generic|f117edbb3c4cd40b300dd3f260fcef666154f933|https://github.com/CTSRD-CHERI/FreeRTOS-Demos-CHERI-RISC-V.git|changed=
+SRC|freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP|9e81e3c50c22d00e2de11034d8d6eb12abc708b5|https://github.com/CTSRD-CHERI/FreeRTOS-Plus-TCP.git|changed=
+SRC|freertos/FreeRTOS-Labs|f048c5efdebdac4b3075f91173453f24f34ccbe7|https://github.com/CTSRD-CHERI/FreeRTOS-Labs.git|changed=
+SRC|freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri|92cc6d5838fd2c04b902f2916219f7cdab92d9fa|https://github.com/CTSRD-CHERI/FreeRTOS-Labs-libcheri.git|changed=
+SRC|freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio|07d99f7b37966dc32818decdf93af736b3d9766d|https://github.com/CTSRD-CHERI/FreeRTOS-Labs-libvirtio.git|changed=
+SRC|newlib|689fc28c6924eac48647b018e0d3770c733cf618|https://github.com/CTSRD-CHERI/newlib|changed=
+SRC|llvm-project|7e122876ee01a7a82585f7674c94f12fc1cc7689|https://github.com/CTSRD-CHERI/llvm-project|changed=
+IMAGE|674824 bytes|27125e2204bcc8668982b24aaf7df8c3928cc44b75764accd18adff026fe1010
+WSCRIPT|540:            self.freertos_core_dir + 'portable/MemMang/heap_4.c',
+WSCRIPT|619:           self.libdl_dir + 'libdl/rtl-heap_4.c',
+WSCRIPT|713:            '/portable/BufferManagement/BufferAllocation_2.c'
+RUN|1
+START|netbuf_R27|ipBUFFER_PADDING=22|sizeof_size_t=8|init=1
+BUF|n=64|tag=1|address=820a02f6|base=820a02e0|length=94|before_pointer=22|after_pointer=72|xDataLength=72|next_buffer_at=128
+ACCESS|n=64|last requested byte|offset=63|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=64|first byte past the request|offset=64|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=64|last byte of the capability|offset=71|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=64|first byte past the capability|offset=72|outcome=trap|mcause=1c|mtval=141|cheri_cause=1|mepc=800066f4
+ACCESS|n=64|first byte of the next buffer|offset=128|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=80006756
+ACCESS|n=64|one byte before the capability|offset=-23|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=800067b2
+BUF|n=256|tag=1|address=820a02f6|base=820a02e0|length=286|before_pointer=22|after_pointer=264|xDataLength=264|next_buffer_at=320
+ACCESS|n=256|last requested byte|offset=255|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=256|first byte past the request|offset=256|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=256|last byte of the capability|offset=263|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=256|first byte past the capability|offset=264|outcome=trap|mcause=1c|mtval=141|cheri_cause=1|mepc=800066f4
+ACCESS|n=256|first byte of the next buffer|offset=320|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=80006756
+ACCESS|n=256|one byte before the capability|offset=-23|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=800067b2
+BUF|n=1500|tag=1|address=820a02f6|base=820a02e0|length=1526|before_pointer=22|after_pointer=1504|xDataLength=1504|next_buffer_at=1568
+ACCESS|n=1500|last requested byte|offset=1499|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=1500|first byte past the request|offset=1500|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=1500|last byte of the capability|offset=1503|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=1500|first byte past the capability|offset=1504|outcome=trap|mcause=1c|mtval=141|cheri_cause=1|mepc=800066f4
+ACCESS|n=1500|first byte of the next buffer|offset=1568|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=80006756
+ACCESS|n=1500|one byte before the capability|offset=-23|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=800067b2
+DONE|netbuf_R27|traps=9
+RUN|2
+START|netbuf_R27|ipBUFFER_PADDING=22|sizeof_size_t=8|init=1
+BUF|n=64|tag=1|address=820a02f6|base=820a02e0|length=94|before_pointer=22|after_pointer=72|xDataLength=72|next_buffer_at=128
+ACCESS|n=64|last requested byte|offset=63|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=64|first byte past the request|offset=64|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=64|last byte of the capability|offset=71|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=64|first byte past the capability|offset=72|outcome=trap|mcause=1c|mtval=141|cheri_cause=1|mepc=800066f4
+ACCESS|n=64|first byte of the next buffer|offset=128|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=80006756
+ACCESS|n=64|one byte before the capability|offset=-23|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=800067b2
+BUF|n=256|tag=1|address=820a02f6|base=820a02e0|length=286|before_pointer=22|after_pointer=264|xDataLength=264|next_buffer_at=320
+ACCESS|n=256|last requested byte|offset=255|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=256|first byte past the request|offset=256|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=256|last byte of the capability|offset=263|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=256|first byte past the capability|offset=264|outcome=trap|mcause=1c|mtval=141|cheri_cause=1|mepc=800066f4
+ACCESS|n=256|first byte of the next buffer|offset=320|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=80006756
+ACCESS|n=256|one byte before the capability|offset=-23|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=800067b2
+BUF|n=1500|tag=1|address=820a02f6|base=820a02e0|length=1526|before_pointer=22|after_pointer=1504|xDataLength=1504|next_buffer_at=1568
+ACCESS|n=1500|last requested byte|offset=1499|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=1500|first byte past the request|offset=1500|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=1500|last byte of the capability|offset=1503|outcome=completes|mcause=0|mtval=0|cheri_cause=0|mepc=0
+ACCESS|n=1500|first byte past the capability|offset=1504|outcome=trap|mcause=1c|mtval=141|cheri_cause=1|mepc=800066f4
+ACCESS|n=1500|first byte of the next buffer|offset=1568|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=80006756
+ACCESS|n=1500|one byte before the capability|offset=-23|outcome=trap|mcause=1c|mtval=161|cheri_cause=1|mepc=800067b2
+DONE|netbuf_R27|traps=9
+SITE|800066f4|main_netbuf|sb s0, 0(ca0)
+SITE|80006756|main_netbuf|sb s5, 0(ca1)
+SITE|800067b2|main_netbuf|sb s5, 0(ca1)
+END|freertos_R27

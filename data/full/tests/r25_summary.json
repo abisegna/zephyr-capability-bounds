@@ -1,0 +1,241 @@
+{
+ "allocators": {
+  "interfaces": 13,
+  "by_cover": {
+   "object": 9,
+   "whole area": 4
+  },
+  "positive_control_ok": 13,
+  "negative_control_ok": 13,
+  "stale_read_no_trap": 9,
+  "stale_read_tested": 9,
+  "stale_write_reaches_new": 9,
+  "runs_identical": 13,
+  "changed_by_per_buffer_bounds": [
+   "net_buf fixed pool"
+  ]
+ },
+ "sensitivity_invalid_rows": 18,
+ "sensitivity": {
+  "builds": 6,
+  "rows_per_build": 76,
+  "pools": 27,
+  "bounds_rows": 228,
+  "bounds_exact": 210,
+  "bounds_legit_ok": 228,
+  "bounds_violations_trap": 228,
+  "bounds_reuse_exact": 210,
+  "not_exact_sizes": [
+   4097,
+   16385
+  ],
+  "as_is_rows": 228,
+  "as_is_legit_ok": 228,
+  "as_is_as_expected": 228,
+  "causes": {
+   "1c:10004": 348
+  },
+  "fragments": {
+   "('as_is', 'append 300 bytes over a chai', 'ok')": 3,
+   "('as_is', 'append one byte past the tai', 'no trap')": 3,
+   "('per_buffer_bounds', 'append 300 bytes over a chai', 'ok')": 3,
+   "('per_buffer_bounds', 'append one byte past the tai', 'trap')": 3
+  }
+ },
+ "overhead": [
+  {
+   "optimisation": "SIZE_OPTIMIZATIONS",
+   "build": "as_is",
+   "flag": "-Os",
+   "text": "82480",
+   "data": "42184",
+   "bss": "619952",
+   "fixed_data_alloc_bytes": "000000000000006c",
+   "fixed_data_alloc_bounds_instructions": "0",
+   "image": "sens_R25"
+  },
+  {
+   "optimisation": "SIZE_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "flag": "-Os",
+   "text": "82496",
+   "data": "42184",
+   "bss": "619952",
+   "fixed_data_alloc_bytes": "0000000000000070",
+   "fixed_data_alloc_bounds_instructions": "1",
+   "image": "sens_R25"
+  },
+  {
+   "optimisation": "SPEED_OPTIMIZATIONS",
+   "build": "as_is",
+   "flag": "-O2",
+   "text": "85088",
+   "data": "42224",
+   "bss": "619952",
+   "fixed_data_alloc_bytes": "000000000000006c",
+   "fixed_data_alloc_bounds_instructions": "0",
+   "image": "sens_R25"
+  },
+  {
+   "optimisation": "SPEED_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "flag": "-O2",
+   "text": "85104",
+   "data": "42224",
+   "bss": "619952",
+   "fixed_data_alloc_bytes": "0000000000000070",
+   "fixed_data_alloc_bounds_instructions": "1",
+   "image": "sens_R25"
+  },
+  {
+   "optimisation": "DEBUG_OPTIMIZATIONS",
+   "build": "as_is",
+   "flag": "-Og",
+   "text": "85340",
+   "data": "42224",
+   "bss": "619952",
+   "fixed_data_alloc_bytes": "000000000000006c",
+   "fixed_data_alloc_bounds_instructions": "0",
+   "image": "sens_R25"
+  },
+  {
+   "optimisation": "DEBUG_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "flag": "-Og",
+   "text": "85356",
+   "data": "42224",
+   "bss": "619952",
+   "fixed_data_alloc_bytes": "0000000000000070",
+   "fixed_data_alloc_bounds_instructions": "1",
+   "image": "sens_R25"
+  },
+  {
+   "optimisation": "NO_OPTIMIZATIONS",
+   "build": "as_is",
+   "note": "build failed",
+   "image": "sens_R25"
+  },
+  {
+   "optimisation": "NO_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "note": "build failed",
+   "image": "sens_R25"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "SIZE_OPTIMIZATIONS",
+   "build": "as_is",
+   "flag": "-Os",
+   "text": "82844",
+   "data": "46472",
+   "bss": "65040",
+   "routine_bytes": "108",
+   "routine_instructions": "27",
+   "set_bounds_instructions": "0"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "SIZE_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "flag": "-Os",
+   "text": "82860",
+   "data": "46472",
+   "bss": "65040",
+   "routine_bytes": "112",
+   "routine_instructions": "28",
+   "set_bounds_instructions": "1"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "SPEED_OPTIMIZATIONS",
+   "build": "as_is",
+   "flag": "-O2",
+   "text": "84816",
+   "data": "46512",
+   "bss": "65040",
+   "routine_bytes": "108",
+   "routine_instructions": "27",
+   "set_bounds_instructions": "0"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "SPEED_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "flag": "-O2",
+   "text": "84832",
+   "data": "46512",
+   "bss": "65040",
+   "routine_bytes": "112",
+   "routine_instructions": "28",
+   "set_bounds_instructions": "1"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "DEBUG_OPTIMIZATIONS",
+   "build": "as_is",
+   "flag": "-Og",
+   "text": "85556",
+   "data": "46512",
+   "bss": "65040",
+   "routine_bytes": "108",
+   "routine_instructions": "27",
+   "set_bounds_instructions": "0"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "DEBUG_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "flag": "-Og",
+   "text": "85572",
+   "data": "46512",
+   "bss": "65040",
+   "routine_bytes": "112",
+   "routine_instructions": "28",
+   "set_bounds_instructions": "1"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "NO_OPTIMIZATIONS",
+   "build": "as_is",
+   "note": "build failed"
+  },
+  {
+   "image": "adv_fixed_R25",
+   "optimisation": "NO_OPTIMIZATIONS",
+   "build": "per_buffer_bounds",
+   "note": "build failed"
+  }
+ ],
+ "freertos": [
+  [
+   "dynamic scheme",
+   "60",
+   "70",
+   "0"
+  ],
+  [
+   "dynamic scheme",
+   "100",
+   "110",
+   "0"
+  ],
+  [
+   "dynamic scheme",
+   "590",
+   "600",
+   "0"
+  ],
+  [
+   "dynamic scheme",
+   "1514",
+   "1524",
+   "0"
+  ],
+  [
+   "static scheme,",
+   "1526",
+   "6144",
+   "1"
+  ]
+ ]
+}

@@ -1,0 +1,72 @@
+diff --git a/lib/mem_blocks/mem_blocks.c b/lib/mem_blocks/mem_blocks.c
+index 67dbc236..feea205d 100644
+--- a/lib/mem_blocks/mem_blocks.c
++++ b/lib/mem_blocks/mem_blocks.c
+@@ -56,9 +56,16 @@ static void *alloc_blocks(sys_mem_blocks_t *mem_block, size_t num_blocks)
+ 	 * round the length, we just need to set the bounds.
+ 	 * Here tighten bounds to exactly one block.
+ 	 */
++#if defined(OBJ_CHERI_BOUNDS)
++	/* Experiment: a contiguous request gets bounds over all its blocks. */
++	size_t block_len = num_blocks << mem_block->info.blk_sz_shift;
++
++	blk = __builtin_cheri_bounds_set(blk, block_len);
++#else
+ 	size_t block_len = (size_t)1 << mem_block->info.blk_sz_shift;
+ 
+ 	blk = __builtin_cheri_bounds_set_exact(blk, block_len);
++#endif
+ 
+ #endif
+ 
+diff --git a/lib/os/mpsc_pbuf.c b/lib/os/mpsc_pbuf.c
+index 56c8def5..4d17ba20 100644
+--- a/lib/os/mpsc_pbuf.c
++++ b/lib/os/mpsc_pbuf.c
+@@ -409,6 +409,12 @@ union mpsc_pbuf_generic *mpsc_pbuf_alloc(struct mpsc_pbuf_buffer *buffer,
+ 		memset(item, 0, sizeof(int) * wlen);
+ 	}
+ 
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(OBJ_CHERI_BOUNDS)
++	/* Experiment: narrow the capability to the allocated packet. */
++	if (item) {
++		item = __builtin_cheri_bounds_set(item, sizeof(uint32_t) * wlen);
++	}
++#endif
+ 	return item;
+ }
+ 
+diff --git a/lib/os/spsc_pbuf.c b/lib/os/spsc_pbuf.c
+index 748be9fc..dcdb503d 100644
+--- a/lib/os/spsc_pbuf.c
++++ b/lib/os/spsc_pbuf.c
+@@ -193,7 +193,12 @@ int spsc_pbuf_alloc(struct spsc_pbuf *pb, uint16_t len, char **buf)
+ 	}
+ 
+ 	len = MIN(len, MAX(free_space - (int32_t)LEN_SZ, 0));
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(OBJ_CHERI_BOUNDS)
++	/* Experiment: narrow the capability to the allocated packet. */
++	*buf = __builtin_cheri_bounds_set(&data_loc[wr_idx + LEN_SZ], len);
++#else
+ 	*buf = &data_loc[wr_idx + LEN_SZ];
++#endif
+ 
+ 	return len;
+ }
+diff --git a/lib/utils/ring_buffer.c b/lib/utils/ring_buffer.c
+index 652b53b7..006a8bad 100644
+--- a/lib/utils/ring_buffer.c
++++ b/lib/utils/ring_buffer.c
+@@ -22,7 +22,12 @@ uint32_t ring_buf_area_claim(struct ring_buf *buf, struct ring_buf_index *ring,
+ 	wrap_size = buf->size - head_offset;
+ 	size = MIN(size, wrap_size);
+ 
++#if defined(__CHERI_PURE_CAPABILITY__) && defined(OBJ_CHERI_BOUNDS)
++	/* Experiment: narrow the capability to the claimed area. */
++	*data = __builtin_cheri_bounds_set(&buf->buffer[head_offset], size);
++#else
+ 	*data = &buf->buffer[head_offset];
++#endif
+ 	ring->head += size;
+ 
+ 	return size;

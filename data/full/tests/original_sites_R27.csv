@@ -1,0 +1,12 @@
+program,board,mepc,function,instruction
+adv_orig_coredump_R27,qemu_riscv64cheri,800069fe,strlen,"lbu a0, 0(a0)"
+adv_orig_coredump_R27,qemu_riscv64cheri_zcheripurecap,80000dac,cmd_coredump_print_stored_dump,"lc ca0, 0(ca0)"
+adv_orig_coredump_R27,qemu_riscv64cheri_zcheripurecap,80000db0,cmd_coredump_print_stored_dump,"lc ca0, 0(ca0)"
+adv_orig_coredump_R27,qemu_riscv64cheri_zcheripurecap,80000db4,cmd_coredump_print_stored_dump,"lc ca0, 0(ca0)"
+adv_orig_echc_R27,qemu_riscv64cheri_zcheripurecap,80004f28,memcpy,"lb a3, 0(ca1)"
+adv_orig_echc_R27,qemu_riscv64cheri_zcheripurecap,80004f30,memcpy,"lb a3, 0(ca1)"
+adv_orig_route_R27,qemu_riscv64cheri_zcheripurecap,8000f580,net_route_packet,"lbu a2, 1(cs0)"
+adv_orig_settings_R27,qemu_riscv64cheri_zcheripurecap,80003ee8,settings_nvs_load,"sb zero, 0(ca0)"
+adv_orig_settings_R27,qemu_riscv64cheri_zcheripurecap,80003ef4,settings_nvs_load,"sb zero, 0(ca0)"
+adv_orig_tls_R27,qemu_riscv64cheri_zcheripurecap,80002d10,memcpy,"sb a3, 0(ca5)"
+adv_orig_tls_R27,qemu_riscv64cheri_zcheripurecap,80002d14,memcpy,"sb a3, 0(ca5)"

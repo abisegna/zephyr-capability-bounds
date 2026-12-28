@@ -1,0 +1,34 @@
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=1
+Failed capability bounds check: addr=00000000800789d0 base=00000000800789e0 top=0000000080078de0
+restore_state_to_opc: Updating pc from TB: 00000000800335d8 -> 00000000800335e0
+Got CHERI trap Length Violation type Data Violation, caused by register 2
+riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x00000000800335e0, tval:0x00000000800789d0, desc=cheri_fault
+Failed capability bounds check: addr=00000000800788a0 base=00000000800789e0 top=0000000080078de0
+restore_state_to_opc: Updating pc from TB: 0000000080000064 -> 0000000080000068
+Got CHERI trap Length Violation type Data Violation, caused by register 2
+riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x00000000800788a0, desc=cheri_fault
+Failed capability bounds check: addr=0000000080078770 base=00000000800789e0 top=0000000080078de0
+restore_state_to_opc: Updating pc from TB: 0000000080000064 -> 0000000080000068
+Got CHERI trap Length Violation type Data Violation, caused by register 2
+riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x0000000080078770, desc=cheri_fault
+Failed capability bounds check: addr=0000000080078640 base=00000000800789e0 top=0000000080078de0
+restore_state_to_opc: Updating pc from TB: 0000000080000064 -> 0000000080000068
+Got CHERI trap Length Violation type Data Violation, caused by register 2
+riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x0000000
+restore_state_to_opc: Updating pc from TB: 0000000080000064 -> 0000000080000068
+Got CHERI trap Tag Violation type Data Violation, caused by register 2
+riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x0000000073f31cb0, desc=cheri_fault
+restore_state_to_opc: Updating pc from TB: 0000000080000064 -> 0000000080000068
+Got CHERI trap Tag Violation type Data Violation, caused by register 2
+riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x0000000073f31b80, desc=cheri_fault
+restore_state_to_opc: Updating pc from TB: 0000000080000064 -> 0000000080000068
+Got CHERI trap Tag Violation type Data Violation, caused by register 2
+riscv_cpu_do_interrupt: hart:0, async:0, cause:000000000000001c, epc:0x0000000080000068, tval:0x0000000073f31a50, desc=cheri_fault
+restore_state_to_opc: Updating pc from TB: 0000000080000064 -> 0000000080000068
+Got CHERI trap Tag Violation type Data Violation, caused by register 2
+1452477 caused by register 2
+1452477 cause:000000000000001c
+1452476 epc:0x0000000080000068
+      1 epc:0x00000000800335e0
+INTLOG|lines=4357446|exceptions=0
+END|orig_tls_debug_R27

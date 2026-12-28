@@ -1,0 +1,8 @@
+suite,test,build,outcome,runs
+mpsc,test_benchmark_item_put_ext,"integer pointers, as is",passes,2
+mpsc,test_utilization,"integer pointers, as is",passes,2
+spsc,test_stress,"integer pointers, as is",passes,2
+spsc,test_stress,"pure-capability, as is, index of progress_timeout() corrected in a copy",passes; 11 of 11 tests pass,3
+spsc,test_stress,"pure-capability, all bounds, index of progress_timeout() corrected in a copy",passes; 11 of 11 tests pass,3
+spsc,test_stress,"pure-capability, as is, stress framework of the tree compiled into the test program (control)",halts at the same instruction,1
+spsc,test_stress,"pure-capability, as is, default build","halts: bounds violation at a load, 32 bytes past the end of the array",2

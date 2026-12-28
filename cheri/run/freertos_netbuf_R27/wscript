@@ -1,0 +1,21 @@
+# R27 test program for the CHERI FreeRTOS demo (RISC-V-Generic): network buffers of FreeRTOS-Plus-TCP.
+# Copied to demo/netbuf_R27 of the demo tree; no file of FreeRTOS is changed.
+
+def configure(ctx):
+    ctx.env.append_value('DEFINES', ['configPROG_ENTRY = main_netbuf'])
+    ctx.define('mainCONFIG_USE_DYNAMIC_LOADER', 0)
+    ctx.env.append_value('DEFINES', 'mainCONFIG_USE_DYNAMIC_LOADER = 0')
+    ctx.env.append_value('LIB_DEPS', ['freertos_tcpip', 'virtio'])
+    ctx.env.LIBDL_PROG_START_FILE = "main_netbuf.c"
+    # Option of the demo that lets an application register exception handlers (the demo sets it in its debug and compartment builds).
+    ctx.define('configPORT_ALLOW_APP_EXCEPTION_HANDLERS', 1)
+    # The virtio network driver of the demo (2020) passes a handler of another return type, and the exception table of the kernel
+    # port stores pointers in integers: errors for the compiler of 2026, warnings for those of its time. No source of FreeRTOS is changed.
+    ctx.env.append_value('CFLAGS', ['-Wno-error=incompatible-function-pointer-types', '-Wno-error=int-conversion'])
+
+
+def build(bld):
+    bld.stlib(features=['c'], cflags=bld.env.CFLAGS, source=['main_netbuf.c'],
+              use=["freertos_core_headers", "freertos_bsp_headers", "freertos_tcpip_headers", "virtio_headers",
+                   "cheri_headers"],
+              target="main_netbuf")

@@ -1,0 +1,84 @@
+  /bin/bash /work/newlib/newlib/../mkinstalldirs /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/bits; \
+  for i in /work/newlib/newlib/libc/sys//bits/*.h; do \
+    if [ -f $i ]; then \
+     /usr/bin/install -c -m 644 $i /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/bits/`basename $i`; \
+    else true; fi ; \
+  done ; \
+  for i in /work/newlib/newlib/libc/sys//machine/*.h; do \
+    if [ -f $i ]; then \
+     /usr/bin/install -c -m 644 $i /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/machine/`basename $i`; \
+    else true; fi ; \
+  done ; \
+  for i in ; do \
+    f=`echo $i | sed s:^/work/newlib/newlib/libc/sys//::`; \
+    /usr/bin/mkdir -p /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/`dirname $f`; \
+    /usr/bin/install -c -m 644 $i /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/`dirname $f`; \
+  done ; \
+  for i in /work/newlib/newlib/libc/sys//machine/riscv/include/*.h; do \
+    if [ -f $i ]; then \
+     /usr/bin/install -c -m 644 $i /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/machine/`basename $i`; \
+    else true; fi ; \
+  done ; \
+  for i in rpc/types.h rpc/xdr.h; do \
+    if [ -f /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/$i ]; then \
+	rm /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/$i; \
+    else true; fi ; \
+  done ; \
+else true; fi
+mkdir -p -- /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include
+mkdir -p -- /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/machine
+mkdir -p -- /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/rpc
+mkdir -p -- /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/ssp
+mkdir -p -- /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/sys
+mkdir -p -- /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/include/bits
+ /usr/bin/mkdir -p '/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap//riscv64-unknown-elf/lib'
+gmake[3]: Leaving directory '/work/build/newlib-baremetal-newlib-riscv64-purecap-build/riscv64-unknown-elf/newlib'
+gmake[2]: Leaving directory '/work/build/newlib-baremetal-newlib-riscv64-purecap-build/riscv64-unknown-elf/newlib'
+gmake[1]: Leaving directory '/work/build/newlib-baremetal-newlib-riscv64-purecap-build'
+[1;35mWarning: 'nice gmake install' FD flags for <stdout> changed from 0x1 to 0x401 - resetting them.[0m
+Running gmake install took 9.623314380645752 seconds
+[1;36mBuilt for target 'newlib-baremetal-riscv64-purecap' in 304.62202429771423 seconds[0m
+-rw-r--r-- 2 cheri cheri 1686698 Dec 28 08:53 /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+END|freertos_build_R27|newlib
+[122/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/clear_cache.c.obj
+[123/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/atomic.c.obj
+[124/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/gcc_personality_v0.c.obj
+[125/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/comparetf2.c.obj
+[126/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/addtf3.c.obj
+[127/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/extenddftf2.c.obj
+[128/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/divtf3.c.obj
+[129/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/divtc3.c.obj
+[130/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/extendhftf2.c.obj
+[131/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/extendsftf2.c.obj
+[132/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/fixtfdi.c.obj
+[133/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/fixtfsi.c.obj
+[134/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/fixtfti.c.obj
+[135/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/fixunstfdi.c.obj
+[136/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/fixunstfsi.c.obj
+[137/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/fixunstfti.c.obj
+[138/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/floatditf.c.obj
+[139/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/floatsitf.c.obj
+[140/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/floattitf.c.obj
+[141/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/floatunditf.c.obj
+[142/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/floatunsitf.c.obj
+[143/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/floatuntitf.c.obj
+[144/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/multc3.c.obj
+[145/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/powitf2.c.obj
+[146/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/subtf3.c.obj
+[147/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/multf3.c.obj
+[148/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/trunctfdf2.c.obj
+[149/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/trunctfhf2.c.obj
+[150/151] Building C object CMakeFiles/clang_rt.builtins-riscv64.dir/trunctfsf2.c.obj
+[151/151] Linking C static library lib/baremetal/libclang_rt.builtins-riscv64.a
+Running cmake all took 42.30576014518738 seconds
+[1;36mInstalling compiler-rt-builtins-baremetal-newlib-riscv64-purecap (-baremetal-newlib-riscv64-purecap) ... [0m
+[1;33mcd /work/build/compiler-rt-builtins-baremetal-newlib-riscv64-purecap-build && env [1;36mDESTDIR=/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap[0m[0m [1;33mnice cmake --build . --target install --[0m
+[0/1] Install the project...
+-- Install configuration: "RelWithDebInfo"
+-- Installing: /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/baremetal/libclang_rt.builtins-riscv64.a
+Running cmake install took 0.19492363929748535 seconds
+[1;33mmv /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/baremetal/libclang_rt.builtins-riscv64.a /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libclang_rt.builtins-riscv64.a[0m
+[1;33mcd /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib &&[0m [1;33mln -fsn libclang_rt.builtins-riscv64.a libgcc.a[0m
+[1;36mBuilt for target 'compiler-rt-builtins-baremetal-newlib-riscv64-purecap' in 57.24867844581604 seconds[0m
+-rw-r--r-- 1 cheri cheri 1370530 Dec 28 08:54 /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libclang_rt.builtins-riscv64.a
+END|freertos_build_R27|rt

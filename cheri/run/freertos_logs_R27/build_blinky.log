@@ -1,0 +1,65 @@
+/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/include/cheric.h:140:9: warning: returning 'const void *' from a function with result type 'void *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  140 |         return (cheri_csetbounds((__cheri_tocap const void * __capability)ptr, len));
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+
+[20/27] Compiling bsp/uart16550.c
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_0' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-dtoa.o)
+>>> referenced by dtoa.c
+>>>               libc_a-dtoa.o:(_dtoa_r) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_1' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-dtoa.o)
+>>> referenced by dtoa.c
+>>>               libc_a-dtoa.o:(_dtoa_r) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_2' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-dtoa.o)
+>>> referenced by dtoa.c
+>>>               libc_a-dtoa.o:(_dtoa_r) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI0_0' not in a PCC section
+>>> defined in /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a(libc_a-memchr.o)
+>>> referenced by memchr.c
+>>>               libc_a-memchr.o:(memchr) in archive /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/lib/libc.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol '.LCPI11_0' not in a PCC section
+>>> defined in ./libfreertos_bsp.a(syscalls.c.4.o)
+>>> referenced by syscalls.c:273 (/work/build/freertos-baremetal-newlib-riscv64-purecap-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/syscalls.c:273)
+>>>               syscalls.c.4.o:(_gettimeofday) in archive ./libfreertos_bsp.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol 'xISRStackTop' not in a PCC section
+>>> defined in ./libfreertos_core.a(port.c.2.o)
+>>> referenced by boot.S:110 (/work/build/freertos-baremetal-newlib-riscv64-purecap-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/boot.S:110)
+>>>               boot.S.4.o:(boot) in archive ./libfreertos_bsp.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol 'pvAlmightyDataCap' not in a PCC section
+>>> defined in ./libfreertos_core.a(port.c.2.o)
+>>> referenced by boot.S:111 (/work/build/freertos-baremetal-newlib-riscv64-purecap-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/boot.S:111)
+>>>               boot.S.4.o:(boot) in archive ./libfreertos_bsp.a
+
+ld.lld: warning: relocation R_RISCV_PCREL_HI20 against symbol 'pvAlmightyCodeCap' not in a PCC section
+>>> defined in ./libfreertos_core.a(port.c.2.o)
+>>> referenced by boot.S:111 (/work/build/freertos-baremetal-newlib-riscv64-purecap-build/../../freertos/FreeRTOS/Demo/RISC-V-Generic/bsp/boot.S:111)
+>>>               boot.S.4.o:(boot) in archive ./libfreertos_bsp.a
+
+[21/27] Compiling bsp/rand.c
+[22/27] Compiling ../../../FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri/cheri/cheri-riscv.c
+[23/27] Running Compartmentalize
+Compartmentalizing FreeRTOS
+
++ install /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/FreeRTOS/Demo/bin/RISC-V-Generic_main_blinky.elf (from ../../../../build/freertos-baremetal-newlib-riscv64-purecap-build/RISC-V-Generic_main_blinky.elf)
+[25/27] Linking ../../../../build/freertos-baremetal-newlib-riscv64-purecap-build/libfreertos_core.a
+[26/27] Linking ../../../../build/freertos-baremetal-newlib-riscv64-purecap-build/libfreertos_bsp.a
+[27/27] Linking ../../../../build/freertos-baremetal-newlib-riscv64-purecap-build/libcheri.a
+Waf: Leaving directory `/work/build/freertos-baremetal-newlib-riscv64-purecap-build'
+After the build is complete
+'install' finished successfully (32.753s)
+[1;36mInstalling freertos-baremetal-newlib-riscv64-purecap (-baremetal-newlib-riscv64-purecap) ... [0m
+[1;36mBuilt for target 'freertos-baremetal-newlib-riscv64-purecap' in 34.33008050918579 seconds[0m
+total 652
+drwxr-xr-x 2 cheri cheri   4096 Dec 28 08:58 .
+drwxr-xr-x 3 cheri cheri   4096 Dec 28 08:58 ..
+-rwxr-xr-x 1 cheri cheri 655600 Dec 28 08:58 RISC-V-Generic_main_blinky.elf
+END|freertos_build_R27|blinky

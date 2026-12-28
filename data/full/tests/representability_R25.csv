@@ -1,0 +1,8 @@
+case,values
+k_heap_alloc 1,requested=1|cap_len=16|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+k_heap_alloc 100,requested=100|cap_len=112|head=0|slack_after=12|base_mod_16=0|overlaps_next=0
+k_heap_alloc 4097,requested=4097|cap_len=4112|head=0|slack_after=15|base_mod_16=0|overlaps_next=0
+k_heap_alloc 20000,requested=20000|cap_len=20000|head=0|slack_after=0|base_mod_16=0|overlaps_next=0
+k_heap_alloc 100001,requested=100001|cap_len=100096|head=0|slack_after=95|base_mod_16=0|overlaps_next=0
+k_mem_slab_alloc 5000,requested=5000|cap_len=5008|head=0|slack_after=8|overlaps_next=0
+sys_mem_blocks_alloc 8192,requested=8192|cap_len=8192|head=0|slack_after=0|overlaps_next=0

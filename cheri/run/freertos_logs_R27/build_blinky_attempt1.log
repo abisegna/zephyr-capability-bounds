@@ -1,0 +1,9 @@
+Checking /home/cheri/.config/cheribuild.json since /work/cheribuild/cheribuild.json doesn't exist
+Sources will be stored in /work
+Build artifacts will be stored in /opt/cheri/output
+[1;36mConfiguring freertos-baremetal-newlib-riscv64-purecap (-baremetal-newlib-riscv64-purecap) ... [0m
+[1;33mcd /work/freertos/FreeRTOS/Demo/RISC-V-Generic &&[0m [1;33m./waf -t /work/freertos/FreeRTOS/Demo/RISC-V-Generic -o /work/build/freertos-baremetal-newlib-riscv64-purecap-build distclean configure --prefix /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/FreeRTOS/Demo/ --program main_blinky --toolchain llvm --riscv-arch rv64imacxcheri --riscv-abi l64pc128 --riscv-platform qemu_virt --program-path /no/path --sysroot /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf --mem-start 2147483648 --ipaddr 10.0.2.15/24 --gateway 10.0.2.2 --purecap[0m
+/usr/bin/env: ‘python’: No such file or directory
+[1;31mFatal error [1;33m(in target freertos-baremetal-newlib-riscv64-purecap)[0m[1;31m: Command `./waf -t /work/freertos/FreeRTOS/Demo/RISC-V-Generic -o /work/build/freertos-baremetal-newlib-riscv64-purecap-build distclean configure --prefix /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/FreeRTOS/Demo/ --program main_blinky --toolchain llvm --riscv-arch rv64imacxcheri --riscv-abi l64pc128 --riscv-platform qemu_virt --program-path /no/path --sysroot /opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf --mem-start 2147483648 --ipaddr 10.0.2.15/24 --gateway 10.0.2.2 --purecap` failed with non-zero exit code 127. Working directory was /work/freertos/FreeRTOS/Demo/RISC-V-Generic[0m
+ls: cannot access '/opt/cheri/output/sdk/baremetal/baremetal-newlib-riscv64-purecap/riscv64-unknown-elf/FreeRTOS/Demo/bin/': No such file or directory
+END|freertos_build_R27|blinky

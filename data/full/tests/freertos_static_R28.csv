@@ -1,0 +1,13 @@
+build,access,offset_from_pointer,outcome,capability_exception,mcause,mtval,mepc
+as_assigned,last byte of the slice,1513,completes,,0,0,0
+as_assigned,first byte past the slice,1514,completes,,0,0,0
+as_assigned,first byte of the next buffer,1536,completes,,0,0,0
+as_assigned,one byte before the slice,-23,completes,,0,0,0
+as_assigned,last byte of the array,90601,completes,,0,0,0
+as_assigned,first byte past the array,90602,trap,bounds,1c,161,8000685c
+bounds,last byte of the slice,1513,completes,,0,0,0
+bounds,first byte past the slice,1514,trap,bounds,1c,2e1,800066e0
+bounds,first byte of the next buffer,1536,trap,bounds,1c,2e1,80006748
+bounds,one byte before the slice,-23,trap,bounds,1c,2e1,800067a8
+bounds,last byte of the array,90601,trap,tag,1c,162,80006808
+bounds,first byte past the array,90602,trap,tag,1c,162,80006862

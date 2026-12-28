@@ -1,0 +1,67 @@
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri|craft=1|run 1
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=1
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=9; write from offset 8|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|adv_orig_tls_R27
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri|craft=1|run 2
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=1
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=9; write from offset 8|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|adv_orig_tls_R27
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=1|run 1
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=1
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=purecap|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=9; write from offset 8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80068850|mtval2=10004|mepc=80002d14
+DONE|adv_orig_tls_R27
+SITE|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=1 run 1|mepc=80002d14|function=memcpy|insn=sb a3, 0(ca5)
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=1|run 2
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=1
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=purecap|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=9; write from offset 8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80068850|mtval2=10004|mepc=80002d14
+DONE|adv_orig_tls_R27
+SITE|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=1 run 2|mepc=80002d14|function=memcpy|insn=sb a3, 0(ca5)
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri|craft=2|run 1
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=2
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=16; write from offset 8|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|adv_orig_tls_R27
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri|craft=2|run 2
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=2
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=16; write from offset 8|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|adv_orig_tls_R27
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=2|run 1
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=2
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=purecap|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=16; write from offset 8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80068850|mtval2=10004|mepc=80002d10
+DONE|adv_orig_tls_R27
+SITE|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=2 run 1|mepc=80002d10|function=memcpy|insn=sb a3, 0(ca5)
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=2|run 2
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=2
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=purecap|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=16; write from offset 8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80068850|mtval2=10004|mepc=80002d10
+DONE|adv_orig_tls_R27
+SITE|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=2 run 2|mepc=80002d10|function=memcpy|insn=sb a3, 0(ca5)
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri|craft=3|run 1
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=3
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=64; write from offset 8|abi=integer|return=-9999|outcome=trap|mcause=1|mtval=0|mtval2=0|mepc=0
+DONE|adv_orig_tls_R27
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri|craft=3|run 2
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=3
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=integer|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=64; write from offset 8|abi=integer|return=-9999|outcome=trap|mcause=1|mtval=0|mtval2=0|mepc=0
+DONE|adv_orig_tls_R27
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=3|run 1
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=3
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=purecap|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=64; write from offset 8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80068850|mtval2=10004|mepc=80002d10
+DONE|adv_orig_tls_R27
+SITE|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=3 run 1|mepc=80002d10|function=memcpy|insn=sb a3, 0(ca5)
+PROGRAM|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=3|run 2
+OBJ|peer_addr|size=8|sockaddr_in=8|craft=3
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=8; inside|abi=purecap|return=-116|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-5066|tls_session_restore|struct sockaddr peer_addr[8]; connect addrlen=64; write from offset 8|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80068850|mtval2=10004|mepc=80002d10
+DONE|adv_orig_tls_R27
+SITE|adv_orig_tls_R27|qemu_riscv64cheri_zcheripurecap|craft=3 run 2|mepc=80002d10|function=memcpy|insn=sb a3, 0(ca5)
+END|orig_tls_R27

@@ -1,0 +1,556 @@
+{
+ "cost": {
+  "check": {
+   "qemu_riscv32cheri_zcheripurecap all_bounds": "ok=2000,2000,2000,2000,2000|cap_len=16,16,32,64,192",
+   "qemu_riscv32cheri_zcheripurecap as_is": "ok=2000,2000,2000,2000,2000|cap_len=256,256,256,64,64",
+   "qemu_riscv64cheri_zcheripurecap all_bounds": "ok=2000,2000,2000,2000,2000|cap_len=16,16,32,64,192",
+   "qemu_riscv64cheri_zcheripurecap as_is": "ok=2000,2000,2000,2000,2000|cap_len=256,256,256,64,64"
+  },
+  "data_bss_equal": true,
+  "iterations": 2000,
+  "per_board": {
+   "qemu_riscv32cheri_zcheripurecap": {
+    "blocks1": [
+     451587,
+     455427,
+     3840,
+     3
+    ],
+    "blocks3": [
+     391428,
+     395268,
+     3840,
+     3
+    ],
+    "mpsc": [
+     341587,
+     344147,
+     2560,
+     2
+    ],
+    "ring": [
+     161629,
+     164189,
+     2560,
+     2
+    ],
+    "spsc": [
+     198493,
+     199773,
+     1280,
+     1
+    ]
+   },
+   "qemu_riscv64cheri_zcheripurecap": {
+    "blocks1": [
+     462144,
+     465984,
+     3840,
+     3
+    ],
+    "blocks3": [
+     401542,
+     405382,
+     3840,
+     3
+    ],
+    "mpsc": [
+     350422,
+     352982,
+     2560,
+     2
+    ],
+    "ring": [
+     166742,
+     169302,
+     2560,
+     2
+    ],
+    "spsc": [
+     203972,
+     205252,
+     1280,
+     1
+    ]
+   }
+  },
+  "runs_without_output": [
+   [
+    "qemu_riscv32cheri_zcheripurecap",
+    "as_is",
+    "run 2"
+   ],
+   [
+    "qemu_riscv32cheri_zcheripurecap",
+    "all_bounds",
+    "run 2"
+   ]
+  ],
+  "text": {
+   "qemu_riscv32cheri_zcheripurecap all_bounds": 46932,
+   "qemu_riscv32cheri_zcheripurecap as_is": 46900,
+   "qemu_riscv64cheri_zcheripurecap all_bounds": 68540,
+   "qemu_riscv64cheri_zcheripurecap as_is": 68508
+  }
+ },
+ "freertos": {
+  "accesses": {
+   "1500": [
+    [
+     "last requested byte",
+     1499,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "first byte past the request",
+     1500,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "last byte of the capability",
+     1503,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "first byte past the capability",
+     1504,
+     "trap",
+     "1c",
+     "1"
+    ],
+    [
+     "first byte of the next buffer",
+     1568,
+     "trap",
+     "1c",
+     "1"
+    ],
+    [
+     "one byte before the capability",
+     -23,
+     "trap",
+     "1c",
+     "1"
+    ]
+   ],
+   "256": [
+    [
+     "last requested byte",
+     255,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "first byte past the request",
+     256,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "last byte of the capability",
+     263,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "first byte past the capability",
+     264,
+     "trap",
+     "1c",
+     "1"
+    ],
+    [
+     "first byte of the next buffer",
+     320,
+     "trap",
+     "1c",
+     "1"
+    ],
+    [
+     "one byte before the capability",
+     -23,
+     "trap",
+     "1c",
+     "1"
+    ]
+   ],
+   "64": [
+    [
+     "last requested byte",
+     63,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "first byte past the request",
+     64,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "last byte of the capability",
+     71,
+     "completes",
+     "0",
+     "0"
+    ],
+    [
+     "first byte past the capability",
+     72,
+     "trap",
+     "1c",
+     "1"
+    ],
+    [
+     "first byte of the next buffer",
+     128,
+     "trap",
+     "1c",
+     "1"
+    ],
+    [
+     "one byte before the capability",
+     -23,
+     "trap",
+     "1c",
+     "1"
+    ]
+   ]
+  },
+  "buffers": [
+   [
+    64,
+    94,
+    22,
+    72,
+    128
+   ],
+   [
+    256,
+    286,
+    22,
+    264,
+    320
+   ],
+   [
+    1500,
+    1526,
+    22,
+    1504,
+    1568
+   ]
+  ],
+  "clang": "clang=clang version 17.0.0 (https://github.com/CTSRD-CHERI/llvm-project.git 7e122876ee01a7a82585f7674c94f12fc1cc7689)",
+  "padding": 22,
+  "runs": 2,
+  "sites": [
+   "main_netbuf"
+  ],
+  "sources": {
+   "cheribuild": "4474b90",
+   "freertos": "aa91d57",
+   "freertos/FreeRTOS-Labs": "f048c5e",
+   "freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libcheri": "92cc6d5",
+   "freertos/FreeRTOS-Labs/FreeRTOS-Labs/Source/FreeRTOS-libvirtio": "07d99f7",
+   "freertos/FreeRTOS-Plus/Source/FreeRTOS-Plus-TCP": "9e81e3c",
+   "freertos/FreeRTOS/Demo/RISC-V-Generic": "f117edb",
+   "freertos/FreeRTOS/Source": "4f7fde3",
+   "llvm-project": "7e12287",
+   "newlib": "689fc28"
+  }
+ },
+ "functions": {
+  "advisories": 5,
+  "crafted": 12,
+  "crafted_bounds": 11,
+  "crafted_integer_no_trap": 10,
+  "crafted_integer_trap": [
+   [
+    "CVE-2026-10684",
+    "C3",
+    "5"
+   ],
+   [
+    "CVE-2026-5066",
+    "C3",
+    "1"
+   ]
+  ],
+  "crafted_tag": 1,
+  "crafted_trap_purecap": 12,
+  "inputs": 21,
+  "inside": 9,
+  "inside_no_trap_both": 9,
+  "integer_as_expected": 15,
+  "integer_with_prediction": 15,
+  "not_run": {
+   "CVE-2026-5067": "the access leaves the object only if 37 uninitialised bytes of the stack are all non-zero: no input gives a determined out-of-bounds access"
+  },
+  "per_advisory": {
+   "CVE-2026-10684": [
+    2,
+    3
+   ],
+   "CVE-2026-110173": [
+    2,
+    3
+   ],
+   "CVE-2026-12634": [
+    2,
+    2
+   ],
+   "CVE-2026-19577": [
+    2,
+    1
+   ],
+   "CVE-2026-5066": [
+    1,
+    3
+   ]
+  },
+  "purecap_as_expected": 21
+ },
+ "labels": {
+  "advisories_with_a_disagreement": 29,
+  "all_five_fields_same": {
+   "corpus_opus": 203,
+   "corpus_sonnet": 208,
+   "sonnet_opus": 203
+  },
+  "all_five_fields_same_in_all_three": 195,
+  "counts": [
+   {
+    "containable_by_user_mode": 6,
+    "netbuf": 24,
+    "on_links": 109,
+    "pass": "corpus",
+    "rule_not_stopped": 101,
+    "rule_not_stopped_pool": 27,
+    "rule_stopped": 65,
+    "rule_undetermined": 16,
+    "spatial": 117,
+    "user_mode_only": 37
+   },
+   {
+    "containable_by_user_mode": 5,
+    "netbuf": 23,
+    "on_links": 108,
+    "pass": "sonnet",
+    "rule_not_stopped": 97,
+    "rule_not_stopped_pool": 26,
+    "rule_stopped": 63,
+    "rule_undetermined": 22,
+    "spatial": 117,
+    "user_mode_only": 37
+   },
+   {
+    "containable_by_user_mode": 4,
+    "netbuf": 24,
+    "on_links": 108,
+    "pass": "opus",
+    "rule_not_stopped": 103,
+    "rule_not_stopped_pool": 27,
+    "rule_stopped": 58,
+    "rule_undetermined": 21,
+    "spatial": 117,
+    "user_mode_only": 37
+   }
+  ],
+  "disagreement_rows": 29,
+  "fields": {
+   "classe": {
+    "agree_corpus_opus": 224,
+    "agree_corpus_sonnet": 224,
+    "agree_sonnet_opus": 224,
+    "field": "classe",
+    "fleiss_kappa": "1.000",
+    "kappa_corpus_opus": "1.000",
+    "kappa_corpus_sonnet": "1.000",
+    "kappa_sonnet_opus": "1.000",
+    "same_in_all_three": 224,
+    "values_used": 6
+   },
+   "contesto": {
+    "agree_corpus_opus": 218,
+    "agree_corpus_sonnet": 222,
+    "agree_sonnet_opus": 220,
+    "field": "contesto",
+    "fleiss_kappa": "0.924",
+    "kappa_corpus_opus": "0.884",
+    "kappa_corpus_sonnet": "0.963",
+    "kappa_sonnet_opus": "0.922",
+    "same_in_all_three": 218,
+    "values_used": 3
+   },
+   "esito": {
+    "agree_corpus_opus": 215,
+    "agree_corpus_sonnet": 216,
+    "agree_sonnet_opus": 215,
+    "field": "esito",
+    "fleiss_kappa": "0.950",
+    "kappa_corpus_opus": "0.948",
+    "kappa_corpus_sonnet": "0.954",
+    "kappa_sonnet_opus": "0.948",
+    "same_in_all_three": 211,
+    "values_used": 6
+   },
+   "oggetto": {
+    "agree_corpus_opus": 215,
+    "agree_corpus_sonnet": 216,
+    "agree_sonnet_opus": 215,
+    "field": "oggetto",
+    "fleiss_kappa": "0.947",
+    "kappa_corpus_opus": "0.945",
+    "kappa_corpus_sonnet": "0.951",
+    "kappa_sonnet_opus": "0.945",
+    "same_in_all_three": 211,
+    "values_used": 10
+   },
+   "solo_userspace": {
+    "agree_corpus_opus": 224,
+    "agree_corpus_sonnet": 224,
+    "agree_sonnet_opus": 224,
+    "field": "solo_userspace",
+    "fleiss_kappa": "1.000",
+    "kappa_corpus_opus": "1.000",
+    "kappa_corpus_sonnet": "1.000",
+    "kappa_sonnet_opus": "1.000",
+    "same_in_all_three": 224,
+    "values_used": 2
+   },
+   "vettore": {
+    "agree_corpus_opus": 218,
+    "agree_corpus_sonnet": 218,
+    "agree_sonnet_opus": 216,
+    "field": "vettore",
+    "fleiss_kappa": "0.961",
+    "kappa_corpus_opus": "0.965",
+    "kappa_corpus_sonnet": "0.965",
+    "kappa_sonnet_opus": "0.954",
+    "same_in_all_three": 214,
+    "values_used": 5
+   }
+  },
+  "identical_notes": {
+   "corpus_opus": 1,
+   "corpus_sonnet": 12
+  },
+  "n": 224,
+  "stopped_in_all_three": 57,
+  "stopped_in_at_least_one": 68,
+  "stopped_not_unanimous": [
+   "CVE-2026-104377",
+   "CVE-2026-10645",
+   "CVE-2026-108512",
+   "CVE-2026-110173",
+   "CVE-2026-12633",
+   "CVE-2026-17051",
+   "CVE-2026-19736",
+   "CVE-2026-75085"
+  ],
+  "stopped_not_unanimous_labels": {
+   "CVE-2026-104377": [
+    "globale",
+    "indefinito",
+    "indefinito"
+   ],
+   "CVE-2026-10645": [
+    "slab",
+    "indefinito",
+    "indefinito"
+   ],
+   "CVE-2026-108512": [
+    "globale",
+    "globale",
+    "subobject"
+   ],
+   "CVE-2026-110173": [
+    "globale",
+    "indefinito",
+    "indefinito"
+   ],
+   "CVE-2026-12633": [
+    "globale",
+    "globale",
+    "indefinito"
+   ],
+   "CVE-2026-17051": [
+    "globale",
+    "globale",
+    "subobject"
+   ],
+   "CVE-2026-19736": [
+    "stack",
+    "stack",
+    "indefinito"
+   ],
+   "CVE-2026-75085": [
+    "globale",
+    "indefinito",
+    "indefinito"
+   ]
+  }
+ },
+ "suites": {
+  "mpsc": {
+   "excluded": [
+    "test_benchmark_item_put_ext",
+    "test_utilization"
+   ],
+   "fail": 0,
+   "halts": [
+    [
+     "test_benchmark_item_put_ext",
+     "6, Store/AMO address misaligned",
+     "0, CHERI tag violation",
+     "mpsc_pbuf_put_word_ext lib/os/mpsc_pbuf.c:465:7"
+    ],
+    [
+     "test_utilization",
+     "6, Store/AMO address misaligned",
+     "0, CHERI tag violation",
+     "mpsc_pbuf_put_word_ext lib/os/mpsc_pbuf.c:465:7"
+    ]
+   ],
+   "pass": 20,
+   "runs_per_build": 3,
+   "same_with_changes": true,
+   "skipped_by_suite": [
+    "test_stress_preemptions_high_consumer",
+    "test_stress_preemptions_low_consumer",
+    "test_stress_preemptions_mid_consumer"
+   ],
+   "tests": 25
+  },
+  "spsc": {
+   "excluded": [
+    "test_stress"
+   ],
+   "fail": 0,
+   "halts": [
+    [
+     "test_stress",
+     "28, CHERI exception",
+     "65540, CHERI bounds violation",
+     "progress_timeout subsys/testsuite/ztest/src/ztress.c:96:22"
+    ]
+   ],
+   "pass": 10,
+   "runs_per_build": 3,
+   "same_with_changes": true,
+   "skipped_by_suite": [],
+   "tests": 11
+  }
+ }
+}

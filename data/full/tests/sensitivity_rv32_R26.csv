@@ -1,0 +1,475 @@
+board,build,run,count,size,slot,cap_len,data_off_in_cap,L1,L2,L3,V1,V2,V3,reuse_exact,cause,valid_size,bytes_reachable_past_buffer,exact_bounds,legitimate_ok,all_three_violations_trap
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1,0,3,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,2,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1,1,3,1,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,1,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1,2,3,2,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,7,0,21,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,7,1,21,7,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,7,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,7,2,21,14,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,8,0,24,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,8,1,24,8,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,8,2,24,16,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,9,0,27,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,9,1,27,9,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,9,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,9,2,27,18,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,16,0,48,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,32,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,16,1,48,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,16,2,48,32,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,63,0,189,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,126,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,63,1,189,63,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,63,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,63,2,189,126,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,64,0,192,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,128,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,64,1,192,64,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,64,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,64,2,192,128,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,65,0,195,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,130,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,65,1,195,65,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,65,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,65,2,195,130,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,127,0,381,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,254,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,127,1,381,127,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,127,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,127,2,381,254,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,128,0,384,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,256,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,128,1,384,128,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,128,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,128,2,384,256,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,255,0,768,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,513,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,255,1,768,255,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,258,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,255,2,768,510,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,3,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,256,0,768,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,512,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,256,1,768,256,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,256,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,256,2,768,512,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1000,0,3040,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2024,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1000,1,3040,1016,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,1024,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1000,2,3040,2016,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,24,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1500,0,4608,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,3060,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1500,1,4608,1548,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,1560,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,1500,2,4608,3048,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,60,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,2047,0,6208,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4113,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,2047,1,6208,2095,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2066,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,2047,2,6208,4142,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,2048,0,6208,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4112,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,2048,1,6208,2096,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2064,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,2048,2,6208,4144,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4095,0,12416,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8209,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4095,1,12416,4207,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4114,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4095,2,12416,8302,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4096,0,12416,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8208,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4096,1,12416,4208,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4112,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4096,2,12416,8304,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4097,0,12416,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8207,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4097,1,12416,4209,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4110,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,4097,2,12416,8306,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,5000,0,15232,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,10120,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,5000,1,15232,5112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,5120,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,5000,2,15232,10112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,120,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,16385,0,49664,496,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,32783,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,16385,1,49664,16881,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16398,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,16385,2,49664,33266,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,100000,0,307200,3568,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),203632,no,no,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,100000,1,307200,103568,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),103632,no,no,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,3,100000,2,307200,203568,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),3632,no,no,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,1,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,2,64,0,128,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,64,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,2,64,1,128,64,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,16,64,0,1024,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,960,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,16,64,8,1024,512,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,448,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,16,64,15,1024,960,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,64,64,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4048,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,64,64,32,4160,2096,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2000,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,64,64,63,4160,4080,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,1,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,36,128,0,4672,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4496,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,36,128,18,4672,2352,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2192,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 1,36,128,35,4672,4528,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1,0,3,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,2,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1,1,3,1,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,1,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1,2,3,2,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,7,0,21,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,7,1,21,7,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,7,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,7,2,21,14,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,8,0,24,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,8,1,24,8,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,8,2,24,16,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,9,0,27,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,9,1,27,9,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,9,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,9,2,27,18,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,16,0,48,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,32,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,16,1,48,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,16,2,48,32,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,63,0,189,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,126,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,63,1,189,63,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,63,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,63,2,189,126,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,64,0,192,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,128,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,64,1,192,64,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,64,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,64,2,192,128,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,65,0,195,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,130,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,65,1,195,65,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,65,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,65,2,195,130,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,127,0,381,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,254,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,127,1,381,127,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,127,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,127,2,381,254,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,128,0,384,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,256,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,128,1,384,128,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,128,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,128,2,384,256,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,255,0,768,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,513,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,255,1,768,255,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,258,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,255,2,768,510,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,3,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,256,0,768,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,512,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,256,1,768,256,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,256,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,256,2,768,512,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1000,0,3040,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2024,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1000,1,3040,1016,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,1024,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1000,2,3040,2016,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,24,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1500,0,4608,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,3060,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1500,1,4608,1548,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,1560,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,1500,2,4608,3048,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,60,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,2047,0,6208,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4113,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,2047,1,6208,2095,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2066,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,2047,2,6208,4142,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,2048,0,6208,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4112,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,2048,1,6208,2096,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2064,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,2048,2,6208,4144,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4095,0,12416,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8209,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4095,1,12416,4207,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4114,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4095,2,12416,8302,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4096,0,12416,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8208,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4096,1,12416,4208,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4112,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4096,2,12416,8304,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4097,0,12416,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8207,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4097,1,12416,4209,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4110,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,4097,2,12416,8306,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,5000,0,15232,112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,10120,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,5000,1,15232,5112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,5120,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,5000,2,15232,10112,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,120,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,16385,0,49664,496,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,32783,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,16385,1,49664,16881,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16398,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,16385,2,49664,33266,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,100000,0,307200,3568,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),203632,no,no,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,100000,1,307200,103568,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),103632,no,no,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,3,100000,2,307200,203568,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),3632,no,no,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,1,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,2,64,0,128,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,64,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,2,64,1,128,64,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,16,64,0,1024,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,960,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,16,64,8,1024,512,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,448,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,16,64,15,1024,960,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,64,64,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4048,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,64,64,32,4160,2096,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2000,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,64,64,63,4160,4080,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,1,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,36,128,0,4672,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,4496,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,36,128,18,4672,2352,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,2192,no,yes,no
+qemu_riscv32cheri_zcheripurecap,as_is,run 2,36,128,35,4672,4528,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1,0,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1,1,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1,2,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,7,0,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,7,1,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,7,2,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,8,0,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,8,1,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,8,2,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,9,0,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,9,1,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,9,2,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,16,0,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,16,1,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,16,2,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,63,0,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,63,1,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,63,2,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,64,2,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,65,0,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,65,1,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,65,2,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,127,0,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,127,1,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,127,2,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,128,1,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,128,2,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,255,0,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,255,1,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,255,2,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,256,0,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,256,1,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,256,2,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1000,0,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1000,1,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1000,2,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1500,0,1504,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,4,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1500,1,1520,12,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,1500,2,1520,8,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,12,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,2047,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,2047,1,2080,15,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,2047,2,2080,14,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,2048,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,2048,1,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,2048,2,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4095,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4095,1,4160,47,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4095,2,4160,46,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4096,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4096,1,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4096,2,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4097,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4097,1,4160,49,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,4097,2,4160,50,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,5000,0,5056,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,5000,1,5056,56,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,5000,2,5056,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,56,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,16385,0,16640,240,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,16385,1,16640,241,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,16385,2,16640,242,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,100000,0,101376,496,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),880,no,no,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,100000,1,100352,144,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),208,no,no,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,3,100000,2,101376,816,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),560,no,no,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,1,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,2,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,2,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,16,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,16,64,8,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,16,64,15,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,64,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,64,64,32,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,64,64,63,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,1,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,36,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,36,128,18,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 1,36,128,35,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1,0,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1,1,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1,2,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,7,0,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,7,1,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,7,2,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,8,0,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,8,1,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,8,2,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,9,0,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,9,1,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,9,2,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,16,0,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,16,1,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,16,2,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,63,0,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,63,1,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,63,2,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,64,2,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,65,0,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,65,1,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,65,2,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,127,0,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,127,1,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,127,2,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,128,1,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,128,2,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,255,0,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,255,1,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,255,2,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,256,0,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,256,1,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,256,2,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1000,0,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1000,1,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1000,2,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1500,0,1504,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,4,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1500,1,1520,12,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,1500,2,1520,8,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,12,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,2047,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,2047,1,2080,15,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,2047,2,2080,14,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,2048,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,2048,1,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,2048,2,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4095,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4095,1,4160,47,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4095,2,4160,46,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4096,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4096,1,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4096,2,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4097,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4097,1,4160,49,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,4097,2,4160,50,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,5000,0,5056,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,5000,1,5056,56,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,5000,2,5056,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,56,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,16385,0,16640,240,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,16385,1,16640,241,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,16385,2,16640,242,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,100000,0,101376,496,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),880,no,no,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,100000,1,100352,144,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),208,no,no,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,3,100000,2,101376,816,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),560,no,no,no
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,1,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,2,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,2,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,16,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,16,64,8,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,16,64,15,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,64,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,64,64,32,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,64,64,63,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,1,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,36,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,36,128,18,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,per_buffer_bounds,run 2,36,128,35,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1,0,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1,1,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1,2,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,7,0,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,7,1,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,7,2,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,8,0,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,8,1,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,8,2,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,9,0,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,9,1,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,9,2,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,16,0,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,16,1,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,16,2,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,63,0,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,63,1,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,63,2,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,64,2,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,65,0,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,65,1,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,65,2,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,127,0,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,127,1,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,127,2,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,128,1,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,128,2,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,255,0,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,255,1,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,255,2,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,256,0,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,256,1,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,256,2,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1000,0,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1000,1,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1000,2,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1500,0,1504,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,4,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1500,1,1520,12,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,1500,2,1520,8,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,12,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,2047,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,2047,1,2080,15,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,2047,2,2080,14,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,2048,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,2048,1,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,2048,2,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4095,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4095,1,4160,47,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4095,2,4160,46,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4096,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4096,1,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4096,2,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4097,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4097,1,4160,49,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,4097,2,4160,50,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,5000,0,5056,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,5000,1,5056,56,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,5000,2,5056,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,56,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,16385,0,16640,240,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,16385,1,16640,241,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,16385,2,16640,242,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,100000,0,101376,496,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),880,no,no,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,100000,1,100352,144,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),208,no,no,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,3,100000,2,101376,816,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),560,no,no,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,1,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,2,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,2,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,16,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,16,64,8,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,16,64,15,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,64,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,64,64,32,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,64,64,63,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,1,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,36,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,36,128,18,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 1,36,128,35,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1,0,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1,1,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1,2,1,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,7,0,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,7,1,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,7,2,7,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,8,0,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,8,1,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,8,2,8,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,9,0,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,9,1,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,9,2,9,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,16,0,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,16,1,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,16,2,16,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,63,0,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,63,1,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,63,2,63,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,64,2,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,65,0,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,65,1,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,65,2,65,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,127,0,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,127,1,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,127,2,127,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,128,1,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,128,2,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,255,0,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,255,1,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,255,2,255,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,256,0,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,256,1,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,256,2,256,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1000,0,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1000,1,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1000,2,1000,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1500,0,1504,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,4,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1500,1,1520,12,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,1500,2,1520,8,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,12,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,2047,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,2047,1,2080,15,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,2047,2,2080,14,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,2048,0,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,2048,1,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,2048,2,2080,16,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4095,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,17,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4095,1,4160,47,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,18,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4095,2,4160,46,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,19,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4096,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4096,1,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4096,2,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,16,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4097,0,4160,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4097,1,4160,49,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,4097,2,4160,50,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,5000,0,5056,48,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,8,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,5000,1,5056,56,ok,ok,ok,trap,no trap,trap,0 of 3,1c:10004,yes,0,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,5000,2,5056,0,ok,ok,ok,no trap,trap,no trap,0 of 3,1c:10004,yes,56,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,16385,0,16640,240,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,15,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,16385,1,16640,241,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,14,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,16385,2,16640,242,ok,ok,ok,no trap,no trap,no trap,0 of 3,0:0,yes,13,no,yes,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,100000,0,101376,496,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),880,no,no,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,100000,1,100352,144,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),208,no,no,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,3,100000,2,101376,816,FAIL,FAIL,FAIL,no trap,no trap,no trap,0 of 3,0:0,no (the length field of a buffer has 16 bits),560,no,no,no
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,1,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,2,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,2,64,1,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,16,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,16,64,8,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,16,64,15,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,64,64,0,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,64,64,32,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,64,64,63,64,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,1,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,36,128,0,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,36,128,18,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes
+qemu_riscv32cheri_zcheripurecap,all_bounds,run 2,36,128,35,128,0,ok,ok,ok,trap,trap,trap,3 of 3,1c:10004,yes,0,yes,yes,yes

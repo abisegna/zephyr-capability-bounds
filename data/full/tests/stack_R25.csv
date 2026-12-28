@@ -1,0 +1,7 @@
+last_array_bytes,run,first_exception_function,first_cause,exceptions_recorded,in_exception_entry,outcome_line_printed,arrays_completed,note
+4096,1,vla,1c (cheri_fault),6889,6888,no,128:no trap; 2048:no trap; 3072:no trap,record of the emulator cut at 2 MB
+4096,2,vla,1c (cheri_fault),6889,6888,no,128:no trap; 2048:no trap; 3072:no trap,record of the emulator cut at 2 MB
+8192,1,vla,1c (cheri_fault),6894,6893,no,128:no trap; 2048:no trap; 3072:no trap,record of the emulator cut at 2 MB
+8192,2,vla,1c (cheri_fault),6894,6893,no,128:no trap; 2048:no trap; 3072:no trap,record of the emulator cut at 2 MB
+65536,1,vla,1c (cheri_fault),6894,6893,no,128:no trap; 2048:no trap; 3072:no trap,record of the emulator cut at 2 MB
+65536,2,vla,1c (cheri_fault),6894,6893,no,128:no trap; 2048:no trap; 3072:no trap,record of the emulator cut at 2 MB

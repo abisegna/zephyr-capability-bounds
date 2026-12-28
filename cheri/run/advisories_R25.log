@@ -1,0 +1,508 @@
+PROGRAM|adv_fixed_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+MODE|as_is
+CASE|r25-01-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=70|cap_len=192|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-01-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=70|cap_len=192|data_off_in_cap=64|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-01-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=70|cap_len=192|data_off_in_cap=128|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-02-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=255|cap_len=192|data_off_in_cap=0|neighbour_written=1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-02-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=255|cap_len=192|data_off_in_cap=64|neighbour_written=1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-02-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=255|cap_len=192|data_off_in_cap=128|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-03-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=8|cap_len=207|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-03-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=8|cap_len=207|data_off_in_cap=69|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-03-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=8|cap_len=207|data_off_in_cap=138|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275af|mtval2=10004
+CASE|r25-04-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=44|cap_len=207|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-04-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=44|cap_len=207|data_off_in_cap=69|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-04-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=44|cap_len=207|data_off_in_cap=138|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275af|mtval2=10004
+CASE|r25-05-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=57|cap_len=224|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-05-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=57|cap_len=224|data_off_in_cap=112|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-05-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=57|cap_len=224|data_off_in_cap=168|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027690|mtval2=10004
+CASE|r25-06-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=63|cap_len=224|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-06-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=63|cap_len=224|data_off_in_cap=112|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-06-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=63|cap_len=224|data_off_in_cap=168|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027690|mtval2=10004
+CASE|r25-07-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=72|cap_len=142|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-07-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=72|cap_len=142|data_off_in_cap=71|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002771e|mtval2=10004
+CASE|r25-08-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=252|cap_len=142|data_off_in_cap=0|neighbour_written=1|outcome=trap|mcause=1c|mtval=80027710|mtval2=10004
+CASE|r25-08-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=252|cap_len=142|data_off_in_cap=71|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002771e|mtval2=10004
+CASE|r25-09-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=155|cap_len=510|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-09-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=155|cap_len=510|data_off_in_cap=255|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002791e|mtval2=10004
+CASE|r25-10-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=255|cap_len=510|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-10-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=255|cap_len=510|data_off_in_cap=255|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002791e|mtval2=10004
+CASE|r25-11-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=14|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027912|mtval2=10004
+CASE|r25-11-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=14|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-11-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=14|cap_len=4608|data_off_in_cap=4480|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-12-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=18|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002790e|mtval2=10004
+CASE|r25-12-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=18|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-12-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=18|cap_len=4608|data_off_in_cap=4480|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-13-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-13-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-13-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-14-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-14-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-14-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-15-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-15-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-15-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-16-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-16-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-16-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-17-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=6|cap_len=1024|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-17-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=6|cap_len=1024|data_off_in_cap=512|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=64|cap_len=1024|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=64|cap_len=1024|data_off_in_cap=512|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-19-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=500|length=64|cap_len=1024|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-19-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=500|length=64|cap_len=1024|data_off_in_cap=512|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f20|mtval2=10004
+CASE|r25-20-s0|CVE-2026-19186|pool=36x128|slot=0|R_FWD|offset=64|length=300|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-20-s18|CVE-2026-19186|pool=36x128|slot=18|R_FWD|offset=64|length=300|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-20-s35|CVE-2026-19186|pool=36x128|slot=35|R_FWD|offset=64|length=300|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-21-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=240|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-21-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=240|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-21-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=240|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-22-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=255|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-22-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=255|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-22-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=255|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-23-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=14|length=4|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=14|length=4|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=14|length=4|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-24-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=18|length=65516|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-24-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=18|length=65516|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-24-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=18|length=65516|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-25-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=2|cap_len=462|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=2|cap_len=462|data_off_in_cap=231|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=2|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-26-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=65532|cap_len=462|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-26-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=65532|cap_len=462|data_off_in_cap=231|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-26-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=65532|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-27-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=0|length=7|cap_len=1536|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=0|length=7|cap_len=1536|data_off_in_cap=768|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=0|length=7|cap_len=1536|data_off_in_cap=1152|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=300|cap_len=1536|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=300|cap_len=1536|data_off_in_cap=768|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=300|cap_len=1536|data_off_in_cap=1152|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-29-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=65528|cap_len=1536|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800296f0|mtval2=10004
+CASE|r25-29-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=65528|cap_len=1536|data_off_in_cap=768|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800296f0|mtval2=10004
+CASE|r25-29-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=65528|cap_len=1536|data_off_in_cap=1152|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800296f0|mtval2=10004
+CASE|r25-30-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=8|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=8|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=8|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=2048|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=2048|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=2048|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-32-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=32|cap_len=680|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=32|cap_len=680|data_off_in_cap=340|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=32|cap_len=680|data_off_in_cap=612|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=255|cap_len=680|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=255|cap_len=680|data_off_in_cap=340|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=255|cap_len=680|data_off_in_cap=612|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029998|mtval2=10004
+CASE|r25-34-s0|CVE-2026-77685|pool=6x77|slot=0|W_ADD|offset=70|length=15|cap_len=462|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-34-s3|CVE-2026-77685|pool=6x77|slot=3|W_ADD|offset=70|length=15|cap_len=462|data_off_in_cap=231|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-34-s5|CVE-2026-77685|pool=6x77|slot=5|W_ADD|offset=70|length=15|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-35-s0|CVE-2026-77685|pool=6x77|slot=0|R_FWD|offset=0|length=255|cap_len=462|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-35-s3|CVE-2026-77685|pool=6x77|slot=3|R_FWD|offset=0|length=255|cap_len=462|data_off_in_cap=231|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-35-s5|CVE-2026-77685|pool=6x77|slot=5|R_FWD|offset=0|length=255|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-36-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=78|cap_len=462|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-36-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=78|cap_len=462|data_off_in_cap=231|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-36-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=78|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-37-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=305|cap_len=462|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-37-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=305|cap_len=462|data_off_in_cap=231|neighbour_written=1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-37-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=305|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-38-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=1|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=1|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=1|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=40|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=40|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=40|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s0|CVE-2026-5068|pool=3x64|slot=0|W_HDR|offset=0|length=2|cap_len=192|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s1|CVE-2026-5068|pool=3x64|slot=1|W_HDR|offset=0|length=2|cap_len=192|data_off_in_cap=64|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s2|CVE-2026-5068|pool=3x64|slot=2|W_HDR|offset=0|length=2|cap_len=192|data_off_in_cap=128|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80025a40|mtval2=10004
+DONE|113 cases
+PROGRAM|adv_fixed_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+MODE|as_is
+CASE|r25-01-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=70|cap_len=192|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-01-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=70|cap_len=192|data_off_in_cap=64|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-01-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=70|cap_len=192|data_off_in_cap=128|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-02-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=255|cap_len=192|data_off_in_cap=0|neighbour_written=1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-02-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=255|cap_len=192|data_off_in_cap=64|neighbour_written=1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-02-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=255|cap_len=192|data_off_in_cap=128|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800274e0|mtval2=10004
+CASE|r25-03-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=8|cap_len=207|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-03-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=8|cap_len=207|data_off_in_cap=69|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-03-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=8|cap_len=207|data_off_in_cap=138|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275af|mtval2=10004
+CASE|r25-04-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=44|cap_len=207|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-04-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=44|cap_len=207|data_off_in_cap=69|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-04-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=44|cap_len=207|data_off_in_cap=138|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275af|mtval2=10004
+CASE|r25-05-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=57|cap_len=224|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-05-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=57|cap_len=224|data_off_in_cap=112|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-05-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=57|cap_len=224|data_off_in_cap=168|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027690|mtval2=10004
+CASE|r25-06-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=63|cap_len=224|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-06-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=63|cap_len=224|data_off_in_cap=112|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-06-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=63|cap_len=224|data_off_in_cap=168|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027690|mtval2=10004
+CASE|r25-07-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=72|cap_len=142|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-07-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=72|cap_len=142|data_off_in_cap=71|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002771e|mtval2=10004
+CASE|r25-08-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=252|cap_len=142|data_off_in_cap=0|neighbour_written=1|outcome=trap|mcause=1c|mtval=80027710|mtval2=10004
+CASE|r25-08-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=252|cap_len=142|data_off_in_cap=71|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002771e|mtval2=10004
+CASE|r25-09-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=155|cap_len=510|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-09-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=155|cap_len=510|data_off_in_cap=255|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002791e|mtval2=10004
+CASE|r25-10-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=255|cap_len=510|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-10-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=255|cap_len=510|data_off_in_cap=255|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002791e|mtval2=10004
+CASE|r25-11-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=14|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027912|mtval2=10004
+CASE|r25-11-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=14|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-11-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=14|cap_len=4608|data_off_in_cap=4480|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-12-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=18|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002790e|mtval2=10004
+CASE|r25-12-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=18|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-12-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=18|cap_len=4608|data_off_in_cap=4480|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-13-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-13-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-13-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-14-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-14-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-14-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-15-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-15-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-15-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-16-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-16-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-16-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-17-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=6|cap_len=1024|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-17-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=6|cap_len=1024|data_off_in_cap=512|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=64|cap_len=1024|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=64|cap_len=1024|data_off_in_cap=512|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-19-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=500|length=64|cap_len=1024|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-19-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=500|length=64|cap_len=1024|data_off_in_cap=512|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f20|mtval2=10004
+CASE|r25-20-s0|CVE-2026-19186|pool=36x128|slot=0|R_FWD|offset=64|length=300|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-20-s18|CVE-2026-19186|pool=36x128|slot=18|R_FWD|offset=64|length=300|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-20-s35|CVE-2026-19186|pool=36x128|slot=35|R_FWD|offset=64|length=300|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-21-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=240|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-21-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=240|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-21-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=240|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-22-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=255|cap_len=4608|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-22-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=255|cap_len=4608|data_off_in_cap=2304|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-22-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=255|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-23-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=14|length=4|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=14|length=4|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=14|length=4|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-24-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=18|length=65516|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-24-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=18|length=65516|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-24-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=18|length=65516|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-25-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=2|cap_len=462|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=2|cap_len=462|data_off_in_cap=231|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=2|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-26-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=65532|cap_len=462|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-26-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=65532|cap_len=462|data_off_in_cap=231|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-26-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=65532|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-27-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=0|length=7|cap_len=1536|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=0|length=7|cap_len=1536|data_off_in_cap=768|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=0|length=7|cap_len=1536|data_off_in_cap=1152|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=300|cap_len=1536|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=300|cap_len=1536|data_off_in_cap=768|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=300|cap_len=1536|data_off_in_cap=1152|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-29-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=65528|cap_len=1536|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800296f0|mtval2=10004
+CASE|r25-29-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=65528|cap_len=1536|data_off_in_cap=768|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800296f0|mtval2=10004
+CASE|r25-29-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=65528|cap_len=1536|data_off_in_cap=1152|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800296f0|mtval2=10004
+CASE|r25-30-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=8|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=8|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=8|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=2048|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=2048|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=2048|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b20|mtval2=10004
+CASE|r25-32-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=32|cap_len=680|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=32|cap_len=680|data_off_in_cap=340|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=32|cap_len=680|data_off_in_cap=612|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=255|cap_len=680|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=255|cap_len=680|data_off_in_cap=340|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=255|cap_len=680|data_off_in_cap=612|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029998|mtval2=10004
+CASE|r25-34-s0|CVE-2026-77685|pool=6x77|slot=0|W_ADD|offset=70|length=15|cap_len=462|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-34-s3|CVE-2026-77685|pool=6x77|slot=3|W_ADD|offset=70|length=15|cap_len=462|data_off_in_cap=231|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-34-s5|CVE-2026-77685|pool=6x77|slot=5|W_ADD|offset=70|length=15|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-35-s0|CVE-2026-77685|pool=6x77|slot=0|R_FWD|offset=0|length=255|cap_len=462|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-35-s3|CVE-2026-77685|pool=6x77|slot=3|R_FWD|offset=0|length=255|cap_len=462|data_off_in_cap=231|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-35-s5|CVE-2026-77685|pool=6x77|slot=5|R_FWD|offset=0|length=255|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-36-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=78|cap_len=462|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-36-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=78|cap_len=462|data_off_in_cap=231|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-36-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=78|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-37-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=305|cap_len=462|data_off_in_cap=0|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-37-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=305|cap_len=462|data_off_in_cap=231|neighbour_written=1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-37-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=305|cap_len=462|data_off_in_cap=385|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800290ee|mtval2=10004
+CASE|r25-38-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=1|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=1|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=1|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=40|cap_len=4608|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=40|cap_len=4608|data_off_in_cap=2304|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=40|cap_len=4608|data_off_in_cap=4480|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s0|CVE-2026-5068|pool=3x64|slot=0|W_HDR|offset=0|length=2|cap_len=192|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s1|CVE-2026-5068|pool=3x64|slot=1|W_HDR|offset=0|length=2|cap_len=192|data_off_in_cap=64|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s2|CVE-2026-5068|pool=3x64|slot=2|W_HDR|offset=0|length=2|cap_len=192|data_off_in_cap=128|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80025a40|mtval2=10004
+DONE|113 cases
+PROGRAM|adv_fixed_R25|qemu_riscv64cheri_zcheripurecap|per_buffer_bounds|run 1
+MODE|per_buffer_bounds
+CASE|r25-01-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=70|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027480|mtval2=10004
+CASE|r25-01-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=70|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800274c0|mtval2=10004
+CASE|r25-01-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=70|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027500|mtval2=10004
+CASE|r25-02-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=255|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027480|mtval2=10004
+CASE|r25-02-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=255|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800274c0|mtval2=10004
+CASE|r25-02-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=255|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027500|mtval2=10004
+CASE|r25-03-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=8|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027545|mtval2=10004
+CASE|r25-03-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=8|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002758a|mtval2=10004
+CASE|r25-03-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=8|cap_len=69|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275cf|mtval2=10004
+CASE|r25-04-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=44|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027545|mtval2=10004
+CASE|r25-04-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=44|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002758a|mtval2=10004
+CASE|r25-04-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=44|cap_len=69|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275cf|mtval2=10004
+CASE|r25-05-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=57|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027608|mtval2=10004
+CASE|r25-05-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=57|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027678|mtval2=10004
+CASE|r25-05-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=57|cap_len=56|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800276b0|mtval2=10004
+CASE|r25-06-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=63|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027608|mtval2=10004
+CASE|r25-06-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=63|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027678|mtval2=10004
+CASE|r25-06-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=63|cap_len=56|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800276b0|mtval2=10004
+CASE|r25-07-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=72|cap_len=71|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800276f7|mtval2=10004
+CASE|r25-07-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=72|cap_len=71|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002773e|mtval2=10004
+CASE|r25-08-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=252|cap_len=71|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800276f0|mtval2=10004
+CASE|r25-08-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=252|cap_len=71|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002773e|mtval2=10004
+CASE|r25-09-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=155|cap_len=255|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002783f|mtval2=10004
+CASE|r25-09-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=155|cap_len=255|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002793e|mtval2=10004
+CASE|r25-10-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=255|cap_len=255|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002783f|mtval2=10004
+CASE|r25-10-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=255|cap_len=255|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002793e|mtval2=10004
+CASE|r25-11-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=14|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027932|mtval2=10004
+CASE|r25-11-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=14|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028232|mtval2=10004
+CASE|r25-11-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=14|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028ab2|mtval2=10004
+CASE|r25-12-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=18|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002792e|mtval2=10004
+CASE|r25-12-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=18|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002822e|mtval2=10004
+CASE|r25-12-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=18|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028aae|mtval2=10004
+CASE|r25-13-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-13-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-13-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-14-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-14-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-14-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-15-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-15-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-15-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-16-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-16-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-16-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-17-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=6|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-17-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=6|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-19-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=500|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028d40|mtval2=10004
+CASE|r25-19-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=500|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f40|mtval2=10004
+CASE|r25-20-s0|CVE-2026-19186|pool=36x128|slot=0|R_FWD|offset=64|length=300|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-20-s18|CVE-2026-19186|pool=36x128|slot=18|R_FWD|offset=64|length=300|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-20-s35|CVE-2026-19186|pool=36x128|slot=35|R_FWD|offset=64|length=300|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-21-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=240|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-21-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=240|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-21-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=240|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-22-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-22-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-22-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-23-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=14|length=4|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=14|length=4|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=14|length=4|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-24-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=18|length=65516|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-24-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=18|length=65516|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-24-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=18|length=65516|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-25-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=2|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=2|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=2|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-26-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=65532|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-26-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=65532|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-26-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=65532|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-27-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=0|length=7|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=0|length=7|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=0|length=7|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=300|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=300|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=300|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-29-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=65528|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029290|mtval2=10004
+CASE|r25-29-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=65528|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029590|mtval2=10004
+CASE|r25-29-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=65528|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029710|mtval2=10004
+CASE|r25-30-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=8|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=8|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=8|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=2048|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-31-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=2048|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-31-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=2048|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-32-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=32|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=32|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=32|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=255|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029754|mtval2=10004
+CASE|r25-33-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=255|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800298a8|mtval2=10004
+CASE|r25-33-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=255|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800299b8|mtval2=10004
+CASE|r25-34-s0|CVE-2026-77685|pool=6x77|slot=0|W_ADD|offset=70|length=15|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-34-s3|CVE-2026-77685|pool=6x77|slot=3|W_ADD|offset=70|length=15|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-34-s5|CVE-2026-77685|pool=6x77|slot=5|W_ADD|offset=70|length=15|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-35-s0|CVE-2026-77685|pool=6x77|slot=0|R_FWD|offset=0|length=255|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-35-s3|CVE-2026-77685|pool=6x77|slot=3|R_FWD|offset=0|length=255|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-35-s5|CVE-2026-77685|pool=6x77|slot=5|R_FWD|offset=0|length=255|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-36-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=78|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-36-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=78|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-36-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=78|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-37-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=305|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-37-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=305|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-37-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=305|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-38-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=1|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=1|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=1|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=40|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=40|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=40|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s0|CVE-2026-5068|pool=3x64|slot=0|W_HDR|offset=0|length=2|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s1|CVE-2026-5068|pool=3x64|slot=1|W_HDR|offset=0|length=2|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s2|CVE-2026-5068|pool=3x64|slot=2|W_HDR|offset=0|length=2|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80025a60|mtval2=10004
+DONE|113 cases
+PROGRAM|adv_fixed_R25|qemu_riscv64cheri_zcheripurecap|per_buffer_bounds|run 2
+MODE|per_buffer_bounds
+CASE|r25-01-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=70|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027480|mtval2=10004
+CASE|r25-01-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=70|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800274c0|mtval2=10004
+CASE|r25-01-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=70|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027500|mtval2=10004
+CASE|r25-02-s0|CVE-2026-79982|pool=3x64|slot=0|W_ADD|offset=0|length=255|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027480|mtval2=10004
+CASE|r25-02-s1|CVE-2026-79982|pool=3x64|slot=1|W_ADD|offset=0|length=255|cap_len=64|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800274c0|mtval2=10004
+CASE|r25-02-s2|CVE-2026-79982|pool=3x64|slot=2|W_ADD|offset=0|length=255|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027500|mtval2=10004
+CASE|r25-03-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=8|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027545|mtval2=10004
+CASE|r25-03-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=8|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002758a|mtval2=10004
+CASE|r25-03-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=8|cap_len=69|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275cf|mtval2=10004
+CASE|r25-04-s0|CVE-2026-115858|pool=3x69|slot=0|W_ADD|offset=65|length=44|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027545|mtval2=10004
+CASE|r25-04-s1|CVE-2026-115858|pool=3x69|slot=1|W_ADD|offset=65|length=44|cap_len=69|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002758a|mtval2=10004
+CASE|r25-04-s2|CVE-2026-115858|pool=3x69|slot=2|W_ADD|offset=65|length=44|cap_len=69|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800275cf|mtval2=10004
+CASE|r25-05-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=57|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027608|mtval2=10004
+CASE|r25-05-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=57|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027678|mtval2=10004
+CASE|r25-05-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=57|cap_len=56|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800276b0|mtval2=10004
+CASE|r25-06-s0|CVE-2026-114592|pool=4x56|slot=0|W_ADD|offset=0|length=63|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027608|mtval2=10004
+CASE|r25-06-s2|CVE-2026-114592|pool=4x56|slot=2|W_ADD|offset=0|length=63|cap_len=56|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80027678|mtval2=10004
+CASE|r25-06-s3|CVE-2026-114592|pool=4x56|slot=3|W_ADD|offset=0|length=63|cap_len=56|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800276b0|mtval2=10004
+CASE|r25-07-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=72|cap_len=71|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800276f7|mtval2=10004
+CASE|r25-07-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=72|cap_len=71|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002773e|mtval2=10004
+CASE|r25-08-s0|CVE-2026-112926|pool=2x71|slot=0|W_ADD|offset=0|length=252|cap_len=71|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800276f0|mtval2=10004
+CASE|r25-08-s1|CVE-2026-112926|pool=2x71|slot=1|W_ADD|offset=0|length=252|cap_len=71|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002773e|mtval2=10004
+CASE|r25-09-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=155|cap_len=255|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002783f|mtval2=10004
+CASE|r25-09-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=155|cap_len=255|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002793e|mtval2=10004
+CASE|r25-10-s0|CVE-2026-1678|pool=2x255|slot=0|W_ADD|offset=200|length=255|cap_len=255|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002783f|mtval2=10004
+CASE|r25-10-s1|CVE-2026-1678|pool=2x255|slot=1|W_ADD|offset=200|length=255|cap_len=255|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002793e|mtval2=10004
+CASE|r25-11-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=14|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80027932|mtval2=10004
+CASE|r25-11-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=14|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028232|mtval2=10004
+CASE|r25-11-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=14|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028ab2|mtval2=10004
+CASE|r25-12-s0|CVE-2026-82962|pool=36x128|slot=0|W_PUSH|offset=0|length=18|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002792e|mtval2=10004
+CASE|r25-12-s18|CVE-2026-82962|pool=36x128|slot=18|W_PUSH|offset=0|length=18|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=8002822e|mtval2=10004
+CASE|r25-12-s35|CVE-2026-82962|pool=36x128|slot=35|W_PUSH|offset=0|length=18|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028aae|mtval2=10004
+CASE|r25-13-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-13-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-13-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-14-s0|CVE-2026-75084|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-14-s18|CVE-2026-75084|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-14-s35|CVE-2026-75084|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-15-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-15-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-15-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=129|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-16-s0|CVE-2026-75083|pool=36x128|slot=0|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-16-s18|CVE-2026-75083|pool=36x128|slot=18|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-16-s35|CVE-2026-75083|pool=36x128|slot=35|W_STORE|offset=0|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-17-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=6|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-17-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=6|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=100|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-18-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=100|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-19-s0|CVE-2026-10652|pool=2x512|slot=0|R_FWD|offset=500|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028d40|mtval2=10004
+CASE|r25-19-s1|CVE-2026-10652|pool=2x512|slot=1|R_FWD|offset=500|length=64|cap_len=512|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f40|mtval2=10004
+CASE|r25-20-s0|CVE-2026-19186|pool=36x128|slot=0|R_FWD|offset=64|length=300|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-20-s18|CVE-2026-19186|pool=36x128|slot=18|R_FWD|offset=64|length=300|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-20-s35|CVE-2026-19186|pool=36x128|slot=35|R_FWD|offset=64|length=300|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-21-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=240|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-21-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=240|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-21-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=240|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-22-s0|CVE-2026-19186|pool=36x128|slot=0|W_STORE|offset=64|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-22-s18|CVE-2026-19186|pool=36x128|slot=18|W_STORE|offset=64|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-22-s35|CVE-2026-19186|pool=36x128|slot=35|W_STORE|offset=64|length=255|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-23-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=14|length=4|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=14|length=4|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-23-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=14|length=4|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-24-s0|CVE-2026-19673|pool=36x128|slot=0|R_FWD|offset=18|length=65516|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-24-s18|CVE-2026-19673|pool=36x128|slot=18|R_FWD|offset=18|length=65516|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-24-s35|CVE-2026-19673|pool=36x128|slot=35|R_FWD|offset=18|length=65516|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-25-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=2|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=2|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-25-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=2|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-26-s0|CVE-2026-10680|pool=6x77|slot=0|R_FWD|offset=64|length=65532|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-26-s3|CVE-2026-10680|pool=6x77|slot=3|R_FWD|offset=64|length=65532|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-26-s5|CVE-2026-10680|pool=6x77|slot=5|R_FWD|offset=64|length=65532|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-27-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=0|length=7|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=0|length=7|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-27-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=0|length=7|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=300|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=300|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-28-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=300|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-29-s0|CVE-2026-18747|pool=4x384|slot=0|R_FWD|offset=7|length=65528|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029290|mtval2=10004
+CASE|r25-29-s2|CVE-2026-18747|pool=4x384|slot=2|R_FWD|offset=7|length=65528|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029590|mtval2=10004
+CASE|r25-29-s3|CVE-2026-18747|pool=4x384|slot=3|R_FWD|offset=7|length=65528|cap_len=384|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029710|mtval2=10004
+CASE|r25-30-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=8|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=8|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-30-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=8|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-31-s0|CVE-2026-16514|pool=36x128|slot=0|R_FWD|offset=64|length=2048|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800279c0|mtval2=10004
+CASE|r25-31-s18|CVE-2026-16514|pool=36x128|slot=18|R_FWD|offset=64|length=2048|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800282c0|mtval2=10004
+CASE|r25-31-s35|CVE-2026-16514|pool=36x128|slot=35|R_FWD|offset=64|length=2048|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028b40|mtval2=10004
+CASE|r25-32-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=32|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=32|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-32-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=32|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-33-s0|CVE-2026-90832|pool=10x68|slot=0|R_FWD|offset=8|length=255|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029754|mtval2=10004
+CASE|r25-33-s5|CVE-2026-90832|pool=10x68|slot=5|R_FWD|offset=8|length=255|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800298a8|mtval2=10004
+CASE|r25-33-s9|CVE-2026-90832|pool=10x68|slot=9|R_FWD|offset=8|length=255|cap_len=68|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800299b8|mtval2=10004
+CASE|r25-34-s0|CVE-2026-77685|pool=6x77|slot=0|W_ADD|offset=70|length=15|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-34-s3|CVE-2026-77685|pool=6x77|slot=3|W_ADD|offset=70|length=15|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-34-s5|CVE-2026-77685|pool=6x77|slot=5|W_ADD|offset=70|length=15|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-35-s0|CVE-2026-77685|pool=6x77|slot=0|R_FWD|offset=0|length=255|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-35-s3|CVE-2026-77685|pool=6x77|slot=3|R_FWD|offset=0|length=255|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-35-s5|CVE-2026-77685|pool=6x77|slot=5|R_FWD|offset=0|length=255|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-36-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=78|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-36-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=78|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-36-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=78|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-37-s0|CVE-2026-87040|pool=6x77|slot=0|W_STORE|offset=0|length=305|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80028f8d|mtval2=10004
+CASE|r25-37-s3|CVE-2026-87040|pool=6x77|slot=3|W_STORE|offset=0|length=305|cap_len=77|data_off_in_cap=0|neighbour_written=0|outcome=trap|mcause=1c|mtval=80029074|mtval2=10004
+CASE|r25-37-s5|CVE-2026-87040|pool=6x77|slot=5|W_STORE|offset=0|length=305|cap_len=77|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=8002910e|mtval2=10004
+CASE|r25-38-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=1|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=1|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-38-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=1|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s0|CVE-2026-16512|pool=36x128|slot=0|R_FWD|offset=64|length=40|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s18|CVE-2026-16512|pool=36x128|slot=18|R_FWD|offset=64|length=40|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-39-s35|CVE-2026-16512|pool=36x128|slot=35|R_FWD|offset=64|length=40|cap_len=128|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s0|CVE-2026-5068|pool=3x64|slot=0|W_HDR|offset=0|length=2|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s1|CVE-2026-5068|pool=3x64|slot=1|W_HDR|offset=0|length=2|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+CASE|r25-40-s2|CVE-2026-5068|pool=3x64|slot=2|W_HDR|offset=0|length=2|cap_len=64|data_off_in_cap=0|neighbour_written=-1|outcome=trap|mcause=1c|mtval=80025a60|mtval2=10004
+DONE|113 cases
+PROGRAM|adv_dns_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 1
+MODE|as_is
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=510|return=256|buf_len_after=256|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=510|return=320|buf_len_after=320|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=510|return=448|buf_len_after=448|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+DONE|dns
+PROGRAM|adv_dns_R25|qemu_riscv64cheri_zcheripurecap|as_is|run 2
+MODE|as_is
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=510|return=256|buf_len_after=256|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=510|return=320|buf_len_after=320|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=510|return=448|buf_len_after=448|neighbour_written=1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=510|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=510|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228be|mtval2=10004
+DONE|dns
+PROGRAM|adv_dns_R25|qemu_riscv64cheri_zcheripurecap|per_buffer_bounds|run 1
+MODE|per_buffer_bounds
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+DONE|dns
+PROGRAM|adv_dns_R25|qemu_riscv64cheri_zcheripurecap|per_buffer_bounds|run 2
+MODE|per_buffer_bounds
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=0|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=0|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=0|outcome=trap|mcause=1c|mtval=800227df|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=3|name_bytes=192|cap_len=255|return=192|buf_len_after=192|neighbour_written=-1|outcome=no trap|mcause=0|mtval=0|mtval2=0
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=4|name_bytes=256|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=5|name_bytes=320|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+DNS|CVE-2026-1678|dns_unpack_query|pool=2x255|slot=1|labels=7|name_bytes=448|cap_len=255|return=-9999|buf_len_after=-1|neighbour_written=-1|outcome=trap|mcause=1c|mtval=800228de|mtval2=10004
+DONE|dns

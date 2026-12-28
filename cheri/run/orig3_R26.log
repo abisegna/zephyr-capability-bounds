@@ -1,0 +1,93 @@
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri|run 1
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_ptp
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri|run 2
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=integer|return=-122|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_ptp
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 1
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80028798|mtval2=10004|mepc=80000704
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=8002879c|mtval2=10004|mepc=80000704
+DONE|orig_ptp
+SITE|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 1|mepc=80000704|function=ptp_msg_post_recv|insn=lw s5, 0(ca3)
+PROGRAM|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 2
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=13|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=14|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=80028798|mtval2=10004|mepc=80000704
+ORIG|CVE-2026-12632|ptp_msg_post_recv|msg_size[14] ints; message type=15|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=8002879c|mtval2=10004|mepc=80000704
+DONE|orig_ptp
+SITE|adv_orig_ptp_R26|qemu_riscv64cheri_zcheripurecap|run 2|mepc=80000704|function=ptp_msg_post_recv|insn=lw s5, 0(ca3)
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=1|run 1
+OBJ|mock_eeprom|size=4096|ready=1|craft=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom2
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=1|run 2
+OBJ|mock_eeprom|size=4096|ready=1|craft=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom2
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=1|run 1
+OBJ|mock_eeprom|size=4096|ready=1|craft=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800192f0|mtval2=10004|mepc=80001ad4
+DONE|orig_eeprom2
+SITE|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=1 run 1|mepc=80001ad4|function=memcpy|insn=lc ca7, 0(ca4)
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=1|run 2
+OBJ|mock_eeprom|size=4096|ready=1|craft=1
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset -16|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800192f0|mtval2=10004|mepc=80001ad4
+DONE|orig_eeprom2
+SITE|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=1 run 2|mepc=80001ad4|function=memcpy|insn=lc ca7, 0(ca4)
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=2|run 1
+OBJ|mock_eeprom|size=4096|ready=1|craft=2
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom2
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=2|run 2
+OBJ|mock_eeprom|size=4096|ready=1|craft=2
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom2
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=2|run 1
+OBJ|mock_eeprom|size=4096|ready=1|craft=2
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800193ff|mtval2=10004|mepc=80001af4
+DONE|orig_eeprom2
+SITE|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=2 run 1|mepc=80001af4|function=memcpy|insn=sb a3, 0(ca5)
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=2|run 2
+OBJ|mock_eeprom|size=4096|ready=1|craft=2
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -1|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800193ff|mtval2=10004|mepc=80001af4
+DONE|orig_eeprom2
+SITE|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=2 run 2|mepc=80001af4|function=memcpy|insn=sb a3, 0(ca5)
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=3|run 1
+OBJ|mock_eeprom|size=4096|ready=1|craft=3
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom2
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri|craft=3|run 2
+OBJ|mock_eeprom|size=4096|ready=1|craft=3
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=integer|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+DONE|orig_eeprom2
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=3|run 1
+OBJ|mock_eeprom|size=4096|ready=1|craft=3
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800193f0|mtval2=10004|mepc=80001b60
+DONE|orig_eeprom2
+SITE|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=3 run 1|mepc=80001b60|function=memcpy|insn=sc ca7, 0(ca3)
+PROGRAM|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=3|run 2
+OBJ|mock_eeprom|size=4096|ready=1|craft=3
+ORIG|CVE-2026-90833|eeprom_read|mock_eeprom[4096]; read of 16 bytes at offset 0|abi=purecap|return=0|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+ORIG|CVE-2026-90833|eeprom_write|mock_eeprom[4096]; write of 16 zero bytes at offset -16|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=800193f0|mtval2=10004|mepc=80001b60
+DONE|orig_eeprom2
+SITE|adv_orig_eeprom2_R26|qemu_riscv64cheri_zcheripurecap|craft=3 run 2|mepc=80001b60|function=memcpy|insn=sc ca7, 0(ca3)
+END|orig3_R26

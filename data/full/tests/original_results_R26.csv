@@ -1,0 +1,29 @@
+cve,function,input,object,expected_integer,observed_integer,match_integer,expected_pure_capability,observed_pure_capability,match_pure_capability,exception,faulting_function,faulting_instruction
+CVE-2026-10666,net_ipaddr_parse,192.0.2.1: followed by 2 digits,char ipaddr[17] on stack,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-10666,net_ipaddr_parse,192.0.2.1: followed by 16 digits,char ipaddr[17] on stack,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-10666,net_ipaddr_parse,192.0.2.1: followed by 17 digits,char ipaddr[17] on stack,no trap,no trap,yes,trap,trap,yes,1c:10004,parse_ipv4,sb
+CVE-2026-10666,net_ipaddr_parse,192.0.2.1: followed by 30 digits,char ipaddr[17] on stack,no trap,no trap,yes,trap,trap,yes,1c:10004,memcpy,sb
+CVE-2026-10666,net_ipaddr_parse,192.0.2.1: followed by 60 digits,char ipaddr[17] on stack,not predicted,no trap,n/a,trap,trap,yes,1c:10004,memcpy,sb
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 8,static const table of 8 pointers,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 9,static const table of 8 pointers,no trap,no trap,yes,trap,trap,yes,1c:10004,net_dhcpv4_msg_type_name,lc
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 16,static const table of 8 pointers,no trap,no trap,yes,trap,trap,yes,1c:10004,net_dhcpv4_msg_type_name,lc
+CVE-2026-10773,net_dhcpv4_msg_type_name,msg_type 64,static const table of 8 pointers,no trap,no trap,yes,trap,trap,yes,1c:10004,net_dhcpv4_msg_type_name,lc
+CVE-2026-12630,net_6lo_uncompress_hdr_diff,index 12,static const table of 13 bytes,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-12630,net_6lo_uncompress_hdr_diff,index 13,static const table of 13 bytes,no trap,no trap,yes,trap,trap,yes,1c:10004,get_ihpc_inlined_size,lbu
+CVE-2026-12630,net_6lo_uncompress_hdr_diff,index 15,static const table of 13 bytes,no trap,no trap,yes,trap,trap,yes,1c:10004,get_ihpc_inlined_size,lbu
+CVE-2026-114591,k_stack_push,4 pushes on 4 entries,array of 4 entries (K_STACK_DEFINE),no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-114591,k_stack_push,fifth push,array of 4 entries (K_STACK_DEFINE),no trap,no trap,yes,trap,trap,yes,1c:10004,z_impl_k_stack_push,sc
+CVE-2026-114591,k_stack_push,4 more pushes,array of 4 entries (K_STACK_DEFINE),no trap,not printed (the program stopped before this case),no,trap,trap,yes,1c:10004,z_impl_k_stack_push,sc
+CVE-2026-90833,eeprom_read,offset 0,static uint8_t mock_eeprom[4096],no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-90833,eeprom_read,offset 4080,static uint8_t mock_eeprom[4096],no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-90833,eeprom_read,offset -1,static uint8_t mock_eeprom[4096],no trap,no trap,yes,trap,trap,yes,1c:10004,memcpy,lb
+CVE-2026-90833,eeprom_read,offset -16,static uint8_t mock_eeprom[4096],no trap,no trap,yes,trap,trap,yes,1c:10004,memcpy,lc
+CVE-2026-90833,eeprom_write,offset -1,static uint8_t mock_eeprom[4096],no trap,no trap,yes,trap,trap,yes,1c:10004,memcpy,sb
+CVE-2026-90833,eeprom_write,offset -16,static uint8_t mock_eeprom[4096],no trap,no trap,yes,trap,trap,yes,1c:10004,memcpy,sc
+CVE-2026-126957,net_ipv4_input,Record Route pointer 4,uint8_t opt_data[40] on stack,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-126957,net_ipv4_input,Record Route pointer 8,uint8_t opt_data[40] on stack,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-126957,net_ipv4_input,Record Route pointer 1,uint8_t opt_data[40] on stack,no trap,no trap,yes,trap,trap,yes,1c:10004,memcpy,lb
+CVE-2026-12632,ptp_msg_post_recv,type 0,static const table of 14 ints,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-12632,ptp_msg_post_recv,type 13,static const table of 14 ints,no trap,no trap,yes,no trap,no trap,yes,,,
+CVE-2026-12632,ptp_msg_post_recv,type 14,static const table of 14 ints,no trap,no trap,yes,trap,trap,yes,1c:10004,ptp_msg_post_recv,lw
+CVE-2026-12632,ptp_msg_post_recv,type 15,static const table of 14 ints,no trap,no trap,yes,trap,trap,yes,1c:10004,ptp_msg_post_recv,lw

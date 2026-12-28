@@ -1,0 +1,7 @@
+/ {
+	eeprom0: eeprom0 {
+		compatible = "zephyr,sim-eeprom";
+		size = <4096>;
+		status = "okay";
+	};
+};

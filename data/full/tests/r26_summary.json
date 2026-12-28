@@ -1,0 +1,690 @@
+{
+ "allocators": {
+  "qemu_riscv64cheri_zcheripurecap all_bounds": {
+   "interfaces": 13,
+   "object_bounds": 13,
+   "inside_ok": 13,
+   "whole_area": [],
+   "runs_identical": true,
+   "cap_len": {
+    "k_malloc": 128,
+    "k_heap_alloc": 112,
+    "k_heap_aligned_alloc": 112,
+    "sys_heap_alloc": 112,
+    "k_mem_slab_alloc": 128,
+    "sys_mem_blocks_alloc": 64,
+    "net_buf fixed pool": 64,
+    "net_buf variable pool": 80,
+    "net_buf heap pool": 96,
+    "ring_buf_put_claim": 16,
+    "mpsc_pbuf_alloc": 16,
+    "spsc_pbuf_alloc": 32,
+    "k_thread_stack_alloc": 2048
+   }
+  },
+  "qemu_riscv64cheri_zcheripurecap as_is": {
+   "interfaces": 13,
+   "object_bounds": 9,
+   "inside_ok": 13,
+   "whole_area": [
+    "mpsc_pbuf_alloc",
+    "net_buf fixed pool",
+    "ring_buf_put_claim",
+    "spsc_pbuf_alloc"
+   ],
+   "runs_identical": true,
+   "cap_len": {
+    "k_malloc": 128,
+    "k_heap_alloc": 112,
+    "k_heap_aligned_alloc": 112,
+    "sys_heap_alloc": 112,
+    "k_mem_slab_alloc": 128,
+    "sys_mem_blocks_alloc": 64,
+    "net_buf fixed pool": 256,
+    "net_buf variable pool": 80,
+    "net_buf heap pool": 96,
+    "ring_buf_put_claim": 256,
+    "mpsc_pbuf_alloc": 256,
+    "spsc_pbuf_alloc": 256,
+    "k_thread_stack_alloc": 2048
+   }
+  },
+  "qemu_riscv32cheri_zcheripurecap all_bounds": {
+   "interfaces": 13,
+   "object_bounds": 13,
+   "inside_ok": 13,
+   "whole_area": [],
+   "runs_identical": true,
+   "cap_len": {
+    "k_malloc": 112,
+    "k_heap_alloc": 104,
+    "k_heap_aligned_alloc": 104,
+    "sys_heap_alloc": 104,
+    "k_mem_slab_alloc": 128,
+    "sys_mem_blocks_alloc": 64,
+    "net_buf fixed pool": 64,
+    "net_buf variable pool": 72,
+    "net_buf heap pool": 80,
+    "ring_buf_put_claim": 16,
+    "mpsc_pbuf_alloc": 16,
+    "spsc_pbuf_alloc": 32,
+    "k_thread_stack_alloc": 2048
+   }
+  },
+  "qemu_riscv32cheri_zcheripurecap as_is": {
+   "interfaces": 13,
+   "object_bounds": 9,
+   "inside_ok": 13,
+   "whole_area": [
+    "mpsc_pbuf_alloc",
+    "net_buf fixed pool",
+    "ring_buf_put_claim",
+    "spsc_pbuf_alloc"
+   ],
+   "runs_identical": true,
+   "cap_len": {
+    "k_malloc": 112,
+    "k_heap_alloc": 104,
+    "k_heap_aligned_alloc": 104,
+    "sys_heap_alloc": 104,
+    "k_mem_slab_alloc": 128,
+    "sys_mem_blocks_alloc": 64,
+    "net_buf fixed pool": 256,
+    "net_buf variable pool": 72,
+    "net_buf heap pool": 80,
+    "ring_buf_put_claim": 256,
+    "mpsc_pbuf_alloc": 256,
+    "spsc_pbuf_alloc": 256,
+    "k_thread_stack_alloc": 2048
+   }
+  },
+  "qemu_riscv32cheri_zcheripurecap per_buffer_bounds": {
+   "interfaces": 13,
+   "object_bounds": 10,
+   "inside_ok": 13,
+   "whole_area": [
+    "mpsc_pbuf_alloc",
+    "ring_buf_put_claim",
+    "spsc_pbuf_alloc"
+   ],
+   "runs_identical": true,
+   "cap_len": {
+    "k_malloc": 112,
+    "k_heap_alloc": 104,
+    "k_heap_aligned_alloc": 104,
+    "sys_heap_alloc": 104,
+    "k_mem_slab_alloc": 128,
+    "sys_mem_blocks_alloc": 64,
+    "net_buf fixed pool": 64,
+    "net_buf variable pool": 72,
+    "net_buf heap pool": 80,
+    "ring_buf_put_claim": 256,
+    "mpsc_pbuf_alloc": 256,
+    "spsc_pbuf_alloc": 256,
+    "k_thread_stack_alloc": 2048
+   }
+  }
+ },
+ "contiguous": [
+  [
+   "4cheri_zcheripurecap",
+   "all_bounds",
+   "192"
+  ],
+  [
+   "4cheri_zcheripurecap",
+   "all_bounds",
+   "completed"
+  ],
+  [
+   "4cheri_zcheripurecap",
+   "as_is",
+   "64"
+  ]
+ ],
+ "suites": {
+  "2cheri_zcheripurecap tests/lib/mem_blocks": {
+   "as_is": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "all_bounds": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "2cheri_zcheripurecap tests/lib/mpsc_pbuf": {
+   "as_is": [
+    3,
+    0,
+    0,
+    "halted",
+    "Store/AMO address misaligned"
+   ],
+   "all_bounds": [
+    3,
+    0,
+    0,
+    "halted",
+    "Store/AMO address misaligned"
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "2cheri_zcheripurecap tests/lib/net_buf/buf": {
+   "as_is": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "all_bounds": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "2cheri_zcheripurecap tests/lib/ringbuffer": {
+   "as_is": [
+    26,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "all_bounds": [
+    26,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "2cheri_zcheripurecap tests/lib/spsc_pbuf": {
+   "as_is": [
+    8,
+    0,
+    0,
+    "halted",
+    "CHERI exception (CHERI bounds violation)"
+   ],
+   "all_bounds": [
+    8,
+    0,
+    0,
+    "halted",
+    "CHERI exception (CHERI bounds violation)"
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "4cheri_zcheripurecap tests/lib/mem_blocks": {
+   "as_is": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "all_bounds": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "4cheri_zcheripurecap tests/lib/mpsc_pbuf": {
+   "as_is": [
+    3,
+    0,
+    0,
+    "halted",
+    "Store/AMO address misaligned"
+   ],
+   "all_bounds": [
+    3,
+    0,
+    0,
+    "halted",
+    "Store/AMO address misaligned"
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "4cheri_zcheripurecap tests/lib/net_buf/buf": {
+   "as_is": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "all_bounds": [
+    17,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "4cheri_zcheripurecap tests/lib/ringbuffer": {
+   "as_is": [
+    26,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "all_bounds": [
+    26,
+    0,
+    0,
+    "completed",
+    ""
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "4cheri_zcheripurecap tests/lib/spsc_pbuf": {
+   "as_is": [
+    8,
+    0,
+    0,
+    "halted",
+    "CHERI exception (CHERI bounds violation)"
+   ],
+   "all_bounds": [
+    8,
+    0,
+    0,
+    "halted",
+    "CHERI exception (CHERI bounds violation)"
+   ],
+   "same_in_both_builds": true,
+   "runs_identical": true
+  },
+  "4cheri_zcheripurecap tests/subsys/logging/log_api": {
+   "as_is": [
+    1,
+    0,
+    0,
+    "not ended in 235 s",
+    ""
+   ],
+   "all_bounds": null,
+   "same_in_both_builds": false,
+   "runs_identical": false
+  }
+ },
+ "cost": {
+  "(image)": [
+   [
+    "as_is",
+    "82536",
+    ""
+   ],
+   [
+    "all_bounds",
+    "82584",
+    ""
+   ]
+  ],
+  "ring_buf_area_claim": [
+   [
+    "as_is",
+    "96",
+    "24"
+   ],
+   [
+    "all_bounds",
+    "100",
+    "25"
+   ]
+  ],
+  "mpsc_pbuf_alloc": [
+   [
+    "as_is",
+    "576",
+    "144"
+   ],
+   [
+    "all_bounds",
+    "588",
+    "147"
+   ]
+  ],
+  "spsc_pbuf_alloc": [
+   [
+    "as_is",
+    "248",
+    "62"
+   ],
+   [
+    "all_bounds",
+    "252",
+    "63"
+   ]
+  ],
+  "sys_mem_blocks_alloc": [
+   [
+    "as_is",
+    "164",
+    "41"
+   ],
+   [
+    "all_bounds",
+    "164",
+    "41"
+   ]
+  ],
+  "alloc_blocks": [
+   [
+    "as_is",
+    "96",
+    "24"
+   ],
+   [
+    "all_bounds",
+    "108",
+    "27"
+   ]
+  ],
+  "fixed_data_alloc": [
+   [
+    "as_is",
+    "108",
+    "27"
+   ],
+   [
+    "all_bounds",
+    "112",
+    "28"
+   ]
+  ]
+ },
+ "sensitivity_rv32": {
+  "all_bounds": {
+   "rows": 76,
+   "pools": 27,
+   "legitimate_ok": 76,
+   "exact": 52,
+   "exact_and_all_trap": 52,
+   "not_exact_sizes": {
+    "1500": [
+     1504,
+     1520
+    ],
+    "2047": [
+     2080
+    ],
+    "2048": [
+     2080
+    ],
+    "4095": [
+     4160
+    ],
+    "4096": [
+     4160
+    ],
+    "4097": [
+     4160
+    ],
+    "5000": [
+     5056
+    ],
+    "16385": [
+     16640
+    ]
+   },
+   "max_reachable_past": 56,
+   "v1_trap": 53,
+   "runs_identical": true
+  },
+  "as_is": {
+   "rows": 76,
+   "pools": 27,
+   "legitimate_ok": 76,
+   "exact": 2,
+   "exact_and_all_trap": 2,
+   "not_exact_sizes": "n/a",
+   "max_reachable_past": "n/a",
+   "v1_trap": 15,
+   "runs_identical": true
+  },
+  "per_buffer_bounds": {
+   "rows": 76,
+   "pools": 27,
+   "legitimate_ok": 76,
+   "exact": 52,
+   "exact_and_all_trap": 52,
+   "not_exact_sizes": {
+    "1500": [
+     1504,
+     1520
+    ],
+    "2047": [
+     2080
+    ],
+    "2048": [
+     2080
+    ],
+    "4095": [
+     4160
+    ],
+    "4096": [
+     4160
+    ],
+    "4097": [
+     4160
+    ],
+    "5000": [
+     5056
+    ],
+    "16385": [
+     16640
+    ]
+   },
+   "max_reachable_past": 56,
+   "v1_trap": 53,
+   "runs_identical": true
+  }
+ },
+ "representability_rv32": [
+  [
+   "k_heap_alloc",
+   "1",
+   "8"
+  ],
+  [
+   "k_heap_alloc",
+   "100",
+   "104"
+  ],
+  [
+   "k_heap_alloc",
+   "4097",
+   "4160"
+  ],
+  [
+   "k_heap_alloc",
+   "20000",
+   "20224"
+  ],
+  [
+   "k_heap_alloc",
+   "100001",
+   "100352"
+  ],
+  [
+   "k_mem_slab_alloc",
+   "5000",
+   "5056"
+  ],
+  [
+   "sys_mem_blocks_alloc",
+   "8192",
+   "8192"
+  ]
+ ],
+ "original": {
+  "CVE-2026-10666": {
+   "cases": 5,
+   "benign_ok": 2,
+   "benign": 2,
+   "crafted": 3,
+   "crafted_trap_only_purecap": 3,
+   "mismatch": []
+  },
+  "CVE-2026-10773": {
+   "cases": 4,
+   "benign_ok": 1,
+   "benign": 1,
+   "crafted": 3,
+   "crafted_trap_only_purecap": 3,
+   "mismatch": []
+  },
+  "CVE-2026-12630": {
+   "cases": 3,
+   "benign_ok": 1,
+   "benign": 1,
+   "crafted": 2,
+   "crafted_trap_only_purecap": 2,
+   "mismatch": []
+  },
+  "CVE-2026-114591": {
+   "cases": 3,
+   "benign_ok": 1,
+   "benign": 1,
+   "crafted": 2,
+   "crafted_trap_only_purecap": 1,
+   "mismatch": [
+    [
+     "4 more pushes",
+     "integer",
+     "not printed (the program stopped before this case)"
+    ]
+   ]
+  },
+  "CVE-2026-90833": {
+   "cases": 6,
+   "benign_ok": 2,
+   "benign": 2,
+   "crafted": 4,
+   "crafted_trap_only_purecap": 4,
+   "mismatch": []
+  },
+  "CVE-2026-126957": {
+   "cases": 3,
+   "benign_ok": 2,
+   "benign": 2,
+   "crafted": 1,
+   "crafted_trap_only_purecap": 1,
+   "mismatch": []
+  },
+  "CVE-2026-12632": {
+   "cases": 4,
+   "benign_ok": 2,
+   "benign": 2,
+   "crafted": 2,
+   "crafted_trap_only_purecap": 2,
+   "mismatch": []
+  }
+ },
+ "original_totals": {
+  "advisories": 7,
+  "cases": 28,
+  "purecap_as_expected": 28,
+  "integer_as_expected": 26,
+  "integer_not_predicted": 1,
+  "crafted": 17,
+  "crafted_trap_purecap": 17,
+  "faulting": [
+   [
+    "10666",
+    "memcpy",
+    "sb",
+    "1c:10004"
+   ],
+   [
+    "10666",
+    "parse_ipv4",
+    "sb",
+    "1c:10004"
+   ],
+   [
+    "10773",
+    "net_dhcpv4_msg_type_name",
+    "lc",
+    "1c:10004"
+   ],
+   [
+    "114591",
+    "z_impl_k_stack_push",
+    "sc",
+    "1c:10004"
+   ],
+   [
+    "12630",
+    "get_ihpc_inlined_size",
+    "lbu",
+    "1c:10004"
+   ],
+   [
+    "12632",
+    "ptp_msg_post_recv",
+    "lw",
+    "1c:10004"
+   ],
+   [
+    "126957",
+    "memcpy",
+    "lb",
+    "1c:10004"
+   ],
+   [
+    "90833",
+    "memcpy",
+    "lb",
+    "1c:10004"
+   ],
+   [
+    "90833",
+    "memcpy",
+    "lc",
+    "1c:10004"
+   ],
+   [
+    "90833",
+    "memcpy",
+    "sb",
+    "1c:10004"
+   ],
+   [
+    "90833",
+    "memcpy",
+    "sc",
+    "1c:10004"
+   ]
+  ]
+ }
+}

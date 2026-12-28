@@ -1,0 +1,45 @@
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri|craft=0|run 1
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside|abi=integer|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=24|sha1_input_len=60|key_accept_size=69
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside|abi=integer|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=31|sha1_input_len=67|key_accept_size=69
+DONE|adv_orig_ws_R28
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri|craft=0|run 2
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside|abi=integer|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=24|sha1_input_len=60|key_accept_size=69
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside|abi=integer|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=31|sha1_input_len=67|key_accept_size=69
+DONE|adv_orig_ws_R28
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri_zcheripurecap|craft=0|run 1
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside|abi=purecap|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=24|sha1_input_len=60|key_accept_size=69
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside|abi=purecap|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=31|sha1_input_len=67|key_accept_size=69
+DONE|adv_orig_ws_R28
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri_zcheripurecap|craft=0|run 2
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 24-char key with terminator; inside|abi=purecap|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=24|sha1_input_len=60|key_accept_size=69
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; benign 31-char key with terminator; inside|abi=purecap|return=-9|outcome=no trap|mcause=0|mtval=0|mtval2=0|mepc=0
+INFO|key_len=31|sha1_input_len=67|key_accept_size=69
+DONE|adv_orig_ws_R28
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri|craft=1|run 1
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68|abi=integer|return=-9999|outcome=trap|mcause=2|mtval=ffffffff|mtval2=0|mepc=31314234
+INFO|key_len=32|sha1_input_len=105|key_accept_size=69
+DONE|adv_orig_ws_R28
+SITE|adv_orig_ws_R28|qemu_riscv64cheri|craft=1 run 1|mepc=31314234|function=__rom_region_size|insn=
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri|craft=1|run 2
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68|abi=integer|return=-9999|outcome=trap|mcause=2|mtval=ffffffff|mtval2=0|mepc=31314234
+INFO|key_len=32|sha1_input_len=105|key_accept_size=69
+DONE|adv_orig_ws_R28
+SITE|adv_orig_ws_R28|qemu_riscv64cheri|craft=1 run 2|mepc=31314234|function=__rom_region_size|insn=
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri_zcheripurecap|craft=1|run 1
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=8003d720|mtval2=10004|mepc=80002aa8
+INFO|key_len=32|sha1_input_len=-1|key_accept_size=69
+DONE|adv_orig_ws_R28
+SITE|adv_orig_ws_R28|qemu_riscv64cheri_zcheripurecap|craft=1 run 1|mepc=80002aa8|function=strlen|insn=lbu a2, 1(ca0)
+PROGRAM|adv_orig_ws_R28|qemu_riscv64cheri_zcheripurecap|craft=1|run 2
+ORIG|CVE-2026-5067|handle_http1_to_websocket_upgrade|key_accept 69 B, stale stack bytes 0xA5; 32 non-zero key bytes, no terminator; strlen reads past byte 68|abi=purecap|return=-9999|outcome=trap|mcause=1c|mtval=8003d720|mtval2=10004|mepc=80002aa8
+INFO|key_len=32|sha1_input_len=-1|key_accept_size=69
+DONE|adv_orig_ws_R28
+SITE|adv_orig_ws_R28|qemu_riscv64cheri_zcheripurecap|craft=1 run 2|mepc=80002aa8|function=strlen|insn=lbu a2, 1(ca0)
+END|orig_ws_R28
