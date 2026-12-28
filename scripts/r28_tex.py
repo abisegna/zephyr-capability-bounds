@@ -65,7 +65,7 @@ The columns of the two kinds of pointers are not a comparison of cost: the two b
 
 TEX = r'''\section{Open runs of Section~S7, halting tests, protocol suites, random sequences and the static scheme of FreeRTOS}\label{app:r28}
 
-This section reports a fourth group of tests of 28 December 2026, run after those of Section~\ref{app:r27}. It closes two runs that Section~\ref{app:r27} left open, explains the three tests that halt on the port, and adds three measurements. The archive holds the programs, the scripts, every log, including those of the attempts that failed, and the tables that the numbers below come from (\code{data/full/tests/*\_R28.csv}); \code{experiments\_R28.csv} lists what we planned and what we executed. The expected outcomes were written before the runs (\code{expectations\_R28.md}). The authors compared by hand the outcomes reported in this section with the logs and confirm them.
+This section reports a fourth group of tests, run after those of Section~\ref{app:r27}. It closes two runs that Section~\ref{app:r27} left open, explains the three tests that halt on the port, and adds three measurements. The archive holds the programs, the scripts, every log, including those of the attempts that failed, and the tables that the numbers below come from (\code{data/full/tests/*\_R28.csv}); \code{experiments\_R28.csv} lists what we planned and what we executed. The expected outcomes were written before the runs (\code{expectations\_R28.md}). The authors compared by hand the outcomes reported in this section with the logs and confirm them.
 
 \subsection{Runs that Section~S7 left open}
 

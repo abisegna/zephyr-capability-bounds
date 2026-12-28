@@ -111,7 +111,7 @@ The build needed four adaptations, none in the sources of FreeRTOS: the build to
 """
 TEX = r'''\section{Stability of the labels, executed cost, packet-buffer suites, further vulnerable functions and FreeRTOS}\label{app:r27}
 
-This section reports a third group of tests of 28 December 2026, run after those of Section~\ref{app:r26}. The archive holds the programs, the scripts, every log, including those of the attempts that failed, and the tables that the numbers below come from (\code{data/full/tests/*\_R27.csv} and \code{data/full/relabel/}); \code{experiments\_R27.csv} lists what we planned and what we executed. The expected outcomes were written before the runs (\code{expectations\_R27.md}, \code{expectations\_R27.csv}). The authors compared by hand the outcomes reported in this section with the logs and confirm them.
+This section reports a third group of tests, run after those of Section~\ref{app:r26}. The archive holds the programs, the scripts, every log, including those of the attempts that failed, and the tables that the numbers below come from (\code{data/full/tests/*\_R27.csv} and \code{data/full/relabel/}); \code{experiments\_R27.csv} lists what we planned and what we executed. The expected outcomes were written before the runs (\code{expectations\_R27.md}, \code{expectations\_R27.csv}). The authors compared by hand the outcomes reported in this section with the logs and confirm them.
 
 \subsection{Repetition of the labelling of the 224 advisories}
 

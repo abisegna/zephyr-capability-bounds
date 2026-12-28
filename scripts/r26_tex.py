@@ -98,7 +98,7 @@ exp_sha = open(os.path.join(T, 'expectations_R26.sha256')).read().split()[0][:12
 V = dict(IF_ROWS='\n'.join(rows), SU_ROWS='\n'.join(srows), CO_ROWS='\n'.join(crow), NE=ne, OR_ROWS='\n'.join(orow), SHA=exp_sha)
 TEX = r'''\section{Bounds for the other interfaces, a second board, and vulnerable functions in two builds}\label{app:r26}
 
-This section reports the tests that we ran after those of Section~\ref{app:r25}, on 28 December 2026. The archive holds the programs, the scripts that run them, every log, including those of the attempts that failed, and the tables that the numbers below come from (\code{data/full/tests/*\_R26.csv}); \code{experiments\_R26.csv} lists what we planned and what we executed. The authors compared by hand the outcomes reported in this section with the logs and confirm them.
+This section reports the tests that we ran after those of Section~\ref{app:r25}. The archive holds the programs, the scripts that run them, every log, including those of the attempts that failed, and the tables that the numbers below come from (\code{data/full/tests/*\_R26.csv}); \code{experiments\_R26.csv} lists what we planned and what we executed. The authors compared by hand the outcomes reported in this section with the logs and confirm them.
 
 \subsection{Bounds in the ring buffer and in the two packet buffers}
 
