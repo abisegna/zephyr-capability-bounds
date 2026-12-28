@@ -1,7 +1,7 @@
 2aa27a2025d727e57ac90c9d01c7d01e054b15e096cf3075b233d16c27d06211        241  .gitignore
 aabb0b614aaab4879a2021b22ab268e8832290479f47d81b59101382753ae70d       1099  LICENSE
 1bb300208376b3ba24134bfb05b548624459ea9d45886af01e3d6fe424b13235        467  LICENSE-DATA.md
-6d5c9bf19d3aae192c6cc48607911ff14f2278b99c627f5701476497414ebe33      35927  README.md
+5ff6768a0d666d90b756b770cf5abb45e95162ddd82b07aff5e86ee9bccae963      36371  README.md
 266280d851572166626e34edbf4126d1d07a81bf509adfbc12083e3fbc442526          4  VERSION.txt
 744007d08cfd888a28d5857f147a10cd2ad649d63cd31216ded00fa18d8290db       3512  audit/COORDINATOR_README.md
 de0cf024b356bcfcab6cc414d4a813d4a9313f594f7c9634fdfcba448ed7cffa       4811  audit/MAPPING.md
@@ -81,6 +81,7 @@ c3d48f04a3e2a7c6cb8636954b5be453f7bd1738bf4a9d4a4ab277b8a2b6293b        769  che
 07811eeaa5343a5e9eb14a735c70b96c66063477c59960cc9d18a8ec2d2f2cdc       2175  cheri/patches/docker_release_arm64.diff
 e1dcf2e351b8543d09d515a46037316697eed057bffaf33084e0f76c8c66c1cf        632  cheri/patches/net_buf_fixed_bounds.diff
 d02fa8701b493cf0f205993234cc79373376cbc84d572ca27df5f8cc77f21da2       2457  cheri/patches/object-bounds-ring-pbuf-blocks_R26.patch
+95edfdd040e64da013f078294a4cf50638d6852dc5831ae2963ad0cb532cbf43       2808  cheri/patches/ring_pbuf_blocks_bounds.diff
 6de8e58ced65aef0714bef3e30ff4c34f1804cb992ca8af5fcce0c8dfa38a8b4       3223  cheri/run/advisories2_R25.log
 a98484a93f89a3a298cc666aecb90085eaddd60bb054943c7a5e82ccd9ed3ccb        499  cheri/run/advisories2_R25.sh
 6de8e58ced65aef0714bef3e30ff4c34f1804cb992ca8af5fcce0c8dfa38a8b4       3223  cheri/run/advisories2_R25_first.log
@@ -172,6 +173,10 @@ b354dcbee1d274bd70d75632b4b2a92f7f8e2322b01b77dc3e0ce7a7c1dcdc80       1220  che
 1f0818878017a0fcc07edce6ec4116b54d44f5d9481aa622d956781b0a2647dc       2025  cheri/run/pilot_cases.log
 edd69ae07762acb870e0e4d79ee72b21b7db69dc5355b28006daac7b4232da92       1069  cheri/run/plugin_pilot_R28.log
 681b53d64abe3ba0a53533bd3b28f8795ad08526ef191c3a01b7ba36e3641a4d       1187  cheri/run/plugin_pilot_R28.sh
+5bc96f1647a594e46494aa03e76e37dd3349e7e885660084fbd108e295896d37       2428  cheri/run/pull3_tree_1.log
+69977c07c9f808a95f38e0bb11c93c6892b101ca38005165dc8fbc1a0108ccd7       2420  cheri/run/pull3_tree_1.sh
+0e28710a73c6848506aea4251d4d77f6fb07fcd998bbeab3c57f96005fd68240       1581  cheri/run/pull3_tree_2.log
+4afaba55ac4b7dd950fd59f370ed1df13f60f84cc562152d81e4d87c083dd00e       1251  cheri/run/pull3_tree_2.sh
 d27496d54fbba0e5124dcd0ecac40b4c7ae982f6e9a61a8623e64bfae6e61a82        700  cheri/run/r25_lib.sh
 d4303d05916a15a443dceffa61279d04b59308f01996bbf1d9b3f02214b1988c        428  cheri/run/run_probe.sh
 4d150a9e71774e828a0950a846eb7211b43110065e6bfd4d7fa66ef5a330a35c     204097  cheri/run/rv32_R26.log
@@ -673,9 +678,9 @@ f39b03db51f14c6f8ff0e5fd8d23aa35b830b5b8054dfbda84c00997dc043507       7377  scr
 5e58cf32df02675cf84aa186ad17f193c3095456208854c614a61072659aaafa       2462  scripts/r25_cases.py
 e2ae371d530a4e596155fbb3fa1bf9b5e7a20ba93d5ca36d5c0d1ef0ef55ff2c       5728  scripts/r25_compare.py
 b6ba654ae8ae12a6c8b91a573d7de35ba5ba10891cc5002000f4b1996dc5b027       9162  scripts/r25_tables.py
-4de5bbd07d4f1cffd46a2e9149e7b27d7b150cd1e146a35d108d0fe0b2b7a33f      25873  scripts/r25_tex.py
+a0237307a4ef25a89f8ceda8e9387b2d32960b70adbc39510fd1fdc5a4b08534      25999  scripts/r25_tex.py
 05972761576bbca05a4f9cd61ca14703e86043cdf379d17e939b9041587332db      13351  scripts/r26_tables.py
-80556de0b9de17c986dd1e227cb7d935c8478028b1c65de25f6edc4616838eb3      18766  scripts/r26_tex.py
+147b10720bc4646cc022ecf3a02d39a2f254f3a2f227b68e0a8f81fa73b202a4      19188  scripts/r26_tex.py
 f66e51d1afe9fc33fab5d0ecc1275c944cb2d73d4e8e9e35d596a23bafa1ac39      11437  scripts/r27_tables.py
 0839bd0304549e70ff587630e1e50899c1184fcace5e5eeec1b5e6afc82d0263      26489  scripts/r27_tex.py
 b711263eeb9c7b5039faa7972f53e924364bd6a3f83faa73ee22bf32afb155d2      23469  scripts/r28_tables.py
@@ -694,4 +699,4 @@ b33d663925cd001941505bf111dff32d127e50bc56a6899885b50269378b8ec4      17709  scr
 988e12a0baa8f7cc2d058a4929bb7aa207608b080dac2d4def86b551d3656ffe      25467  scripts/tests_register.py
 0678a0048d4a4ae8162977ce303c3e6986bd97ec78a812394dde863b54ded944       2032  scripts/tipping.py
 6a707ba4c60d44e022fa400e1115815559ffbc39351be6c9ba5eca0cecea810b       7237  scripts/traffic_register.py
-b8f7aa246c56e3a9f845884fd493095b59d8a0a3dcfd657cc0c449d8d62ddd17     522741  supplement/online_resource_1.pdf
+6ccebf6917544375f14c8f72d868c667e2f883a06243e7cb2fbed1c7a8a6e1dc     523378  supplement/online_resource_1.pdf

@@ -1,0 +1,39 @@
+SRC|lib/utils/ring_buffer.c|bounds_set=1|flag=0
+SRC|lib/os/mpsc_pbuf.c|bounds_set=1|flag=0
+SRC|lib/os/spsc_pbuf.c|bounds_set=1|flag=0
+RUN|ringbuffer|run 1|pass=53|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+RUN|ringbuffer|run 2|pass=53|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=0
+OUT|ringbuffer| PASS - test_byte_put_free in 0.001 seconds
+OUT|ringbuffer| PASS - test_capacity in 0.001 seconds
+OUT|ringbuffer| PASS - test_peek in 0.001 seconds
+OUT|ringbuffer| PASS - test_reset in 0.001 seconds
+OUT|ringbuffer| PASS - test_ring_buffer_main in 0.003 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_alloc_put in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_array_perf in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_concurrent in 1.105 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_cpy_stress in 2.199 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_declare_pow2 in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_declare_size in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_equal_bufs in 0.002 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_init in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_item_stress in 2.182 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_partial_getting in 0.005 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_partial_putting in 0.005 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_performance in 0.063 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_pow2_put_get_thread_isr in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_put_get_discard in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_put_get_isr in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_put_get_thread in 0.119 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_put_get_thread_isr in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_raw in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_size_put_get_thread_isr in 0.001 seconds
+OUT|ringbuffer| PASS - test_ringbuffer_zerocpy_stress in 2.204 seconds
+OUT|ringbuffer| PASS - test_size in 0.001 seconds
+ASM|ring_buf_area_claim|bounds instructions=1
+RUN|mpsc|run 1|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL|fatal=0
+RUN|mpsc|run 2|pass=41|fail=0|skip=11|ended=1|result=SUCCESSFUL|fatal=0
+ASM|mpsc_pbuf_alloc|bounds instructions=3
+RUN|spsc|run 1|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL|fatal=0
+RUN|spsc|run 2|pass=21|fail=0|skip=2|ended=1|result=SUCCESSFUL|fatal=0
+ASM|spsc_pbuf_alloc|bounds instructions=1
+END|pr2

@@ -1,0 +1,15 @@
+CENSUS|sys_mem_blocks_alloc|area=1024|requested=64|cap_len=64|head=0|after_address=64|tag=1|second_same_base=0|second_len=64
+CENSUS|sys_mem_blocks_alloc_contiguous, 3 blocks|area=1024|requested=192|cap_len=192|head=0|after_address=192|tag=1|second_same_base=0|second_len=192
+CENSUS|net_buf, fixed pool, data|area=256|requested=64|cap_len=256|head=0|after_address=256|tag=1|second_same_base=1|second_len=256
+PAST|net_buf, fixed pool, data|write of 1 byte at offset 64, just past the object|completed
+CENSUS|net_buf, fixed pool, buffer header|area=400|requested=100|cap_len=448|head=0|after_address=448|tag=1|second_same_base=1|second_len=448
+PAST|net_buf, fixed pool, buffer header|write of 1 byte at offset 100, just past the object|completed
+CENSUS|ring_buf_put_claim|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=0|second_len=16
+CENSUS|ring_buf_get_claim|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=-1|second_len=0
+CENSUS|mpsc_pbuf_alloc, 4 words|area=256|requested=16|cap_len=16|head=0|after_address=16|tag=1|second_same_base=0|second_len=16
+CENSUS|spsc_pbuf_alloc|area=256|requested=32|cap_len=32|head=0|after_address=32|tag=1|second_same_base=0|second_len=32
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|cap_len=192|write at offset 64, inside the allocation|start
+LEGAL|sys_mem_blocks_alloc_contiguous, 3 blocks|completed
+RUN|mem_blocks|run 1|pass=35|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=8|tests=17
+RUN|mem_blocks|run 2|pass=35|fail=0|skip=0|ended=1|result=SUCCESSFUL|fatal=8|tests=17
+END|pr2b

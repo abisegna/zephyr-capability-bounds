@@ -1,0 +1,83 @@
+diff --git a/lib/mem_blocks/mem_blocks.c b/lib/mem_blocks/mem_blocks.c
+index 67dbc236..2865f02a 100644
+--- a/lib/mem_blocks/mem_blocks.c
++++ b/lib/mem_blocks/mem_blocks.c
+@@ -54,11 +54,17 @@ static void *alloc_blocks(sys_mem_blocks_t *mem_block, size_t num_blocks)
+ 	 * always be representable by CHERI. As long as the
+ 	 * backing buffer is aligned, we don't need to
+ 	 * round the length, we just need to set the bounds.
+-	 * Here tighten bounds to exactly one block.
++	 * Here tighten bounds to exactly one block, or to all the
++	 * blocks of a contiguous request, whose length is a multiple
++	 * of the block size and may need rounding.
+ 	 */
+-	size_t block_len = (size_t)1 << mem_block->info.blk_sz_shift;
++	size_t block_len = num_blocks << mem_block->info.blk_sz_shift;
+ 
+-	blk = __builtin_cheri_bounds_set_exact(blk, block_len);
++	if (num_blocks == 1) {
++		blk = __builtin_cheri_bounds_set_exact(blk, block_len);
++	} else {
++		blk = __builtin_cheri_bounds_set(blk, block_len);
++	}
+ 
+ #endif
+ 
+diff --git a/lib/os/mpsc_pbuf.c b/lib/os/mpsc_pbuf.c
+index 56c8def5..e0898f0d 100644
+--- a/lib/os/mpsc_pbuf.c
++++ b/lib/os/mpsc_pbuf.c
+@@ -409,6 +409,15 @@ union mpsc_pbuf_generic *mpsc_pbuf_alloc(struct mpsc_pbuf_buffer *buffer,
+ 		memset(item, 0, sizeof(int) * wlen);
+ 	}
+ 
++#ifdef __CHERI_PURE_CAPABILITY__
++	/* Give the caller a capability over the allocated packet and not
++	 * over the whole buffer.
++	 */
++	if (item) {
++		item = __builtin_cheri_bounds_set(item, sizeof(uint32_t) * wlen);
++	}
++#endif /* __CHERI_PURE_CAPABILITY__ */
++
+ 	return item;
+ }
+ 
+diff --git a/lib/os/spsc_pbuf.c b/lib/os/spsc_pbuf.c
+index 748be9fc..a31a65d5 100644
+--- a/lib/os/spsc_pbuf.c
++++ b/lib/os/spsc_pbuf.c
+@@ -193,7 +193,14 @@ int spsc_pbuf_alloc(struct spsc_pbuf *pb, uint16_t len, char **buf)
+ 	}
+ 
+ 	len = MIN(len, MAX(free_space - (int32_t)LEN_SZ, 0));
++#ifdef __CHERI_PURE_CAPABILITY__
++	/* Give the caller a capability over the allocated packet and not
++	 * over the whole buffer.
++	 */
++	*buf = __builtin_cheri_bounds_set(&data_loc[wr_idx + LEN_SZ], len);
++#else
+ 	*buf = &data_loc[wr_idx + LEN_SZ];
++#endif /* __CHERI_PURE_CAPABILITY__ */
+ 
+ 	return len;
+ }
+diff --git a/lib/utils/ring_buffer.c b/lib/utils/ring_buffer.c
+index 652b53b7..865dd742 100644
+--- a/lib/utils/ring_buffer.c
++++ b/lib/utils/ring_buffer.c
+@@ -22,7 +22,14 @@ uint32_t ring_buf_area_claim(struct ring_buf *buf, struct ring_buf_index *ring,
+ 	wrap_size = buf->size - head_offset;
+ 	size = MIN(size, wrap_size);
+ 
++#ifdef __CHERI_PURE_CAPABILITY__
++	/* Give the caller a capability over the claimed area and not over
++	 * the whole buffer.
++	 */
++	*data = __builtin_cheri_bounds_set(&buf->buffer[head_offset], size);
++#else
+ 	*data = &buf->buffer[head_offset];
++#endif /* __CHERI_PURE_CAPABILITY__ */
+ 	ring->head += size;
+ 
+ 	return size;
