@@ -18,6 +18,7 @@ def want(rel):
     if rel == 'artifact_docs/.gitignore': return True      # for the repository
     if b.startswith('.') or b.endswith(SKIP_EXT) or '__pycache__' in rel: return False
     if rel == 'scripts/verify_tables.py': return False      # needs the manuscript, which is not in the archive
+    if rel == 'scripts/short_supplement.py': return False   # needs the LaTeX sources of the report, which are not in the archive
     return True
 TREES = ['data', 'scripts', 'audit', 'audit_packages', 'cheri/run', 'cheri/patches', 'overhead', 'repro', 'docker', 'artifact_docs']
 n = 0
@@ -32,8 +33,11 @@ for t in TREES:
 for src in sorted(glob.glob(os.path.join(R, 'draft/figures/src/*')) + glob.glob(os.path.join(R, 'draft/figures/fig_*.pdf'))):
     if os.path.isfile(src) and want(os.path.relpath(src, R)):
         dst = os.path.join(OUT, 'figures', os.path.basename(src)); os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copyfile(src, dst); n += 1
-sp = os.path.join(R, 'draft/supplement.pdf')      # Online Resource 1 of the article: methodology and results in full
-if os.path.isfile(sp): os.makedirs(os.path.join(OUT, 'supplement'), exist_ok=True); shutil.copyfile(sp, os.path.join(OUT, 'supplement', 'online_resource_1.pdf')); n += 1
+# extended report (methodology and results in full) and Online Resource 1 of the article (an excerpt of it)
+for src_pdf, dst_pdf in (('draft/report.pdf', 'extended_report.pdf'), ('draft/supplement.pdf', 'online_resource_1.pdf')):
+    sp = os.path.join(R, src_pdf)
+    assert os.path.isfile(sp), sp
+    os.makedirs(os.path.join(OUT, 'supplement'), exist_ok=True); shutil.copyfile(sp, os.path.join(OUT, 'supplement', dst_pdf)); n += 1
 open(os.path.join(OUT, 'VERSION.txt'), 'w').write('%s\n' % LABEL)
 lines = []
 for d, _, fs in os.walk(OUT):

@@ -6,7 +6,7 @@ One command regenerates every derived table from the delivered inputs and checks
 
 ## Guide: from the paper to the files
 
-Each row gives a part of the paper, the files that hold its numbers, and the script that writes or checks them. The manuscript is not part of the archive; `supplement/online_resource_1.pdf` is its Online Resource 1, with the methodology and the results in full and every table. Section and table numbers in the rows below are those of the first submitted version, which that document keeps in the same order (Sections S1 and S2, Tables S1 to S16). Paths start at the root of the archive; `full/` stands for `data/full/` and `run/` for `cheri/run/`. Scripts without a folder are in `scripts/`. The rows marked *container* come from experiments in emulation: their logs are delivered and `reproduce.sh` reads them, and section 6 says how they were run.
+Each row gives a part of the paper, the files that hold its numbers, and the script that writes or checks them. The manuscript is not part of the archive; `supplement/extended_report.pdf` is the extended report, with the methodology and the results in full and every table, and `supplement/online_resource_1.pdf` is Online Resource 1 of the article, an excerpt of the report with the same table numbers. Below, "report" means the extended report. Section and table numbers in the rows below are those of the first submitted version, which that document keeps in the same order (Sections S1 and S2, Tables S1 to S16). Paths start at the root of the archive; `full/` stands for `data/full/` and `run/` for `cheri/run/`. Scripts without a folder are in `scripts/`. The rows marked *container* come from experiments in emulation: their logs are delivered and `reproduce.sh` reads them, and section 6 says how they were run.
 
 | Paper | Content | Files | Written or checked by |
 |---|---|---|---|
@@ -19,25 +19,25 @@ Each row gives a part of the paper, the files that hold its numbers, and the scr
 | Sec. 3.2 | the 30 advisories outside the CWE filter, extended set of 254 | `full/excluded30/`, `full/excluded_reading.csv` | `excluded30.py` |
 | Sec. 3.3 | outcome rules and refinements of the labels | `full/classification_224_current.csv` (column `rule_outcome_current`), `full/refinement_2026-12-26.csv`, `full/label_transitions.csv` | `current_labels.py` |
 | Sec. 3.4 | versions, boards, environment | section 6 of this file, `run/env_manifest_R12.log`, `docker/` | none |
-| Sec. 4.1; Online Resource 1, Table S2 | bounds given by the three allocators; out-of-bounds operations on a buffer | `run/netbuf_pools.log`, `run/netbuf_overflow.log`, `run/bounds_probe.log`, `run/samples/` | `run/run_probe.sh` (*container*) |
+| Sec. 4.1; report, Table S2 | bounds given by the three allocators; out-of-bounds operations on a buffer | `run/netbuf_pools.log`, `run/netbuf_overflow.log`, `run/bounds_probe.log`, `run/samples/` | `run/run_probe.sh` (*container*) |
 | Sec. 4.1 | buffer library suite, 17 of 17 with both allocators | `run/suite_netbuf.log` | `run/suite_netbuf.sh` (*container*) |
-| Sec. 4.1; Online Resource 1, Table S3 | packet suite of the network stack | `run/suite_net_R10b.log`, `run/suite_net_R10c.log`, `run/suite_net_control_R8.log`, `full/tests/NETWORK_SUITE_R10.md` | `run/suite_net_R10*.sh` (*container*) |
-| Sec. 4.1; Online Resource 1, Table S4 | UDP, TCP and IPv6 suites | `full/tests/traffic_runs.csv`, `full/tests/traffic_summary.csv`, `run/traffic*_R11.log`, `full/tests/NETWORK_TRAFFIC_R11.md` | `run/traffic_all*_R11.sh` (*container*); `traffic_register.py` |
+| Sec. 4.1; report, Table S3 | packet suite of the network stack | `run/suite_net_R10b.log`, `run/suite_net_R10c.log`, `run/suite_net_control_R8.log`, `full/tests/NETWORK_SUITE_R10.md` | `run/suite_net_R10*.sh` (*container*) |
+| Sec. 4.1; report, Table S4 | UDP, TCP and IPv6 suites | `full/tests/traffic_runs.csv`, `full/tests/traffic_summary.csv`, `run/traffic*_R11.log`, `full/tests/NETWORK_TRAFFIC_R11.md` | `run/traffic_all*_R11.sh` (*container*); `traffic_register.py` |
 | Sec. 4.1, Fig. 3 | layout of a fixed pool | drawn in the article | none |
-| Sec. 4.1; Online Resource 1, Table S5 | cost of per-buffer bounds | `full/cost_pairs.csv`, `run/netbuf_cost_R7.log`, `run/netbuf_cost_disasm.log`, `cheri/patches/net_buf_fixed_bounds.diff` | `run/cost_netbuf.sh` (*container*); `cost_pairs.py` |
+| Sec. 4.1; report, Table S5 | cost of per-buffer bounds | `full/cost_pairs.csv`, `run/netbuf_cost_R7.log`, `run/netbuf_cost_disasm.log`, `cheri/patches/net_buf_fixed_bounds.diff` | `run/cost_netbuf.sh` (*container*); `cost_pairs.py` |
 | Sec. 4.2, Fig. 4 | classes of the 224, age of the defects | `full/classification_224_current.csv`, `figures/fig_age.pdf`, `data/tags.txt` | `figures/make_data.py`, `make_figures.py` |
 | Sec. 4.3, Table 3 | user threads and kernel | `full/classification_224_current.csv` | `current_labels.py` |
-| Sec. 4.4, Table 4; Online Resource 1, Table S8 | rules and baseline estimate by attack vector | `full/classification_224_current.csv`, `full/scenarios_summary.json` | `scenarios.py` |
+| Sec. 4.4, Table 4; report, Table S8 | rules and baseline estimate by attack vector | `full/classification_224_current.csv`, `full/scenarios_summary.json` | `scenarios.py` |
 | Sec. 4.4, Table 5 | inspection of the 65 predicted as stopped | `full/inspection.csv`, `full/inspection_variants.csv`, `full/strict_count.json`, `full/objects_check/` | `build_inspection.py`, `strict_count.py` |
-| Sec. 4.4; Online Resource 1, Table S10 | rules against source reading, 117 spatial advisories | `full/reconciliation_117.csv`, `full/reconciliation_matrix.csv`, `full/negatives_check/` | `reconcile_117.py` |
-| Sec. 4.4; Online Resource 1, Table S12 | the 23 advisories on fixed pools with per-buffer bounds, derived from the register of the reading by one written rule (no new reading, no execution) | `full/fixed_pool_with_bounds.csv`, `full/fixed_pool_with_bounds.json` | `fixed_pool_bounds.py` |
+| Sec. 4.4; report, Table S10 | rules against source reading, 117 spatial advisories | `full/reconciliation_117.csv`, `full/reconciliation_matrix.csv`, `full/negatives_check/` | `reconcile_117.py` |
+| Sec. 4.4; report, Table S12 | the 23 advisories on fixed pools with per-buffer bounds, derived from the register of the reading by one written rule (no new reading, no execution) | `full/fixed_pool_with_bounds.csv`, `full/fixed_pool_with_bounds.json` | `fixed_pool_bounds.py` |
 | Sec. 3.1 | how the advisories of the corpus were published and credited | `advisories.json`, `full/provenance.json` | `provenance.py` |
-| Sec. 4.4; Online Resource 1, Table S11 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
-| Sec. 4.5; Online Resource 1, Tables S13 and S17 | statements run in two builds, and their links to advisories | `full/tests/test_links.csv`, `full/tests/test_variants.csv`, `full/tests/tests_summary.json`, `full/executions.csv`, `full/tests/expectations_R9.csv`, `run/paired_R9.log`, `run/links_R9.log`, `run/samples/cases_R9/` | `run/paired_R9.sh`, `run/links_R9.sh` (*container*); `tests_register.py` |
-| Sec. 4.1, 4.5, 5, Tables 2 and 6, Fig. 5; Online Resource 1, Sections S5 to S8 | experiments of 28 December 2026: allocation interfaces, vulnerable functions called unmodified, repetition of the labels, FreeRTOS | `full/tests/*_R25.*`, `*_R26.*`, `*_R27.*`, `*_R28.*`, `full/relabel/` | section 6 of this file; `r25_tex.py`, `r26_tex.py`, `r27_tex.py`, `r28_tex.py` |
+| Sec. 4.4; report, Table S11 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
+| Sec. 4.5; report, Tables S13 and S17 | statements run in two builds, and their links to advisories | `full/tests/test_links.csv`, `full/tests/test_variants.csv`, `full/tests/tests_summary.json`, `full/executions.csv`, `full/tests/expectations_R9.csv`, `run/paired_R9.log`, `run/links_R9.log`, `run/samples/cases_R9/` | `run/paired_R9.sh`, `run/links_R9.sh` (*container*); `tests_register.py` |
+| Sec. 4.1, 4.5, 5, Tables 2 and 6, Fig. 5; report, Sections S5 to S8 | experiments of 28 December 2026: allocation interfaces, vulnerable functions called unmodified, repetition of the labels, FreeRTOS | `full/tests/*_R25.*`, `*_R26.*`, `*_R27.*`, `*_R28.*`, `full/relabel/` | section 6 of this file; `r25_tex.py`, `r26_tex.py`, `r27_tex.py`, `r28_tex.py` |
 | Sec. 4.6, Tables 7 and 8 | cost of the defences on Cortex-M3 and RISC-V | `overhead/arm_rows.txt`, `overhead/riscv_rows.txt`, `overhead/app/` | `overhead/run_arm.sh`, `overhead/run_riscv.sh` (*container*); `overhead/table.py` |
 | Sec. 5 | which advisories have a second reading or an execution | `full/evidence_coverage.csv`, `full/subsets.csv` | `coverage.py`, `subsets.py` |
-| Online Resource 1, Section S3, Table S16 | sensitivity grids | `full/scenarios_*.csv`, `full/tipping_points.csv`, `full/excluded30/scenarios_254_summary.json` | `scenarios.py`, `tipping.py`, `scenarios_254.py` |
+| report, Section S3, Table S16 | sensitivity grids | `full/scenarios_*.csv`, `full/tipping_points.csv`, `full/excluded30/scenarios_254_summary.json` | `scenarios.py`, `tipping.py`, `scenarios_254.py` |
 
 ## 1. From start to finish
 
@@ -64,7 +64,7 @@ Four things are different and are kept apart here:
 | Folder | Content |
 |---|---|
 | `figures/` | the scripts and the data of the figures, and the figures as PDF |
-| `supplement/` | `online_resource_1.pdf`: Online Resource 1 of the article, the methodology and the results in full |
+| `supplement/` | `extended_report.pdf`: the methodology and the results in full; `online_resource_1.pdf`: Online Resource 1 of the article, an excerpt of the report |
 | `data/` | raw corpus (`advisories.json`, pages `adv_1..5.json`), release tags, pilot sample with the patches (`pilot/`), the frozen vulnerability list behind the two samples (`source/`, with its provenance) |
 | `data/full/` | labelling inputs and outputs, labels, refinements, inspection and reconciliation registers, scenarios, the 30 excluded candidates, test registers |
 | `scripts/` | every script of the analysis and of the audit; each finds its inputs by a path relative to its own file |
@@ -169,7 +169,7 @@ Each script in `cheri/run/` runs inside the container with the port mounted:
 
 Everything was observed on one emulated board. No hardware was used.
 
-### Experiments of 28 December 2026, first group (Online Resource 1, Section S5)
+### Experiments of 28 December 2026, first group (report, Section S5)
 
 The matrix of what was planned and what was executed, with failed and inconclusive runs, is `data/full/tests/experiments_R25.csv`. The selection criteria and the expectations were written before the runs: `data/full/tests/selection_R25.md`, `cases_R25.csv`, `expectations_R25.csv` (written by `scripts/r25_cases.py`).
 
@@ -189,7 +189,7 @@ Three kinds of test are kept apart. Class A calls the vulnerable function of the
 
 The FreeRTOS run compiles `portable/MemMang/heap_4.c` of `github.com/CTSRD-CHERI/FreeRTOS-Kernel`, branch `hmka2`, commit `4f7fde3`, unmodified (its SHA-256 is in the log), with three header files written for the purpose (`samples/freertos_netbuf_R25/src/shim/`), on the same emulated board; the static scheme repeats the buffer assignment of one driver of FreeRTOS-Plus-TCP. The FreeRTOS kernel and network stack are not built or run: mount a clone of that repository at `/freertos/FreeRTOS-Kernel` to repeat the run. The third group, below, builds and runs that system in full.
 
-### Experiments of 28 December 2026, second group (Online Resource 1, Section S6)
+### Experiments of 28 December 2026, second group (report, Section S6)
 
 Bounds for the three other interfaces without per-object bounds, the second pure-capability board of the port, and vulnerable functions of the port called unmodified in the integer and in the pure-capability build. What was planned and what was executed, with the attempts that failed: `data/full/tests/experiments_R26.csv`. The expected outcome of each input of the function tests was written before the runs: `expectations_R26.csv` (hash and time in `expectations_R26.sha256`). The screening of the 33 supported advisories that chose the functions: `screen_supported_R26.csv`.
 
@@ -202,7 +202,7 @@ Bounds for the three other interfaces without per-object bounds, the second pure
 
 `chain_R26_host.sh` starts the runners one after the other. `scripts/r26_tables.py` writes the tables and `r26_summary.json`; `scripts/r26_tex.py` writes Section S6 of the supplement and stops if a number of its text differs from the tables. The changes to the port are `cheri/patches/object-bounds-ring-pbuf-blocks_R26.patch` (ring buffer, the two packet buffers, the contiguous request of the block allocator), active with `-DOBJ_CHERI_BOUNDS=1`; they are not part of the pull request for the fixed pool. On 28 December 2026 the same changes, without the compile option, were sent as a second pull request (https://github.com/CHERI-Alliance/CHERI-zephyr/pull/3): `cheri/patches/ring_pbuf_blocks_bounds.diff` is its diff against commit 3910bda9, and `cheri/run/pull3_tree_1.sh` and `pull3_tree_2.sh`, with their logs, are the runs of the four suites and of the interface program on its tree (the scripts expect their own folder mounted at `/extra`). The index of the stress framework of the Zephyr tests was reported to the Zephyr project on the same day (https://github.com/zephyrproject-rtos/zephyr/pull/131077): `cheri/patches/ztress_progress_index.diff` is the correction against commit 475e362343 of Zephyr, and `cheri/run/ztress_native.sh` builds `tests/lib/spsc_pbuf` of that tree for the native simulator with the address sanitizer; `ztress_native_before.log` is the run with the unmodified file and `ztress_native_after.log` the run with the correction. The test programs are `cheri/run/samples/adv_orig_*_R26`.
 
-### Experiments of 28 December 2026, third group (Online Resource 1, Section S7)
+### Experiments of 28 December 2026, third group (report, Section S7)
 
 Five checks of what the first two groups left open. What was planned and what was executed, with the attempts that failed or were not run: `data/full/tests/experiments_R27.csv`. The expectations were written before the runs: `data/full/tests/expectations_R27.md` and `expectations_R27.csv`, with the SHA-256 in `expectations_R27.sha256`.
 
@@ -220,7 +220,7 @@ The function tests use the programs `cheri/run/samples/adv_orig_*_R27/`, each wi
 
 The FreeRTOS run uses the image `ctsrd/cheri-sdk` (linux/amd64; digest, compiler and emulator versions and the commit of each source repository are in `freertos_R27.log`) and the sources of `github.com/CTSRD-CHERI` (cheribuild, FreeRTOS with its submodules, newlib, llvm-project for compiler-rt), which are not in the archive. The preparation done by hand is listed at the top of `freertos_build_R27.sh`. The test task and its build file are in `cheri/run/freertos_netbuf_R27/`; the only change to a third-party file is `cheri/patches/cheribuild_no_relax_R27.diff`, to the build tool. No source file of FreeRTOS is changed.
 
-### Experiments of 28 December 2026, fourth group (Online Resource 1, Section S8)
+### Experiments of 28 December 2026, fourth group (report, Section S8)
 
 Two runs that the third group left open, the cause of the three halting tests, and three more measurements. What was planned and what was executed, with the attempts that failed: `data/full/tests/experiments_R28.csv`. The expectations were written before the runs: `data/full/tests/expectations_R28.md`, with the SHA-256 in `expectations_R28.sha256`.
 
@@ -241,7 +241,7 @@ The FreeRTOS test is in `cheri/run/freertos_static_R28/` and uses the container 
 
 ## 7. Review of the labels, and material for an independent re-rating
 
-The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; Online Resource 1, Sections S5 to S8). No independent human rating exists, and the paper reports no agreement between raters.
+The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; report, Sections S5 to S8). No independent human rating exists, and the paper reports no agreement between raters.
 
 The material for a blind re-rating by two independent raters is delivered for whoever wants to repeat that step: `audit/PROTOCOL.md` (version 4; `PROTOCOL_HISTORY.md` keeps the earlier text) is the protocol, `audit/RATER_INSTRUCTIONS.md` what a rater receives, `audit_packages/coordinator/README.md` the procedure of the coordinator. The unit tests of the scoring use identifiers that start with `FAKE-` in a temporary folder; nothing fictitious is stored with the data.
 
