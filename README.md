@@ -261,7 +261,7 @@ The hardening runs need a Zephyr tree that has the option: the main branch at co
 
 ## 7. Review of the labels, and material for an independent re-rating
 
-The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; report, Sections S5 to S8). No independent human rating exists, and the paper reports no agreement between raters.
+The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; report, Sections S5 to S9). No independent human rating exists, and the paper reports no agreement between raters.
 
 The material for a blind re-rating by two independent raters is delivered for whoever wants to repeat that step: `audit/PROTOCOL.md` (version 4; `PROTOCOL_HISTORY.md` keeps the earlier text) is the protocol, `audit/RATER_INSTRUCTIONS.md` what a rater receives, `audit_packages/coordinator/README.md` the procedure of the coordinator. The unit tests of the scoring use identifiers that start with `FAKE-` in a temporary folder; nothing fictitious is stored with the data.
 
