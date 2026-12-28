@@ -24,7 +24,7 @@ def alloc_rows():
     return '\n'.join(o)
 ALLOC_HEAD = ('\\begin{tabularx}{\\linewidth}{@{}Xrrll@{}}\n\\toprule\nInterface & Requested & Capability & Past the size & Neighbour \\\\\n\\midrule\n')
 ALLOC_CAP = ('Bounds that 13 allocation interfaces of CHERI-Zephyr give to an object (bytes), and outcome of a write one byte past the requested size and of a write to the next object')
-alloc_table = lambda place: '\\begin{table}[%s]\n\\caption{%s}\\label{tab:allocators}\n%s%s\n\\bottomrule\n\\end{tabularx}\n\\end{table}' % (place, ALLOC_CAP, ALLOC_HEAD, alloc_rows())
+alloc_table = lambda place: '\\begin{table}[%s]\n\\caption{%s}\\label{tab:allocators}\n%s%s\n\\bottomrule\n\\end{tabularx}\n\\footnotetext{The capability of \\code{k\\_malloc} and of the heap-backed \\code{net\\_buf} pools also covers the 16 or 32 bytes of allocator header before the object.}\n\\end{table}' % (place, ALLOC_CAP, ALLOC_HEAD, alloc_rows())
 n_obj = sum(a['bounds_cover'] == 'object' for a in al); n_area = sum(a['bounds_cover'] == 'whole area' for a in al)
 assert (len(al), n_obj, n_area) == (13, 9, 4)
 stale = [a for a in al if a['stale_write_after_reuse'] != 'n.a.']
