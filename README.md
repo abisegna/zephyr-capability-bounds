@@ -11,33 +11,33 @@ Each row gives a part of the paper, the files that hold its numbers, and the scr
 | Paper | Content | Files | Written or checked by |
 |---|---|---|---|
 | Sec. 1, Fig. 1 | advisories per year | `figures/fig_years.pdf`, `figures/data.json` | `figures/make_data.py`, `make_figures.py` |
-| Sec. 3, Table 1 | related studies | text of the article | none |
-| Sec. 4, Fig. 2 | steps of the study | drawn in the article | none |
-| Sec. 4.1 | corpus: 435 advisories, 339 of 2026, 224 by CWE; advisories that share a fix | `data/advisories.json`, `full/common_cause_groups.csv`, `full/excluded_screen.csv` | `excluded_check.py` |
-| Sec. 4.2, Table 2 | codebook and labels | `full/codebook.md`, `full/batch_*.json`, `full/out_*.json`, `full/classification_224.csv` | `merge_full.py` |
-| Sec. 4.2 | pilot of 30, presence sample of 40, three advisories reproduced with sanitizers | `data/pilot/`, `data/presence*.{json,csv}`, `data/source/`, `repro/` | `pilot_sample.py`, `presence.py`; `repro/run.sh` (*container*, `docker/`) |
-| Sec. 4.2 | the 30 advisories outside the CWE filter, extended set of 254 | `full/excluded30/`, `full/excluded_reading.csv` | `excluded30.py` |
-| Sec. 4.3 | outcome rules and refinements of the labels | `full/classification_224_current.csv` (column `rule_outcome_current`), `full/refinement_2026-12-26.csv`, `full/label_transitions.csv` | `current_labels.py` |
-| Sec. 4.4 | versions, boards, environment | section 6 of this file, `run/env_manifest_R12.log`, `docker/` | none |
-| Sec. 5.1, Table 3 | bounds given by the three allocators; out-of-bounds operations on a buffer | `run/netbuf_pools.log`, `run/netbuf_overflow.log`, `run/bounds_probe.log`, `run/samples/` | `run/run_probe.sh` (*container*) |
-| Sec. 5.1 | buffer library suite, 17 of 17 with both allocators | `run/suite_netbuf.log` | `run/suite_netbuf.sh` (*container*) |
-| Sec. 5.1, Table 4 | packet suite of the network stack | `run/suite_net_R10b.log`, `run/suite_net_R10c.log`, `run/suite_net_control_R8.log`, `full/tests/NETWORK_SUITE_R10.md` | `run/suite_net_R10*.sh` (*container*) |
-| Sec. 5.1, Table 5 | UDP, TCP and IPv6 suites | `full/tests/traffic_runs.csv`, `full/tests/traffic_summary.csv`, `run/traffic*_R11.log`, `full/tests/NETWORK_TRAFFIC_R11.md` | `run/traffic_all*_R11.sh` (*container*); `traffic_register.py` |
-| Sec. 5.1, Fig. 3 | layout of a fixed pool | drawn in the article | none |
-| Sec. 5.1, Table 6 | cost of per-buffer bounds | `full/cost_pairs.csv`, `run/netbuf_cost_R7.log`, `run/netbuf_cost_disasm.log`, `cheri/patches/net_buf_fixed_bounds.diff` | `run/cost_netbuf.sh` (*container*); `cost_pairs.py` |
-| Sec. 5.2, Fig. 4 | classes of the 224, age of the defects | `full/classification_224_current.csv`, `figures/fig_age.pdf`, `data/tags.txt` | `figures/make_data.py`, `make_figures.py` |
-| Sec. 5.3, Table 7 | user threads and kernel | `full/classification_224_current.csv` | `current_labels.py` |
-| Sec. 5.4, Tables 8 and 9 | rules and baseline estimate by attack vector | `full/classification_224_current.csv`, `full/scenarios_summary.json` | `scenarios.py` |
-| Sec. 5.4, Table 10 | inspection of the 65 predicted as stopped | `full/inspection.csv`, `full/inspection_variants.csv`, `full/strict_count.json`, `full/objects_check/` | `build_inspection.py`, `strict_count.py` |
-| Sec. 5.4, Table 11 | rules against source reading, 117 spatial advisories | `full/reconciliation_117.csv`, `full/reconciliation_matrix.csv`, `full/negatives_check/` | `reconcile_117.py` |
-| Sec. 5.4; Online Resource 1, Table S12 | the 23 advisories on fixed pools with per-buffer bounds, derived from the register of the reading by one written rule (no new reading, no execution) | `full/fixed_pool_with_bounds.csv`, `full/fixed_pool_with_bounds.json` | `fixed_pool_bounds.py` |
-| Sec. 4.1 | how the advisories of the corpus were published and credited | `advisories.json`, `full/provenance.json` | `provenance.py` |
-| Sec. 5.4, Table 12 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
-| Sec. 5.4, Table 13; App. B, Table B1 | statements run in two builds, and their links to advisories | `full/tests/test_links.csv`, `full/tests/test_variants.csv`, `full/tests/tests_summary.json`, `full/executions.csv`, `full/tests/expectations_R9.csv`, `run/paired_R9.log`, `run/links_R9.log`, `run/samples/cases_R9/` | `run/paired_R9.sh`, `run/links_R9.sh` (*container*); `tests_register.py` |
-| Sec. 5.1, 5.5, 6; Online Resource 1, Sections S5 to S8 | experiments of 28 December 2026: allocation interfaces, vulnerable functions called unmodified, repetition of the labels, FreeRTOS | `full/tests/*_R25.*`, `*_R26.*`, `*_R27.*`, `*_R28.*`, `full/relabel/` | section 6 of this file; `r25_tex.py`, `r26_tex.py`, `r27_tex.py`, `r28_tex.py` |
-| Sec. 5.5, Tables 14 and 15 | cost of the defences on Cortex-M3 and RISC-V | `overhead/arm_rows.txt`, `overhead/riscv_rows.txt`, `overhead/app/` | `overhead/run_arm.sh`, `overhead/run_riscv.sh` (*container*); `overhead/table.py` |
-| Sec. 6 | which advisories have a second reading or an execution | `full/evidence_coverage.csv`, `full/subsets.csv` | `coverage.py`, `subsets.py` |
-| App. A, Table A1 | sensitivity grids | `full/scenarios_*.csv`, `full/tipping_points.csv`, `full/excluded30/scenarios_254_summary.json` | `scenarios.py`, `tipping.py`, `scenarios_254.py` |
+| Sec. 6, Table 9 | related studies | text of the article | none |
+| Sec. 3, Fig. 2 | steps of the study | drawn in the article | none |
+| Sec. 3.1 | corpus: 435 advisories, 339 of 2026, 224 by CWE; advisories that share a fix | `data/advisories.json`, `full/common_cause_groups.csv`, `full/excluded_screen.csv` | `excluded_check.py` |
+| Sec. 3.2, Table 1 | codebook and labels | `full/codebook.md`, `full/batch_*.json`, `full/out_*.json`, `full/classification_224.csv` | `merge_full.py` |
+| Sec. 3.2 | pilot of 30, presence sample of 40, three advisories reproduced with sanitizers | `data/pilot/`, `data/presence*.{json,csv}`, `data/source/`, `repro/` | `pilot_sample.py`, `presence.py`; `repro/run.sh` (*container*, `docker/`) |
+| Sec. 3.2 | the 30 advisories outside the CWE filter, extended set of 254 | `full/excluded30/`, `full/excluded_reading.csv` | `excluded30.py` |
+| Sec. 3.3 | outcome rules and refinements of the labels | `full/classification_224_current.csv` (column `rule_outcome_current`), `full/refinement_2026-12-26.csv`, `full/label_transitions.csv` | `current_labels.py` |
+| Sec. 3.4 | versions, boards, environment | section 6 of this file, `run/env_manifest_R12.log`, `docker/` | none |
+| Sec. 4.1; Online Resource 1, Table S2 | bounds given by the three allocators; out-of-bounds operations on a buffer | `run/netbuf_pools.log`, `run/netbuf_overflow.log`, `run/bounds_probe.log`, `run/samples/` | `run/run_probe.sh` (*container*) |
+| Sec. 4.1 | buffer library suite, 17 of 17 with both allocators | `run/suite_netbuf.log` | `run/suite_netbuf.sh` (*container*) |
+| Sec. 4.1; Online Resource 1, Table S3 | packet suite of the network stack | `run/suite_net_R10b.log`, `run/suite_net_R10c.log`, `run/suite_net_control_R8.log`, `full/tests/NETWORK_SUITE_R10.md` | `run/suite_net_R10*.sh` (*container*) |
+| Sec. 4.1; Online Resource 1, Table S4 | UDP, TCP and IPv6 suites | `full/tests/traffic_runs.csv`, `full/tests/traffic_summary.csv`, `run/traffic*_R11.log`, `full/tests/NETWORK_TRAFFIC_R11.md` | `run/traffic_all*_R11.sh` (*container*); `traffic_register.py` |
+| Sec. 4.1, Fig. 3 | layout of a fixed pool | drawn in the article | none |
+| Sec. 4.1; Online Resource 1, Table S5 | cost of per-buffer bounds | `full/cost_pairs.csv`, `run/netbuf_cost_R7.log`, `run/netbuf_cost_disasm.log`, `cheri/patches/net_buf_fixed_bounds.diff` | `run/cost_netbuf.sh` (*container*); `cost_pairs.py` |
+| Sec. 4.2, Fig. 4 | classes of the 224, age of the defects | `full/classification_224_current.csv`, `figures/fig_age.pdf`, `data/tags.txt` | `figures/make_data.py`, `make_figures.py` |
+| Sec. 4.3, Table 3 | user threads and kernel | `full/classification_224_current.csv` | `current_labels.py` |
+| Sec. 4.4, Table 4; Online Resource 1, Table S8 | rules and baseline estimate by attack vector | `full/classification_224_current.csv`, `full/scenarios_summary.json` | `scenarios.py` |
+| Sec. 4.4, Table 5 | inspection of the 65 predicted as stopped | `full/inspection.csv`, `full/inspection_variants.csv`, `full/strict_count.json`, `full/objects_check/` | `build_inspection.py`, `strict_count.py` |
+| Sec. 4.4; Online Resource 1, Table S10 | rules against source reading, 117 spatial advisories | `full/reconciliation_117.csv`, `full/reconciliation_matrix.csv`, `full/negatives_check/` | `reconcile_117.py` |
+| Sec. 4.4; Online Resource 1, Table S12 | the 23 advisories on fixed pools with per-buffer bounds, derived from the register of the reading by one written rule (no new reading, no execution) | `full/fixed_pool_with_bounds.csv`, `full/fixed_pool_with_bounds.json` | `fixed_pool_bounds.py` |
+| Sec. 3.1 | how the advisories of the corpus were published and credited | `advisories.json`, `full/provenance.json` | `provenance.py` |
+| Sec. 4.4; Online Resource 1, Table S11 | sensitivity to which readings are counted | `full/readings_sensitivity.{csv,json}`, `full/excluded30/` | `readings_sensitivity.py`, `scenarios_254.py` |
+| Sec. 4.5; Online Resource 1, Tables S13 and S17 | statements run in two builds, and their links to advisories | `full/tests/test_links.csv`, `full/tests/test_variants.csv`, `full/tests/tests_summary.json`, `full/executions.csv`, `full/tests/expectations_R9.csv`, `run/paired_R9.log`, `run/links_R9.log`, `run/samples/cases_R9/` | `run/paired_R9.sh`, `run/links_R9.sh` (*container*); `tests_register.py` |
+| Sec. 4.1, 4.5, 5, Tables 2 and 6, Fig. 5; Online Resource 1, Sections S5 to S8 | experiments of 28 December 2026: allocation interfaces, vulnerable functions called unmodified, repetition of the labels, FreeRTOS | `full/tests/*_R25.*`, `*_R26.*`, `*_R27.*`, `*_R28.*`, `full/relabel/` | section 6 of this file; `r25_tex.py`, `r26_tex.py`, `r27_tex.py`, `r28_tex.py` |
+| Sec. 4.6, Tables 7 and 8 | cost of the defences on Cortex-M3 and RISC-V | `overhead/arm_rows.txt`, `overhead/riscv_rows.txt`, `overhead/app/` | `overhead/run_arm.sh`, `overhead/run_riscv.sh` (*container*); `overhead/table.py` |
+| Sec. 5 | which advisories have a second reading or an execution | `full/evidence_coverage.csv`, `full/subsets.csv` | `coverage.py`, `subsets.py` |
+| Online Resource 1, Section S3, Table S16 | sensitivity grids | `full/scenarios_*.csv`, `full/tipping_points.csv`, `full/excluded30/scenarios_254_summary.json` | `scenarios.py`, `tipping.py`, `scenarios_254.py` |
 
 ## 1. From start to finish
 
@@ -241,7 +241,7 @@ The FreeRTOS test is in `cheri/run/freertos_static_R28/` and uses the container 
 
 ## 7. Review of the labels, and material for an independent re-rating
 
-The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 4.2 and 6; Online Resource 1, Sections S5 to S8). No independent human rating exists, and the paper reports no agreement between raters.
+The authors reviewed by hand the labels and the outcome of every advisory, without blinding, and compared the outcomes of the executed tests with their logs (paper, Sections 3.2 and 5; Online Resource 1, Sections S5 to S8). No independent human rating exists, and the paper reports no agreement between raters.
 
 The material for a blind re-rating by two independent raters is delivered for whoever wants to repeat that step: `audit/PROTOCOL.md` (version 4; `PROTOCOL_HISTORY.md` keeps the earlier text) is the protocol, `audit/RATER_INSTRUCTIONS.md` what a rater receives, `audit_packages/coordinator/README.md` the procedure of the coordinator. The unit tests of the scoring use identifiers that start with `FAKE-` in a temporary folder; nothing fictitious is stored with the data.
 
