@@ -1,7 +1,7 @@
 2aa27a2025d727e57ac90c9d01c7d01e054b15e096cf3075b233d16c27d06211        241  .gitignore
 aabb0b614aaab4879a2021b22ab268e8832290479f47d81b59101382753ae70d       1099  LICENSE
 1bb300208376b3ba24134bfb05b548624459ea9d45886af01e3d6fe424b13235        467  LICENSE-DATA.md
-5ff6768a0d666d90b756b770cf5abb45e95162ddd82b07aff5e86ee9bccae963      36371  README.md
+f3441bdfcc66cecdab45e07aa50018362b6b9eb45a45ac3f67e8c091bc988808      36884  README.md
 266280d851572166626e34edbf4126d1d07a81bf509adfbc12083e3fbc442526          4  VERSION.txt
 744007d08cfd888a28d5857f147a10cd2ad649d63cd31216ded00fa18d8290db       3512  audit/COORDINATOR_README.md
 de0cf024b356bcfcab6cc414d4a813d4a9313f594f7c9634fdfcba448ed7cffa       4811  audit/MAPPING.md
@@ -82,6 +82,7 @@ c3d48f04a3e2a7c6cb8636954b5be453f7bd1738bf4a9d4a4ab277b8a2b6293b        769  che
 e1dcf2e351b8543d09d515a46037316697eed057bffaf33084e0f76c8c66c1cf        632  cheri/patches/net_buf_fixed_bounds.diff
 d02fa8701b493cf0f205993234cc79373376cbc84d572ca27df5f8cc77f21da2       2457  cheri/patches/object-bounds-ring-pbuf-blocks_R26.patch
 95edfdd040e64da013f078294a4cf50638d6852dc5831ae2963ad0cb532cbf43       2808  cheri/patches/ring_pbuf_blocks_bounds.diff
+60a708b09638163234cc343df3a2ae3c1f9e9e7978dc755576a4dd4fe999f5e9       1217  cheri/patches/ztress_progress_index.diff
 6de8e58ced65aef0714bef3e30ff4c34f1804cb992ca8af5fcce0c8dfa38a8b4       3223  cheri/run/advisories2_R25.log
 a98484a93f89a3a298cc666aecb90085eaddd60bb054943c7a5e82ccd9ed3ccb        499  cheri/run/advisories2_R25.sh
 6de8e58ced65aef0714bef3e30ff4c34f1804cb992ca8af5fcce0c8dfa38a8b4       3223  cheri/run/advisories2_R25_first.log
@@ -370,6 +371,9 @@ f4c1a7cf1276684c731444d036bf33a439d11fadc118f834352a5b418503f733        380  che
 1f4e71183600664cccdeb019315215eca0dd46f26ee030934dd180adffb8fdaf        556  cheri/run/traffic_stacks_minlibc.conf
 dbf7b97ea7e1565d0416e112b2dea6b6765d4b8897622a8e6b4ca5a4e0fb59f7        583  cheri/run/traffic_tcp.conf
 ccdbaaa5999b6118683f936c72c95ab0855187a545e695448c950fad00e0e5c3        620  cheri/run/traffic_tcp_minlibc.conf
+abda2fd25f12fc1869c72b56a07f5c111741021b0d93d876edf90626d0144c86       1251  cheri/run/ztress_native.sh
+673ef9040dd028df8a1567f96da80e52aa1027987c280b32e6816f10b0f8ddd3       1096  cheri/run/ztress_native_after.log
+c7ce5677f88eaf8dd233253f1f30a5319819cc971e30cf8d2e3636676e92e459       2944  cheri/run/ztress_native_before.log
 6b7fc98517318383175bd5c678a2274e2f153773868161a173763f7b35af2a9a     955063  data/adv_1.json
 a0b3fc8ed079dcf1eb9fae21d6c2cb016c3438904f40f284b43b3e5f69770b79    1160981  data/adv_2.json
 f7dafd3171ed0c00b6bc13040ffcc8cb1c732c5bb809bff5ea57e1cea05f9655    1097220  data/adv_3.json
@@ -684,7 +688,7 @@ a0237307a4ef25a89f8ceda8e9387b2d32960b70adbc39510fd1fdc5a4b08534      25999  scr
 f66e51d1afe9fc33fab5d0ecc1275c944cb2d73d4e8e9e35d596a23bafa1ac39      11437  scripts/r27_tables.py
 0839bd0304549e70ff587630e1e50899c1184fcace5e5eeec1b5e6afc82d0263      26489  scripts/r27_tex.py
 b711263eeb9c7b5039faa7972f53e924364bd6a3f83faa73ee22bf32afb155d2      23469  scripts/r28_tables.py
-f3642f5239cf5d12a0849d024ff6d5625f5dc8786cf26e326f47a0d19286dc95      23688  scripts/r28_tex.py
+aeefc8b70b521956ab5342a05a6f6350f3114afe6119928bb3c3e1182603242c      24061  scripts/r28_tex.py
 753ed6efd73d687ee4771d83d8e679533821f64af64b1346aac7dc84d9c29fe5       3006  scripts/readings_sensitivity.py
 0065e20c72ed60c3262fbbb7047b8148a04c3545c993ab8dec5e236cb268a776       7385  scripts/reconcile_117.py
 98fcd2c0e67fc41a776d0fce2529154ca2e439b8e9d0a6bd9085d2b620bb5a63       6418  scripts/relabel_agreement.py
@@ -699,4 +703,4 @@ b33d663925cd001941505bf111dff32d127e50bc56a6899885b50269378b8ec4      17709  scr
 988e12a0baa8f7cc2d058a4929bb7aa207608b080dac2d4def86b551d3656ffe      25467  scripts/tests_register.py
 0678a0048d4a4ae8162977ce303c3e6986bd97ec78a812394dde863b54ded944       2032  scripts/tipping.py
 6a707ba4c60d44e022fa400e1115815559ffbc39351be6c9ba5eca0cecea810b       7237  scripts/traffic_register.py
-6ccebf6917544375f14c8f72d868c667e2f883a06243e7cb2fbed1c7a8a6e1dc     523378  supplement/online_resource_1.pdf
+80ff191c76c43295b9e30da5e684ae99c1c02278bb20d9dc5d70f39a758ec3f5     523785  supplement/online_resource_1.pdf

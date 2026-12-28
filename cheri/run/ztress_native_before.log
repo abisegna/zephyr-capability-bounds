@@ -1,0 +1,42 @@
+TOOLS|gcc=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0|west=West version: v1.5.0|arch=aarch64
+PIP|exit=0|
+BUILD|exit=0|exe=1
+RUN|exit=1
+START - test_0cpy
+ PASS - test_0cpy in 0.000 seconds
+START - test_0cpy_corner1
+ PASS - test_0cpy_corner1 in 0.000 seconds
+START - test_0cpy_corner2
+ PASS - test_0cpy_corner2 in 0.000 seconds
+START - test_0cpy_discard
+ PASS - test_0cpy_discard in 0.000 seconds
+START - test_0cpy_smaller
+ PASS - test_0cpy_smaller in 0.000 seconds
+START - test_largest_alloc
+ PASS - test_largest_alloc in 0.000 seconds
+START - test_spsc_pbuf_ut
+ PASS - test_spsc_pbuf_ut in 0.000 seconds
+START - test_spsc_pbuf_ut_cache
+ PASS - test_spsc_pbuf_ut_cache in 0.000 seconds
+START - test_stress
+==1448==ERROR: AddressSanitizer: global-buffer-overflow on address 0x00000045cf90 at pc 0x00000040f324 bp 0xffffb31cc540 sp 0xffffb31cc530
+READ of size 8 at 0x00000045cf90 thread T3
+    #0 0x40f320 in progress_timeout /home/user/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztress.c:97
+    #1 0x415c70 in z_timer_expiration_handler /home/user/zephyrproject/zephyr/kernel/timer.c:171
+    #2 0x415a7c in sys_clock_announce_locked /home/user/zephyrproject/zephyr/kernel/timeout.c:423
+    #3 0x40cc00 in vector_to_irq /home/user/zephyrproject/zephyr/boards/native/native_sim/irq_handler.c:50
+    #4 0x40cc00 in posix_irq_handler /home/user/zephyrproject/zephyr/boards/native/native_sim/irq_handler.c:101
+0x00000045cf90 is located 16 bytes before global variable 'ctx' defined in '/home/user/zephyrproject/zephyr/tests/lib/spsc_pbuf/src/main.c:470:28' (0x45cfa0) of size 24
+0x00000045cf90 is located 16 bytes after global variable '_ctx_data' defined in '/home/user/zephyrproject/zephyr/tests/lib/spsc_pbuf/src/main.c:478:2' (0x45cf40) of size 64
+SUMMARY: AddressSanitizer: global-buffer-overflow /home/user/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztress.c:97 in progress_timeout
+    #0 0xffffb8c3edfc in pthread_create ../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x4187b8 in nct_new_thread /home/user/zephyrproject/zephyr/scripts/native_simulator//common/src/nct.c:414
+    #2 0x40c478 in arch_new_thread /home/user/zephyrproject/zephyr/arch/posix/core/thread.c:55
+    #3 0x4119e8 in z_setup_new_thread /home/user/zephyrproject/zephyr/kernel/thread.c:903
+    #4 0x4110c4 in init_idle_thread /home/user/zephyrproject/zephyr/kernel/init.c:364
+    #0 0xffffb8c3edfc in pthread_create ../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x41718c in nce_boot_cpu /home/user/zephyrproject/zephyr/scripts/native_simulator//common/src/nce.c:171
+    #2 0x422224 in nsif_cpu0_boot /home/user/zephyrproject/zephyr/boards/native/native_sim/nsi_if.c:24
+    #3 0x4196ac in nsif_cpun_boot /home/user/zephyrproject/zephyr/scripts/native_simulator//common/src/nsi_cpun_if.c:16
+    #4 0x419060 in nsi_cpu_auto_boot /home/user/zephyrproject/zephyr/scripts/native_simulator//common/src/nsi_cpu_ctrl.c:38
+END|native

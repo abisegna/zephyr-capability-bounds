@@ -1,0 +1,31 @@
+TOOLS|gcc=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0|west=West version: v1.5.0|arch=aarch64
+PIP|exit=0|
+BUILD|exit=0|exe=1
+RUN|exit=0
+START - test_0cpy
+ PASS - test_0cpy in 0.000 seconds
+START - test_0cpy_corner1
+ PASS - test_0cpy_corner1 in 0.000 seconds
+START - test_0cpy_corner2
+ PASS - test_0cpy_corner2 in 0.000 seconds
+START - test_0cpy_discard
+ PASS - test_0cpy_discard in 0.000 seconds
+START - test_0cpy_smaller
+ PASS - test_0cpy_smaller in 0.000 seconds
+START - test_largest_alloc
+ PASS - test_largest_alloc in 0.000 seconds
+START - test_spsc_pbuf_ut
+ PASS - test_spsc_pbuf_ut in 0.000 seconds
+START - test_spsc_pbuf_ut_cache
+ PASS - test_spsc_pbuf_ut_cache in 0.000 seconds
+START - test_stress
+ PASS - test_stress in 2.180 seconds
+START - test_stress_0cpy
+ PASS - test_stress_0cpy in 2.180 seconds
+START - test_utilization
+ PASS - test_utilization in 0.000 seconds
+------ TESTSUITE SUMMARY START ------
+SUITE PASS - 100.00% [test_spsc_pbuf]: pass = 11, fail = 0, skip = 0, total = 11 duration = 4.360 seconds
+------ TESTSUITE SUMMARY END ------
+PROJECT EXECUTION SUCCESSFUL
+END|native
